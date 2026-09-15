@@ -160,11 +160,15 @@ def _vault_track(track: str, state: dict | None) -> tuple[int | None, list[int] 
     """(progress, thresholds) for a breakpoint track, both from live dump state.
 
     'mplus' counts this-week M+ runs (the gate's signal) and borrows the dungeon
-    column's thresholds (Midnight reports M+ under the dungeon vault type). Any
-    other track reads vault.slots[type].progress + its own thresholds — so we no
-    longer assume [1,4,8]; delve/world/raid columns each carry their real cutoffs
-    (verified in-game 2026-06-03, great-vault.md: raid 2/4/6, dungeon 1/4/8,
-    world 2/4/8).
+    row's thresholds — the M+ vault row is Enum.WeeklyRewardChestThresholdType
+    .Activities, which charstate normalizes to "dungeon". Any other track reads
+    vault.slots[type].progress + its own thresholds — so we no longer assume
+    [1,4,8]; world/raid rows each carry their real cutoffs (verified in-game
+    2026-06-03, re-confirmed against the live dump 2026-09-15, great-vault.md:
+    dungeon 1/4/8, raid 2/4/6, world 2/4/8).
+
+    ⚠ Row labels are only trustworthy after charstate.load()'s legacy remap —
+    PlannerState emitted a wrong label for every row until schema 11.
     """
     if not state:
         return None, None

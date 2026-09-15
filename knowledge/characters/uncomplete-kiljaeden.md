@@ -1,159 +1,196 @@
 ---
-title: Uncomplete – Kil'jaeden (US) — fresh-90 demon hunter gearing snapshot
-patch: 12.0.7
-fetched: 2026-07-16
-reviewed: 2026-07-16
+title: Uncomplete – Kil'jaeden (US) — demon hunter alt snapshot
+patch: 12.1
+fetched: 2026-09-15
+reviewed: 2026-09-15
 sources:
   - https://us.api.blizzard.com/profile/wow/character/kiljaeden/uncomplete?namespace=profile-us
-  - PlannerState /ps dump + Syndicator (currencies), 2026-07-16
+  - PlannerState /ps dump + Syndicator (currencies + items), 2026-09-15
 confidence: high
 ---
 
 # Uncomplete – Kil'jaeden (US)
 
-> **Snapshot** — character data is volatile (updates on logout). The body
-> below reflects the **2026-07-16** live fetch (last login 2026-07-16 20:10 UTC).
-> **Always re-fetch the live profile before answering any gear/level/progress
-> question** — this alt is actively gearing and numbers move fast. Pull with
+> **Snapshot** — character data is volatile (updates on logout). Re-fetch the
+> live profile before answering any gear/progress question. Raw JSON:
+> `raw/blizzard/uncomplete-*.json`. Pull with
 > `uv run python -m wowkb.character Uncomplete --realm kiljaeden`.
 >
-> **Δ since 2026-07-11:** ★ **Big Hero-track week — equipped ilvl 252 → 260** and
-> most of the old 246 Champion cluster is gone. New/upgraded: **Waist 246 → 263
-> Hero 2/6** (Scorn-Scarred Shul'ka's Belt), **Wrist 256 → 272 Myth 1/6** (Runed
-> Illidari Wraps — first Myth slot), **Ring 1 246 → 263 Hero 2/6**, **Ring 2 246 →
-> 263 Hero 2/6**, **Legs/Feet 246 → 259 Hero 1/6**, **Shoulders 259 → 266 Hero
-> 3/6**, both **Trinkets → 259 Hero 1/6**, **Off Hand → 269 Hero 4/6**. Only
-> **Neck (246), Back (246), Head/Hands (250)** still lag. **Spec swapped Vengeance
-> → Devourer** (Annihilator hero tree), and **Havoc is now a third saved loadout**.
-> **Crests surged: Hero 28 → 180 (+152), Myth 55 → 110 (+55)**; Field Accolade
-> **625 → 1,001**. **Started banking Nebulous Voidcores: 0 → 4.** Gold 16.6k →
-> 21.8k. New weekly reset — vault **dungeon 3/3**. The account-wide **50% Champion
-> discount stays live** (via Encomplete).
+> **Δ since 2026-07-16 — the full re-sync the 08-15 spot-correction said was
+> owed.** The body below was a `patch: 12.0.7` Season-1 snapshot at ilvl 260
+> with a "spot-corrected identity, rest is stale" banner; it has been rewritten
+> from live data. **Equipped ilvl 260 → 300** (API avg 301). **Active spec is
+> Havoc / Fel-Scarred**, confirming the 08-15 correction (the 07-16 file said
+> Devourer / Annihilator). **Two Season-2 *Abyssal Doomhound* tier pieces are in**
+> — chest at **321 Hero 6/6** — and the warglaive pair went to **321 / 308**.
+> Crests rebalanced into Mistcrests (**Champion 100 · Hero 85 · Myth 30**).
+> Gold **21,774 → 35,610**. Currencies fresh (last login 2026-09-15 16:29 UTC).
 
 **Alt on the user's account (LLOYDCHRISTMAS), alongside Encomplete (main,
-Affliction warlock) and Hallick (Feral druid).** Hit the level cap (90) on
-2026-07-09; now **well into the Champion→Hero runway** — equipped ilvl **260**,
-with most slots on the Hero track and a first Myth slot (wrist). Achievement
-points 8,120 (account-wide).
+Demonology warlock), Pollynomial (Ret paladin) and Hallick (Resto druid).**
+Achievement points 9,245 (account-wide). No guild, no title.
 
 ## Identity
 
-- ⚠ **Spot-corrected 2026-08-15 (identity + ilvl only; the rest of this file is still the
-  07-16 snapshot and is stale).** Active spec is now **Havoc**, hero tree **Fel-Scarred**;
-  equipped ilvl **269**. Other saved loadouts: Vengeance, Devourer. Three *Havoc* loadouts
-  exist — the active one is the single-target build (**Exergy**, **Dancing with Fate**,
-  Essence Break, **no A Fire Inside**, so Immolation Aura is **one charge**); a second is the
-  M+/AoE build (**A Fire Inside**, Inertia, Ragefire, Screaming Brutality). Source:
-  `wowkb.blizzard get /profile/wow/character/kiljaeden/uncomplete/specializations`.
-  **A full re-sync via `/sync-characters` is owed.**
-- Night Elf **Demon Hunter**, active spec **Devourer** (hero tree
-  **Annihilator**) — **swapped from Vengeance since 07-11**. **All three
-  loadouts now saved: Devourer (active), Vengeance, Havoc** (Havoc is new
-  this sync).
-- **Level 90 (cap)** — dinged 2026-07-09.
-- Alliance, Kil'jaeden · guild — · title —
+- Night Elf **Demon Hunter**, active spec **Havoc**, hero tree **Fel-Scarred**.
+  Devourer and Vengeance loadouts also saved.
+  *(This supersedes the 07-16 file's "active spec Devourer / Annihilator" and
+  confirms the 08-15 spot-correction.)*
+- Per the 08-15 loadout read, **three Havoc loadouts exist**: the active one is
+  the single-target build (**Exergy**, **Dancing with Fate**, Essence Break, **no
+  A Fire Inside**, so Immolation Aura is **one charge**); a second is the M+/AoE
+  build (**A Fire Inside**, Inertia, Ragefire, Screaming Brutality).
+  ⚠ Not re-read this sync — re-check with
+  `wowkb.blizzard get /profile/wow/character/kiljaeden/uncomplete/specializations`
+  before quoting which loadout is live.
+- **Level 90 (cap)** — dinged 2026-07-09 · Alliance, Kil'jaeden
 
-## State — 260, deep into the Champion→Hero runway (**50% Champion discount live**)
+## Gear (equipped ilvl 300, API avg 301 — 2026-09-15)
 
-- **Equipped ilvl 260** (up 8 from 252). **Most slots are now Hero track** and
-  **wrist hit Myth 1/6 (272)** — the first Myth slot. The remaining laggards are
-  a small cluster: **Neck (246, Champion 1/6)** and **Back (246, Champion 1/6)**,
-  plus **Head/Hands (250, Champion 2/6)**. Next job: push those four up and crest
-  the Hero 1/6–3/6 slots toward 276.
-- ★ **The 50% Champion Dawncrest discount is LIVE (warband-wide, via Encomplete's
-  *Champion of the Dawn*)** — Uncomplete's own slots aren't all 263, but the
-  discount is account-wide, so any Champion upgrade here is still half price. Use
-  it on Neck/Back/Head/Hands.
-- **Endgame loop this reset (new week):** Great Vault **dungeon 3/3** (capped!) ·
-  world 0/3 · raid 0/3. **0 world bosses** killed. M+ rating **166.1** (still just
-  the one +2 Algeth'ar on record). **Started banking Nebulous Voidcores: 4** (was
-  0 — each becomes Myth 272 at +10 M+); Voidlight Marl **4,864** (Decimus fuel).
-- **Gearing doctrine (this alt): don't target below Champion.** Earns his **own**
-  crests (Champion 25 / **Hero 180** / **Myth 110**) and holds **his own Field
-  Accolades (1,001)**. Raw crests don't transfer between characters; the discount
-  does. With Hero 180 banked, the priority shifts to **cresting the Hero-track
-  slots up** rather than Champion-capping.
+| Slot | ilvl | Track | id | Item |
+|---|---|---|---|---|
+| Head | 305 | Hero 1/6 | 271537 | Abyssal Doomhound's Relentless Stare *(S2 tier)* |
+| Neck | 305 | Hero 1/6 | 272229 | Serpentine Talisman |
+| Shoulders | 295 | Champion 2/6 | 272244 | Miststalker's Spaulders |
+| Chest | **321** | Hero 6/6 | 271540 | Abyssal Doomhound's Coreguard *(S2 tier)* |
+| Waist | 305 | Hero 1/6 | 156208 | Waistguard of the Creator |
+| Legs | 295 | Champion 2/6 | 272243 | Miststalker's Cuisses |
+| Feet | 295 | Champion 2/6 | 272240 | Miststalker's Striders |
+| Wrist | 305 | Hero 1/6 | 272246 | Miststalker's Wristbands |
+| Hands | **269** | — | 250034 | Devouring Reaver's Essence Grips *(S1 tier)* |
+| Ring 1 | 292 | Champion 1/6 | 275528 | Preyhunter's Ring |
+| Ring 2 | 292 | Champion 1/6 | 275529 | Preyhunter's Circle |
+| Trinket 1 | 295 | Champion 2/6 | 248583 | Drum of Renewed Bonds |
+| Trinket 2 | 305 | Hero 1/6 | 251785 | Void-Reaper's Libram |
+| Back | 298 | Champion 3/6 | 272230 | Pledgebearer's Pall |
+| Main Hand | **321** | Hero 6/6 | 272277 | Spirit-Reaver |
+| Off Hand | 308 | Champion 6/6 | 272277 | Spirit-Reaver |
 
-## Gear (equipped ilvl 260, live 2026-07-16)
+**Tier: 2 of 4 Season-2 pieces.** Head (271537) and chest (271540) are
+*Abyssal Doomhound*, the **Season 2 Demon Hunter set** — the item-id range
+271535–271540 is corroborated in
+`../classes/demon-hunter/havoc/maxroll-raid.md:418-426`.
+⚠ **`../classes/warlock/demonology/gearing.md:17` attributes those same items
+(271535–271540) to an "S2 Demo set" — that is a misattribution; they are the DH
+set.** Filed in `../_meta/kb-inbox.md`.
 
-| Slot | ilvl | Track | id | Item | Assessment |
-|---|---|---|---|---|---|
-| Head | 250 | Champion 2/6 | 266430 | Silvermoon Sunguard | **tier slot** · laggard |
-| Neck | 246 | Champion 1/6 | 263891 | Void-Laced Pendant | **lowest slot** |
-| Shoulders | 266 | Hero 3/6 | 275225 | Toxic Voidscythe Spaulders | **tier slot** (259 → 266) |
-| Chest | 272 | Hero 5/6 | 263762 | Voidrage Chestguard | **tier slot** |
-| Waist | 263 | Hero 2/6 | 249374 | Scorn-Scarred Shul'ka's Belt | **246 → 263** (new) |
-| Legs | 259 | Hero 1/6 | 263757 | Voidrage Legguards | **tier slot** · 246 → 259 |
-| Feet | 259 | Hero 1/6 | 249638 | Osseoclad Bonecrushers | 246 → 259 |
-| Wrist | 272 | Myth 1/6 | 276790 | Runed Illidari Wraps | **first Myth slot** (256 → 272) |
-| Hands | 250 | Champion 2/6 | 193721 | Ruby Contestant's Gloves | laggard |
-| Ring 1 | 263 | Hero 2/6 | 249623 | Blooming Leafcoil | 246 → 263 (new) |
-| Ring 2 | 263 | Hero 2/6 | 249621 | Voodoo Band | 246 → 263 |
-| Trinket 1 | 259 | Hero 1/6 | 251792 | Glorious Crusader's Keepsake | 253 → 259 (new) |
-| Trinket 2 | 259 | Hero 1/6 | 251782 | Withered Saptor's Paw | 246 → 259 (new) |
-| Back | 246 | Champion 1/6 | 263808 | Void's Judgment Cloak | **lowest slot** |
-| Main Hand | 269 | Hero 4/6 | 275217 | Nexus-Captain's Phaseblade | Hero |
-| Off Hand | 269 | Hero 4/6 | 275216 | Phaseblade's Edges | Hero (266 → 269) |
+**★ Hands (269, *Devouring Reaver's Essence Grips*) is the Season 1 set piece and
+the one broken slot.** It is **trackless** — 36 item levels below the next-lowest
+slot and impossible to crest. It must be **replaced**, and replacing it with an
+*Abyssal Doomhound* glove would also take the character from 2pc to 3pc. Route:
+the S2 set vendor, the Catalyst (1 Venomblight Manaflux banked), or a drop.
 
-No enchants or gems detected — add once slots stabilize on Hero+.
+**The warglaive pair is split:** *Spirit-Reaver* main hand at **321 Hero 6/6**
+(capped) and the off-hand copy at **308 Champion 6/6** (also capped). Both are at
+their track ceilings, so the off-hand needs a replacement to close the 13-point
+gap, not crests.
 
-## Delve companions
+**No enchants or gems detected on any slot** — unchanged since 07-16 and still
+unclaimed.
 
-- Brann Bronzebeard lvl 45 · Valeera Sanguinar lvl 46 (account-wide).
+### Mist ladder — the gloves block the first rung
+
+Judged against **worn** ilvl (the achievement uses the per-slot high watermark,
+which the API doesn't expose, so this is a lower bound):
+
+| Rung | Needs (every slot) | Worn-gear standing |
+|---|---|---|
+| Adventurer of the Mist | 282 | ✗ — **hands (269) alone** |
+| Veteran of the Mist | 295 | ✗ — hands + both rings (292) |
+| Champion of the Mist | 308 | ✗ — 9 slots short |
+
+**One slot — the 269 gloves — is the only thing between this character and
+*Adventurer of the Mist*.** Both rings (292, Champion 1/6) are pure crest spend
+after that: 292 → 295 is a single rank each, and → 308 is the Champion ceiling.
+
+⚠ Ignore the digest's "Champion 50% discount: LIVE" line — that is
+`wowkb.character`'s hardcoded **Season 1** gate
+(`tools/wowkb/character.py:494-496`), stale for S2. The account holds no
+"…of the Mist" rung.
+
+## Progress
+
+- **Mythic+**: **no rated runs this season.** *(The 07-16 file's 166.1 rating
+  was Season 1 and does not carry.)*
+- **Raids**: none recorded.
+
+## Renown (account-wide, 2026-09-15)
+
+Renown is account-wide — identical to Encomplete's table, see
+`encomplete-kiljaeden.md` § *Renown*. Midnight-relevant highlights:
+Silvermoon Court **17** · Hara'ti **11** · The Singularity **11** ·
+Amani Tribe **11** · Zul'jarra's Forces **6** · Ritual Sites **5**.
+
+Delve companions: Valeera Sanguinar **80** (was 46) · Brann Bronzebeard **45**.
 
 ## Professions
 
-- **Fishing** (secondary) only — Classic 1/300, Midnight 1/300. No primary
-  professions. (Open question: should this alt take a gathering/crafting pair
-  to fill a warband gap? — the other two cover Tailoring/Enchanting on
-  Encomplete.)
+- **Fishing** (secondary) — Classic 1/300 · Midnight 1/300
+- **Cooking** (secondary) — Classic 1/300 · Midnight 1/100 *(new since 07-16)*
+- **Still no primary professions.** The open question from the last sync stands:
+  the warband covers Tailoring/Enchanting (Encomplete), Herb/Alch (Hallick) and
+  Mining/JC (Pollynomial) — a Leatherworking or Inscription slot is the gap.
 
-## Currencies (Syndicator SavedVariables, 2026-07-16)
+## Currencies (Syndicator, 2026-09-15)
 
-- Gold: **21,774g** (LLOYDCHRISTMAS account; was 16,637 on 07-11 — **+5.1k**)
-- **Dawncrests**: Adventurer 39 · Veteran 20 · **Champion 25** · **Hero 180** ·
-  **Myth 110**. (Δ: **Hero 28 → 180 (+152)**, **Myth 55 → 110 (+55)**, Champion
-  12 → 25. A big Hero/Myth accumulation week — the priority is now **cresting the
-  Hero-track slots up** (waist/legs/feet/rings/trinkets are 1/6–2/6). Champion
-  upgrades on the four laggards remain **50% off** via the account discount.)
-- **Season 1**: Restored Coffer Key **6** · Undercoin 5,774 · Untainted
-  Mana-Crystals 70 · Radiant Spark Dust 11 · Dawnlight Manaflux 8
-- **Midnight**: **Field Accolade 1,001** (was 625, +376 — buy targeted Hero from
-  Maren) · Voidlight Marl 4,864 · Remnant of Anguish 1,236 · Brimming Arcana 240
-- Timewarped Badge 2,335 · Trader's Tender 4,200 · Bloody Tokens 300 · Community Coupons 37
-- **Nebulous Voidcores: 4 banked** (was 0 — **started buying**). Voidcores are
-  **purchased from Decimus** (Val/Naigtal) for **gold + Voidlight Marl + Veteran
-  Dawncrests**, weekly cap 2/wk ramping +2/wk (catch-up). Keep banking them for
-  +10 M+ (each becomes Myth 272 there). Encomplete separately holds 10.
-- **Crafting mats (from Syndicator items):** Sparks of Radiance **11** ·
-  Ascendant Voidshards **9** — read as items (gap closed). Catalyst charges =
-  Dawnlight Manaflux (currency 3378, above).
-- ⚠ Currencies from Syndicator; last login 07-16 20:10 UTC so fresh, but `/reload`
-  before trusting for a spend if he plays more.
+- **Gold: 35,610g** (was 21,774 — **+13.8k**)
+- **Mistcrests: Adventurer 128 · Veteran 80 · Champion 100 · Hero 85 · Myth 30.**
+  *(Not comparable to the 07-16 Dawncrest figures — Dawncrests are a dead S1
+  currency.)* **Champion 100 is the spendable pile** and matches the need: both
+  rings are Champion 1/6 with room to 308.
+- **Midnight**: Voidlight Marl 19,188 · Tidal Spark Dust 7
+- **Delves**: Undercoin 3,707 · Untainted Mana-Crystals 90 ·
+  Coffer Key Shards 219 · Restored Coffer Key 3
+- **Features**: Remnant of Anguish 1,690 · **Field Accolade 712** (was 1,001 —
+  **−289**, spent) · Illusionary Coin 50
+- **Season 2**: Venomblight Manaflux **3** *(= Catalyst charges)*
+- **Zones**: Brimming Arcana 240 · Corrosive Coin 766 · Shard of Dundun 1
+- Other: Timewarped Badge 2,960 · Trader's Tender 3,910 · Community Coupons 107
+- **Crafting mats (Syndicator items):** Spark of Radiance **10** ·
+  Ascendant Voidshard **2**. ⚠ Spark of *Radiance* is the **Season 1** spark and
+  does not craft S2 gear; the S2 line is **Tidal Spark Dust (7)**.
+- ⚠ **Nebulous Voidcores no longer appear in the dump** (4 banked at 07-16).
+  A missing row means "no balance reported" — spent, or the row is retired.
+  Don't plan against it.
 
-## This reset (PlannerState, 2026-07-16 — new week)
+## This reset (PlannerState, 2026-09-15)
 
-- **Great Vault: dungeon 3/3 (capped) · world 0/3 · raid 0/3.** Dungeon row is
-  full — the vault will offer a dungeon reward; world/raid columns untouched
-  (delves/rares/Val fill world; a raid lockout fills raid). M+ rating still
-  **166.1** (the one +2 Algeth'ar) — needs more rated keys for a stronger vault.
-- **0 world bosses** killed — *Knocking Off the Top* / the weekly Hero drop still open.
-- Active events incl. **Turbulent Timeways** + Delves/Timewalking bonus weeks.
+- **Great Vault:** all three rows empty on a fresh reset. *(Row labels in
+  earlier snapshots were unreliable — PlannerState mislabelled every vault row
+  until v0.9.0, fixed 2026-09-15; these are decoded correctly.)*
+- **World bosses killed:** 0.
+- ★ Important quests flagged: *Feathering the Nest*, *The Magisters' Call*,
+  *Upgrade Practicum*.
+- Large untouched weekly backlog. Run `wowkb.plan --character Uncomplete`
+  rather than working from the raw list by hand.
+
+## Implications for advice
+
+- **★ Replace the 269 gloves.** One slot, and it simultaneously (a) is the only
+  thing blocking *Adventurer of the Mist*, (b) is 36 ilvls below everything
+  else, and (c) would take the S2 tier set from 2pc to 3pc if the replacement is
+  an *Abyssal Doomhound* glove. Nothing else on this character is close.
+- **Then crest both rings** (292, Champion 1/6 — 100 Champion Mistcrests in
+  hand, ceiling 308) and **replace the 308 off-hand glaive** (Champion 6/6,
+  capped, 13 below the main hand).
+- **Enchants and gems: zero across the character.** Unclaimed since he hit cap.
+- **Spec routing:** `../classes/demon-hunter/havoc/` is the live path
+  (Fel-Scarred hero tree). The Devourer/Vengeance pages apply only to the saved,
+  inactive loadouts.
 
 ## Gearing plan — see the per-slot chart
 
 The active plan (per-slot cache/crest targets + the accolade-allocation
 heuristic) lives in **`uncomplete-plan.md`** (mirrors `encomplete-plan.md`).
-Headline: Champion-cap the 7 leveling slots first, convert non-tier slots to
-Hero as accolades allow, let the free Decimus "Knocking Off the Top" quest fill
-one of cloak/belt/bracers, then move to T6 ritual sites for the 285 tail.
+⚠ That plan was written at ilvl 260 in Season 1 and is **due a rewrite** against
+the 300-ilvl Season-2 state above.
 
 ## TODO
 
 - [x] **Level to 90** — done 2026-07-09.
-- [ ] Vengeance max-level build/rotation docs (`../classes/demon-hunter/
-      vengeance/` — none exist yet); reconcile Annihilator vs Devourer.
-- [x] Sparks of Radiance + Ascendant Voidshards now read from Syndicator items
-      (8 / 2 as of 07-11); Catalyst charges = Dawnlight Manaflux. Gap closed.
-- [ ] Decide professions (gathering/crafting gap the other two don't cover).
-- [x] Re-synced 2026-07-11 — chest 259→272, 50% Champion discount now live via Encomplete.
+- [x] **Full re-sync** owed since the 2026-08-15 spot-correction — done
+      2026-09-15.
+- [ ] Rewrite `uncomplete-plan.md` for the Season-2 / ilvl-300 state
+- [ ] Havoc build/rotation audit vs the simc Fel-Scarred reference on real gear
+- [ ] Decide primary professions (the warband's remaining gap)
+- [ ] Enchants + gems on every slot

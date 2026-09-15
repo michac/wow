@@ -1,112 +1,176 @@
 ---
 title: Hallick – Kil'jaeden (US) — druid alt snapshot
-patch: 12.0.7
-fetched: 2026-07-11
-reviewed: 2026-07-11
+patch: 12.1
+fetched: 2026-09-15
+reviewed: 2026-09-15
 sources:
   - https://us.api.blizzard.com/profile/wow/character/kiljaeden/hallick?namespace=profile-us
-  - PlannerState /ps dump + Syndicator (currencies), 2026-07-11
+  - PlannerState /ps dump + Syndicator (currencies + items), 2026-09-15
 confidence: high
 ---
 
 # Hallick – Kil'jaeden (US)
 
-> **Snapshot** — character data is volatile (updates on logout). The body
-> below reflects the **2026-07-10** live profile fetch (last login
-> 2026-07-09 16:37 UTC). **Always re-fetch the live profile before answering any
-> gear/level/progress question** — this alt is actively leveling/gearing
-> and numbers move fast. Raw JSON: `raw/blizzard/hallick-*.json`.
+> **Snapshot** — character data is volatile (updates on logout). Re-fetch the
+> live profile before answering any gear/progress question. Raw JSON:
+> `raw/blizzard/hallick-*.json`.
 >
-> **Δ since 2026-07-10:** **fully static — no login since 2026-07-09 16:37 UTC.**
-> Gear, renown, and currencies are byte-identical to the last sync (worn ilvl
-> 153, gold 14,074, vault 0/0/0). ⚠ Because he hasn't `/reload`ed since, the
-> Syndicator currency values may lag reality — re-`/reload` on Hallick before
-> trusting them for any spend. (Note: the account-wide **Champion of the Dawn**
-> discount that Encomplete just earned applies to Hallick too — but he has no
-> Champion-track gear yet to spend it on.)
+> **Δ since 2026-07-11 — the whole file was stale; this is a two-month jump
+> across a patch and a season.** The prior snapshot was `patch: 12.0.7` and
+> described a static, un-logged-in character at ilvl 153. Since then:
+> **★ the active spec changed from Feral to RESTORATION** (hero tree
+> **Wildstalker**, replacing Druid of the Claw) — every Feral-specific note in
+> the old file was about a spec he no longer plays. **Equipped ilvl 153 → 263**
+> (API avg 285). A **Miststalker's** Season-2 set is in across
+> shoulders/legs/wrist/hands at 295. Gold **14,074 → 23,150**. Crests went from
+> none to a real bank (**Hero 130 · Myth 20**). Currencies fresh (last login
+> 2026-09-15 16:40 UTC).
 
-**Alt of the user's main (Encomplete).** No longer same guild — Hallick is
-still in **The Soggy Bottom Boys**, Encomplete moved to Dungeon Dojo.
-Achievement points 7,750 (account-wide, tracks Encomplete's 7,800).
+**Alt of the user's main (Encomplete).** Guild **The Soggy Bottom Boys** (same
+as Pollynomial; Encomplete is in Dungeon Dojo). Achievement points 9,245
+(account-wide).
 
 ## Identity
 
-- Night Elf **Druid**, active spec **Feral**
-- **Level 90 (cap)** — reached the Midnight cap since the last snapshot
-  (was 80 on 2026-06-03). Now in the early endgame gearing phase.
-- Alliance, Kil'jaeden · Title: Knight-Lieutenant
-- Last login at fetch: 2026-07-09 16:37 UTC
+- Night Elf **Druid**, active spec **Restoration**, hero tree **Wildstalker**
+  — ★ **changed from Feral / Druid of the Claw** since the last sync.
+  Balance and Feral loadouts are still saved.
+- **Level 90 (cap)** · Alliance, Kil'jaeden · title *Knight-Lieutenant Hallick*
+- Last login at fetch: 2026-09-15 16:40 UTC (fresh)
 
-## State
+## Gear (equipped ilvl 263, API avg 285 — 2026-09-15)
 
-- **Equipped ilvl 153** (API average 202 — inflated by best-in-bags;
-  worn value is ~153). Fresh-90 leveling/quest greens and early Midnight
-  drops; a couple of Preyseeker/crafted pieces (chest 151, back 171).
-- The full endgame loop now applies (weekly checklist, delves, crests,
-  ritual sites). This is a from-scratch Season 1 gearing runway — same
-  playbook as Encomplete's, one tier behind.
+The 22-point gap between worn (263) and API average (285) is the usual
+best-in-bags inflation; **263 is the real number**.
 
-## Gear (equipped ilvl 153, API 2026-07-10 — unchanged since 07-02)
+| Slot | ilvl | Track | id | Item |
+|---|---|---|---|---|
+| Head | 272 | Adventurer 3/6 | 272242 | Miststalker's Cowl |
+| Neck | 279 | Veteran 1/6 | 256970 | Loa-Blessed Beads |
+| Shoulders | 295 | Champion 2/6 | 272244 | Miststalker's Spaulders |
+| Chest | 266 | Adventurer 1/6 | 264554 | Frilly Leather Vest |
+| Waist | **253** | — | 258926 | Tarnished Dawnlit Corsair's Belt |
+| Legs | 295 | Champion 2/6 | 272243 | Miststalker's Cuisses |
+| Feet | **253** | — | 258921 | Tarnished Dawnlit Corsair's Boots |
+| Wrist | 295 | Champion 2/6 | 272246 | Miststalker's Wristbands |
+| Hands | 295 | Champion 2/6 | 272241 | Miststalker's Grips |
+| Ring 1 | 295 | Champion 2/6 | 272148 | Anguine Gyre |
+| Ring 2 | 292 | Champion 1/6 | 275529 | Preyhunter's Circle |
+| Trinket 1 | **165** | — | 251783 | Lost Idol of the Hash'ey |
+| Trinket 2 | **198** | — | 251792 | Glorious Crusader's Keepsake |
+| Back | **171** | — | 251132 | Speakeasy Shroud |
+| Main Hand | 295 | Champion 2/6 | 272273 | Enshrined Ceremonial Scepter |
 
-| Slot | ilvl | id | Item |
-|---|---|---|---|
-| Head | 165 | 256996 | Verdant Tracker's Guise |
-| Neck | 158 | 248050 | Tranquillien Choker |
-| Shoulders | 158 | 249642 | Osseoclad Razorspaulders |
-| Chest | 151 | 259925 | Preyseeker's Sleek Jerkin |
-| Waist | 145 | 248041 | Belt of Herbicide |
-| Legs | 158 | 248033 | Twilight Spy's Tights |
-| Feet | 145 | 248056 | Lightstalker's Treads |
-| Wrist | 152 | 249644 | Osseoclad Ivory Wrist |
-| Hands | 165 | 249639 | Osseoclad Spinegrapplers |
-| Ring 1 | 152 | 250361 | Depleted Voidshard Ring |
-| Ring 2 | 145 | 248048 | Ring of Overgrowth |
-| Trinket 1 | 146 | 251783 | Lost Idol of the Hash'ey |
-| Trinket 2 | 145 | 251785 | Void-Reaper's Libram |
-| Back | 171 | 251132 | Speakeasy Shroud |
-| Main Hand | 152 | 250355 | Twilight Agitator's Stave |
+**★ The kit is bimodal, and the low half is the whole story.** Seven slots sit
+at 292–295 on Champion tracks; five sit at **165–266 with no upgrade track at
+all**. The two trinkets (165, 198) and the cloak (171) are **leveling-era
+items** — roughly 100 item levels below the rest of the character and by far
+the cheapest power available. Belt and boots (253, trackless
+*Tarnished Dawnlit Corsair's*) are the next tier of the same problem.
 
-No enchants or gems detected — all low-hanging fruit as gear stabilizes.
+**No enchants or gems on any slot.** Unclaimed, as at the last sync.
 
-## Currencies & renown (2026-07-10)
+### Mist ladder — not on it yet
 
-- **Gold 14,074** · **Restored Coffer Key 5** (+19 shards) · Field Accolade 20 ·
-  Voidlight Marl 2,554 · Remnant of Anguish 467 · Dawnlight Manaflux 8 ·
-  Radiant Spark Dust 7. **No Dawncrests banked** (fresh gearer — none earned yet).
-- **Renown (Midnight-relevant):** Silvermoon Court **12** (2095/2500) · Amani Tribe
-  **8** (2310/2500) · Hara'ti **8** (680) · The Singularity **8** · Ritual Sites **4**.
-- **Crafting mats (Syndicator items):** Sparks of Radiance **7** · Ascendant
-  Voidshards **0**. Catalyst charges = Dawnlight Manaflux (8, above).
-- ⚠ Currencies from Syndicator (last login 07-09) — re-`/reload` on Hallick before
-  trusting for spend advice.
-- This reset: all weeklies undone, **0 world bosses**, vault **0/0/0** — the fresh-gearer
-  runway is untouched this week.
+The S2 ladder (`../endgame/dawncrests.md:245-249`) needs a **282 high watermark
+in every slot** for the first rung (*Adventurer of the Mist*). Hallick's worn
+floor is **165**, so he is nowhere near it — and because the ladder is
+per-slot, the three leveling pieces block it single-handedly.
 
-## Talent audit (2026-07-02)
+⚠ **Ignore the digest's "Champion 50% discount: LIVE" line.** That is
+`wowkb.character`'s hardcoded **Season 1** gate
+(`tools/wowkb/character.py:494-496`) and is stale for S2 — the S1
+"…of the Dawn" achievements are inert now that Dawncrests are dead. No
+"…of the Mist" rung is earned on this account.
 
-- **Resolved:** Hallick now has a hero talent tree selected — **Druid of
-  the Claw** (Ravage, Dreadful Wound, Wildshape Mastery, Twin Claw, Claw
-  Rampage, …), which is exactly the earlier recommendation. Full 14-node
-  hero loadout in place.
-- Feral class-talent loadout active. Re-audit vs the current simc Feral
-  reference once he's settled at 90 and gearing (leveling carryover may
-  have suboptimal points).
-- Leveling rotation page (built at 80):
-  `../classes/druid/feral/leveling-rotation.html`.
+## Progress
+
+- **Mythic+**: **no rated runs this season.**
+- **Raids**: none recorded.
+
+## Renown (account-wide, 2026-09-15)
+
+Renown is account-wide, so this is identical to Encomplete's table —
+see `encomplete-kiljaeden.md` § *Renown*. Midnight-relevant highlights:
+Silvermoon Court **17** · Hara'ti **11** · The Singularity **11** ·
+Amani Tribe **11** · Zul'jarra's Forces **6** · Ritual Sites **5**.
+
+Delve companions: Valeera Sanguinar **80** · Brann Bronzebeard **45**.
 
 ## Professions
 
-- **Herbalism** (Midnight 21/100; Classic tier barely started)
-- **Alchemy** (Midnight 7/100)
+- **Herbalism** — Midnight **21/100** (unchanged since 07-11) · Classic 1/300
+- **Alchemy** — Midnight **7/100** (unchanged) · Classic 1/300
 - Cooking 124/300, Fishing 122/300 (Classic tiers)
-- Herb/Alch is a self-sufficient gathering+consumables pair — flasks/pots
-  for his own raiding/M+ once leveled.
+- Artisan Alchemist's Moxie 20 · Artisan Herbalist's Moxie 65
+- Herb/Alch is a self-sufficient gathering+consumables pair, but **neither
+  Midnight tier has moved in two months** — this character is not yet a
+  crafting asset.
+
+## Currencies (Syndicator, 2026-09-15)
+
+- **Gold 23,150g** (was 14,074 — **+9.1k**)
+- **Mistcrests: Adventurer 26 · Veteran 40 · Champion 10 · Hero 130 · Myth 20.**
+  ⚠ The shape is inverted against the gear: **Hero 130 is the big pile**, but
+  every worn slot is Champion track or worse, so there is nothing Hero-track to
+  spend it on. Champion **10** is the crest he actually needs and the one he has
+  least of.
+- **Midnight**: Voidlight Marl 6,073 · Tidal Spark Dust 5 · Nebulous Voidcore 1
+- **Delves**: Undercoin 2,067 · Untainted Mana-Crystals 25 · Coffer Key Shards 248
+- **Features**: Remnant of Anguish 467 · Field Accolade **157**
+- **Season 2**: Venomblight Manaflux 3 *(= Catalyst charges)*
+- **Zones**: Brimming Arcana 50 · Shard of Dundun 3
+- Other: Community Coupons 60 · Trader's Tender 3,910 · Kej 5,000 ·
+  Resonance Crystals 5,000 · Spirit Shard 27
+- **Crafting mats (Syndicator items):** Spark of Radiance **7** ·
+  Ascendant Voidshard **0**. ⚠ Spark of *Radiance* is the **Season 1** spark and
+  does not craft S2 gear; the S2 line is **Tidal Spark Dust (5)**.
+
+## This reset (PlannerState, 2026-09-15)
+
+- **Great Vault:** all three rows empty on a fresh reset. *(Row labels in
+  earlier snapshots were unreliable — PlannerState mislabelled every vault row
+  until v0.9.0, fixed 2026-09-15; these are decoded correctly.)*
+- **World bosses killed:** 0.
+- ★ Important quests flagged: *Feathering the Nest*, *Spark of Tides*,
+  *You've Seen it All Before*, *The Clarion Call*.
+- Large untouched weekly backlog. Run `wowkb.plan --character Hallick` rather
+  than working from the raw list by hand.
+
+## Implications for advice
+
+- **★ The three leveling slots — trinket 1 (165), trinket 2 (198), back (171) —
+  are the entire near-term gearing story.** Any Season-2 drop, vendor piece or
+  craft in those slots is worth ~100 item levels each. Nothing else on this
+  character comes close.
+- **Then belt and boots (253, trackless).** Trackless pieces cannot be crested;
+  they must be replaced.
+- **Crest mismatch:** Hero 130 banked with no Hero-track gear to put it on.
+  Getting *any* Hero-track piece equipped unlocks that bank. Until then the
+  binding constraint is Champion crests (10).
+- **No enchants or gems anywhere** — cheap and entirely unclaimed. Encomplete
+  is at Midnight Enchanting 42/100 and can supply most of these once he hits
+  skill 50.
+- ⚠ **Resto-specific KB is thin.** `../classes/druid/restoration/` should be the
+  lookup path now that the spec changed; the old Feral notes below are historical.
+
+## Talent audit (2026-07-02) — ⚠ SUPERSEDED, FERAL-ERA
+
+Kept as a dated record only. **Hallick's active spec is now Restoration
+(Wildstalker)**, so none of this describes the current build.
+
+- *(Feral era)* Hero tree was **Druid of the Claw** (Ravage, Dreadful Wound,
+  Wildshape Mastery, Twin Claw, Claw Rampage, …) — a full 14-node hero loadout.
+- *(Feral era)* Leveling rotation page built at level 80:
+  `../classes/druid/feral/leveling-rotation.html`.
 
 ## TODO
 
-- [ ] Max-level Feral **build/rotation** docs now that he's 90
-      (`../classes/druid/feral/` — currently only a leveling page exists)
-- [ ] Re-audit Feral talents vs simc reference on real gear
-- [ ] Early Season 1 gearing path (delves/ritual sites/spark crafts) —
-      mirror Encomplete's plan, adjusted for ilvl 153 start
-- [ ] Level Midnight Herbalism/Alchemy for self-supplied consumables
+- [ ] **Restoration build/rotation docs** (`../classes/druid/restoration/`) —
+      the spec swap makes this the live need; the existing Feral pages are now
+      historical for this character.
+- [ ] Audit the Resto talent loadout vs a reference build on real gear
+- [ ] Replace the three leveling slots (both trinkets + cloak) — highest-value
+      action on the character by a wide margin
+- [ ] Level Midnight Herbalism/Alchemy (both static for two months)
+- [ ] Enchants/gems on every slot once the low half stabilises

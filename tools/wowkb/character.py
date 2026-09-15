@@ -440,12 +440,30 @@ def _reset_section(state: dict | None) -> list[str]:
         for s in slots:
             if isinstance(s, dict):
                 by.setdefault(s.get("type"), []).append(s)
-        parts = []
-        for typ, ss in by.items():
-            filled = sum(1 for s in ss
-                         if (s.get("progress") or 0) >= (s.get("threshold") or 1e9))
-            parts.append(f"{typ} {filled}/{len(ss)}")
-        L.append("- Great Vault columns filled: " + ", ".join(parts))
+
+        def _filled(ss: list) -> int:
+            # threshold 0 is a real, already-met gate — don't treat a missing
+            # threshold and a zero threshold the same way.
+            return sum(1 for s in ss
+                       if s.get("threshold") is not None
+                       and (s.get("progress") or 0) >= s["threshold"])
+
+        # The vault has exactly THREE reward rows. Everything else the dump
+        # carries (concessions, AlsoReceive) is not a row and must not be
+        # printed as one — see knowledge/endgame/great-vault.md.
+        parts = [f"{row} {_filled(by[row])}/{len(by[row])}"
+                 for row in ("dungeon", "world", "raid") if row in by]
+        if parts:
+            L.append("- Great Vault rows filled: " + ", ".join(parts))
+        conc = by.get("concession") or []
+        if conc:
+            n = _filled(conc)
+            L.append(f"- Vault concessions unlocked: {n}/{len(conc)} "
+                     f"(tokens or a Nebulous Voidcore, taken INSTEAD of a gear pick)")
+        extra = [k for k in by if k not in ("dungeon", "world", "raid", "concession")]
+        if extra:
+            L.append("- ⚠ Unrecognised vault slot type(s) in dump: "
+                     + ", ".join(str(k) for k in extra))
     wb = state.get("worldBosses")
     if wb is not None:
         L.append(f"- World bosses killed this reset: {len(wb)}")

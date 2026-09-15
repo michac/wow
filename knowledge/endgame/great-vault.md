@@ -2,7 +2,7 @@
 title: Great Vault — Midnight Season 2 (12.1)
 patch: 12.1
 fetched: 2026-08-11
-reviewed: 2026-09-08
+reviewed: 2026-09-15
 sources:
   - https://worldofwarcraft.com/en-us/news/24293281   # 12.1 Curse of Ula'tek content update notes (Tier 1)
   - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 pre-season details (Tier 1)
@@ -11,6 +11,8 @@ sources:
   - https://www.icy-veins.com/wow/great-vault-guide   # slot unlock thresholds (Tier 3)
   - https://www.icy-veins.com/wow/midnight-mythic-season-1-guide  # S1 table (historical)
   - IN-GAME 2026-09-08 (Encomplete) — Voidcore rolls work in Mythic+ and Delves; the 12.1 notes name neither
+  - IN-GAME 2026-09-15 (user, vault UI) — 3 rows bottom-to-top world/dungeon/raid; two concession items paying tokens or a Nebulous Voidcore
+  - raw/addon-research/wow-ui-source/Interface/AddOns/Blizzard_WeeklyRewards/Blizzard_WeeklyRewards.{lua,xml}  # Enum.WeeklyRewardChestThresholdType.Concession, ConcessionFrame1/2 (Tier 1, Blizzard UI source)
 confidence: medium
 ---
 
@@ -36,15 +38,80 @@ differently in it (Tier 1, S1-ending blue post):
 Everything in the "Season 2 rules" section is **effective with the first S2
 vault (claimable 2026-08-18)** unless the row says otherwise.
 
-## Slot unlock counts (verified in-game 2026-06-03, vault UI)
+## Slot unlock counts (verified in-game 2026-06-03, re-confirmed 2026-09-15)
 
 Unchanged in 12.1 — the thresholds are the same, only the qualifying content
 rolled to Season 2:
+
+**There are exactly THREE reward rows.** In the vault UI they run, **bottom to
+top: world, dungeon, raid** (user-confirmed in game 2026-09-15). Anything the
+`/ps` dump reports beyond those three is a *concession*, not a row — see below.
 
 - **Raids**: defeat 2 / 4 / 6 Midnight Season 2 bosses
 - **Dungeons**: complete 1 / 4 / 8 Heroic, Mythic, or Timewalking dungeons
 - **World**: complete 2 / 4 / 8 world activities (Delves, Prey, Ritual Sites,
   world activities)
+
+**Re-confirmed live 2026-09-15**, from all four characters' `/ps` dumps. These
+numbers are unchanged from Season 1 and are the long-standing vault thresholds.
+
+**The `/ps` dump's row labels are correct from PlannerState v0.9.0 (schema 11)
+onward.** Before that the addon's `VAULT_TYPE` map was wrong for every row — it
+called the dungeon row "raid", the raid row "world" and the world row "dungeon",
+and dropped concessions as a bare `5`. `wowkb.charstate.load()` remaps a
+`schema <= 10` dump automatically, so a character you have not `/ps`-reloaded
+since 2026-09-15 still reads correctly. The real enum is (Tier 1,
+`raw/addon-research/BlizzardInterfaceResources/Resources/LuaEnum.lua:8424-8432`,
+corroborated verbatim at
+`raw/addon-research/vscode-wow-api/Annotations/Core/Data/Enum.lua:10402-10411`):
+
+| Value | `Enum.WeeklyRewardChestThresholdType` | Vault row |
+|---|---|---|
+| 0 | `None` | — |
+| **1** | `Activities` | **dungeon / Mythic+** |
+| 2 | `RankedPvP` | PvP (shown only when the world row is hidden) |
+| **3** | `Raid` | **raid** |
+| 4 | `AlsoReceive` | — |
+| **5** | `Concession` | the two non-row extras (below) |
+| **6** | `World` | **world** |
+
+Decoded correctly, the live dump reads **dungeon 1/4/8, raid 2/4/6, world
+2/4/8** — exactly the list above, which is how these thresholds were
+re-confirmed. The mislabelling had reached `wowkb.plan`'s scoring (M+
+breakpoints were read against the world row); fixed 2026-09-15 in PlannerState
+v0.9.0 plus a loader-side remap.
+
+### The two concession slots (the non-row rewards)
+
+Below the three rows the vault shows up to **two extra reward choices**. They are
+**not a fourth row** — Blizzard's UI source calls them **concessions**
+(`Enum.WeeklyRewardChestThresholdType.Concession`, rendered by
+`WeeklyRewardsConcessionTemplate` into `ConcessionsFrame.ConcessionFrame1` /
+`ConcessionFrame2`, anchored to the **bottom** of the vault frame — Tier 1,
+`Blizzard_WeeklyRewards.xml:496-500,687-718`).
+
+- **Payout: an item or a currency**, one per concession
+  (`Blizzard_WeeklyRewards.lua:1007-1038` picks the first reward that is an
+  `Enum.CachedRewardType.Item` or `.Currency`, sorting items first, then by
+  quantity). In practice, per the user in game 2026-09-15: **tokens, or a
+  Nebulous Voidcore** for bonus rolls. The user's note on the tokens is
+  *"no one takes those"* — the Voidcore is the real choice.
+- **Unlock: 3 activity slots across the three rows, in any combination.** The
+  live dump carries `threshold = 3` on the concession entry, matching both the
+  user's in-game reading and the Tier-1 blue-post line that concessions can be
+  selected by anyone who has unlocked at least 3 panes. A concession is unlocked
+  when `progress >= threshold` (`Blizzard_WeeklyRewards.lua:1010`).
+- **They are a CHOICE, not a bonus.** Taking a concession is taking it *instead
+  of* a gear reward from the vault.
+
+⚠ **Open: what the concession `progress` field actually counts.** On 2026-09-15,
+immediately after reset, Encomplete's three rows were all at `progress 0` but his
+concession entry read `progress 6, threshold 3` — so the field is not simply
+"panes unlocked this reset". It may carry the prior week, or count completed
+activities rather than unlocked panes. He also had **two** concession entries
+(index 1 at `0/0`, index 2 at `6/3`) where the other three characters had only
+one (index 2 at `0/3`). @verify-ingame Open the vault on two characters and
+compare what the concession rows actually offer against these numbers.
 
 @verify-ingame Icy Veins' 12.1 vault page words the raid row as "bosses in the
 **two raids** of Midnight Season 2" (i.e. Venomous Abyss plus a second raid
@@ -72,42 +139,37 @@ S2 build — day-1 third-party raid tables disagree with each other (one has the
 Myth track topping out at 328, another has Myth 1/6 at 318), so only the *track
 names* above are trustworthy today.
 
-### The Season 2 bonus-roll currency — ⚠ NAME DISPUTED, verify week of Aug 25
+### The Season 2 bonus-roll currency — **Nebulous Voidcore** (resolved 2026-09-15)
 
-⚠ **Do not quote a currency NAME from this section until it is confirmed in game.**
-Two sources disagree and neither is conclusive:
+The Season 2 bonus-roll currency is the **Nebulous Voidcore** — the same name as
+Season 1. Three independent confirmations:
 
-- **This file previously asserted (Tier 1, from the 12.1 notes) that the S2
-  bonus-roll currency is the *Nebulous Voidcore*** — the same currency as S1.
-- **The user reports (2026-08-20) that the S2 currency is the *Venomous
-  Voidcore*.**
-- **Game data is ambiguous and does not settle it.** `CurrencyTypes` DB2 at
-  **both** 12.1.0.69214 and the live client build **12.1.0.69382** carries
-  `3511 = "[DNT, Unused] Venomous Voidcore"` — described as the Season 2
-  equivalent, but flagged Unused — alongside two live *Nebulous Voidcore* rows
-  (`3418`, `3513`). A `[DNT, Unused]` marker is a **development flag, not proof
-  the currency does not ship**; Blizzard routinely leaves such names uncleaned on
-  currencies that go live. Encomplete's `/simc` export tracks **both**
-  (`bonus_roll_currencies=3418:0/3511:0`), which is consistent with either.
+- **The vault UI** (user, in game 2026-09-15): the vault's concession slots offer
+  "tokens or a **Nebulous Voidcore** (for bonus rolls)".
+- **Live character balances** (Syndicator, 2026-09-15): Encomplete **1**,
+  Hallick **1**, Pollynomial **2** Nebulous Voidcores held. The currency is not
+  hypothetical; it is banked on three of four characters.
+- **`CurrencyTypes` DB2** carries two live *Nebulous Voidcore* rows (`3418`,
+  `3513`) at build 12.1.0.69214.
 
-The currency does not exist on any character yet — it first appears as a **Great
-Vault option the week of Aug 25**. **Read the name off the vault UI that week and
-resolve this.** @verify-ingame
+⚠ **`3511 = "[DNT, Unused] Venomous Voidcore"` is a development leftover.** It
+appears in DB2 at both 12.1.0.69214 and 12.1.0.69382, and `/simc` exports track
+it alongside 3418 (`bonus_roll_currencies=3418:0/3511:0`), but **no character has
+ever held one and the vault does not offer one**. Do not quote "Venomous
+Voidcore" as the S2 currency.
 
-*(Recorded 2026-08-20: an earlier revision stated the Nebulous name as settled
-Tier-1 fact. That confidence was not warranted — the 12.1 notes were read as
-naming the S2 currency when they may only have been describing S1 wind-down.)*
-
-### Mechanics (independent of the name)
+### Mechanics
 
 - Season 1 Voidcores **convert to gold** at the end of S1 and can no longer be
   spent on S1 content.
 - **From the start of Season 2, Voidcores are a Great Vault reward option.**
-- ⚠ **Not in the first S2 vault.** Voidcore bonus rolls arrive the **week of
-  Aug 25** (second week of S2) and can be selected by anyone who has unlocked
-  **at least 3 panes**. (Icy Veins' page says "starting with the first week of
-  Season 2" — that is **wrong**; the Tier-1 blue post is explicit that week 1 has
-  none.)
+- ⚠ **Not in the first S2 vault.** Voidcore bonus rolls arrived the **week of
+  Aug 25** (second week of S2). (Icy Veins' page says "starting with the first
+  week of Season 2" — that is **wrong**; the Tier-1 blue post is explicit that
+  week 1 has none.)
+- **The Voidcore is offered as a vault CONCESSION**, unlocked at **3 activity
+  slots** across the three rows — see *The two concession slots* above. Taking it
+  means giving up a gear pick.
 - The **raid re-roll cost is now 1 Voidcore** (was 2). Items bought with a
   Voidcore remain **item-level-equivalent to a vault reward**.
 - **Orin Straylight** has relocated **near the Catalyst in Silvermoon** and
@@ -237,4 +299,25 @@ discard the S1 item levels.
   (see the slot-unlock note above).
 - @verify-ingame The S2 M+ vault ilvl table above, against the live vault UI at
   the first S2 reset (2026-08-18).
-- @verify-ingame The identity of the "skip the gear" currency payout.
+- ~~The identity of the "skip the gear" currency payout.~~ **Resolved
+  2026-09-15** (user, vault UI): the two *concession* slots pay **tokens** or a
+  **Nebulous Voidcore** — see *The two concession slots*.
+- @verify-ingame What the concession `progress` counter actually counts, and why
+  one character had two concession entries and the others one (see the same
+  section).
+
+## Changelog
+
+- **2026-09-15** — The "fourth vault row" in the `/ps` dump is not a row: it is
+  Blizzard's **concession** slot type (`Enum.WeeklyRewardChestThresholdType.Concession`,
+  max **two**, rendered below the three activity rows). Documented the row order
+  (bottom→top: world, dungeon, raid), the concession payout (tokens or a Nebulous
+  Voidcore) and its 3-slot unlock. **Resolved the S2 bonus-roll currency name to
+  *Nebulous Voidcore*** — the previous revision recorded a Venomous-vs-Nebulous
+  dispute; the vault UI, live Syndicator balances on three characters, and the
+  live DB2 rows all say Nebulous, and `3511 "[DNT, Unused] Venomous Voidcore"` is
+  a dev leftover. Documented the real `WeeklyRewardChestThresholdType` values
+  and **fixed PlannerState's `VAULT_TYPE` map, which mislabelled all three rows**
+  (shipped as v0.9.0 / schema 11, with a loader-side remap for older dumps). The
+  row thresholds in this file (dungeon 1/4/8, raid 2/4/6, world 2/4/8) were right
+  all along and are now re-confirmed against the live dump, once decoded.

@@ -228,6 +228,18 @@ def load_state(state_path: str | None, wow_path: str,
 # Enrichment: fold the Blizzard API + Syndicator onto the dump spine.         #
 # --------------------------------------------------------------------------- #
 
+# PlannerState schema<=10 emitted a wrong vault row label for every row (see
+# load()). Maps the legacy label → the real Enum.WeeklyRewardChestThresholdType
+# row: Activities(1)=dungeon, RankedPvP(2)=pvp, Raid(3)=raid, World(6)=world,
+# Concession(5) was unmapped and arrived as the integer 5.
+_LEGACY_VAULT_TYPE = {
+    "raid": "dungeon",      # was enum 1 (Activities)
+    "world": "raid",        # was enum 3 (Raid)
+    "dungeon": "world",     # was enum 6 (World); enum 2 also landed here
+    "pvp": "alsoReceive",   # was enum 4 (AlsoReceive) — not a reward row
+    5: "concession",
+}
+
 # Blizzard API equipment slot display-name → PlannerState dump slot name.
 _API_SLOT = {
     "Head": "head", "Neck": "neck", "Shoulder": "shoulder", "Shoulders": "shoulder",
@@ -345,6 +357,19 @@ def load(character: str | None = None, realm: str = DEFAULT_REALM,
     state: dict = dict(dump) if dump else {}
     sources = {"planner_state": bool(dump)}
     name = character or state.get("character")
+
+    # schema>=11: the addon's VAULT_TYPE map was wrong for EVERY vault row — it
+    # called the dungeon row "raid", the raid row "world" and the world row
+    # "dungeon", and left the concession type as a bare 5. Remap a legacy dump
+    # here so every consumer sees correct rows regardless of addon version.
+    # ⚠ Best-effort: the old map sent both enum 2 (RankedPvP) and enum 6 (World)
+    # to "dungeon", so a legacy "dungeon" is assumed to be World — true whenever
+    # the world row is shown, which is the only case observed. Re-`/ps` on the
+    # character to get an unambiguous dump.
+    if state.get("vault") and int(state.get("schema") or 0) < 11:
+        for slot in (state["vault"].get("slots") or []):
+            if isinstance(slot, dict):
+                slot["type"] = _LEGACY_VAULT_TYPE.get(slot.get("type"), slot.get("type"))
 
     # schema>=8: normalize per-slot track (raw string + upgradeLevel/Max) → a single
     # {track,level,cap} dict, or None for untracked crafted/quest gear. Done here so

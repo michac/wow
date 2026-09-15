@@ -20,6 +20,15 @@
       "decision": "wired: addon ns.WEEKLY_QUESTS v0.5.1 (special_assignment)"
     },
     {
+      "questID": 82155,
+      "title": "Special Assignment: Shadows Below",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
       "questID": 82156,
       "title": "Special Assignment: When the Deeps Stir",
       "frequency": 3,
@@ -27,6 +36,15 @@
       "seen_on": "Uncomplete",
       "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release",
       "decision": "wired: addon ns.WEEKLY_QUESTS v0.5.1 (special_assignment)"
+    },
+    {
+      "questID": 83069,
+      "title": "Special Assignment: Titanic Resurgence",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
     },
     {
       "questID": 84370,
@@ -110,6 +128,15 @@
       "decision": "defer: likely pet-battle weekly; low gearing value"
     },
     {
+      "questID": 93611,
+      "title": "A Shattered Path Through Time",
+      "frequency": 2,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
       "questID": 93627,
       "title": "A Scarred Path Through Time",
       "frequency": 2,
@@ -128,6 +155,24 @@
       "decision": "wired: addon ns.WEEKLY_QUESTS v0.5.1 (nalorakk_weekly)"
     },
     {
+      "questID": 93757,
+      "title": "Voidscar Arena",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
+      "questID": 93909,
+      "title": "Midnight: Delves",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
       "questID": 94390,
       "title": "Special Assignment: A Hunter's Regret",
       "frequency": 3,
@@ -135,6 +180,24 @@
       "seen_on": "Uncomplete",
       "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release",
       "decision": "wired: addon ns.WEEKLY_QUESTS v0.5.1 (special_assignment)"
+    },
+    {
+      "questID": 94743,
+      "title": "Special Assignment: Precision Excision",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
+      "questID": 94865,
+      "title": "Special Assignment: What Remains of a Temple Broken",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
     },
     {
       "questID": 95413,
@@ -162,6 +225,24 @@
       "seen_on": "Uncomplete",
       "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release",
       "decision": "wired: addon ns.WEEKLY_QUESTS v0.5.1 (ritual_sites_weekly)"
+    },
+    {
+      "questID": 96029,
+      "title": "Special Assignment: Face the Swarm",
+      "frequency": 3,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
+    },
+    {
+      "questID": 96995,
+      "title": "Turn Back the Surge",
+      "frequency": 2,
+      "campaign": null,
+      "important": false,
+      "seen_on": "Encomplete",
+      "note": "auto-discovered by wowkb.plan — verify vs the live build, then add to KNOWN_REPEATABLES in tools/wowkb/repeatables.py, regen (wowkb.repeatables + wowkb.gen_addon_quests), and cut an addon release"
     },
     {
       "questID": 97081,

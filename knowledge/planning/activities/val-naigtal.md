@@ -9,7 +9,7 @@ time: standing
 scope: character
 status: active
 gate: { type: always }
-breakpoint: { type: vault, track: world, thresholds: [1, 4, 8] }
+breakpoint: { type: vault, track: world, thresholds: [2, 4, 8] }
 reward: { type: [power, currency, collectible], detail: "12.1: Season 2 Adventurer Mistcrests from WQs/rares/elites (both World Tiers) + Warbound-until-Equipped S2 Adventurer drops (1/6 Normal WT, 4/6 Heroic WT) + Field Accolades toward the re-cut Void-Touched Caches (200 S2 Adventurer Warbound / 500 · 750 S2 Veteran BoP) + Relic Coffer Key shards; fills the World Vault row" }
 yields:
   currencies: { field_accolade: 150 }   # zone farm ≈150 Accolades. ⚠ The zone's CREST payout is now **S2 Adventurer Mistcrests**, and `rewards.py` has no canonical `adventurer_crest` key — an unknown key contributes nothing, so it is deliberately not declared here rather than mislabelled as `hero_crest` (which the zone no longer pays at all). Wiring note in the body.

@@ -1097,3 +1097,148 @@ Then one narrow sim: Emblem at the measured rate vs. the Drum. Not a sweep.
 
 Prerequisite still unanswered by the player: whether to install AutoCombatLogger
 (`ghaddons.cli add Talryn/AutoCombatLogger`) or drive `/combatlog` by hand.
+
+---
+
+## `wowkb.character` labels the current M+ rating with the WRONG season id *(2026-09-15)*
+
+Found during `/sync-characters`. The digest's `## Mythic+` heading pairs
+`current_mythic_rating` (which is the **current** season's rating) with the
+season id and `best_runs` list of whichever season the tool fetched detail for —
+and it fetches the **last** entry of `seasons[]`, not the highest.
+
+Concretely, on 2026-09-15 Encomplete's `mythic-keystone-profile` returns
+`seasons: [18, 17]` and `current_mythic_rating: 2604.0`. The tool printed:
+
+> Season 17 rating **2604.0** · 11 runs on record
+> (+11 Seat of the Triumvirate, +10 Skyreach, …)
+
+Every part of that line is from a different place: **2604.0 is Season 18**
+(Midnight S2, the live ladder), while the **11 runs are Season 17** (Midnight
+S1, closed at rating 2200.5). Fetching
+`/mythic-keystone-profile/season/18` directly returns the real current state:
+**2604.0 across 16 runs**, best a **timed +13 Altar of Fangs**, on the S2
+dungeon pool (Blinding Vale, Voidscar Arena, Kings' Rest, Den of Nalorakk,
+Temple of Sethraliss, Murder Row, Altar of Fangs, Ruby Life Pools).
+
+This also means the **2026-08-20 Encomplete snapshot was wrong** in the same
+way — it recorded "Season 17 rating 794.0 … 11 S2 runs already logged" when 794
+was the *Season 18* rating and the 11 runs were *Season 1*. Corrected in
+`characters/encomplete-kiljaeden.md` on 2026-09-15.
+
+Characters with only one season in `seasons[]` (Pollynomial, `[18]`) are
+unaffected, which is why this went unnoticed — it only misfires on a character
+who played the previous season.
+
+**Fix:** select `max(seasons)` (or the season matching `current_period`) for the
+detail fetch, and label the rating with that same id. Cheap and contained.
+
+---
+
+## `demonology/gearing.md:17` attributes the Demon Hunter tier items to the Warlock set *(2026-09-15)*
+
+`knowledge/classes/warlock/demonology/gearing.md:17` (a simc provenance comment)
+reads:
+
+> `:1208-1211` — S2 Demo set "Abyssal Doomhound's Pursuit" (items 271535-271540)
+
+But **271535–271540 is the Season 2 Demon Hunter set** — corroborated by
+`classes/demon-hunter/havoc/maxroll-raid.md:418-426` (Abyssal Doomhound's Jaws
+271535, Coreguard 271540, Studded Gauntlets 271538, Legwraps 271536) and by
+Uncomplete wearing 271537/271540 as a DH.
+
+The **Season 2 Warlock set is *Damned Necrolyte*** — items 271544 / 271545 /
+271547 / 271549, Tier-1 confirmed at
+`classes/warlock/destruction/gearing.md:115-118`, and worn as a complete 4-set
+by Encomplete as of 2026-09-15.
+
+Likely a copy-paste from the neighbouring simc `item_set_bonus.inc` block. Worth
+checking whether the **set-bonus text** under that comment is also the DH set's,
+or only the provenance line is wrong — the bonuses quoted elsewhere in the file
+(2pc Wild Imp / Implosion, 4pc imp self-detonation) read as genuinely
+Demonology, so this may be the comment alone.
+
+**Also check `gen_verify`'s matcher while in there:** it currently reports **454
+open items**, most of which are ability-table rows and `reviewed:` front-matter
+lines that merely contain the word "example"/an ellipsis — not real
+`@verify-ingame` markers. The signal-to-noise makes the checklist unusable as
+the "while you're logged in" prompt it is meant to be.
+
+---
+
+## ~~PlannerState's `VAULT_TYPE` mislabels EVERY vault row~~ — FIXED 2026-09-15 (ps v0.9.0)
+
+`planner-state/PlannerState/PlannerState.lua:40` maps:
+
+```lua
+local VAULT_TYPE = { [1] = "raid", [2] = "dungeon", [3] = "world", [4] = "pvp", [6] = "dungeon" }
+```
+
+Every entry is wrong. The real enum (Tier 1,
+`raw/addon-research/BlizzardInterfaceResources/Resources/LuaEnum.lua:8424-8432`,
+corroborated verbatim at
+`raw/addon-research/vscode-wow-api/Annotations/Core/Data/Enum.lua:10402-10411`):
+
+| Value | Blizzard | addon says | correct |
+|---|---|---|---|
+| 1 | `Activities` | raid | **dungeon / M+** |
+| 2 | `RankedPvP` | dungeon | **pvp** |
+| 3 | `Raid` | world | **raid** |
+| 4 | `AlsoReceive` | pvp | *(not a row)* |
+| 5 | `Concession` | *(unmapped → raw `5`)* | **concession** |
+| 6 | `World` | dungeon | **world** |
+
+The map looks like it was guessed as `1,2,3,4 = raid,dungeon,world,pvp` and then
+patched with `[6]="dungeon"` when live data didn't fit — the in-code comment
+("observed live: raid=1, world=3, dungeon=6") records the guess, not a
+verification.
+
+**Consequence 1 — the "mysterious fourth vault row".** Concessions come back as
+type 5 and fell through to the raw enum, so `wowkb.character` printed
+`Great Vault columns filled: … 5 1/2`. That was recorded as an unknown in the
+character snapshots for weeks. Resolved 2026-09-15: the vault has **three** rows
+plus up to two concessions (`endgame/great-vault.md` § *The two concession
+slots*).
+
+**Consequence 2 — ★ `wowkb.plan` scores vault breakpoints against the wrong
+row.** `tools/wowkb/plan.py:159-178` (`_vault_track`) looks slots up **by the
+addon's label**:
+
+- `track == "mplus"` borrows `_slot_thresholds(state, "dungeon")` → reads enum 6
+  = **World**, thresholds **2/4/8**, when the real dungeon row is **1/4/8**. The
+  planner has believed the first M+ pane needs **2** runs when it needs **1** —
+  so it under-ranks the single highest-value key of the week, the one that opens
+  the pane.
+- a `"raid"` breakpoint reads enum 1 = Activities → **1/4/8** instead of 2/4/6.
+- a `"world"` breakpoint reads enum 3 = Raid → **2/4/6** instead of 2/4/8.
+
+The docstring even cites the correct numbers from `great-vault.md` ("raid 2/4/6,
+dungeon 1/4/8, world 2/4/8") while the lookup silently returns a different row's.
+
+### Done 2026-09-15
+
+- **Addon** — `VAULT_TYPE` corrected to
+  `{ [1]="dungeon", [2]="pvp", [3]="raid", [5]="concession", [6]="world" }`,
+  `schema` 10 → 11, `.toc` 0.8.0 → **0.9.0**. Released as
+  `michac/wow-planner-state` **v0.9.0** and deployed via `ghaddons update`.
+- **Loader** — `tools/wowkb/charstate.py` `load()` remaps a `schema <= 10` dump's
+  legacy labels, so characters not yet `/ps`-reloaded still decode correctly.
+  Best-effort on one point: the old map sent both enum 2 (RankedPvP) and enum 6
+  (World) to `"dungeon"`, so a legacy `"dungeon"` is assumed to be World — true
+  whenever the world row is shown, the only case observed.
+- **`candidates.json`** — the only live vault breakpoint is `val-naigtal`
+  (track `world`), which declared fallback thresholds `[1, 4, 8]`; corrected to
+  `[2, 4, 8]` in `planning/activities/val-naigtal.md` and regenerated.
+  `plan.py`'s `_vault_track` needed no logic change once the labels were right,
+  only a docstring correction. `goalboard.py` does not read vault rows.
+- ⚠ **Still to do: `/ps` + `/reload` on each character** to write a schema-11
+  dump. Until then they run through the legacy remap.
+
+**Fix (tool, separate — done 2026-09-15):** `tools/wowkb/character.py:437-448` groups slots by
+type and counts `progress >= threshold`, defaulting a missing threshold to
+`1e9`. A concession with `threshold = 0` therefore counted as *unfilled* when
+`0 >= 0` is true. Encomplete's two concession entries on 2026-09-15 were
+`index 1 → 0/0` and `index 2 → 6/3`; both are unlocked, but the digest printed
+`1/2`. Now fixed: the digest prints only the three real rows under
+**Great Vault rows filled**, concessions on their own
+**Vault concessions unlocked** line, and warns on any unrecognised slot type.
