@@ -336,7 +336,7 @@ def _char_state(state: dict | None) -> dict:
     crest model now reads `track_by_slot` directly, and the only remaining reader of
     `track_caps` is the still-unwired `_value_char_relative`. A crest is never zeroed
     just for lacking an equipped on-track slot — its crafting/future-material value is
-    the CREST_FLOOR (80 Hero → a 259–272 craft, 80 Myth → 272–285; professions.md).
+    the CREST_FLOOR (80 Hero → a 305–318 craft, 80 Myth → 318–331; professions.md).
     """
     eq = (state or {}).get("equipment") or []
     ilvl_by_slot = {s["slot"]: float(s["ilvl"]) for s in eq
@@ -477,45 +477,83 @@ def _fmt(r: dict) -> str:
 WEEKLY_FREQ = {2, 3}
 
 TIER_SLOTS = {"head", "shoulder", "chest", "hands", "legs"}
-# Decimus "Knocking Off the Top" gives ONE free Myth 272 among these three slots.
+# Decimus "Knocking Off the Top" covers these three slots; its rewards are frozen at
+# Season 1 and no longer upgradeable, so it is history, not a Season 2 target.
 QUEST_SLOTS = {"back": "cloak", "waist": "belt", "wrist": "bracers"}
-CHAMPION_CACHE_ACC = 100        # slot-specific warbound Champion cache (Field Accolades)
-HERO_CACHE_ACC = 750           # slot-specific warbound Hero cache
+# Void-Touched Caches at Maren Silverwing, bought with Field Accolades. 12.1 re-cut the
+# vendor: the Champion and Hero boxes are gone and Season 2 stock tops out at Veteran.
+ADVENTURER_CACHE_ACC = 200      # slot-specific, Warbound until equipped, lands 266
+VETERAN_CACHE_ACC = 750         # slot-specific, BoP, lands 279 (500 buys a random slot)
 SLOT_ORDER = ["head", "neck", "shoulder", "chest", "waist", "legs", "feet", "wrist",
               "hands", "finger1", "finger2", "trinket1", "trinket2", "back",
               "mainhand", "offhand"]
 
 
 def _band(ilvl: float | None) -> str:
-    """Midnight S1 ilvl → upgrade-track band (great-vault.md / dawncrests.md).
-    Bands overlap in reality; these floors are the pragmatic classifier the KB uses.
+    """Midnight S2 ilvl → upgrade-track band (great-vault.md / dawncrests.md).
+
+    The S2 tracks overlap — Adventurer 266-282, Veteran 279-295, Champion 292-308,
+    Hero 305-321, Myth 318-334 — so an ilvl alone cannot name one track. Each floor
+    here sits one above the previous track's ceiling, which makes this the LOWEST
+    track that could have produced the ilvl: a fresh Hero 1/6 (305) reads "champion".
+    Erring low keeps _slot_reco from recommending an upgrade the item cannot take.
+    The real track is in the dump (schema>=8, charstate.track_by_slot); this is the
+    fallback for equipment that only carries an ilvl.
     """
     if not isinstance(ilvl, (int, float)):
         return "?"
-    if ilvl >= 277:
+    if ilvl >= 322:
         return "myth"
-    if ilvl >= 259:
+    if ilvl >= 309:
         return "hero"
-    if ilvl >= 246:
+    if ilvl >= 296:
         return "champion"
-    if ilvl >= 233:
+    if ilvl >= 283:
         return "veteran"
     return "adventurer"
 
 
-def _slot_reco(slot: str, band: str) -> str:
+# Top ilvl of each Season 2 track — the point where crests stop helping a slot and
+# only a drop one track up moves it (endgame/dawncrests.md).
+TRACK_CEILING = {"adventurer": 282, "veteran": 295, "champion": 308,
+                 "hero": 321, "myth": 334}
+# Where the next track's drops come from, for a slot that has run out of crest room.
+NEXT_TRACK_SOURCE = {
+    "adventurer": "a Veteran drop (LFR, Heroic dungeon, delve T5-6)",
+    "veteran": "a Champion drop (M+ +2, Normal raid, delve T7-10)",
+    "champion": "a Hero drop (M+ +4, Heroic raid, Trovehunter map in a T8+ delve)",
+    "hero": "a Myth drop (M+ +9 and up, or Mythic raid)",
+}
+
+
+def _slot_reco(slot: str, band: str, ilvl: float | None = None) -> str:
+    """The per-slot recommendation. Takes the ilvl as well as the band because a slot
+    sitting ON its track ceiling has no crest room left — the advice there is a drop
+    one track up, not "crest up"."""
     tier = slot in TIER_SLOTS
-    if band in ("adventurer", "veteran"):                      # sub-Champion
+    ceiling = TRACK_CEILING.get(band)
+    if ceiling and isinstance(ilvl, (int, float)) and ilvl >= ceiling:
+        nxt = NEXT_TRACK_SOURCE.get(band)
+        return (f"capped at {band.title()} {ceiling} — needs {nxt}" if nxt
+                else f"capped at {ceiling} — nothing above it")
+    if band == "adventurer":
         if tier:
-            return f"Champion cache ({CHAMPION_CACHE_ACC} acc) — stopgap + catalyst fodder"
-        return (f"Champion cache ({CHAMPION_CACHE_ACC}) now → Hero cache "
-                f"({HERO_CACHE_ACC}) as accolades allow")
+            return (f"Veteran cache ({VETERAN_CACHE_ACC} acc, slot-specific) — "
+                    f"stopgap + catalyst fodder")
+        return (f"Adventurer cache ({ADVENTURER_CACHE_ACC}) now → Veteran cache "
+                f"({VETERAN_CACHE_ACC}) as accolades allow")
+    if band == "veteran":
+        vend = (f"Veteran cache ({VETERAN_CACHE_ACC}) or " if not ilvl or ilvl < 279
+                else "")
+        return (f"{vend}a Champion drop (M+ +2, Normal raid, delve T7-10), "
+                f"then crest up (Champion → 308)")
     if band == "champion":
-        return f"Hero cache ({HERO_CACHE_ACC}) or Hero drop, then crest up"
+        return ("Hero drop (M+ +4, Heroic raid, Trovehunter map in a T8+ delve), "
+                "then crest up (Hero → 321)")
     if band == "hero":
-        return "crest up (Hero → 276)"
+        return "crest up (Hero → 321); Myth only from M+ +9 or Mythic raid"
     if band == "myth":
-        return "—"
+        return "crest up (Myth → 334)"
     return "(unknown ilvl)"
 
 
@@ -538,7 +576,7 @@ def gear_rows(state: dict | None) -> list[dict]:
         band = _band(ilvl)
         rows.append({
             "slot": slot, "ilvl": ilvl, "band": band, "tier": slot in TIER_SLOTS,
-            "name": s.get("name"), "reco": _slot_reco(slot, band),
+            "name": s.get("name"), "reco": _slot_reco(slot, band, ilvl),
         })
     return rows
 
@@ -575,12 +613,12 @@ def render_gear(state: dict | None) -> str:
             L.append(_line(r))
         L.append("")
     if champ:
-        L.append("BAND 2 — Champion (Hero caches / crest up):")
+        L.append("BAND 2 — Champion (Hero drops / crest up to 308):")
         for r in sorted(champ, key=lambda r: r["ilvl"] or 0):
             L.append(_line(r))
         L.append("")
     if higher:
-        L.append("BAND 3 — Hero+ (crest up / recraft to 285):")
+        L.append("BAND 3 — Hero+ (crest up / recraft to 331):")
         for r in sorted(higher, key=lambda r: r["ilvl"] or 0):
             L.append(_line(r))
         L.append("")
@@ -589,19 +627,22 @@ def render_gear(state: dict | None) -> str:
     n = len(sub)
     quest_sub = [r for r in sub if r["slot"] in QUEST_SLOTS]
     floor_slots = max(0, n - (1 if quest_sub else 0))   # one weak quest-slot is free
-    floor = floor_slots * CHAMPION_CACHE_ACC
+    floor = floor_slots * ADVENTURER_CACHE_ACC
     curs = {c.get("name"): c.get("quantity")
             for c in (state or {}).get("currencies") or [] if isinstance(c, dict)}
     acc = curs.get("Field Accolade") or curs.get("Field Accolades")
     L.append("Accolade heuristic:")
-    L.append(f"- {n} sub-Champion slot(s). Champion-cap floor ≈ {floor} accolades"
+    L.append(f"- {n} sub-Champion slot(s). Adventurer-cache floor ≈ {floor} accolades"
              + (f" (one of {{{', '.join(QUEST_SLOTS[r['slot']] for r in quest_sub)}}} "
-                "comes free from Decimus 'Knocking Off the Top' — take the weakest)"
+                "comes free from Decimus 'Knocking Off the Top', whose reward is frozen "
+                "at Season 1 — worth it only below the S2 ladder floor)"
                 if quest_sub else "") + ".")
-    L.append(f"- Each +{HERO_CACHE_ACC - CHAMPION_CACHE_ACC} accolades over the floor "
-             "upgrades one planned Champion slot to Hero. Spend Hero on NON-tier slots first.")
-    L.append("- If a Hero conversion is close but short, farm the gap (Val/Naigtal Heroic "
-             "≈ 1,700 acc / couple hrs; 60/rare) — don't settle for Champion.")
+    L.append(f"- Each +{VETERAN_CACHE_ACC - ADVENTURER_CACHE_ACC} accolades over the floor "
+             "upgrades one planned slot from the Adventurer cache to the slot-specific "
+             "Veteran one. Spend Veteran on NON-tier slots first.")
+    L.append("- The vendor stops at Veteran in Season 2 — Champion and Hero come from "
+             "content (M+, raid, delves), not accolades. Farm Val/Naigtal Heroic "
+             "(≈ 1,700 acc / couple hrs; 60/rare) only to finish the Veteran floor.")
     if isinstance(acc, (int, float)):
         L.append(f"- This character holds {int(acc):,} Field Accolades.")
     L.append("- Caches are warbound (buy on any char, mail over); upgrade CRESTS are not — "

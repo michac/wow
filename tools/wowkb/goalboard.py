@@ -29,7 +29,7 @@ from pathlib import Path
 
 from wowkb import charstate, rewards
 from wowkb.plan import (
-    CHAMPION_CACHE_ACC, HERO_CACHE_ACC, SLOT_ORDER, TIER_SLOTS, _norm_slot,
+    ADVENTURER_CACHE_ACC, VETERAN_CACHE_ACC, SLOT_ORDER, TIER_SLOTS, _norm_slot,
 )
 
 REPO = Path(__file__).resolve().parents[2]
@@ -42,29 +42,33 @@ CANDIDATES = REPO / "knowledge" / "planning" / "candidates.json"
 SPARK_ITEM = 232875          # Spark of Radiance (Syndicator item_counts)
 VOIDSHARD_ITEM = 268650      # Ascendant Voidshard (Syndicator item_counts)
 CRACKED_KEYSTONE_ITEM = 253245  # one-time M+ unlock quest item (dawncrests.md)
-CATALYST_CURRENCY = "Dawnlight Manaflux"   # currency 3378 — catalyst charges
+CATALYST_CURRENCY = "Venomblight Manaflux"   # currency 3465 — S2 catalyst charges
 
 # The mat balances a warband pool cares about — {display: source}. Currencies
 # (crests/accolades/marl/manaflux) live in the /ps dump; sparks/voidshards come
 # from Syndicator item_counts (absent offline).
 POOL_CURRENCIES = [
-    "Adventurer Dawncrest", "Veteran Dawncrest", "Champion Dawncrest",
-    "Hero Dawncrest", "Myth Dawncrest", "Field Accolade", "Voidlight Marl",
+    "Adventurer Mistcrest", "Veteran Mistcrest", "Champion Mistcrest",
+    "Hero Mistcrest", "Myth Mistcrest", "Field Accolade", "Voidlight Marl",
     CATALYST_CURRENCY,
 ]
 
-# The "…of the Dawn" threshold: 263 in every slot earns *Champion of the Dawn*
-# → the 50% warband Champion-crest discount (dawncrests.md). "sub-263 slot count"
-# = how many steps from that gate a character is → who's cheapest to gate.
-DAWN_CHAMPION_ILVL = 263
+# The "…of the Mist" threshold: a 308 high watermark in every slot earns *Champion
+# of the Mist* (achievement 62412) → the 50% warband Champion-crest discount
+# (dawncrests.md). "sub-308 slot count" = how many steps from that gate a character
+# is → who's cheapest to gate.
+DAWN_CHAMPION_ILVL = 308
 
 # --------------------------------------------------------------------------- #
 # Deterministic source facts — the catalog the candidate enumerator reads.     #
 # Numbers + flags from dawncrests.md / professions.md / catalyst.md /          #
 # activities/val-naigtal.md / factions/{harati,silvermoon-court,amani-tribe}.  #
 # --------------------------------------------------------------------------- #
-# Champion ilvl ladder (dawncrests.md): 246(1/6) 250 253 256 259(5/6) 263(6/6).
-CHAMPION_LADDER = [246, 250, 253, 256, 259, 263]
+# Season 2 Champion ilvl ladder. Only the ENDPOINTS are Tier-1 — 292 (1/6) and 308
+# (6/6) from the Mistcrest DB2 rows + the Lairs reward table. dawncrests.md states
+# the intermediate steps are ~3 ilvl each and individually unconfirmed, so the four
+# middle values here are interpolated and must not be quoted as sourced.
+CHAMPION_LADDER = [292, 295, 298, 302, 305, 308]
 
 # ~20 Champion crests/rank (koroboost; 246→263 = 5 steps ≈ 100). The KB has NO
 # exact per-step table for Hero/Myth, so this is a COARSE estimate used only for
@@ -75,20 +79,26 @@ CREST_PER_STEP_EST = 20
 CRAFT = {
     # non-tier slots only (tier slots excluded — catalyst.md). 80 crests + 2 sparks
     # (4 for a 2H weapon) + gold. Yields depend on the crest tier used.
-    "Hero": {"crest": "Hero Dawncrest", "crest_qty": 80, "yields_ilvl": 272},
-    "Myth": {"crest": "Myth Dawncrest", "crest_qty": 80, "yields_ilvl": 285},
+    "Hero": {"crest": "Hero Mistcrest", "crest_qty": 80, "yields_ilvl": 318},
+    "Myth": {"crest": "Myth Mistcrest", "crest_qty": 80, "yields_ilvl": 331},
     "sparks": 2, "sparks_2h": 4,
 }
 
 CATALYST = {"charge_currency": CATALYST_CURRENCY, "cap": 8}
 
-MAREN = {"track": "Hero", "yields_ilvl": 259, "cost_currency": "Field Accolade",
+# 12.1 re-cut the Void-Touched Caches: the Champion and Hero boxes are gone and the
+# Season 2 stock tops out at Veteran 1/6 = 279 (systems/void-incursions.md).
+MAREN = {"track": "Veteran", "yields_ilvl": 279, "cost_currency": "Field Accolade",
          # 750 = the TARGETED cache (you pick the slot). A cheaper 500-accolade cache
          # exists but is RNG/random-slot — the board models the deterministic targeted
-         # path. Prices confirmed in-game 2026-07-10.
-         "cost": HERO_CACHE_ACC, "rng_cost": 500, "targeted": True}
+         # path. A 200-accolade Adventurer cache (266, Warbound) sits below both.
+         "cost": VETERAN_CACHE_ACC, "rng_cost": 500,
+         "adventurer_cost": ADVENTURER_CACHE_ACC, "targeted": True}
 
 # Renown one-time slot pieces (rank-gated, not currency). Only a handful of slots.
+# ⚠ These are the Midnight base factions and their gear is Season 1 ilvl — 246 sits
+# well below the Season 2 ladder's 266 floor, so they are catch-up for a fresh
+# character only, never a gearing step for a seasonal character.
 RENOWN_PIECES = {
     "waist": {"faction": "Hara'ti", "rank": 8, "track": "Champion", "ilvl": 246},
     "head":  {"faction": "Silvermoon Court", "rank": 9, "track": "Champion", "ilvl": 246},

@@ -1242,3 +1242,59 @@ type and counts `progress >= threshold`, defaulting a missing threshold to
 `1/2`. Now fixed: the digest prints only the three real rows under
 **Great Vault rows filled**, concessions on their own
 **Vault concessions unlocked** line, and warns on any unrecognised slot type.
+
+## Parked 2026-09-15 — from the Season-2 activity re-activation pass
+
+**Owner facts, unsourced, worth a home somewhere:**
+
+- **T11 delves are farmable on every alt in the roster.** Valeera at level 80
+  nearly solos one. That makes the T11 → **Hero Mistcrest** row (Tier-1, from the
+  currency description) a *warband-wide* Hero-crest engine, not a main-only one —
+  which is a materially different planner input from "the only solo Hero source".
+  No activity file says this; `planning/activities/delve-bountiful.md` is scoped
+  per-character. Possible home: a roster-level note, or an `_facets.md` concept for
+  "runnable on N characters".
+- **Prey Journey progress is gated much harder than Delver's Journey.** The owner is
+  unsure they have reached the Tormented Soul unlock (`prey.md` puts it at **rank 9**,
+  Tier 3). `endgame/prey.md` documents the 10-rank S2 track but nothing about its *pace*
+  relative to delves, and the planner treats the two as comparable weeklies. The
+  account-wide 4-hunt allowance (one rank/week at best) is the reason for the asymmetry.
+  Worth measuring rather than asserting.
+- **⚠ There is no per-rank inventory of the Season 2 Prey Journey anywhere in the KB.**
+  `prey.md` names only four ranks — 3 (bonus Ossified Relic drops), 4 (Afflicted Souls),
+  9 (Tormented Souls) and 10 (Custom Hunts, and that one is a **Season 1** claim with an
+  open `@verify-ingame` asking whether S2 spends rank 10 on a mount instead). Ranks 1, 2,
+  5, 6, 7 and 8 have nothing at all, and the three S2 entries are Tier 3 marked
+  "corroborate". Since track rewards are *unlocked then bought* from Construct V'anore /
+  Construct Ali'a for Remnant of Anguish, the vendor stock plus faction **2808** is the
+  route to enumerate it — unlike Journey *progress*, which `prey.md` establishes is
+  script-granted and not reverse-lookupable.
+- **The Prey weekly's terminal reward is a flute** that summons the Prey nemesis; the
+  nemesis pays a **Trovehunter's Bounty** trove map. Written into
+  `planning/activities/prey-weekly.md`; `endgame/prey.md` does not have it yet.
+
+**KB defects a research pass surfaced (flagged, NOT applied):**
+
+- `endgame/dawncrests.md` L188–193 frames **Trovehunter's Bounty** as a tiered *Vaults
+  of Atal'Utek* reward and "a real, live-now crest engine". Tier-1 item data
+  (`ItemSparse` 265714) says it is a **delve map** — its tiers are *delve* tiers, it is
+  **once per week per character**, and it drops from a Bountiful delve's Heavy Trunk,
+  from Azta'rec, and from the Coiled Isle weekly "Purging the Vaults". This contradicts
+  `endgame/delves/overview.md` L245, which is correct. Staleness doctrine 7: rewrite it.
+- `_meta/next-patch.md` L20 says "No 12.1.5 / 12.2 build, blue post". **Patch 12.1.5
+  "The Promise of Tomorrow" was announced 2026-09-03** (overview post 2026-09-12,
+  PTR-only, no live date): Kith'ix one-boss raid, **Labyrinths** as a new solo-friendly
+  content type, the **Aqir Invasion** outdoor event, and a new upgrade currency
+  **Ascendant Venomstones** (replacing Ascendant Voidcores) sourced from Heroic/Mythic
+  raid, **M+ +10 and up**, **T11 Bountiful Delves** and **Nightmare Prey Hunt chests**.
+- `systems/coiled-isle.md` and `factions/zuljarras-forces.md` are both
+  `reviewed: 2026-08-11` (pre-season). Two of their `@verify-ingame` markers are now
+  answerable: Trovehunter's Bounty's role (above), and **Venom-Cursed Fragments = 2 for
+  one Champion-track item for your spec**, from Ancient Foes + "Purging the Vaults".
+- An **Aug-19 hotfix cut the Cursebreaker title from 300 to 150 Curse Surges** (Tier 4).
+
+**Tooling debts (pre-existing, unrelated to the S1-constant fix):** four test files fail
+at HEAD — `check_currency.py` asserts `rewards.MYTH_CREST_R`, which was retired; and
+`check_calendar.py` / `check_candidates.py` / `check_slot_vector.py` all expect
+`turbulent-timeways` and `omnium-folio` in `candidates.json`, which left the catalog when
+Turbulent Timeways ended 2026-08-11.

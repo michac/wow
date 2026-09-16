@@ -161,10 +161,10 @@ TRACK_ORDER = ["Adventurer", "Veteran", "Champion", "Hero", "Myth"]
 TRACK_R = {"Adventurer": 1, "Veteran": 2, "Champion": 2, "Hero": 3, "Myth": 4,
            "Adventurer (S1)": 1, "Veteran (S1)": 1, "Champion (S1)": 2,
            "Hero (S1)": 2, "Myth (S1)": 3}
-# ilvl floor of the lowest upgrade ladder in play (Season 1 Adventurer Dawncrest
-# starts at 224 — `_meta/moving-values.md`). Gear below it is leveling-era /
-# pre-season and cannot be crested at all.
-LADDER_FLOOR_ILVL = 224
+# ilvl floor of the lowest upgrade ladder in play (Season 2 Adventurer Mistcrest
+# starts at 266 — `_meta/moving-values.md`). Gear below it is leveling-era /
+# last-season and cannot be crested at all.
+LADDER_FLOOR_ILVL = 266
 
 
 def _r_from_weight(w: float) -> int:
@@ -189,7 +189,10 @@ def _r_from_weight(w: float) -> int:
 # values an activity's *declared currency yields* against the char's live state
 # (equipped ilvls + track caps), returning 0 when no consumer is pending.
 #
-FIELD_ACCOLADE_ILVL = 259                    # Hero box Maren sells for Field Accolades
+# Best slot-TARGETED box Maren Silverwing sells for Field Accolades. 12.1 re-cut the
+# vendor and removed the Champion and Hero caches, so Season 2 stock tops out at a
+# Veteran 1/6 = 279 (750 accolades, BoP) — `systems/void-incursions.md`.
+FIELD_ACCOLADE_ILVL = 279
 # (HERO_CEILING / MYTH_CREST_R retired — the crest model now uses CREST_CEILING +
 #  per-slot track headroom + CREST_FLOOR below, not a flat weakest-slot approximation.)
 
@@ -208,13 +211,13 @@ def _r_from_headroom(delta: float) -> float:
     return min(5.0, 1.0 + delta / 6.0)
 
 
-# Top ilvl each crest track upgrades TO — the crest-headroom ceiling (KB: Champion
-# 263, Hero 276, Myth 285). The gear-drop path (best_slot_delta) values off real
-# per-slot ilvls, so the old ilvl-band guesser (track_of_ilvl) was removed as dead.
-CREST_CEILING = {"Champion": 263, "Hero": 276, "Myth": 285}
+# Top ilvl each crest track upgrades TO — the crest-headroom ceiling. Season 2
+# Mistcrest bands (endgame/dawncrests.md): Champion 308, Hero 321, Myth 334. The
+# gear-drop path (best_slot_delta) values off real per-slot ilvls.
+CREST_CEILING = {"Champion": 308, "Hero": 321, "Myth": 334}
 
 # Future-material floor: a crest above current need still banks toward later
-# upgrades/crafts (80 Hero → a 259–272 craft, 80 Myth → 272–285; professions.md), so
+# upgrades/crafts (80 Hero → a 305–318 craft, 80 Myth → 318–331; professions.md), so
 # it's never worth 0 — but it scores below the 1.0 foot-in-door of a real need, and
 # is rarity-scaled (Myth = rarest / highest ceiling) so a bank of Myth crests shows
 # up in value counts without ever pulling focus onto Myth-crest content. TUNABLE.
@@ -284,10 +287,10 @@ def _consume_field_accolade(char_state: dict) -> tuple[float, str] | None:
         return None
     if weakest >= FIELD_ACCOLADE_ILVL:
         return (0.0,
-                f"weakest slot ≥ {FIELD_ACCOLADE_ILVL} — Accolade Hero box is a sidegrade")
+                f"weakest slot ≥ {FIELD_ACCOLADE_ILVL} — Accolade Veteran box is a sidegrade")
     delta = FIELD_ACCOLADE_ILVL - weakest
     return (_r_from_headroom(delta),
-            f"Accolade Hero box (~{FIELD_ACCOLADE_ILVL}) upgrades weakest slot ({round(weakest)})")
+            f"Accolade Veteran box (~{FIELD_ACCOLADE_ILVL}) upgrades weakest slot ({round(weakest)})")
 
 
 def _consume_none_yet(char_state: dict) -> tuple[float, str] | None:
@@ -333,8 +336,8 @@ CANONICAL_CURRENCY_NAME = {
 # straight EV multiplier; (b) slot randomness — a `[all]`/multi-slot roll lands on a
 # RANDOM slot, so it's valued at the EXPECTED upgrade across its fillable slots, not
 # the best one, UNLESS `targeted: true` (a vendor pick where YOU choose the slot).
-# A Hero drop lands at 259 (1/6, dawncrests.md), so for a char whose fillable slots
-# are all ≥259 it's a sidegrade → delta 0.
+# A Hero drop lands at 305 (1/6, dawncrests.md), so for a char whose fillable slots
+# are all ≥305 it's a sidegrade → delta 0.
 
 
 def best_slot_delta(yield_slots, ilvl_by_slot: dict) -> tuple[float, str | None, float | None]:

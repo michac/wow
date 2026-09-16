@@ -7,12 +7,9 @@ group: solo
 cadence: weekly
 time: standing
 scope: character
-# ⏸ NOT DOABLE between 2026-08-11 and the week of 2026-08-25: Season 1 cores were
-# converted to gold at the S1 close, and the Season 2 Great Vault does not offer a
-# Voidcore until the SECOND vault of S2. Flip back to `active` the week of 2026-08-25.
-status: invalidated
+status: active
 gate: { type: manual }
-reward: { type: [power], detail: "guaranteed bonus-roll piece at Great-Vault item level for that content — random slot. Raid re-roll costs 1 core (was 2); a Lair takes at most 1 core per week. Unavailable until the week of 2026-08-25 (needs ≥3 vault panes unlocked)" }
+reward: { type: [power], detail: "guaranteed bonus-roll piece at Great-Vault item level for that content — random slot. Raid re-roll costs 1 core; a Lair takes at most 1 core per week. Needs ≥3 vault panes unlocked" }
 yields:
   slots:
     # SCORED at the Season 2 Hero floor we can cite from Tier-1 data (Heroic Lair
@@ -26,7 +23,7 @@ yields:
 time_blocks: 0.5
 patch: 12.1
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-09-15
 sources:
   - knowledge/planning/candidates.json
   - https://worldofwarcraft.com/en-us/news/24293281
@@ -34,20 +31,15 @@ sources:
   - https://www.wowhead.com/guide/midnight/the-voidforge-patch-12-0-5-bonus-loot-rolls-upgrades
 confidence: medium
 ---
-⛔ **Not doable right now (checked 2026-08-11).** 12.1 rebuilt this activity end to
-end: **Season 1 Nebulous Voidcores were converted to gold** at the close of Season 1
-and can no longer be spent on Season 1 content, and the Season 2 replacement —
-Voidcores as a **Great Vault reward** — is **not in the first Season 2 vault**. Bonus
-rolls return the **week of 2026-08-25** (the second week of Season 2) and can only be
-picked by a character with **at least 3 vault panes unlocked**. Until then there is
-nothing to buy and nothing to spend; `status: invalidated` reflects that, not a dead
-feature.
+12.1 rebuilt this activity end to end: **Season 1 Nebulous Voidcores were converted to
+gold** at the close of Season 1, and the Season 2 replacement is the Voidcore as a **Great
+Vault reward** — available from the **second** vault of Season 2 onward, and only to a
+character with **at least 3 vault panes unlocked**.
 
-**Where they come from now (Season 2).** A Voidcore is a **Great Vault selection** —
-from the start of Season 2 it sits alongside the gear options, so taking one costs you
-that week's vault pick. On top of that, **Orin Straylight** — who **relocated to near
-the Catalyst in Silvermoon** — provides **one additional Voidcore per week starting
-week 8 of Season 2** (≈ the week of 2026-10-06, if S2 week 1 is the week of Aug 18).
+**Where they come from (Season 2).** A Voidcore is a **Great Vault selection** sitting
+alongside the gear options, so taking one costs you that week's vault pick. On top of that, **Orin Straylight** — who **relocated to near
+the Catalyst in Silvermoon** — provides **one additional Voidcore per week from week 8 of
+Season 2**, i.e. the week of **2026-10-06** (S2 week 1 was the week of Aug 18).
 *(Historical, Season 1 / the Voidforge: cores were **bought from the vendor Decimus**
 in the Val/Naigtal base camps for gold + Voidlight Marl + Veteran Dawncrests, 2 per
 week with the cap ramping +2 each week, plus one extra for 6 Thalassian Tokens of
@@ -64,12 +56,12 @@ The scored floor here is the Season 2 **Hero 1/6 = 305** we can cite from the La
 reward table.
 
 **Costs and limits (12.1).**
-- **Raid re-roll: 1 Voidcore** (was 2).
+- **Raid re-roll: 1 Voidcore.**
 - **Lairs: at most one Voidcore per week per Lair** — Lair loot is bind-on-pickup on a
   weekly lockout, so the core is the only second bite.
-- The **Ritual Sites Tier 6 "Advanced Ritual Studies" quests no longer award a Voidcore
-  bonus roll**; they remain completable for the achievement. That removes what used to
-  be a reliable off-content source.
+- The **Ritual Sites Tier 6 "Advanced Ritual Studies" quests do not award a Voidcore
+  bonus roll**; they remain completable for the achievement. There is no off-content
+  source — the vault, and Orin from week 8, are the whole supply.
 
 **RNG caveat (why it's not a targeted fix).** The roll is a *guaranteed* piece
 (`chance: 1.0`), but the **slot is random** — so for closing a *specific* gap a targeted

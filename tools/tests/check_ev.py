@@ -7,10 +7,13 @@ Proves best_slot_delta / slot_target_R fold in the two probability effects:
   (b) slot randomness → a `[all]` roll is valued at the EXPECTED upgrade over its
       fillable slots, NOT the best one, UNLESS `targeted: true` (you pick the slot).
 
-Headline: for a char whose one gap is waist 246, a TARGETED Hero-259 buy (Maren)
-out-ranks a GUARANTEED-but-random Voidcore roll — even a Myth-272 one — because the
-random roll usually lands on an already-good slot. This is the "accolades→Maren beats
-random voidcore" inversion the model owner asked for.
+Headline: for a char whose one gap is waist 246, a TARGETED buy out-ranks a
+GUARANTEED-but-random roll at the same landing ilvl — and even a random roll a whole
+track higher — because the random roll usually lands on an already-good slot.
+
+The bare ilvls below (259 / 272) are arbitrary arithmetic fixtures chosen so the
+expected deltas are easy to read. They are NOT a claim about the live ladder; the
+Season 2 tracks land at 266/279/292/305/318 (endgame/dawncrests.md).
 """
 import json
 import pathlib
@@ -85,13 +88,25 @@ enc_tgt = slot_target_R({"yields": {"slots": [
 check(enc_tgt[0] == 0.0,
       f"targeted 259 into a geared main (all slots ≥259) is still R=0 ({enc_tgt})")
 
-# --- end-to-end on the real catalog: Maren-targeted val-naigtal > random voidcores
+# --- end-to-end on the real catalog: targeting is what the catalog entry buys ----
+# val-naigtal's accolade cache is `targeted` (you pick the slot). Compare it against a
+# random-slot copy of its own yield vector, which isolates the targeting effect on real
+# catalog data. A cross-activity comparison would not: the Season 2 vendor tops out at
+# Veteran 279 while a Voidcore rolls at Hero 305, and a 26-ilvl track gap outweighs
+# targeting for a character with a 246 hole.
 cands = {c["id"]: c for c in json.loads(CAND.read_text())["candidates"]}
 vn = slot_target_R(cands["val-naigtal"], onegap)
+vn_random = dict(cands["val-naigtal"])
+vn_random["yields"] = {"slots": [{**v, "targeted": False}
+                                 for v in cands["val-naigtal"]["yields"]["slots"]]}
+vn_rnd = slot_target_R(vn_random, onegap)
+check(vn is not None and vn_rnd is not None and vn[0] > vn_rnd[0],
+      f"val-naigtal's targeted cache out-ranks the same vector rolled at random "
+      f"(targeted {vn} vs random {vn_rnd})")
+
 vc = slot_target_R(cands["voidcores"], onegap)
-check(vn is not None and vc is not None and vn[0] > vc[0],
-      f"val-naigtal (targeted Maren) out-ranks voidcores (random roll) on the slot term "
-      f"for a one-gap char (val-naigtal {vn} vs voidcores {vc})")
+check(vc is not None and vc[0] > 0,
+      f"voidcores still scores for a char with a real gap ({vc})")
 
 print(f"\n{_total} checks, {len(_fails)} failures")
 sys.exit(1 if _fails else 0)

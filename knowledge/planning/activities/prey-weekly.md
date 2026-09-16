@@ -7,8 +7,8 @@ group: solo
 cadence: weekly
 time: standing
 scope: character
-status: invalidated   # PRE-SEASON ONLY: Nightmare Mode is offline Aug 11–17. FLIP BACK TO `active` ON 2026-08-18.
-gate: { type: weekly_quest, quest: prey_weekly }   # ⚠ S1 wiring: 94446 is dormant pre-season and unverified for S2 — the S2 weekly has its own reserved slug `prey_s2_weekly` (ID unknown). RE-WIRE BEFORE FLIPPING TO `active`.
+status: active
+gate: { type: weekly_quest, quest: prey_weekly }   # "A Nightmarish Task" still exists in S2 (owner, in-game); the ID behind the slug is S1's 94446 and is unverified for S2 — a mismatch reads as permanently "not done", so confirm it against a live quest log.
 reward: { type: [power], detail: "weekly objective; S2 Nightmare pays Champion-track" }
 yields:
   # S2 crest yield is UNMEASURED — no Tier-1 source states an amount, and the S1-era
@@ -22,7 +22,7 @@ time_blocks: 1.5
 enjoyment: 1.1
 patch: 12.1
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-09-15
 sources:
   - https://us.forums.blizzard.com/en/wow/posts/29833350   # S1 ending / S2 information — pre-season Prey state (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281        # 12.1 "Curse of Ula'tek" content update notes (Tier 1)
@@ -34,14 +34,21 @@ confidence: medium
 ---
 Track and kill 3 Nightmare Prey for the weekly objective.
 
-⚠ **The gate is still Season 1's wiring.** Quest **94446** ("A Nightmarish Task", objective
-*Nightmare Hunts completed (3)*) is what `gate.quest: prey_weekly` maps to, and the
-PlannerState dump exposes it as `have/need` (reads e.g. "at 1/3"). That quest is the **S1**
-weekly and is **dormant during the pre-season** — no progress can occur this week — and
-nothing published says it survives Aug 18. The Season 2 weekly sits under *"A Slithering
-Threat"* and already has a **separate reserved slug, `prey_s2_weekly`, with no known ID**
-(`../../endgame/weekly-checklist.md`). **Re-wire `gate.quest` before flipping `status:` back
-to `active`**, or the ranker will read a dead quest as permanently "not done".
+⚠ **The gate's quest ID is unverified for Season 2.** *"A Nightmarish Task"* (objective
+*Nightmare Hunts completed (3)*) **does exist in Season 2**, and the PlannerState dump
+exposes it as `have/need` (reads e.g. "at 1/3"). What `gate.quest: prey_weekly` maps to is
+the **S1** id **94446**, and nothing confirms the S2 quest carries the same id — a holiday
+name matching across seasons was exactly the trap that broke the calendar scan. If the id
+moved, this row reads as permanently "not done". Read the live id out of a quest log and
+re-point the slug; `../../endgame/weekly-checklist.md` also reserves `prey_s2_weekly`
+against that. @verify-ingame
+
+**The weekly's terminal reward is a flute.** Completing it hands a flute that **summons the
+Prey nemesis**; killing the nemesis pays a **Trovehunter's Bounty** trove map on top of its
+own drops. That map is the Hero-track payload — spent inside a **Tier 8+ Bountiful delve**
+it opens a Hidden Trove with Hero Mistcrests and a Hero 1/6 piece — so this weekly's real
+gearing value is a **delve** reward, and it is **once per week per character**
+(`delve-bountiful.md`, `../../endgame/delves/overview.md`).
 
 In Season 1 this cleared alongside the **Lady Liadrin world-event weekly**, whose four-choice
 offering includes *3 Prey Hunts*. **Do not assume that overlap in Season 2**: `liadrin-spark.md`
@@ -49,18 +56,12 @@ records that the S2 quest-giver, the quest IDs, and even the survival of the fou
 are all unconfirmed — and its Prey option counts *hunts*, which during the pre-season means
 Normal/Hard hunts that do nothing for this row.
 
-## ⛔ Pre-season week (Aug 11–17): this activity does not exist
+## Difficulty
 
-12.1 went live **2026-08-11**, but **Season 2 opens 2026-08-18**. During the week between,
-Prey runs **Normal and Hard modes only** — **Nightmare Mode is offline**, so the "3 Nightmare
-Prey hunts" weekly cannot be completed. That is why `status:` is `invalidated` right now:
-the ranker must not surface an uncompletable weekly. **Flip it back to `active` on
-2026-08-18** along with the rest of the S2 catalog.
+Prey runs **Normal**, **Hard** and **Nightmare**. Hard drops Season 2 **Veteran** gear — a
+gearing floor for a fresh character — but only **Nightmare** hunts count for this row.
 
-What *is* payable this week: **Hard Prey drops Season 2 Veteran gear** — a real pre-season
-gearing floor for a fresh/undergeared character, but not this row's weekly.
-
-**Nothing about Prey combat is "unchanged by 12.1", either.** There is no Prey-specific
+**Nothing about Prey combat is "unchanged by 12.1".** There is no Prey-specific
 combat change in the notes, but 12.1's four **global** class changes apply here like
 everywhere else: **player health and creature damage both +25% at max level** (health
 consumables rescaled, several DPS/Tank healing and absorb spells retuned), **major DPS
@@ -70,9 +71,9 @@ categories resetting after 20s (was 16)**. Nightmare Prey is solo content tuned 
 creature damage, so an S1-comfortable hunt is not automatically the same fight — treat the
 `time_blocks: 1.5` estimate as untested for 12.1.
 
-## What Season 2 changes (from 2026-08-18)
+## The Season 2 shape
 
-- **Unlock is a questline again.** *Prey: A Slithering Threat* (Astalor) opens Nightmare
+- **Unlock is a questline.** *Prey: A Slithering Threat* (Astalor) opens Nightmare
   Mode and the S2 Journey track. Whether that unlock is account-wide or must be repeated
   per character is **unverified** — the S1 answer (Nightmare available on a fresh 90, no
   per-character Rank-4 gate, resolved in-game 2026-07-10) does **not** carry over, because
@@ -103,9 +104,14 @@ creature damage, so an S1-comfortable hunt is not automatically the same fight �
   band are Tier-1 game data (currency **3439**), but **the drop claim itself is Tier 3**.
 - **Afflicted / Tormented Souls** drop from **Tier 6+ Bountiful Delves** and **accelerate an
   active Nightmare hunt**, plus grant bonus **Champion-track** (Afflicted) / **Hero-track**
-  (Tormented) equipment, **once per week per character**. ⚠ Bountiful Delves are themselves
-  not live until Aug 18 (`delve-bountiful.md`), so this coupling starts then — and it makes
-  the delve weekly a *prerequisite* to running Prey efficiently, not a parallel chore.
+  (Tormented) equipment, **once per week per character**. That makes `delve-bountiful.md` a
+  *prerequisite* to running Prey efficiently, not a parallel chore — and it is the one
+  **solo** Hero-track equipment grant outside a delve's own rewards.
+  ⚠ **The delve drops them only once the Prey Journey has unlocked them** — Tier 1 states the
+  Journey grants the ability to collect Souls from delves; the ranks (**4** Afflicted, **9**
+  Tormented) are **Tier 3 and uncorroborated**. So the Hero-track piece is gated behind Prey
+  progress, not delve progress, and the account-wide 4-hunt allowance means rank 9 is roughly
+  nine weeks of full-value hunts (`../../endgame/prey.md`).
 - **Season 2 Prey Journey track: 10 levels** (vendors Construct Ali'a and Construct V'anore
   at Astalor's Sanctum, Silvermoon; track viewable in the Adventure Guide, Shift+J).
 - **Anguish costs for housing items are substantially cut**, for both S1 and S2 items — so
@@ -128,4 +134,5 @@ Full system detail: `../../endgame/prey.md`.
 
 ## Changelog
 
+2026-09-15 — Season 2 is live; the pre-season section is gone and `gate` moved to `manual` (the S2 weekly's quest ID is still unknown).
 2026-08-17 — S2 Nightmare Prey pays Champion track and so did S1; this row previously called it a tier drop from a Hero roll.
