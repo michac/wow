@@ -1256,20 +1256,73 @@ aren't known" case is about what the book legitimately contains. Only `IsSpellKn
 the ownership question, and it takes no `includeOverrides` argument at all.
 ⚠ `@verify-ingame` — that `IsSpellKnown` reads **false** for such a replaced base spell is the
 reading this implies and is not yet measured.
-⚠ Neither is a talent-node test. For *"is this node purchased, and which entry of a choice node
+⚠ Neither is a talent-node test. For *"is this node ranked, and which entry of a choice node
 is live"*, §6's `C_Traits.GetNodeInfo` read is still the instrument: a spell known from another
 source diverges from the talent silently.
+
+### 5.9 A talent node's rank is `activeRank`, never `ranksPurchased`
+
+`TraitNodeInfo` carries both, and they are not the same question
+`[T1 src @12.1.0: SharedTraitsDocumentation.lua:1023-1026]`:
+
+| Field | Counts |
+|---|---|
+| `ranksPurchased` | ranks the player **spent points on** |
+| `activeRank` | ranks the node **has**, granted ranks included |
+
+Blizzard's own exporter spells the split out:
+
+```lua
+local isNodeGranted  = treeNode.activeRank - treeNode.ranksPurchased > 0
+local isNodePurchased = treeNode.ranksPurchased > 0
+local isNodeSelected = isNodeGranted or isNodePurchased
+```
+
+`[T1 src @12.1.0: Blizzard_ClassTalentImportExport.lua:75-77]`
+
+So **"is this talent taken" is `activeRank > 0`**, and gating on `ranksPurchased > 0` answers
+a confident **false** for every granted node. This is not a rare corner: **every hero tree's
+keystone is granted** — selecting the subtree confers it and it costs no point. The KB's own
+talent dumps agree, listing those keystones in `granted_serials`
+`[T1 src: knowledge/classes/*/*/talents.json @12.1.0]` — Diabolic Ritual (Diabolist),
+Dawnlight (Herald of the Sun), Demonsurge (Fel-Scarred *and* Void-Scarred), Boundless
+Moonlight (Elune's Chosen), Holy Bulwark + Holy Armaments (Lightsmith). Reading the keystone's
+`ranksPurchased` to identify which hero tree a character is in therefore reports "not in it"
+for **every** character — which is exactly how Smart Glo's `/sg enable` came to refuse every
+character it was tried on.
+
+Two consequences for any node read:
+
+- A node that belongs to a **subtree you did not choose** is flagged by
+  `nodeInfo.subTreeActive` — *"True if this node has a SubTreeID, and the SubTree is chosen or
+  staged"* — with `subTreeID` naming the tree
+  `[T1 src @12.1.0: SharedTraitsDocumentation.lua:1039-1040]`; Blizzard's own "is this button
+  greyed out" test is `nodeInfo.subTreeID and not nodeInfo.subTreeActive`
+  `[T1 src @12.1.0: Blizzard_TalentButtonBase.lua:265-266]`.
+- The **hero tree itself has a direct read** and does not need a node at all:
+  `C_ClassTalents.GetActiveHeroTalentSpec()` returns the active SubTreeID, nil if none
+  `[T1 src @12.1.0: ClassTalentsDocumentation.lua:81-89]`, and
+  `C_ClassTalents.GetHeroTalentSpecsForClassSpec(configID, classSpecID)` lists the candidates
+  `[T1 src @12.1.0: ClassTalentsDocumentation.lua:115-131]`. `TRAIT_SUB_TREE_CHANGED` fires
+  with the `subTreeID` when it moves `[T1 src @12.1.0: SharedTraitsDocumentation.lua:849-855]`.
+⚠ `@verify-ingame` — all of the above is read from the 12.1.0 source and the generated docs;
+none of it has been measured in the client, and whether these fields survive combat
+restriction is the open question §6 records.
 
 ---
 
 ## 6. Gaps
 
 - **[gap] `C_Traits.GetNodeInfo` is undocumented by measurement.** It is the only route that
-  answers *"is this talent node purchased, and which entry of a choice node is selected"* —
+  answers *"is this talent node ranked, and which entry of a choice node is selected"* —
   `C_SpellBook.IsSpellKnown` answers about a **spell**, not a node, so it stands in for a talent
   rather than being one, and a spell known from another source diverges from the talent
-  silently. What is unmeasured: the shape of the returned `TraitNodeInfo`, and whether
-  `ranksPurchased` / `activeEntry.entryID` stay readable under combat restriction or go secret.
+  silently. Which field to read is **closed** — `activeRank`, §5.9, not `ranksPurchased`. What
+  is unmeasured: whether `activeRank` / `activeEntry.entryID` stay readable under combat
+  restriction or go secret, and what a node in a **subtree you are not in** answers (a refusal,
+  or a table with `activeRank == 0` and `subTreeActive` false). Until that is measured, a
+  caller scanning several candidate nodes for one spell must believe a `true` over a `false`,
+  so the wrong tree's node cannot speak for yours.
   Reach it via `C_ClassTalents.GetActiveConfigID()` for the config id. Treat a refusal or an
   unrecognised shape as UNKNOWN and never as "not taken" — under a `not` a wrong `false` reads
   as a confident true. Looked in: `SharedTraitsDocumentation.lua` (declares the return
@@ -1550,6 +1603,12 @@ Blizzard has not documented (§2.4 gap) — advisory only.
 
 ## Changelog
 
+- 2026-09-15 — new **§5.9**: a talent node's rank is `activeRank`, not `ranksPurchased`, and
+  every hero tree keystone is a **granted** node, so the purchase count reads 0 on a character
+  fully in that tree. Records the direct hero-tree read (`GetActiveHeroTalentSpec`) and
+  `subTreeActive`. §6's `GetNodeInfo` gap narrowed accordingly — the field choice is closed,
+  the combat-restriction and foreign-subtree behaviours are still open. Found by Smart Glo's
+  `/sg enable` refusing every character. Source reads only — **nothing measured in the client**.
 - 2026-09-15 — §4.3 gained two limits of the generated docs: a namespace can declare
   `Functions = {}` and still have them (26 of 275 doc files do; 4 name functions the
   shipped corpus calls, `C_AdventureJournal` worst at 8), and an undocumented legacy

@@ -56,6 +56,7 @@ COMPARISONS = {">=", ">", "<=", "<", "=="}
 # The hues Look.lua tints the one white master to. Names, not files: nothing but the master
 # is ever named by filename (tool/gen_media.py).
 COLORS = {"white", "yellow", "red", "green", "blue", "purple", "orange", "cyan", "black",
+          "pink", "lilac",
           "alarm"}  # `alarm` is a CYCLE — black crossing to yellow, dark to bright — not a solid
 
 # Every readable term that is a call over one spell. One set, because this list appearing

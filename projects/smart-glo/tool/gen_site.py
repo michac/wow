@@ -533,6 +533,31 @@ def icon_name(spell_id: int) -> str:
 
 # ------------------------------------------------------------------------------ page
 
+def swatch(color, look) -> str:
+    """The `color` a glow declares, drawn.
+
+    Until this existed `color` was invisible on these pages: a coloured rung and an uncoloured
+    one rendered identically, so the one place the author reviews the profile could not show
+    the one look keyword the language has. An unreviewable keyword is an unused keyword, which
+    is exactly what happened -- `color` shipped through parser, checker, encoder and addon and
+    no rule file ever used it.
+
+    A CYCLE has no single hue, so it is drawn at its BRIGHT end for the same reason `Look.Rgb`
+    picks that end: the dark end of `alarm` is near-black and a swatch drawn in it looks like
+    a hole in the page."""
+    if not color:
+        return ""
+    rgb = look["palette"].get(color)
+    if rgb is None:
+        pair = look["cycles"].get(color) or []
+        rgb = look["palette"].get(pair[-1]) if pair else None
+    if rgb is None:
+        return ""
+    css = "rgb(%d,%d,%d)" % tuple(round(v * 255) for v in rgb)
+    return (f'<span class=sw style="background:{css}" '
+            f'title="colour: {html.escape(color)}"></span>')
+
+
 def profile_page(path: Path, look: dict, names: dict) -> dict:
     text = path.read_text()
     glows = sg.parse(text)
@@ -543,11 +568,15 @@ def profile_page(path: Path, look: dict, names: dict) -> dict:
     by_name = {g["name"]: g for g in glows}
     subjects = []
 
+    # Every glow is numbered, in file order, so feedback can say "glow 7" instead of
+    # quoting a name back. The number is positional and will MOVE when a rung is inserted --
+    # it is a handle for a conversation, not an identity the addon knows anything about.
     rows, cards = [], []
+    n = 0
     for item in items:
         if item["kind"] == "section":
             cards.append(f'<h2 class=sect>{inline(item["title"])}</h2>\n{item["note"]}')
-            rows.append(f'<tr class=sectrow><td colspan=5>{inline(item["title"])}</td></tr>')
+            rows.append(f'<tr class=sectrow><td colspan=6>{inline(item["title"])}</td></tr>')
             continue
         if item["kind"] == "note":
             cards.append(f'<div class=aside>{item["note"]}</div>')
@@ -555,6 +584,7 @@ def profile_page(path: Path, look: dict, names: dict) -> dict:
         g = by_name.get(item["name"])
         if g is None:
             continue
+        n += 1
         subj = g["subject"]
         subjects.append(subj)
         subj_name = (pretty_slug(item["on"], norm_index) if item.get("on")
@@ -562,18 +592,21 @@ def profile_page(path: Path, look: dict, names: dict) -> dict:
         when = term_html(g["when"], spec_key, names) if g.get("when") else "<span class=none>—</span>"
         bind = bind_html(g["bind"], spec_key, names) if g.get("bind") else "<span class=none>—</span>"
         urgent = '<span class=urg>urgent</span>' if g.get("urgent") else ""
+        sw = swatch(g.get("color"), look)
         icon = (f'<img class=ic src="{icon_name(subj)}" alt="" '
                 f'title="{html.escape(subj_name)} · {subj}">')
 
         rows.append(
-            f"<tr><td class=icd>{icon}</td>"
-            f"<td class=nm>{html.escape(g['name'])} {urgent}</td>"
+            f'<tr><td class=num><a href="#g{n}">{n}</a></td>'
+            f"<td class=icd>{icon}</td>"
+            f"<td class=nm>{sw}{html.escape(g['name'])} {urgent}</td>"
             f"<td class=sj>{html.escape(subj_name)}</td>"
             f"<td class=cond>{when}</td><td class=cond>{bind}</td></tr>")
 
         cards.append(
-            f'<article class="card{" u" if g.get("urgent") else ""}">'
-            f'<header>{icon}<div><h3>{html.escape(g["name"])} {urgent}</h3>'
+            f'<article id="g{n}" class="card{" u" if g.get("urgent") else ""}">'
+            f'<header><a class=num href="#g{n}">{n}</a>{icon}'
+            f'<div><h3>{sw}{html.escape(g["name"])} {urgent}</h3>'
             f'<div class=subj>on <span class=sp>{html.escape(subj_name)}</span> '
             f'<span class=id>{subj}</span></div></div></header>'
             f'<div class=terms><div><span class=lbl>when</span> {when}</div>'
@@ -586,11 +619,12 @@ def profile_page(path: Path, look: dict, names: dict) -> dict:
 <p class=crumb><a href="index.html">← all profiles</a> ·
 <a href="prototype.html">glow prototype</a> · <a href="styles.html">style lab</a></p>
 <h1>{html.escape(title)}</h1>
-<p class=meta>{len(glows)} glows · <code>rules/{path.name}</code></p>
+<p class=meta>{len(glows)} glows · <code>rules/{path.name}</code> ·
+numbered in file order, so <em>glow 7</em> names one</p>
 <section class=intro>{intro and render_block(["-- " + l for l in intro.splitlines()]) or ""}</section>
 <h2>At a glance</h2>
 <div class=tablewrap><table>
-<thead><tr><th></th><th>glow</th><th>subject</th><th>when <small>readable</small></th>
+<thead><tr><th>#</th><th></th><th>glow</th><th>subject</th><th>when <small>readable</small></th>
 <th>bind <small>sealed</small></th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
 <h2>Every rung, with its reasoning</h2>
@@ -1131,6 +1165,10 @@ th{text-align:left;font-weight:600;color:var(--dim);font-size:.72rem;
 th small{text-transform:none;letter-spacing:0;font-weight:400;opacity:.7}
 td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
+td.num{width:26px;padding-right:0;color:var(--dim);
+  font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;text-align:right}
+td.num a{color:inherit;text-decoration:none}
+td.num a:hover{color:var(--accent)}
 td.icd{width:34px;padding-right:0}
 td.nm{font-weight:600;min-width:190px}
 td.sj{color:var(--dim);white-space:nowrap}
@@ -1148,12 +1186,19 @@ img.ic{width:26px;height:26px;border-radius:5px;display:block;
   font:600 9.5px/1 ui-sans-serif,system-ui;letter-spacing:.08em;text-transform:uppercase;
   padding:3px 5px;border-radius:3px}
 .id{color:var(--dim);font:11px ui-monospace,monospace}
+.sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;
+  vertical-align:1px;box-shadow:0 0 0 1px rgba(128,128,128,.45)}
+.card header h3 .sw{width:11px;height:11px;margin-right:7px}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
   padding:16px 18px;margin:14px 0}
 .card.u{border-left:3px solid var(--urg)}
 .card header{display:flex;gap:12px;align-items:center;margin-bottom:10px}
 .card header img.ic{width:36px;height:36px;border-radius:7px}
+.card header .num{flex:none;min-width:1.6em;text-align:right;color:var(--dim);
+  font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;text-decoration:none}
+.card header .num:hover{color:var(--accent)}
+.card:target{border-color:var(--accent)}
 .card .subj{color:var(--dim);font-size:.8rem}
 .card .terms{background:var(--code);border-radius:8px;padding:10px 12px;margin:10px 0 12px;
   font:12.5px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace}

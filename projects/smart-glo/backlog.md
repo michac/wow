@@ -79,19 +79,25 @@ code does not go stale; this section is not an inventory of it.
   runtime dark rather than an authoring refusal. Which of the three happens is unmeasured.
 - **`C_Traits.GetNodeInfo` is unmeasured**, so `talent()` rests on an unverified read. Every
   call is `pcall`ed and every unrecognised shape reads UNKNOWN, so a refusal costs a glow and
-  can never invent one.
+  can never invent one. Two specifics are open: whether `activeRank` / `activeEntry` stay
+  readable under combat restriction, and what a node in a subtree you are NOT in answers — a
+  refusal, or a table reading rank 0. `ReadTalent` asks every candidate node and believes a
+  `true` over a `false` so that either behaviour is safe.
 - **`wasSetFromAura` / `auraInstanceID` are Tier-3** (`mined-pending-verification.md` E2,
   `@verify-ingame`). A client without them makes the aura latch's cooldown-viewer half silent
   and the edge latch carries it exactly as before.
 - **The rule grammar exists in two languages, and the test covers one corpus.**
   `tools/tests/check_smartglo.py` runs a fixed corpus through both — asserting accept/reject
   parity and identical rendered text, and printing each refusal side by side — which is what
-  caught `essence_break.up` in `- **Auto-load has never run in the client.** `/sg enable` reads the spec through
-  `C_SpecializationInfo.GetSpecializationInfo` and the hero tree through the same
-  `C_Traits` read `talent()` rests on, which is itself unmeasured — so the tree half can
-  read UNKNOWN for a reason that has nothing to do with the player's build, and the path
-  that matters (log in, watch the right profile arrive) has not been walked. The
-  per-character `SmartGloCharDB` file has never been written or read back either.
+  caught `essence_break.up` in `- **Auto-load has never run in the client SUCCESSFULLY.** `/sg enable` reads the spec through
+  `C_SpecializationInfo.GetSpecializationInfo` and the hero tree through
+  `C_ClassTalents.GetActiveHeroTalentSpec`. The first flight refused every character it was
+  tried on — the tree half read the keystone talent's `ranksPurchased`, and every keystone is
+  a *granted* node, so it reads 0 on a character fully in that tree. That is fixed and the
+  fix is itself unflown: `GetActiveHeroTalentSpec` returning a SubTreeID our table knows is
+  source-read, not measured. The path that matters (log in, watch the right profile arrive)
+  has still not been walked, and the per-character `SmartGloCharDB` file has never been
+  written or read back either.
 
 ## Now` below. It does NOT compare refusal wording (the two
   spell the dash differently on purpose) and it only knows the forms somebody wrote into the

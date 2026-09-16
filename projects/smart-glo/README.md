@@ -88,6 +88,27 @@ one a given term is, and why the distinction is load-bearing for the whole confi
 This is the same wall that ended Hekili on retail. What survives it is not only the
 secondary-resource slice — it is every question the client will answer in C on our behalf.
 
+### Colour says which situation, never how urgent
+
+`color` is the one look keyword a rule may carry (`rule-language.md` §5). It is a
+**cross-profile convention**, not a per-file habit:
+
+| | means |
+|---|---|
+| *uncoloured* (the `alarm` cycle) | the answer at every target count |
+| `pink` | the **single-target** answer |
+| `lilac` | the **AoE** answer |
+
+Severity is already spoken for: `urgent` is a *pulse*, a channel of its own, and a sealed bind
+owns alpha. Hue was the free channel, so it carries the orthogonal thing.
+
+⚠ **This is not an enemy-count term and cannot become one.** Nothing in the readable vocabulary
+answers "how many targets" — a coloured rung says which situation it is *for*, and the player
+supplies whether they are in it. That asymmetry is exactly why colour was reached for: two
+rungs naming different buttons for the same moment would otherwise be a flat contradiction.
+`rules/retribution-herald.sg` is the worked case, where the two spenders swap by target count
+and swap back again on a tier-set proc.
+
 ### Attaching the glow
 
 The KB already owns every piece of this and it should be read before any of it is written —
@@ -120,9 +141,16 @@ alone. `/sg status` says which way the switch is set and what it would load.
 A profile is eligible for this only if it declares the spec it is for (`spec` in
 `Profiles.lua`); the starter set and the probes declare none, so `/sg enable` can never hand
 one out. The shipped profiles are each transcribed for **one hero tree**, so a profile also
-names the talent that proves you are in it: in the wrong tree `/sg enable` refuses and says
-so rather than loading advice written for someone else's build, and when the talent cannot
-be read it loads and says the tree is unconfirmed.
+names the tree it was written for: in the wrong tree `/sg enable` refuses and names the tree
+you are actually in, rather than loading advice written for someone else's build, and when
+the tree cannot be read at all it loads and says the tree is unconfirmed.
+
+The tree is identified by `C_ClassTalents.GetActiveHeroTalentSpec()`, which hands back the
+active SubTreeID; `Symbols.heroTrees` turns that id into the word the profile names. The
+comparison is id-side throughout, so it is locale-proof. ⚠ Identifying the tree by its
+**keystone talent** instead is the trap here and was a real bug: every keystone is a *granted*
+node, so `ranksPurchased` reads 0 on a character fully in that tree and the check refuses
+everyone (`knowledge/addon-dev/api-events-and-discovery.md` §5.9).
 
 Two things it will not do, both deliberate:
 
@@ -140,10 +168,21 @@ Two things it will not do, both deliberate:
 when comparing rungs and the commentary you want when questioning one are the same text, and
 neither is scannable. `tool/gen_site.py` renders both as a static site.
 
+⚠ **`PYTHONPATH` is not optional here.** `uv --directory tools run` uses the tools venv but
+does not put `tools/` itself on the import path, and `gen_site.py` is a script outside the
+package that imports `wowkb.smartglo` — so without it every one of these dies on
+`ModuleNotFoundError: No module named 'wowkb'`. From the repo root:
+
+    export PYTHONPATH=$PWD/tools
+
     uv --directory tools run python ../projects/smart-glo/tool/gen_site.py
     uv --directory tools run python -m wowkb.serve projects/smart-glo/site \
         --watch projects/smart-glo/rules \
         --on-change 'uv --directory tools run python ../projects/smart-glo/tool/gen_site.py'
+
+The `--on-change` command runs in a **fresh shell**, so it needs the variable exported rather
+than set for one command — that one is easy to get wrong and shows up as a viewer that serves
+happily and silently stops regenerating.
 
 ⚠ **`site/` is generated and gitignored — never hand-edit it.** Edit the `.sg` file, or the
 generator.

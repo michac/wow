@@ -60,3 +60,23 @@ in `backlog.md` are parked for sequencing, and each is fair game once the attach
 Lua that runs in the client is governed by the **`wow-developer`** skill and
 `knowledge/addon-dev/`. A claim there carrying an open marker (`[gap]`, `@verify-ingame`,
 `@pending-test:`) that you are about to build on is a **STOP: ask**.
+
+## `Profiles.lua` is generated from `rules/*.sg`
+
+The addon ships `addon/SmartGlo/Profiles.lua`; the rules are authored in `rules/*.sg`. The
+`glows` blocks are **generated** from the latter by `tool/gen_profiles.py` — **never hand-edit
+one.** Everything else in that file (`label`, `spec`, `hero`, the prose, the `demonology`
+starter set, the functions) is hand-maintained and the generator leaves it alone.
+
+    uv --directory tools run python ../projects/smart-glo/tool/gen_profiles.py [--check]
+
+⚠ **Run it before cutting a release.** These two were hand-kept twins with no emitter until
+2026-09-15, and they drifted the moment anyone edited one: the addon shipped an 18-glow
+Demonology and a 15-glow Retribution for two sessions after both were rewritten, and the
+Lightsmith set had quietly lost four `ready()` gates and a Holy Power ceiling its `.sg` still
+carried. A stale twin is not a broken twin, so nothing said a word. `--check` exits 1 on any
+drift and is the gate.
+
+⚠ A rule file naming a profile `Profiles.lua` does not have is an **error, not a new entry** —
+the generator does not own `label`/`spec`/`hero` and will not invent them. Add the entry by
+hand first.

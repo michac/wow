@@ -359,7 +359,7 @@ glow "Fury nearly capped"          glow "Chaos Strike I can pay for"
   bind   fury% >= 80                 when  affordable(chaos_strike)
 ```
 
-**The only look keyword in v1 is `color`**, naming one of eight baked hues (§8); everything else
+**The only look keyword in v1 is `color`**, naming one of eleven baked hues (§8); everything else
 about the mark is fixed. The band-table form below is still the way one secret drives several
 appearances; it is the *bands* that vary, not a named preset per rule.
 
@@ -602,7 +602,7 @@ Settled 2026-09-08, in dependency order:
 - **Terms resolve against the icon's currently-bound spell**, with `base(...)` to force the
   static ID. Chosen because it matches what the player is looking at; Demonbolt/Shadow Bolt,
   Ruination and Metamorphosis are the cases that bite. Stated in §1 and §5.
-- **v1 has one look, in nine colours plus the `alarm` cycle** — a hexagon outline centred in
+- **v1 has one look, in eleven colours plus the `alarm` cycle** — a hexagon outline centred in
   the icon over a translucent purple plate that turns with it, swinging black↔yellow, popping
   when `urgent`, on both sinks. It is
   deliberately the SAME mark either way, which is what makes the gate/binding
@@ -614,6 +614,18 @@ Settled 2026-09-08, in dependency order:
   (measured full white against a `SetVertexColor` control on the same row `[client 2026-08-22]`),
   and nothing we tint is drawn by an escape any more. A fuller look vocabulary is still a later
   question.
+- **Hue means CATEGORY, never severity** *(2026-09-15, on `color`'s first use in a profile)*.
+  `urgent` already owns severity and owns it on a different channel — a pulse, not a colour —
+  and a sealed bind owns alpha. So the third channel was free, and what it was first asked to
+  carry is **which situation a rung is for**: `pink` = the single-target answer, `lilac` = the
+  AoE answer, uncoloured = the answer everywhere. `retribution-herald.sg` is the worked case
+  and the convention's home; it is meant to hold across profiles rather than per file.
+  ⚠ The two were added as a **pair matched at ~0.74 relative luminance**, so neither reads as
+  louder than the other. A category pair drawn at different brightnesses is read as a
+  severity pair, which is the one thing hue must not say here.
+  ⚠ It does not and cannot replace an enemy-count term. Nothing in the readable vocabulary
+  answers `active_enemies`, so a coloured rung says which situation it is for and never
+  whether the player is in it. That asymmetry is the whole reason colour was reached for.
 - **Evaluation triggers come from a term catalogue.** Each term declares the events that can
   change its answer; a glow's trigger set is the union over its leaves. No blanket `OnUpdate`.
   Sealed **duration** leaves are the exception — a curve evaluation is a snapshot (§2), so they

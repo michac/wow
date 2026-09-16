@@ -1,11 +1,32 @@
--- Retribution (Herald of the Sun), transcribed from the simc `retribution` list.
+-- Retribution (Herald of the Sun), from the simc `retribution` list and the Icy Veins priority.
 --
--- Each glow is one APL line with the terms the addon cannot read dropped, so a lit icon means
--- "this line's readable conditions hold" and never "cast this now": priority ORDER is not
+-- Each glow is one priority line with the terms the addon cannot read dropped, so a lit icon
+-- means "this line's readable conditions hold" and never "cast this now": priority ORDER is not
 -- expressible. Several of these light at once.
 --
 -- Hammer of Light and everything gated on `buff.hammer_of_light_ready` is absent on purpose --
 -- it comes from Light's Deliverance, which is a TEMPLAR talent and not in this tree.
+--
+-- ---------------------------------------------------------------------------- COLOUR
+--
+-- The one look keyword the language has, and the first profile to use it. The convention is
+-- meant to hold across every profile, not just this one:
+--
+--     uncoloured (the `alarm` cycle)  this rung is the answer at EVERY target count
+--     pink                            this rung is the SINGLE-TARGET answer
+--     lilac                           this rung is the AOE answer
+--
+-- It works because hue is orthogonal to the two channels already spoken for: `urgent` is a
+-- PULSE, and a sealed bind owns alpha. So a rung can say "press this harder" and "this is the
+-- AoE one" at the same time without either reading as the other.
+--
+-- ⚠ Retribution needs this more than most specs because its two spenders SWAP by target count
+-- rather than one being a strictly-better version of the other, and the swap inverts again on
+-- a Divine Arbiter proc. Three rungs below would otherwise be flatly contradictory pairs.
+--
+-- ⚠ The addon has no enemy-count term -- there is no `active_enemies` in the readable
+-- vocabulary -- so colour is the ONLY way this profile can carry the distinction. A coloured
+-- rung is telling you which situation it is for; it cannot tell whether you are in it.
 --
 -- Check it, or turn it into a share string:
 --     uv run python -m wowkb.smartglo check  projects/smart-glo/rules/retribution-herald.sg
@@ -13,39 +34,207 @@
 
 spec paladin.retribution
 
--- The generator the whole list is built around, and Herald's engine: Wake of Ashes is what
--- applies Dawnlight, so its cooldown is the spec's rhythm.
-glow "Wake of Ashes"
-  on     wake_of_ashes
-  when   ready(wake_of_ashes)
-
-glow "Divine Toll"
-  on     divine_toll
-  when   ready(divine_toll)
+-- ================================================================ the cooldowns, and their order
+--
+-- These three are NOT three independent "it is ready" rungs, which is what this profile used to
+-- say. Avenging Wrath is the anchor and the other two step out of its way:
+--
+--     wake_of_ashes  if=cooldown.avenging_wrath.remains>6 |talent.radiant_glory
+--     divine_toll    if=cooldown.avenging_wrath.remains>15|talent.radiant_glory
+--
+-- ⚠ RADIANT GLORY is why every one of these comes in a pair. It REPLACES Avenging Wrath with a
+-- passive -- "Wake of Ashes activates Avenging Wrath for 8 sec" (458359) -- so on that build
+-- there is no Avenging Wrath button, no Avenging Wrath cooldown to hold against, and both holds
+-- simply vanish. That is what the `|talent.radiant_glory` in each line is doing. `builds.md`
+-- has it as a real alternative loadout and not a fringe pick, so both halves have to ship.
+--
+-- The pairs are disjoint by construction: the bind half can only speak when Avenging Wrath has
+-- a cooldown to read, which is exactly when Radiant Glory is not taken.
 
 glow "Avenging Wrath"
   on     avenging_wrath
   when   ready(avenging_wrath)
 
--- `cooldown.wake_of_ashes.remains<gcd` -- Execution Sentence goes out just before Wake of
--- Ashes, so both being ready is the readable form of "they are about to line up".
+-- ⚠ The APL's second hold on Wake of Ashes -- `cooldown.execution_sentence.remains>4` -- is
+-- DROPPED, not forgotten. It would be a second sealed leaf on a glow that already spends its
+-- one on the Avenging Wrath cooldown. It costs little: Execution Sentence's own rung below is
+-- gated on Wake of Ashes being ready, so the pairing is already said once from the other side.
+glow "Wake of Ashes clear of Avenging Wrath"
+  on     wake_of_ashes
+  when   ready(wake_of_ashes)
+  bind   avenging_wrath.cooldown > 6s
+
+glow "Wake of Ashes under Radiant Glory"
+  on     wake_of_ashes
+  when   ready(wake_of_ashes) and talent(radiant_glory)
+
+-- `execution_sentence,if=(cooldown.avenging_wrath.remains>15|talent.radiant_glory)&
+-- cooldown.wake_of_ashes.remains<gcd` -- Execution Sentence goes out just before Wake of Ashes,
+-- so both being ready is the readable form of "they are about to line up".
 glow "Execution Sentence into Wake of Ashes"
   on     execution_sentence
   when   ready(execution_sentence) and ready(wake_of_ashes)
+  bind   avenging_wrath.cooldown > 15s
+
+glow "Execution Sentence into Wake of Ashes under Radiant Glory"
+  on     execution_sentence
+  when   ready(execution_sentence) and ready(wake_of_ashes) and talent(radiant_glory)
+
+-- ------------------------------------------------------------------------- Divine Toll, banded
+--
+-- Divine Toll casts Judgment on up to FIVE targets and every one of them generates Holy Power,
+-- so what it is worth depends entirely on how many things are in front of you -- 1 in single
+-- target, up to 5 in a pack. The APL carries no Holy Power gate at all, because the priority
+-- already spends at cap several lines above it; we cannot express order, so the gate has to
+-- become an explicit term here or the icon lights while you are capped.
+--
+-- Banded rather than gated, which is what colour buys. Below THREE there is room for the full
+-- AoE payload, so the rung is for everyone and stays uncoloured. From three to four there is
+-- only room for the single-target payload, so the rung is PINK: in a pack, wait.
+--
+-- ⚠ The bands do not overlap and that is deliberate -- every glow draws its OWN mark, so two
+-- rungs true at once put two marks side by side on one icon and say two things about one press.
+glow "Divine Toll with room for the pack"
+  on     divine_toll
+  when   ready(divine_toll) and holy_power < 3
+  bind   avenging_wrath.cooldown > 15s
+
+glow "Divine Toll with room for the pack, under Radiant Glory"
+  on     divine_toll
+  when   ready(divine_toll) and talent(radiant_glory) and holy_power < 3
+
+glow "Divine Toll with room for one"
+  on     divine_toll
+  when   ready(divine_toll) and holy_power >= 3 and holy_power < 5
+  color  pink
+  bind   avenging_wrath.cooldown > 15s
+
+glow "Divine Toll with room for one, under Radiant Glory"
+  on     divine_toll
+  when   ready(divine_toll) and talent(radiant_glory) and holy_power >= 3 and holy_power < 5
+  color  pink
+
+-- ==================================================================== spending, and which spender
+--
+-- The two spenders SWAP by target count: Icy Veins runs two lists whose rung 6 is "Final Verdict
+-- at 5 Holy Power" in single target and "Divine Storm at 5 Holy Power" in AoE. Same rung, same
+-- number, different button -- which is precisely the pair colour exists for.
+--
+-- ⚠ And a Divine Arbiter proc INVERTS it, which is why the four cap rungs below are not two.
+-- Divine Arbiter (1306162) is the Midnight 12.1 Retribution 4-piece: consuming Divine Purpose
+-- "empowers your OTHER Holy Power spenders". Other is the mechanic -- the proc comes off one
+-- spender and is cashed on the opposite one. So Icy Veins' rung 5 is Divine Storm-with-Arbiter
+-- in the single-target list and Final Verdict-with-Arbiter in the AoE list, exactly the reverse
+-- of rung 6. Without the 4-piece the buff never exists and these two rungs are simply dark.
+--
+-- ⚠ What the profile CANNOT see is which spender armed the proc. The buff is one aura either
+-- way, so these rungs assume the guide's pairing rather than reading it. @verify-ingame
+
+glow "Final Verdict at cap"
+  on     final_verdict
+  when   holy_power >= 5 and not aura(divine_arbiter)
+  color  pink
+  urgent
+
+glow "Divine Storm at cap"
+  on     divine_storm
+  when   holy_power >= 5 and not aura(divine_arbiter)
+  color  lilac
+  urgent
+
+glow "Divine Storm on Divine Arbiter at cap"
+  on     divine_storm
+  when   aura(divine_arbiter) and holy_power >= 5
+  color  pink
+  urgent
+
+glow "Final Verdict on Divine Arbiter at cap"
+  on     final_verdict
+  when   aura(divine_arbiter) and holy_power >= 5
+  color  lilac
+  urgent
+
+-- ----------------------------------------------------------------- Crusading Strikes' leeway
+--
+-- Crusading Strikes (404542) deletes the Crusader Strike button -- "Crusader Strike replaces
+-- your auto-attacks" -- so Holy Power arrives on the swing timer whether you press anything or
+-- not. `builds.md` states the consequence outright: "track the pending auto so finishers fire
+-- at effectively 4 Holy Power without overcapping." On every other build 4 is just a number on
+-- the way to 5 and spending there costs a little value per global; on this one, waiting to 5
+-- means the next auto has nowhere to put its Holy Power.
+--
+-- `== 4` and not `>= 4`, so these never overlap the cap rungs above.
+glow "Final Verdict at four, on Crusading Strikes"
+  on     final_verdict
+  when   holy_power == 4 and talent(crusading_strikes)
+  color  pink
+
+glow "Divine Storm at four, on Crusading Strikes"
+  on     divine_storm
+  when   holy_power == 4 and talent(crusading_strikes)
+  color  lilac
 
 -- `holy_power=5&cooldown.wake_of_ashes.remains` -- spend at cap, EXCEPT when Wake of Ashes is
--- ready, because that is the one thing worth capping into.
+-- ready, because that is the one thing worth capping into. Templar's Verdict is the BASE spell
+-- Final Verdict replaces, so both ship and only the talented one ever lays out a row.
 glow "Templar's Verdict at cap"
   on     templars_verdict
   when   holy_power == 5 and not ready(wake_of_ashes)
+  color  pink
 
+-- Empyrean Power makes the next Divine Storm free, which is what puts Divine Storm into the
+-- single-target list at all -- the APL's `ds_castable` reads `active_enemies>=3|buff.
+-- empyrean_power.up`. So this rung is for every target count and stays uncoloured.
+--
+-- `holy_power < 5` only to keep it clear of the cap rungs above, which name the same button.
 glow "Divine Storm on Empyrean Power"
   on     divine_storm
-  when   aura(empyrean_power)
+  when   aura(empyrean_power) and holy_power < 5
+
+-- ================================================================================= generating
+--
+-- ⚠ BLADE OF JUSTICE IS GATED AT FOUR, not five. It generates 2 Holy Power with Holy Blade
+-- (383342), so at 4 it caps and the second point is gone. Holy Blade is a CHOICE node against
+-- Improved Blade of Justice, and on the Improved half Blade of Justice makes 1 -- so on that
+-- build the gate is one point tight and costs a dark glow at exactly 4 Holy Power. That is the
+-- right direction to be wrong in: a rung that goes quiet when it could have spoken is cheaper
+-- than one that tells you to throw a point away.
+--
+-- The APL has no such gate because spending at cap outranks Blade of Justice several lines
+-- above it. We cannot express order, so the gate has to be written down.
 
 glow "Blade of Justice on a proc"
   on     blade_of_justice
-  when   aura(art_of_war) or aura(righteous_cause)
+  when   (aura(art_of_war) or aura(righteous_cause)) and holy_power < 4
+
+-- "Cast Blade of Justice with 2 stacks of Art of War" is rung 9; the bare Blade of Justice is
+-- rung 15. Two stacks is the cap, so this is a waste signal in aura form.
+--
+-- ⚠ KNOWN DOUBLE with the rung above: at two stacks both are true and Blade of Justice takes
+-- two marks. It is not fixable in the current grammar -- a count bind is `>=` only, so "Art of
+-- War below two" cannot be written, and `aura()` only answers presence.
+glow "Blade of Justice on capped Art of War"
+  on     blade_of_justice
+  when   holy_power < 4
+  bind   art_of_war.stacks >= 2
+  urgent
+
+-- `blade_of_justice,if=talent.holy_flames&!dot.expurgation.ticking&time<5`, and the same
+-- `(!talent.holy_flames|dot.expurgation.ticking)` guard sits on Avenging Wrath, Execution
+-- Sentence, the potion and every external buff. With Holy Flames taken, Expurgation ticking is
+-- a PRECONDITION of the burst, and the only thing that applies it is Blade of Justice -- so
+-- this is a setup rung, not a damage rung, and it is urgent because everything waits on it.
+--
+-- ⚠ TWO SPELLS ARE NAMED EXPURGATION. `383344` is the passive talent node; the debuff that
+-- actually lands is `383346` (`builds.md`, confirmed in client 2026-08-19 by icon match). The
+-- generated symbol table resolves `expurgation` to 383344, because that is the id the Cooldown
+-- Manager lays out a row for -- and `aura()` can only read through a CDM row. Whether that row
+-- reports the DEBUFF's state or only the talent's is untested. If this rung never goes dark
+-- after the opening Blade of Justice, that is the answer. @verify-ingame
+glow "Blade of Justice before the burst, under Holy Flames"
+  on     blade_of_justice
+  when   talent(holy_flames) and not aura(expurgation) and holy_power < 4
+  urgent
 
 -- `hammer_of_wrath,if=talent.walk_into_light` sits ABOVE Blade of Justice, so with the talent
 -- taken the two swap order. This marks Blade of Justice as the one to hold.
@@ -53,37 +242,11 @@ glow "Blade of Justice held under Walk Into Light"
   on     blade_of_justice
   when   talent(walk_into_light) and aura(avenging_wrath)
 
--- ---------------------------------------------------------------- from the Icy Veins priority
---
--- The APL was the only source when this profile was written; the guide adds rungs it does not
--- carry and names the spender the APL calls by its base name.
-
 -- "Cast Hammer of Wrath with 2 charges" is rung 11, well above the bare Hammer of Wrath at 14
 -- and 16 -- so the cap is the sharp case, and a capped charge is a resource actively draining.
 glow "Hammer of Wrath at cap"
   on     hammer_of_wrath
   when   at_max_charges(hammer_of_wrath)
-  urgent
-
--- "Cast Blade of Justice with 2 stacks of Art of War" is rung 9; the bare Blade of Justice is
--- rung 15. Two stacks is the cap, so this is the same waste signal in aura form.
-glow "Blade of Justice on capped Art of War"
-  on     blade_of_justice
-  bind   art_of_war.stacks >= 2
-  urgent
-
--- "Cast Divine Storm with a Divine Arbiter proc from Final Verdict and 5 Holy Power" -- rung 5,
--- the highest non-cooldown rung in the list.
-glow "Divine Storm on Divine Arbiter at cap"
-  on     divine_storm
-  when   aura(divine_arbiter) and holy_power >= 5
-  urgent
-
--- Final Verdict is what the guide actually names as the spender -- Templar's Verdict is the
--- base it replaces, so both ship and only the talented one ever lays out a row.
-glow "Final Verdict at cap"
-  on     final_verdict
-  when   holy_power >= 5
   urgent
 
 glow "Judgment with room to spend"

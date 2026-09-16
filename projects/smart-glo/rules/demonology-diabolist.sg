@@ -44,10 +44,29 @@ glow "Tyrant at five shards"
 
 -- `hand_of_guldan,if=...|soul_shard=5` -- the unconditional half. At cap the shard is lost
 -- otherwise, so nothing outranks the dump.
+--
+-- Split on TYRANT PREP -- Tyrant ready, or within 5s of ready. At cap outside prep there is
+-- nothing to weigh: the next shard is gone, dump it. At cap INSIDE prep the same press is a
+-- real decision, because those are the shards Tyrant is about to be fed with, so the mark
+-- stays plain and the choice stays yours.
+--
+-- Prep takes TWO rungs rather than one, for the reason the Dreadstalkers block sets out at
+-- length below: `<` on a cooldown goes dark at zero remaining, so a ready Tyrant is not
+-- inside a `< 5s` band and has to be asked about separately.
 glow "Hand of Gul'dan capped"
   on     hand_of_guldan
   when   soul_shards.after_cast == 5
+  bind   summon_demonic_tyrant.cooldown > 5s
   urgent
+
+glow "Hand of Gul'dan capped into the Tyrant hold"
+  on     hand_of_guldan
+  when   soul_shards.after_cast == 5 and not ready(summon_demonic_tyrant)
+  bind   summon_demonic_tyrant.cooldown < 5s
+
+glow "Hand of Gul'dan capped with Tyrant ready"
+  on     hand_of_guldan
+  when   soul_shards.after_cast == 5 and ready(summon_demonic_tyrant)
 
 -- `hand_of_guldan,if=soul_shard>=3&cooldown.summon_demonic_tyrant.remains>5`. The two halves
 -- travel together: THREE is only safe because of the Tyrant guard, which is what stops the
@@ -56,17 +75,15 @@ glow "Hand of Gul'dan capped"
 --
 -- `>` is false at zero remaining, so a ready Tyrant silences this rung on its own -- no
 -- `not ready()` guard needed, and none of the true-at-zero trouble the `<` forms carry.
+--
+-- ⚠ The ceiling at FIVE is not in the APL, it is here so the cap rung above can be urgent.
+-- Every glow draws its OWN mark (`Overlay.Element` keys per glow, not per icon), so a rung
+-- that overlapped the urgent one would put a plain mark beside it on the same icon and say
+-- two things about one press. Written this way the four HoG rungs partition the state.
 glow "Hand of Gul'dan outside the Tyrant hold"
   on     hand_of_guldan
-  when   soul_shards.after_cast >= 3
+  when   soul_shards.after_cast >= 3 and soul_shards.after_cast < 5
   bind   summon_demonic_tyrant.cooldown > 5s
-
--- Dominion of Argus's window IS the Tyrant window, so this aura is the only way the addon
--- has to ask "is Tyrant out". The id is the tracked Cooldown Manager row, not the talent
--- 1276163: the talent id names no row, so a latch on it would read UNKNOWN forever.
-glow "Hand of Gul'dan inside the Argus window"
-  on     hand_of_guldan
-  when   aura(dominion_of_argus)
 
 -- `demonbolt,if=soul_shard<4&buff.demonic_core.react` -- any Core, below the shard ceiling.
 glow "Demonbolt on a Core below four shards"
@@ -107,6 +124,11 @@ glow "Shadow Bolt with no Core"
 -- because without To Hell and Back the guide is flat that Implosion is never worth casting
 -- single target. Dropping BOTH halves, as an earlier pass did, lit this on six imps against
 -- one target, which is the spec's classic damage loss.
+--
+-- `ready()` covers a hazard of its own: the occluder is a static copy of the icon drawn above
+-- the swipe, so a mark mid-cooldown would show an unswiped patch. The absence case is not this
+-- rule's business -- `Rules.Gate` adds the presence term on 296553 that rule-language.md §6.4
+-- requires, and `/sg why` prints it as its own row.
 glow "Implosion at six imps"
   on     implosion
   when   ready(implosion) and talent(to_hell_and_back)
@@ -117,13 +139,43 @@ glow "Ruination"
   on     ruination
   when   ready(ruination)
 
-glow "Grimoire: Imp Lord"
+-- The Grimoires are Tyrant food: the demon they summon is counted by the Tyrant that comes
+-- after it, so a Grimoire pressed in the empty middle of the cooldown is a summon the Tyrant
+-- never sees. Both are therefore held to TYRANT PREP -- Tyrant ready, or within 5s of it --
+-- or to the Tyrant window itself.
+--
+-- Three rungs each, and they are disjoint by construction: inside the window Tyrant's own
+-- cooldown is freshly ~60s, so neither prep rung can speak there.
+--
+-- ⚠ The window rung is a PERMISSION, not a prompt. Tyrant empowers the demons that are out
+-- when it is cast, so a Grimoire pressed after it is already up gets no extension -- but it
+-- also costs nothing to press, and holding it dark for forty-five seconds to catch the next
+-- Tyrant is worse than spending it. The prep rungs are the ones that are telling you to act.
+glow "Grimoire: Imp Lord with Tyrant ready"
   on     grimoire_imp_lord
-  when   ready(grimoire_imp_lord)
+  when   ready(grimoire_imp_lord) and ready(summon_demonic_tyrant)
 
-glow "Grimoire: Fel Ravager"
+glow "Grimoire: Imp Lord into the Tyrant hold"
+  on     grimoire_imp_lord
+  when   ready(grimoire_imp_lord) and not ready(summon_demonic_tyrant)
+  bind   summon_demonic_tyrant.cooldown < 5s
+
+glow "Grimoire: Imp Lord in the Tyrant window"
+  on     grimoire_imp_lord
+  when   ready(grimoire_imp_lord) and aura(dominion_of_argus)
+
+glow "Grimoire: Fel Ravager with Tyrant ready"
   on     grimoire_fel_ravager
-  when   ready(grimoire_fel_ravager)
+  when   ready(grimoire_fel_ravager) and ready(summon_demonic_tyrant)
+
+glow "Grimoire: Fel Ravager into the Tyrant hold"
+  on     grimoire_fel_ravager
+  when   ready(grimoire_fel_ravager) and not ready(summon_demonic_tyrant)
+  bind   summon_demonic_tyrant.cooldown < 5s
+
+glow "Grimoire: Fel Ravager in the Tyrant window"
+  on     grimoire_fel_ravager
+  when   ready(grimoire_fel_ravager) and aura(dominion_of_argus)
 
 glow "Summon Doomguard"
   on     summon_doomguard
@@ -140,9 +192,12 @@ glow "Summon Doomguard"
 -- Reign of Tyranny banks imps for the Tyrant, so with it taken the dogs are held through the
 -- 12..20s band and sent at either end. Without it there is no window at all.
 
+-- Urgent, and unconditionally so: without Reign of Tyranny there is no banking window to
+-- weigh this against, so a ready Dreadstalkers is simply time being lost.
 glow "Call Dreadstalkers without Reign of Tyranny"
   on     call_dreadstalkers
   when   not talent(reign_of_tyranny) and ready(call_dreadstalkers)
+  urgent
 
 -- The far end, `remains>=20+gcd.max`. Urgent: this is the send that has to happen before the
 -- band closes, and missing it costs the dogs their place in the next Tyrant.

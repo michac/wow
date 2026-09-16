@@ -80,6 +80,36 @@ spec balance
 -- suppresses only at the instant FoN is off cooldown, where the constant above suppresses
 -- across the whole window that matters.
 
+-- COLOUR, and the one thing it is allowed to mean.
+--
+-- The cross-profile convention (README.md, rule-language.md §8): uncoloured = the answer at
+-- every target count, `pink` = the single-target answer, `lilac` = the AoE answer. Hue is a
+-- third channel, independent of `urgent` (a pulse) and of a sealed bind (alpha), so a rung can
+-- say "press this hard" and "this is the AoE one" at once without either reading as the other.
+--
+-- ⚠ It is NOT a replacement for `spell_targets`. There is no enemy-count term and there is not
+-- going to be one: a coloured rung says which situation it was written FOR, never whether you
+-- are in it. The rung still lights on one target; the colour is what tells you to ignore it.
+--
+-- ⚠ Which is why only FOUR rungs here are coloured, out of twenty-five. The bar for colour is
+-- that the target count changes WHICH BUTTON you press -- not merely that the line happened to
+-- be transcribed out of `actions.aoe` rather than `actions.ec_st`. Most of this list is in both
+-- lists verbatim, and the ones that are not mostly differ by a threshold rather than a verdict.
+-- Three rungs that looked colourable and were left alone, so nobody re-proposes them:
+--
+--   * "Eclipse before capping charges" is `actions.aoe`-only -- but `kotg_st` carries the same
+--     idea as `charges_fractional=2`, so the don't-cap rule is general and ec_st's line is
+--     simply terser. A lilac charge-cap warning would teach a single-target player to watch a
+--     charge overflow.
+--   * "Moonfire about to fall off" IS strictly single-target: `remains<2` is ungated in
+--     `ec_st`, while `actions.aoe`'s Moonfire line has no `remains<2` branch at all and
+--     refreshes only outside Eclipse. Left uncoloured anyway -- the failure it prevents is a
+--     DoT dropping off, which costs the same in a pack, and pink there would read as "let it
+--     lapse".
+--   * "Moon chain before Atmospheric Exposure lapses" is `actions.aoe`-only, but the debuff is
+--     a flat damage amp with no target-count component; its absence from `ec_st` looks like an
+--     omission in the list rather than a verdict.
+
 -- ⚠ THE SUBJECT AND THE BIND RESOLVE TO DIFFERENT IDS, on purpose. `on moonfire` is the
 -- CAST, 8921; `refreshable(moonfire)` and `moonfire.remains` are the DEBUFF, 164812. Sunfire
 -- is the same pair, 93402 against 164815. Two namespaces, two tables: that is
@@ -92,10 +122,36 @@ spec balance
 -- a SELF-buff would not fail dark: it would find no such debuff on the target, or somebody
 -- else's, and go BRIGHT. That is the worse direction, so do not add one.
 
--- ⚠ Celestial Alignment is the subject for everything the APL calls `ca_inc`. Incarnation:
--- Chosen of Elune is an OVERRIDE of it -- the row keeps its cooldownID and swaps the spell it
--- shows, the Death Sweep / Blade Dance shape -- so one rung covers both halves of the button
--- and `celestial_alignment` is the right name to write whichever is talented.
+-- ⚠ AN OVERRIDE THAT RENAMES THE BUTTON NEEDS ITS OWN RUNG. Two buttons here do it, and this
+-- file previously claimed the opposite, which cost the two most important glows in the profile.
+--
+-- `Attach.BoundSpells` sorts a row's two ids by their DISPLAY NAME (`Attach.lua:100-147`):
+--
+--   * a VARIANT -- both ids show the same name, like the three Sigils of Flame -- binds BOTH,
+--     so one rung covers whichever the build produces.
+--   * a TRANSFORM -- the ids show different names -- binds ONLY the one on screen, "or a rung
+--     written about the base would light over art showing the replacement". That is the rule
+--     keeping Demonology's Shadow Bolt rung dark while its icon shows Infernal Bolt, and it is
+--     correct.
+--
+-- Celestial Alignment -> Incarnation: Chosen of Elune and Solar Eclipse -> Lunar Eclipse are
+-- TRANSFORMS by that test, because the names differ. So `on celestial_alignment` cannot attach
+-- on an Incarnation build and `on solar_eclipse` cannot attach under Lunar Calling -- not
+-- dark, never bound, which `/sg why` reports as "no laid-out row" while the viewer plainly
+-- lists the row. Confirmed in the client 2026-09-15: `Solar Eclipse (1233346) override Lunar
+-- Eclipse (1233272)` and `Celestial Alignment (194223) override Incarnation: Chosen of Elune
+-- (102560)`, both reported `no rule`.
+--
+-- The fix is a PAIR per button, the same shape the Force of Nature split above already uses:
+-- each rung names one id, and on any given build exactly one of the two has a row to attach
+-- to while its twin is inert. Nothing about the addon changes, and the transform rule that
+-- protects Infernal Bolt is untouched.
+--
+-- ⚠ The twin names the override's OWN id in its terms too. Under Lunar Calling the client
+-- disables Solar Eclipse, so `ready(solar_eclipse)` on the lunar twin would ask about a spell
+-- the player does not have and answer UNKNOWN -- dark, for the second time, on the same
+-- button. `incarnation_chosen_of_elune_102560` carries its id explicitly because the bare slug
+-- resolves to 390414, the talent node, and the id the ROW carries is 102560.
 
 -- ----------------------------------------------------------------------- the DoTs
 
@@ -166,10 +222,14 @@ glow "Moonfire refreshable, Force of Nature too far out to help"
 -- the cooldowns list is entered shortly BEFORE CA actually comes up, so these under-mark.
 -- `hero_tree.elunes_chosen` and `spell_targets=1` are dropped by this file's convention --
 -- the profile is the gate.
+-- `color pink` is not a judgement call on this one: `spell_targets=1` is written into the APL
+-- line itself and is dropped two paragraphs up. Sunfire's twin below carries no such clause,
+-- which is why only one of the pair is coloured.
 glow "Moonfire topped up before Celestial Alignment"
   on     moonfire
   when   ready(celestial_alignment)
   bind   moonfire.remains < 12s
+  color  pink
   urgent
 
 glow "Sunfire topped up before Celestial Alignment"
@@ -215,10 +275,16 @@ glow "Fury of Elune clear of Celestial Alignment"
 -- the line is not to generate into a full bar. `cooldown.ca_inc.remains>10` becomes the
 -- readable `not ready(celestial_alignment)`, which is LOOSER -- it holds from the moment CA
 -- goes on cooldown rather than only past the ten-second mark.
+-- `color lilac`: this line lives in `actions.aoe` and nowhere else. `ec_st`'s Force of Nature
+-- is a different rung entirely -- `cooldown.force_of_nature.duration<cooldown.ca_inc.remains`,
+-- a two-clock comparison with no readable form -- so what is transcribed here is the AoE
+-- verdict and only the AoE verdict. On one target this rung is not a tighter version of the
+-- right answer; it is a different answer.
 glow "Force of Nature with Astral Power to bank"
   on     force_of_nature
   when   ready(force_of_nature) and aura(eclipse) and not ready(celestial_alignment)
   bind   astral_power% < 50
+  color  lilac
 
 -- ------------------------------------------------------------- Celestial Alignment
 
@@ -229,6 +295,10 @@ glow "Force of Nature with Astral Power to bank"
 glow "Celestial Alignment"
   on     celestial_alignment
   when   ready(celestial_alignment)
+
+glow "Celestial Alignment as Incarnation"
+  on     incarnation_chosen_of_elune_102560
+  when   ready(incarnation_chosen_of_elune_102560)
 
 -- ------------------------------------------------------------ Convoke the Spirits
 
@@ -265,11 +335,20 @@ glow "Eclipse before capping charges"
   when   at_max_charges(solar_eclipse)
   urgent
 
+glow "Eclipse before capping charges, under Lunar Calling"
+  on     lunar_eclipse
+  when   at_max_charges(lunar_eclipse)
+  urgent
+
 -- `eclipse,if=variable.eclipse_timings` -- the timing variable is unreachable, but its floor
 -- is not: being outside Eclipse at all is when this button is the answer.
 glow "Eclipse"
   on     solar_eclipse
   when   ready(solar_eclipse) and not aura(eclipse)
+
+glow "Eclipse, under Lunar Calling"
+  on     lunar_eclipse
+  when   ready(lunar_eclipse) and not aura(eclipse)
 
 -- ------------------------------------------------------------------- Starsurge
 
@@ -283,10 +362,26 @@ glow "Starsurge on Starweaver's Weft"
 -- `starsurge,if=(astral_power>80|...)` from the AoE list, and `astral_power.deficit<20` from
 -- the Elune's Chosen single-target list -- the same threshold said twice, which is the
 -- don't-cap rung. This is the one place the bar being 0-100 makes the transcription exact.
+-- `color pink`, as half of the SPENDER PAIR -- the one place in this file where the target
+-- count picks the button rather than the threshold. On Elune's Chosen, Starfall is the default
+-- spender (see the arithmetic below) and Starsurge is the single-target one.
+--
+-- ⚠ Not airtight, and the leak is worth knowing: `actions.aoe` does carry a Starsurge rung, and
+-- its `variable.Starfall_talents` gate has two disjuncts -- one carries `spell_targets<3`, the
+-- other (`talent.rattle_the_stars`) carries no target gate at all. So on a Rattle the Stars
+-- build, pink is under-claiming and this is also an AoE answer. Colour cannot express "unless
+-- talented", the variable is four talents deep, and the mistake it causes is spending on the
+-- wrong one of two spenders rather than pressing nothing.
+--
+-- `not aura(starweavers_weft)` is new, and it is the COLOUR that made it necessary. Both rungs
+-- were true at once whenever a free Starsurge sat on a full bar, which drew two marks on one
+-- icon; that was tolerable while both were uncoloured and is not now, because the pair would
+-- read as "single-target" and "every target count" contradicting each other on one button.
 glow "Starsurge before capping Astral Power"
   on     starsurge
-  when   affordable(starsurge)
+  when   affordable(starsurge) and not aura(starweavers_weft)
   bind   astral_power% > 80
+  color  pink
   urgent
 
 -- --------------------------------------------------------------------- Starfall
@@ -311,10 +406,20 @@ glow "Starfall on Touch the Cosmos"
   when   affordable(starfall) and aura(touch_the_cosmos)
   urgent
 
--- Starfall bare, the rung the two above fall through to.
+-- Starfall bare, the rung the two above fall through to -- and the other half of the spender
+-- pair, so `color lilac`. This is the rung the ⚠ above is about: `spell_targets>=2` is dropped
+-- and unreplaceable, so on one target it lights and is wrong. Hue is the only thing this
+-- language has that can say so, which makes this the single rung in the file that colour was
+-- most worth adding for.
+--
+-- "fall through to" is now literal rather than aspirational: the two proc rungs are excluded by
+-- name. They are uncoloured on purpose -- a free Starfall is free at one target too -- so
+-- without the exclusions a Starweaver's Warp proc drew an uncoloured mark and a lilac one side
+-- by side, which says both "press this anywhere" and "this is the AoE button" about one press.
 glow "Starfall"
   on     starfall
-  when   affordable(starfall)
+  when   affordable(starfall) and not aura(starweavers_warp) and not aura(touch_the_cosmos)
+  color  lilac
 
 -- ------------------------------------------------------------------ the moon chain
 
@@ -406,7 +511,12 @@ glow "Starfire empowered by Ascendant Fires"
 --      the moment it is pressed. @verify-ingame
 --   9. Moonfire's icon with several rungs live at once -- is it still readable at a glance, or
 --      does it need thinning? @verify-ingame
---  10. The Force of Nature split, which is the one rung whose correctness differs per build.
+--  10. The two new proc exclusions. With Starweaver's Warp up and Astral Power to spend,
+--      Starfall's icon must carry exactly ONE mark (uncoloured, "on Starweaver's Warp") and
+--      not that one plus the lilac bare rung; same for Starsurge under Starweaver's Weft on a
+--      full bar. If two marks still appear, `aura()` is not reading the proc and the
+--      exclusion is a no-op rather than a filter. @verify-ingame
+--  11. The Force of Nature split, which is the one rung whose correctness differs per build.
 --      WITH the talent: "Moonfire refreshable, Force of Nature too far out to help" is dark
 --      for the first ~55s after pressing Force of Nature and lights as it comes back round,
 --      and the untalented twin never lights at all. WITHOUT it: the twin lights on every

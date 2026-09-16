@@ -93,6 +93,7 @@ def build(rows: list[dict]) -> dict:
 
     return {
         "talents": talents(),
+        "heroTrees": hero_trees(),
         "names": dict(sorted(names.items())),
         "also": dict(sorted(also.items())),
         "specs": {k: sorted(v) for k, v in sorted(specs.items())},
@@ -109,9 +110,11 @@ def talents() -> dict:
     `not` reads as a confident true.
 
     56 spells name a different node in different specs, so the value is a FLAT LIST of pairs
-    rather than one pair. The addon does not know which spec's mapping applies — it does not
-    need to: a node outside the player's own tree refuses, so trying each candidate and taking
-    the first that answers lets the client arbitrate instead of the table guessing.
+    rather than one pair. The addon does not know which spec's mapping applies and does not
+    need to: it asks EVERY candidate and believes a `true` over a `false`, so the node
+    belonging to a tree the player is not in cannot answer for the one they are in. (What such
+    a node actually returns — a refusal, or a table reading rank 0 — is unmeasured; see
+    `knowledge/addon-dev/api-events-and-discovery.md` §6.)
     """
     out: dict[int, list[int]] = {}
     seen: dict[int, set] = defaultdict(set)
@@ -144,6 +147,43 @@ def talents() -> dict:
                         continue
                     seen[spell_id].add(pair)
                     out.setdefault(spell_id, []).extend(pair)
+    return dict(sorted(out.items()))
+
+
+def hero_trees() -> dict[int, str]:
+    """SubTreeID -> hero tree name, for the trees reachable from a class talent tree.
+
+    This is what identifies a character's hero tree. The alternative — reading the tree's
+    KEYSTONE talent node — is a trap: every keystone is a GRANTED node, so `ranksPurchased`
+    reads 0 on a character who is fully in that tree, and a gate written that way refuses
+    every character. `C_ClassTalents.GetActiveHeroTalentSpec()` returns this id directly.
+    Doctrine + the Tier-1 locators: `knowledge/addon-dev/api-events-and-discovery.md` §5.9.
+
+    Scoped to the CLASS trees on purpose. `TraitSubTree` carries 87 rows, most of which belong
+    to trees that are not class talent trees at all (delve companions, UI test rows, and the
+    `Tank`/`Healer`/`Damage Dealer` triples that repeat across nine of them), and those names
+    collide. Filtered to the 13 class trees the KB's own `talents.json` names, every name is
+    unique — which is what lets a profile go on naming its tree in words.
+    """
+    class_trees = {
+        str(json.loads(path.read_text(encoding="utf-8")).get("tree_id"))
+        for path in TALENTS
+    }
+    out: dict[int, str] = {}
+    by_name: dict[str, int] = {}
+    for row in _csv("TraitSubTree"):
+        if row["TraitTreeID"] not in class_trees:
+            continue
+        name = row["Name_lang"]
+        sub_id = int(row["ID"])
+        if name in by_name:
+            sys.exit(
+                f"error: hero tree name {name!r} is on two class-tree subtrees "
+                f"({by_name[name]} and {sub_id}) — a profile can no longer name its tree in "
+                f"words, and `Profiles.lua` must carry the id instead."
+            )
+        by_name[name] = sub_id
+        out[sub_id] = name
     return dict(sorted(out.items()))
 
 
@@ -488,6 +528,7 @@ def render(table: dict) -> str:
         "Symbols.count = %d" % len(names),
         "Symbols.specCount = %d" % len(specs),
         "Symbols.talentCount = %d" % len(nodes),
+        "Symbols.heroTreeCount = %d" % len(table["heroTrees"]),
         "Symbols.auraCount = %d" % len(table["auraNames"]),
         "",
         "--- id -> the slug the KB names it by.",
@@ -598,13 +639,34 @@ def render(table: dict) -> str:
         "",
         "--- A talent spell -> the {node, entry} pairs that grant it, FLATTENED into one list.",
         "--- `talent()` reads the trait config, so it needs a node; a spell that names a",
-        "--- different node in another spec carries both, and the client arbitrates by refusing",
-        "--- the node that is not in the player's own tree. Entry 0 = the source did not record",
-        "--- which half of a choice node this is, so ranks alone decide.",
+        "--- different node in another spec carries both, and `Rules.lua` asks every candidate",
+        "--- and believes a TRUE over a FALSE, so the tree you are not in cannot answer for the",
+        "--- one you are. Entry 0 = the source did not record which half of a choice node this",
+        "--- is, so ranks alone decide.",
         "Symbols.talentNodes = {",
     ]
     for spell_id, flat in nodes.items():
         out.append("  [%d] = { %s }," % (spell_id, " ".join("%d," % v for v in flat)))
+    out += [
+        "}",
+        "",
+        "--- SubTreeID -> hero tree name, for the trees that hang off a class talent tree.",
+        "--- `C_ClassTalents.GetActiveHeroTalentSpec()` returns the id; this turns it into the",
+        "--- word a profile names its tree by. Reading the tree's KEYSTONE talent instead is",
+        "--- wrong and was the `/sg enable` bug: every keystone is a GRANTED node, so it reads",
+        "--- `ranksPurchased == 0` on a character fully in that tree. The comparison happens",
+        "--- id-side, never against a client string, so it is locale-proof.",
+        "Symbols.heroTrees = {",
+    ]
+    out += ["  [%d] = %s," % (i, _lua_str(n)) for i, n in table["heroTrees"].items()]
+    out += [
+        "}",
+        "",
+        "--- The same names as a set, so a profile naming a tree that is not a real one is",
+        "--- caught as OUR typo rather than mistaken for the player being in a different tree.",
+        "Symbols.heroTreeNames = {",
+    ]
+    out += ["  [%s] = true," % _lua_str(n) for n in sorted(set(table["heroTrees"].values()))]
     out += ["}", ""]
     return "\n".join(out)
 
