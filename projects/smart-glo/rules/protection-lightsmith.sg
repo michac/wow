@@ -273,17 +273,23 @@ glow "Consecration at five Divine Guidance"
 -- it as a buff, but its own cooldown row records that its dial is drawing an aura, and that
 -- verdict is a plain boolean. The bind slot could not have carried it -- it is spent on the
 -- health threshold, and a glow holds one sealed leaf.
--- Holy Bulwark is in, under the suffix that says which row: 432607 carries the absorb and
--- 432496 the stat package, so the shield is the one worth guarding on.
+-- Holy Bulwark is NOT in the guard. It belongs there on the merits -- 432607 carries the
+-- absorb and 432496 the stat package, so the shield is the one worth guarding on -- but
+-- `aura()` reads through a Cooldown Manager tracked row and nothing tracks 432607, so the
+-- term read UNKNOWN forever and took all five rules with it: the defensives never lit at
+-- all. A guard that suppresses nothing is a far smaller fault than one that suppresses
+-- everything. `active(holy_bulwark)` is the candidate that would restore it, the way
+-- Sentinel is carried here, but that row is the rotating two-charge Holy Armaments button
+-- and whether `wasSetFromAura` follows the absorb on it is unmeasured.
 
 glow "Ardent Defender when hurt"
   on     ardent_defender
-  when   ready(ardent_defender) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel) and not aura(holy_bulwark_432607)
+  when   ready(ardent_defender) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel)
   bind   health% < 70
 
 glow "Guardian of Ancient Kings when hurt"
   on     guardian_of_ancient_kings
-  when   ready(guardian_of_ancient_kings) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel) and not aura(holy_bulwark_432607)
+  when   ready(guardian_of_ancient_kings) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel)
   bind   health% < 70
 
 -- ⚠ Divine Shield is only a TANK defensive with Final Stand. Without it the immunity drops
@@ -297,12 +303,12 @@ glow "Guardian of Ancient Kings when hurt"
 -- choice-node partner is not.
 glow "Divine Shield when hurt"
   on     divine_shield
-  when   talent(final_stand) and ready(divine_shield) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel) and not aura(holy_bulwark_432607)
+  when   talent(final_stand) and ready(divine_shield) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel)
   bind   health% < 70
 
 glow "Blessing of Spellwarding when hurt"
   on     blessing_of_spellwarding
-  when   ready(blessing_of_spellwarding) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel) and not aura(holy_bulwark_432607)
+  when   ready(blessing_of_spellwarding) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel)
   bind   health% < 70
 
 -- Lower, because a ten-minute button lit at 70% teaches you to burn it on a scratch.
@@ -311,7 +317,7 @@ glow "Blessing of Spellwarding when hurt"
 -- the base as well as the override and a rung written on 633 binds either way.
 glow "Lay on Hands when nearly dead"
   on     lay_on_hands
-  when   ready(lay_on_hands) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel) and not aura(holy_bulwark_432607)
+  when   ready(lay_on_hands) and not aura(ardent_defender) and not aura(guardian_of_ancient_kings) and not aura(divine_shield) and not active(sentinel)
   bind   health% < 50
 
 -- ------------------------------------------------------------------ confirm while logged in

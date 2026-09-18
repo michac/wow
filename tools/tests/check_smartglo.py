@@ -90,6 +90,11 @@ CORPUS = [
     SPEC + 'glow "a"\n  on moonfire\n  when refreshable()\n',
     SPEC + 'glow "a"\n  on moonfire\n  bind refreshable(moonfire)\n',
     SPEC + 'glow "a"\n  on moonfire\n  when astral_power >= 40\n',
+    # --- a name neither grammar knows. A did-you-mean changes the MESSAGE and never the
+    # verdict, so these three are the guard on that: each must still be refused by both.
+    SPEC + 'glow "a"\n  on moonfyre\n',
+    SPEC + 'glow "a"\n  on moonfire\n  when aura(moonfyre)\n',
+    SPEC + 'glow "a"\n  on moonfire\n  bind moonfyre.remains < 4s\n',
 ]
 
 SENTINEL = "\x1e"
@@ -117,7 +122,7 @@ ns.Look = {
   Names = function() return { "white" } end,
 }
 
-for _, file in ipairs({ "Symbols.lua", "Names.lua", "Rules.lua", "Parse.lua" }) do
+for _, file in ipairs({ "Symbols.lua", "Names.lua", "Rules.lua", "Parse.lua", "Suggest.lua" }) do
   local chunk, why = loadfile(dir .. "/" .. file)
   if chunk == nil then error(why) end
   chunk("SmartGlo", ns)
@@ -200,6 +205,175 @@ def lua_side(records):
     return parsed
 
 
+# ------------------------------------------------------------------ the Lua-only half
+#
+# `Suggest.lua` has no Python twin and is not meant to get one: it decides what the rule box
+# OFFERS, which is an authoring affordance rather than a grammar. What it must never do is
+# offer a term across the keyword split, because the two bowls -- not the widget -- are what
+# make an unevaluable rule unauthorable. That is asserted here in both directions.
+
+SUGGEST_DRIVER = r"""
+local dir = ...
+local ns = {}
+function CreateFrame()
+  return { RegisterEvent = function() end, SetScript = function() end }
+end
+ns.RegisterCommand = function() end
+ns.Print = function() end
+ns.Printf = function() end
+ns.Look = { IsColor = function() return true end,
+  Names = function() return { "white", "yellow", "red" } end }
+
+for _, file in ipairs({ "Symbols.lua", "Names.lua", "Rules.lua", "Parse.lua", "Suggest.lua" }) do
+  local chunk, why = loadfile(dir .. "/" .. file)
+  if chunk == nil then error(why) end
+  chunk("SmartGlo", ns)
+end
+
+local US = "\31"
+local function split(record)
+  local out = {}
+  for part in string.gmatch(record .. US, "(.-)" .. US) do out[#out + 1] = part end
+  return out
+end
+
+local text = io.read("*a")
+for record in string.gmatch(text .. "\30", "(.-)\30") do
+  if record ~= "" then
+    local f = split(record)
+    local verb = f[1]
+    if verb == "nearest" then
+      local name, tier = ns.Suggest.Nearest(f[4], f[3], f[2])
+      io.write(tostring(name), " ", tostring(tier), "\30")
+    elseif verb == "context" then
+      local ctx = ns.Suggest.Context(f[2], tonumber(f[3]))
+      io.write(("%s %s %s %s"):format(tostring(ctx.kind), tostring(ctx.token),
+        tostring(ctx.from), tostring(ctx.to)), "\30")
+    elseif verb == "bowl" then
+      local names = ns.Suggest.Candidates(f[2], f[4], f[3])
+      io.write(names == nil and "refused" or ("offered " .. #names), "\30")
+    elseif verb == "cap" then
+      local names = ns.Suggest.Candidates(f[3], f[2], nil)
+      local rows, total = ns.Suggest.Rank(f[4], names)
+      io.write(("%d %d"):format(#rows, total), "\30")
+    else
+      io.write("?", "\30")
+    end
+  end
+end
+"""
+
+US = "\x1f"
+DEMO = "warlock.demonology"
+
+# ⚠ Every expectation below was READ OFF the shipped symbol table, not guessed from how a slug
+# looks. `tyrant` does not reach `summon_demonic_tyrant` first: `tyrants_oblation` is a whole
+# -slug prefix and wins at tier 1, correctly.
+NEAREST = [
+    (DEMO, "ability", "tyrant", "tyrants_oblation", 1),
+    (DEMO, "ability", "sdt", "summon_demonic_tyrant", 3),
+    (DEMO, "ability", "dread", "dreadlash", 1),
+]
+# Fuzzy-only tokens: `difflib` and Levenshtein can name different neighbours, so only the
+# EXISTENCE of a suggestion is asserted. Loosening this into a name comparison is the change
+# that would make the checker lie about what it holds.
+NEAREST_FUZZY = [(DEMO, "ability", "demonbolttt")]
+
+# Each cursor is the END of the text, so the caret sits where a player's would after typing
+# it. Count the bytes rather than eyeballing them: `"spec demonology\n"` is 16, and an offset
+# one short lands the caret back INSIDE the head keyword, where `keyword` is the right answer
+# and the row is testing nothing it means to test.
+#
+# The suffix row names a base that RESOLVES. `tyrant.` is not a name -- `Names.Resolve` knows
+# `tyrants_oblation` and `summon_demonic_tyrant`, neither of which `tyrant` is a prefix-match
+# for here -- and `Context` refuses it, correctly, with "nothing is known to be called". The
+# last row keeps that refusal covered.
+CONTEXT = [
+    ("spec demonology\nglow \"a\"\n  on ", 30, "ability", ""),
+    ("spec demonology\nglow \"a\"\n  when ready(", 38, "ability", ""),
+    ("spec demonology\nglow \"a\"\n  when aura(demo", 41, "aura", "demo"),
+    ("spec demonology\nglow \"a\"\n  bind summon_demonic_tyrant.", 54, "suffix", "."),
+    ("spec demonology\nglow \"a\"\n  color ", 33, "color", ""),
+    ("spec demonology\n  -- on moon", 28, "none", ""),
+    ("spec demonology\nglow \"a\"\n  bind tyrant.", 39, "none", ""),
+]
+
+BOWLS = [
+    # kind, the bowl the caret is in, what must happen
+    ("suffix", "when", "refused"),
+    ("call", "bind", "refused"),
+    ("suffix", "bind", "offered"),
+    ("call", "when", "offered"),
+]
+
+
+def suggest_side(records):
+    lua = shutil.which("lua5.1") or shutil.which("lua")
+    if lua is None or not ADDON.is_dir():
+        return None
+    with tempfile.NamedTemporaryFile("w", suffix=".lua", delete=False) as fh:
+        fh.write(SUGGEST_DRIVER)
+        driver = fh.name
+    try:
+        out = subprocess.run([lua, driver, str(ADDON)], input=SENTINEL.join(records),
+                             capture_output=True, text=True, timeout=60)
+    finally:
+        pathlib.Path(driver).unlink(missing_ok=True)
+    if out.returncode != 0:
+        print("suggest driver failed:", out.stderr.strip())
+        return None
+    return [c for c in out.stdout.split(SENTINEL) if c != ""]
+
+
+def suggest_checks():
+    records = []
+    for scope, kind, token, _, _ in NEAREST:
+        records.append(US.join(["nearest", scope, kind, token]))
+    for scope, kind, token in NEAREST_FUZZY:
+        records.append(US.join(["nearest", scope, kind, token]))
+    for text, cursor, _, _ in CONTEXT:
+        records.append(US.join(["context", text, str(cursor)]))
+    for kind, bowl, _ in BOWLS:
+        records.append(US.join(["bowl", kind, bowl, DEMO]))
+    records.append(US.join(["cap", DEMO, "ability", ""]))
+
+    answers = suggest_side(records)
+    if answers is None:
+        print("SKIP the Suggest.lua phases — no `lua` on PATH, or the addon checkout is absent.")
+        return
+    check(len(answers) == len(records), "the Suggest driver answered every record")
+    if len(answers) != len(records):
+        return
+    i = 0
+    for scope, kind, token, name, tier in NEAREST:
+        got = answers[i]; i += 1
+        # The tier, not just the name: a ranking regression that still picks the right word
+        # for the wrong reason is exactly what a name-only assertion lets through.
+        check(got == f"{name} {tier}", f"nearest {token!r} in {scope} -> {name} (tier {tier}), "
+              f"got {got!r}")
+    for scope, kind, token in NEAREST_FUZZY:
+        got = answers[i]; i += 1
+        check(not got.startswith("nil "), f"nearest {token!r} in {scope} suggests something: "
+              f"{got!r}")
+    for text, cursor, kind, token in CONTEXT:
+        got = answers[i]; i += 1
+        head = " ".join(got.split(" ")[:2])
+        label = text.splitlines()[-1]
+        check(head == f"{kind} {token}", f"context at {cursor} on {label!r} -> {kind} "
+              f"{token!r}, got {head!r}")
+        if kind != "none":
+            _, tok, frm, to = got.split(" ")
+            check(text[int(frm) - 1:int(to) - 1] == ("" if tok == "nil" else tok),
+                  f"context span on {label!r} covers exactly the token")
+    for kind, bowl, want in BOWLS:
+        got = answers[i]; i += 1
+        ok = got == "refused" if want == "refused" else got.startswith("offered")
+        check(ok, f"bowl invariant: {kind} in `{bowl}` is {want}, got {got!r}")
+    rows, total = answers[i].split(" ")
+    check(rows == "10" and int(total) > 10,
+          f"an empty token caps at 10 rows and states the real total, got {rows}/{total}")
+
+
 def main():
     py = [python_side(r) for r in CORPUS]
 
@@ -233,6 +407,8 @@ def main():
                 print("    python render:\n" + pyout)
                 print("    lua render:\n" + luaout)
             check(pyout.strip() == luaout.strip(), f"render parity: {label!r}")
+
+    suggest_checks()
 
     print(f"\n{_total - len(_fails)}/{_total} checks passed")
     if _fails:

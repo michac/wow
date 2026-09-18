@@ -12,8 +12,10 @@ name in `wowkb.addon` is `sg`.
   built or flown, and it says so at the top. `README.md` defers to it on anything about what a
   rule can say.
 - **`backlog.md`** — `## Unproven` (what has never been seen to work in the client), `## Now`
-  (the ordered work list), `## Parked`. ⚠ There is **no `## Status`**: a "what is built" list
-  restates the code less accurately than the code does, and that section was deleted for it.
+  (the ordered work list), `## Publishing` (the ordered road to a build a stranger could install
+  from CurseForge — P1–P6, gated on three `## Unproven` lines), `## Parked`. ⚠ There is **no
+  `## Status`**: a "what is built" list restates the code less accurately than the code does,
+  and that section was deleted for it.
   Do not reintroduce one here, in `README.md`, or in the root `CLAUDE.md`.
 - **`addon/CLAUDE.md`** — the release workflow for `michac/SmartGlo`. The checkout at `addon/`
   is its own git repo and is **gitignored** by the wow repo, so a `git pull` here does not

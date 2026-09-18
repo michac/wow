@@ -24,6 +24,7 @@ by naming the bowl it belongs to — in both directions.
 
 import argparse
 import base64
+import difflib
 import json
 import re
 import sys
@@ -231,16 +232,94 @@ def _spec_index(key: str, kind: str = "ability") -> dict:
     return index
 
 
+_TRACKED_BUFFS = "Tracked Buffs in Cooldown Settings (Cooldown Manager)"
+
+
+def _route(key: str) -> str:
+    """Where to go and look, when nothing exact is left to say. A refusal that names neither
+    a guess nor a route is the flat message with more words in it."""
+    return (f"`/sg names {key} <prefix>` lists them, and the rule box completes a name "
+            "with Tab")
+
+
+def _nearest(key: str, bare: str, kind: str = "ability", n: int = 3) -> list:
+    """The nearest names, best first — the twin of `Suggest.Nearest` in the addon.
+
+    Tiers 1–4 are written out so the two grammars agree on everything DETERMINISTIC: whole
+    prefix, word-boundary prefix (`tyrant` -> `summon_demonic_tyrant`, the tier that matters
+    because a player knows the noun and the slug leads with the verb), initials, substring.
+
+    ⚠ Tier 5 is `difflib`, and the addon's is Levenshtein. `SequenceMatcher.ratio()` is NOT
+    edit distance, so on a token that only a fuzzy tier reaches the two sides may name
+    different neighbours. That is inside `check_smartglo.py`'s contract, which asserts verdict
+    parity and explicitly not wording — it is not a bug to "fix" by loosening the cutoff. If
+    exactness ever matters, port the 20-line DP from the addon's `Suggest.Distance`.
+    `difflib` is stdlib, which that checker's stdlib-only contract requires."""
+    return [name for name, _ in _ranked(key, bare, kind, n)]
+
+
+def tier_of(token: str, name: str):
+    """Which deterministic tier `name` answers `token` at, or None for no match at all.
+
+    Split out because it is the part `check_smartglo.py` holds the two grammars to: the fuzzy
+    tier below is stdlib `difflib` here and Levenshtein in the addon, and only tiers 1–4 are
+    the same algorithm on both sides."""
+    words = name.split("_")
+    if name.startswith(token):
+        return 1
+    if any(w.startswith(token) for w in words):
+        return 2
+    if len(words) > 1 and "".join(w[:1] for w in words) == token:
+        return 3
+    if token in name:
+        return 4
+    return None
+
+
+def _ranked(key: str, bare: str, kind: str = "ability", n: int = 3) -> list:
+    """`(name, tier)` pairs, best first. Tier 5 is the fuzzy one and may disagree."""
+    bare = bare.lower()
+    if not bare:
+        return []
+    names = sorted(x for x in _spec_index(key, kind) if isinstance(x, str))
+    tiers: dict = {}
+    for name in names:
+        tier = tier_of(bare, name)
+        if tier is not None:
+            tiers.setdefault(tier, []).append(name)
+    out = [(name, tier) for tier in sorted(tiers) for name in tiers[tier]]
+    if len(out) < n and len(bare) >= 4:
+        seen = {name for name, _ in out}
+        for name in difflib.get_close_matches(bare, names, n=n, cutoff=0.72):
+            if name not in seen:
+                out.append((name, 5))
+    return out[:n]
+
+
+def _tail(key: str, bare: str, kind: str = "ability") -> str:
+    """Ordering, in all three refusals: ambiguity, then a name known in the OTHER namespace,
+    then the nearest name, then the route. A guess must never pre-empt an exact fact.
+
+    ⚠ A suggestion changes the MESSAGE and never the VERDICT — `resolve()` still raises."""
+    guess = _nearest(key, bare, kind)
+    if not guess:
+        return " " + _route(key)
+    return f" — did you mean {', '.join(guess)}? " + _route(key)
+
+
 def _refusal(key: str, bare: str) -> str:
     """Absent from the ABILITY table is two problems: a word the spec never had, or two ids
     that rank equally as a subject, where which one a build produces is a talent question no
     offline pass can answer. The second is the author's call, spelled `<slug>_<id>`."""
     ids = load_symbols().get("abilityAmbiguous", {}).get(key, {}).get(bare)
-    if ids is None:
-        return f"{key} has no {bare!r}"
-    return (f"{bare!r} names {len(ids)} equally good spells in {key} and which one your "
-            "talents produce cannot be known here; write one of "
-            + ", ".join(f"{bare}_{i}" for i in ids))
+    if ids is not None:
+        return (f"{bare!r} names {len(ids)} equally good spells in {key} and which one your "
+                "talents produce cannot be known here; write one of "
+                + ", ".join(f"{bare}_{i}" for i in ids))
+    if bare in _spec_index(key, "aura"):
+        return (f"{key} has no ability {bare!r} — it is a TRACKED AURA in this spec, so it "
+                f"reads in `aura({bare})` or in a bind, not as a subject or in `ready()`")
+    return f"{key} has no {bare!r}" + _tail(key, bare, "ability")
 
 
 def _presence_refusal(key: str, bare: str) -> str:
@@ -256,7 +335,7 @@ def _presence_refusal(key: str, bare: str) -> str:
         return (f"{key} tracks no aura row called {bare!r}. A presence bind needs no row and "
                 f"can still watch it, but only spelled with its id, which is what makes the "
                 f"name checkable: write {bare}_{known}")
-    return f"{key} has no {bare!r}"
+    return f"{key} has no {bare!r}" + _tail(key, bare, "aura")
 
 
 def _aura_refusal(key: str, bare: str) -> str:
@@ -264,11 +343,19 @@ def _aura_refusal(key: str, bare: str) -> str:
     which: a buff with no tracked row can never be named, while one naming two rows is a
     choice only the author can make."""
     ids = load_symbols().get("auraAmbiguous", {}).get(key, {}).get(bare)
-    if ids is None:
-        return (f"{key} tracks no aura called {bare!r} — an aura() term reads through a "
-                "Cooldown Manager row, so a buff with no tracked row cannot be named here")
-    return (f"{bare!r} names {len(ids)} tracked rows in {key}; write one of "
-            + ", ".join(f"{bare}_{i}" for i in ids))
+    if ids is not None:
+        return (f"{bare!r} names {len(ids)} tracked rows in {key}; write one of "
+                + ", ".join(f"{bare}_{i}" for i in ids))
+    # Worth more than any guess: the name IS a spell this spec has, so what is missing is a
+    # Cooldown Manager row rather than the word. That turns the addon's commonest silent
+    # failure into a sentence naming the checkbox.
+    if bare in _spec_index(key, "ability"):
+        return (f"{key} has a spell called {bare!r} but no TRACKED AURA row for it — an "
+                "aura() term reads through a Cooldown Manager row, so look for it under "
+                + _TRACKED_BUFFS)
+    return (f"{key} tracks no aura called {bare!r} — an aura() term reads through a "
+            "Cooldown Manager row, so a buff with no tracked row cannot be named here"
+            + _tail(key, bare, "aura"))
 
 
 def resolve(text: str, scope, kind: str = "ability") -> int:

@@ -3,6 +3,10 @@
 **What this file is for:** what is not yet established, and the ordered work list.
 `README.md` owns the design and why it is shaped the way it is.
 
+`## Now` is the work list for the addon as WE use it; `## Publishing` is the separate, ordered
+road to a build a stranger could install from CurseForge. The two overlap — an item in `## Now`
+that is also a public-release blocker is named from `## Publishing` rather than copied into it.
+
 **It does not inventory what works.** A "what is built" list restates the code less accurately
 than the code does, and goes stale on the next commit; `Status` was deleted for that reason.
 The thing code cannot tell you is whether a built thing has ever been seen to WORK in the
@@ -50,10 +54,6 @@ code does not go stale; this section is not an inventory of it.
   `/sg tune crop|x|y` changes the live occluder by eye. ⚠ **The probe takes the overlay's
   scale**, so a replica at a different scale rounds differently from the row it stands in for;
   that is how a probe reading and a live reading came apart once already.
-- **Every `aura()` term and every count bind needs a Tracked Buffs row** for its aura, or it
-  reads UNKNOWN forever and its glow never lights. This is a player-side checkbox no one will
-  think to tick unless the addon says so, and it is currently unsaid. It gates all three
-  shipped advice profiles; `aura(1276166)` on Dominion of Argus is the Diabolist case.
 - **`affordable()` and the `power` bind family are built and have never run in the client.**
   Both grammars parse them, both checkers accept them, the Lua and Python ASTs were compared
   equal, and `rules/havoc-felscarred.sg` uses both — none of which is a pixel.
@@ -89,7 +89,11 @@ code does not go stale; this section is not an inventory of it.
 - **The rule grammar exists in two languages, and the test covers one corpus.**
   `tools/tests/check_smartglo.py` runs a fixed corpus through both — asserting accept/reject
   parity and identical rendered text, and printing each refusal side by side — which is what
-  caught `essence_break.up` in `- **Auto-load has never run in the client SUCCESSFULLY.** `/sg enable` reads the spec through
+  caught `essence_break.up` in `## Now` below. It does NOT compare refusal wording (the two
+  spell the dash differently on purpose) and it only knows the forms somebody wrote into the
+  corpus, so a family added without a corpus entry is still untested. The capture log remains
+  the detector for anything the corpus does not name.
+- **Auto-load has never run in the client SUCCESSFULLY.** `/sg enable` reads the spec through
   `C_SpecializationInfo.GetSpecializationInfo` and the hero tree through
   `C_ClassTalents.GetActiveHeroTalentSpec`. The first flight refused every character it was
   tried on — the tree half read the keystone talent's `ranksPurchased`, and every keystone is
@@ -98,11 +102,6 @@ code does not go stale; this section is not an inventory of it.
   source-read, not measured. The path that matters (log in, watch the right profile arrive)
   has still not been walked, and the per-character `SmartGloCharDB` file has never been
   written or read back either.
-
-## Now` below. It does NOT compare refusal wording (the two
-  spell the dash differently on purpose) and it only knows the forms somebody wrote into the
-  corpus, so a family added without a corpus entry is still untested. The capture log remains
-  the detector for anything the corpus does not name.
 - **Whether a plate that TURNS reads differently from one that sits still.** The black plate
   was reverted for reading as a hole punched in the row rather than as a ground under the mark;
   the theory is that a still plate is scenery while one turning in step with the mark is part of
@@ -120,6 +119,18 @@ code does not go stale; this section is not an inventory of it.
   and `RefreshIconColor` tints the real icon while our copy is untinted, so out-of-range and
   not-usable would show as a patch. Both are readable (`C_Spell.IsSpellInRange`,
   `C_Spell.IsSpellUsable`) if they turn out to matter in play — which nothing has tested.
+- **What a non-enUS client does with a rule is unknown.** Every rule token is an English slug
+  resolved through `Symbols.names`, and `Names.lua` reads `GetLocale` and has a message about
+  ids rather than client text — but no rule has been parsed on a deDE or frFR client. A clean
+  refusal naming the locale is an acceptable answer and a silent nothing is not, and which one
+  happens has never been looked at. It is unproven rather than parked because the addon already
+  contains the check.
+- **Nothing has ever measured what this addon costs.** The evaluation loop is event-driven by
+  design, but sealed duration leaves re-arm on a 10 Hz ticker and each banded element carries
+  an occluder, so the per-frame cost is an argument and not a number. Any addon that decorates
+  the Cooldown Manager is measured against WeakAuras' reputation whether or not it deserves to
+  be, and a figure is worth more than the architecture paragraph. The number, once taken, is a
+  claim for `knowledge/addon-dev/`; this line is only the admission that there isn't one.
 
 ## Now
 
@@ -148,6 +159,21 @@ be the wrong universe for the three container families, and the refusal string i
 them too: it says "an aura() term reads through a Cooldown Manager row" about a bind. Either
 the container binds get a wider namespace, or that rung needs a different form.
 
+### A builder, as one more rendering of the AST
+
+`rule-language.md` §7 makes the AST canonical and text, the `SG1:` wire string and a builder
+**co-equal renderings** of it. Two of the three exist. A builder — predicate dropdown, number
+spinner, subject picker, emitting into the same AST — is the third, and it is a `## Now` item
+rather than a `## Publishing` one because it does not block a CurseForge build: completion and
+correction already carry the stranger who has to type a rule.
+
+What it must not become is a *second grammar*. It renders the AST the parser already produces
+and reads back the AST the text box produces; the moment it can express a rule the text cannot,
+or refuse one the text accepts, §5's guarantee moves into the widget — and §5 is kept by the
+two bowls, not by a UI.
+
+Worth building when someone who is not us asks for it. Nobody has yet.
+
 ### Subject → frame resolution
 
 A glow attaches to its subject's **cooldown row, and to zero or one of them**. Essential and
@@ -162,10 +188,12 @@ spell may separately carry answers a different question and is out of scope for 
 has to distinguish a subject that has a frame from one that does not, and say which. Glowing
 nothing while reporting success is the single most likely way this addon lies to its user.
 
-⚠ The **picker cannot offer a frameless subject**, because it is built by *enumerating live
-item frames* rather than by walking the category set — so "a subject with no frame" is
-unrepresentable there rather than a state the dropdown has to detect. The UNKNOWN path above is
-still needed, for a rule that arrives by paste or from a profile.
+⚠ The picker is still built by *enumerating live item frames* rather than by walking the
+category set, so it cannot **discover** a frameless subject. It now offers the ones it can
+already name: `Config.lua` lists the subjects a loaded rule mentions that no laid-out row
+carries, under a divider and labelled `" — no row"`. So a rule that arrived by paste or from a
+profile is representable in the dropdown; a spell in the category set that no rule mentions is
+not. The UNKNOWN path above is what covers the rest, and `Attach.Report` is where it surfaces.
 
 ### One rule, end to end
 
@@ -183,72 +211,6 @@ anchor-*follower* rather than an anchor-*setter* is what makes it cheap: Blizzar
 moves the icon and the overlay follows in the same frame, with no hook and no reassert — so
 §4.6.1's reassert seam and its two-riders hazard, which are about addons that *move* item
 frames, do not apply.
-
-### The config: one dialog — subject dropdown, detail pane, text box
-
-**Decided 2026-09-08** (`rule-language.md` §8). One frame carrying three things:
-
-- **A subject dropdown built by iterating the live CDM item frames** — each viewer's active
-  item frames, each resolved `GetCooldownID()` → `C_CooldownViewer.GetCooldownViewerCooldownInfo`
-  → the **currently-bound** spell (`overrideSpellID` when present). Because the list is built
-  from frames, every entry has one.
-- **A detail pane** driven by the selection: that subject's rules, and per-term `T | F | ?` for
-  `/sg why`.
-- **A text box that is ALSO the import/export surface** — the selected subject's rules as
-  editable text, with copy / paste / apply / cancel. There is no second export UI.
-
-Rebuild the dropdown on `CooldownViewerSettings.OnDataChanged`, deferred one frame
-(`cdm-rider-patterns.md` §4.5).
-
-⚠ **Clicking the icon itself was the earlier plan and is DROPPED.** Blizzard makes item frames
-non-clickable on purpose — `CooldownViewerItemMixin:SetTooltipsShown` calls
-`self:SetMouseClickEnabled(false)`, reached from `OnAcquireItemFrame` (every pool acquire, so
-every `RefreshLayout`) and from the viewer's own `SetTooltipsShown`. Re-enabling it from tainted
-code is a standing re-assert war against a user setting, restarted on every layout.
-
-### Rule serialization: JSON through `C_EncodingUtil`
-
-`SG1:` + `EncodeBase64(CompressString(SerializeJSON(ast), Deflate))` — all three calls ship in
-the client (Tier 1, `state-persistence-and-communication.md` §6.1), so the Lua side is three
-built-ins and the Python side is stdlib. ⚠ `pcall` every call and checksum the payload: these
-raise rather than return nothing, and `DecodeBase64` accepts invalid input and returns a short
-string. Wants a `wowkb` subcommand on the Python side (`rule-language.md` §7 constraint 3).
-
-### Built-in profiles in `Profiles.lua`
-
-Named rule sets carried in the addon source, so a profile can be authored outside the game,
-deployed, and picked up on `/reload`. Hand-editing SavedVariables was **rejected** as the
-supported path — `/reload` commits SavedVariables from memory *before* reloading
-(`anatomy-and-runtime.md:955`), so an edit made while the client is running is overwritten.
-The paste box covers anything not pre-baked.
-
-### The evaluation loop
-
-Each term declares the events that change its answer; a glow's trigger set is the union over
-its leaves — no blanket `OnUpdate`. Sealed **duration** leaves are the exception: a curve
-evaluation is a snapshot, not a live binding, so they re-arm on a **10 Hz** ticker, and only a
-glow that uses one pays for it.
-
-### The rule language exists as a design
-
-`rule-language.md` is the thing to read before writing any rule-evaluation code, and the thing
-to correct where a flight disagrees with it. §5's two bowls, §6's gate-over-binding composition
-and §7's syntax are built; §9's open client questions are not, and are what the next flight is
-for.
-
-What it decided, so it is not re-litigated: **subject-first** (rule-first deferred until
-repetition is felt) · **configuration, not code** (re-examined against a direct request for a
-Lua predicate surface, and kept) · **import/export in scope**, wire format free to be an
-opaque base64 blob but decodable in Python with no Lua interpreter · **multiple glows on one icon are independent
-layers**, and draw order is the entire arbitration vocabulary.
-
-A second decision session on 2026-09-08 closed six more, all in §8: **the config is one
-dialog — subject dropdown, detail pane, text box** · **profiles live in source** · **terms
-resolve against the icon's currently-bound spell**, `base(...)` to force · **v1 has one fixed look and no `look`
-keyword** · **triggers come from a term catalogue** plus a 10 Hz tick for sealed duration
-leaves · **one cooldown row per subject**, no frame → UNKNOWN. Its §9 now carries **client
-facts only**: selectors, the customizable `look` vocabulary and temporal terms were deleted
-rather than deferred, and nothing downstream refers to them.
 
 ### Which mark actually survives the periphery
 
@@ -271,6 +233,170 @@ has — blur, rate, swing — ranked the whole package first, and could not tell
 were carrying it. They rule a candidate *out*; they cannot pick the winner, and a row at the top
 of `measure_motion.py` is a reason to go and look, never a reason to ship. The retired entries
 stay in the lab so the next session finds that already written down.
+
+## Publishing
+
+The road to a build a stranger could install from CurseForge, in order. It is a separate list
+from `## Now` because it is a separate goal: `## Now` makes the addon better for the person who
+wrote the rules, and this makes it usable by someone who has never read `rule-language.md`.
+
+**The gate is in `## Unproven`, not here.** Two lines up there are release blockers on a
+stranger's machine and no amount of packaging substitutes for them: whether a glow survives its
+icon being rebound, and whether auto-load has ever succeeded. None of P1–P6 matters before
+those are pixels.
+
+There were three. The Tracked Buffs row — the player-side checkbox an `aura()` term needs and
+nothing told the player to tick — was the worst of them, because its failure mode was silent:
+installed, nothing glowed, uninstalled, no bug report. `Attach.AuraLevel` now returns a remedy
+string alongside the level, and `/sg why`'s `?` rows, the once-per-flush log and the trace all
+name the missing row. The line is gone from `## Unproven` rather than annotated there.
+
+Two items in `## Now` are also public-release blockers and stay there rather than being copied:
+**the `remains` bind that can only watch the target** (a rung named on a self-buff leaves the
+mark bright, which reads as a broken addon) and **the shipped Havoc rule that does not load**
+(a profile the addon rejects outright is the first thing a Havoc player would try).
+
+### P1 — A store shape that can be published
+
+`Store.lua` initialises `SmartGloDB.glows` and `SmartGloDB.settings` and carries **no version
+field**, and there is **one applied rule set account-wide** with a per-character switch in
+`SmartGloCharDB`. Both are fine for a known set of alts and neither survives contact: two
+characters on different specs overwrite each other's rules, which is a functional bug and not a
+simplification once someone else owns the alts.
+
+So: a `version` on the saved table, rules keyed by **spec** rather than one applied set, and the
+switch following from that.
+
+⚠ **This is first because what is LEFT of P2 is written against it.** Named rule sets are the
+same `Store.lua` change, and a dialog built over the account-wide shape has to be rewritten when
+the shape moves. P2's authoring half did not wait — it touches no `Store.lua` keying and has
+already shipped — so this gates rule-set management alone, not the whole of P2.
+⚠ And a schema with no version is only cheap to fix while we are the only people who have data
+in it — migration retrofitted after a public release is lossy, and the ten lines that avoid that
+cannot be added retroactively.
+
+### P2 — The dialog manages rule sets
+
+**The authoring half of this item is built** — see the note below. What is left is rule-set
+management, and that half alone still waits on P1.
+
+`/sg profile <name>` reaches built-ins only, so a user cannot save, name, copy or delete a set
+of their own — and people keep two variants of their own rules before they keep anyone else's.
+This is P1's shape with a UI on it: named sets are the same `Store.lua` change, and a dialog
+built over the account-wide shape has to be rewritten when the shape moves.
+
+⚠ The `SG1:` paste string is the strongest community feature this addon has and it is already
+designed. It is only worth anything if the format and the grammar are **publicly documented** —
+which they now are, at `docs/rule-language.md`.
+
+#### What shipped instead of a builder
+
+The diagnosis was right and stands: `Config.lua`'s box is the right surface for someone who
+wrote the language; for a stranger it is *a blank field that refuses input for reasons
+documented in a 48 KB file they have never seen*. The cure was wrong. It named a **predicate
+dropdown and a number spinner that GENERATE the text**, and a builder does not fix that
+sentence — the blocking problem is not the text box, it is **name discoverability**: the player
+cannot find out what `demonic_core` is called, and a dropdown that hides the grammar teaches
+them nothing they can then type.
+
+So the text box got better instead, in three parts:
+
+- **Completion.** `Suggest.lua` computes what may go at the caret and `Complete.lua` shows it,
+  ranked, capped at ten with the real total always stated. The grammar's **position** names the
+  vocabulary — `on` wants an ability, `color` a colour, `when` opens the readable bowl and
+  `bind` the sealed one — so this is a dispatch, not an NLP problem.
+- **Correction.** Every refusal now runs ambiguity → wrong-namespace-but-known → nearest name →
+  discovery route, so a near miss is told what it nearly was rather than only that it failed.
+- **A printable vocabulary.** `/sg names`, `/sg help rules [term]` and `/sg link`, plus
+  `docs/rule-language.md` **emitted** from the shipped symbol tables by `tool/gen_rule_doc.py`
+  — a hand-written page would drift from the addon within a release.
+
+⚠ **This does not retire the builder**, and it is not a doctrinal ruling against one.
+`rule-language.md` §7 makes the **AST** canonical with text, wire string and builder as
+co-equal renderings, so investing in text first and deferring the builder is sequencing. The
+builder now sits in `## Now` as what §7 licenses — a rendering — and not as a release blocker,
+because it does not block a CurseForge build.
+
+⚠ What must survive any version of this is §5: *a rule that cannot be evaluated must be
+impossible to author.* The defence is **the two bowls, not the widget** — which is why
+completion never crossing the `when`/`bind` boundary is a machine-checked assertion in
+`tools/tests/check_smartglo.py` and not a property of the UI.
+
+⚠ **Only this half is blocked by P1.** The authoring work touches no `Store.lua` keying, which
+is why it could ship first — and it changes the road order: P3 and the authoring surface were
+never behind the store shape, and only rule-set management is.
+
+### P3 — An entry point that is not a slash command — **built, unflown**
+
+The whole surface used to be `/sg`, so the first thing someone did after installing from
+CurseForge — open Esc → Options → AddOns — found no trace of what they installed.
+
+`Panel.lua` now registers a vertical-layout category with three proxy settings (auto-load,
+`marks`, `procs`) and two buttons, and the `.toc` carries `IconAtlas`, `Category-enUS`,
+`X-Website` and the three `AddonCompartmentFunc*` handlers. The settings are **proxied onto the
+same writers the slash commands use** — `Procs.SetMode`, `Auto.SetEnabled`, `Attach.SetMarks` —
+so the panel and the command cannot disagree, which was the real hazard in a second surface.
+
+⚠ Two client behaviours here are reasoned, not measured, and they are on the flight list: that
+`SettingsPanel:Close(true)` then `Config.Show()` opens the dialog **without taint**, and that
+`Procs.Mode()` reading a custom level back as `dim` does not clobber a `/sg procs 40` — the
+setter writes only on a real change, so the finer setting survives until someone actively picks
+something else.
+
+### P4 — The public build is not this build
+
+Things that are correct to ship to ourselves and wrong to ship to strangers:
+
+- **`probes/Occluder.lua`**, and with it `/sg probe` and `/sg tune crop|x|y`. That last one lets
+  a user visibly resize their own Cooldown Manager icons by eye, which is a support thread with
+  no upside. The `.toc` already calls the probes "delete on close"; a public build is that close.
+- **`Capture.lua` writing by default.** Every recorder writes `SmartGloDB.captures.<stream>` and
+  `wowkb.capture` — a tool only this workspace has — is the only reader. Shipped as-is, every
+  stranger accumulates a growing SavedVariables file that nobody on earth can read. Off by
+  default, and bounded when on.
+- **`addon/CLAUDE.md`**, which is an internal document sitting in the packaged repo root.
+
+The packager's `@debug@` / `@non-debug@` keyword stripping and `.pkgmeta` ignores are built for
+exactly this, so it is a packaging change and not a source fork. ⚠ It does mean the released
+build stops being the build we fly, which is a new way for the two to disagree — the same shape
+as `Profiles.lua` and `rules/*.sg` before there was an emitter. Whatever strips the probes wants
+to be the one door, run from `wowkb.addon`, not a step someone remembers.
+
+### P5 — Tag to CurseForge
+
+`wowkb.addon release sg` cuts a GitHub release and `ghaddons` installs from it. CurseForge needs
+a second pipe on the same tag: a **`.pkgmeta`**, the BigWigs packager action, a `CF_API_KEY`
+secret and the CurseForge project id. That pipe also uploads to Wago and WoWInterface for free,
+which is worth taking.
+
+It wants a **`CHANGELOG.md`**, which the packager turns into the release notes. There isn't one,
+and `git log` here is written for us — *"a renaming override needs its own rung"* is the right
+commit subject and the wrong thing to show a stranger.
+
+⚠ `wowkb.addon release sg` must keep working unchanged, because it is how a build gets flown. The
+question is whether the CurseForge upload rides the same tag or a separate one, and the answer
+decides whether every flight becomes a public release.
+
+### P6 — What the store page claims
+
+One decision and one thing to write, and the decision is not ours to guess.
+
+**The decision: what is this addon for.** Five spec-and-hero profiles ship — Demonology
+Diabolist, Retribution Herald of the Sun, Havoc Fel-Scarred, Balance Elune's Chosen, Protection
+Lightsmith — out of roughly 120 spec x tree pairs. A Fire Mage installs it, `/sg enable`
+correctly refuses, and there is nothing there. Either the product is **"bring your own rules,
+here are five worked examples"**, which makes P2 the entire roadmap — its authoring half is
+built, so that road is already half-open — and lets other people fill the matrix, or it commits to **profile breadth**, which is a per-patch content treadmill for one
+person. Both are answerable; the store page cannot be written until one is chosen, and leaving
+it ambiguous is worse than either, because a page that implies breadth earns refund-grade
+disappointment on the first spec it does not cover.
+
+**The thing to write: the taint defence, before it is needed.** Anything riding Cooldown Manager
+frames collects "Interface action failed because of an AddOn" reports it did not cause. This
+addon is in unusually good shape to answer that — anchor-*follower* rather than parent, so
+Blizzard's pandemic-frame anchor chain is untouched; no `SetBinding`; the binding only declares
+a key; `pcall` discipline throughout — and none of it is written anywhere a user or a reviewer
+can read it. The claim is cheap to make now and expensive to assemble in a thread.
 
 ## Parked
 

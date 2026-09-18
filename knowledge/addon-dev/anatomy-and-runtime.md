@@ -81,6 +81,20 @@ _retail_/
 contains `Account`, `Config.wtf`, `SavedVariables`; `_retail_/Errors/` held one dump,
 named `<YYYY-MM-DD>_<HH.MM.SS>_Error_<n>.txt`.
 
+**`Screenshots/` is writable from Lua, and `Screenshot()` is unprotected.** The API entry
+declares no `SecretArguments` and no taint annotation, unlike `ReportBug` / `ReportSuggestion`
+a few lines above it `[T1 docs @12.1.0: ClientDocumentation.lua:86-88]`, and the client calls
+the bare global from ordinary non-secure code — key bindings, `AddonList.lua:88`,
+`EditModeDialogs.lua:514`. So an addon may call it **in or out of combat** with no guard.
+`SCREENSHOT_STARTED` / `SUCCEEDED` / `FAILED` fire around it. Files land as
+`WoWScrnShot_MMDDYY_HHMMSS.jpg`; `screenshotFormat` defaults to `jpeg` and `screenshotQuality`
+to `3` `[T1 src: CVars.lua:1222-1223]`.
+⚠ What *is* combat-unsafe is the common idiom of hiding `UIParent` first for a clean plate —
+that is a protected-frame operation and must be skipped under `InCombatLockdown()`. The
+screenshot call itself is not the restricted part.
+⚠ This is a **source read, not a measurement** — nothing here was confirmed by watching a file
+appear. `@verify-ingame`
+
 **Blizzard's own 317 `Blizzard_*` addons are not on disk here.** The live install's
 `Interface/AddOns/` holds 81 directories and **zero** whose name begins with
 `Blizzard_` `[T1 obs]`; the 317 are visible only in the extracted `wow-ui-source`
