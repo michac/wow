@@ -6,11 +6,25 @@ Warcraft questions **reliably**. Scope: **Retail, Midnight expansion only**
 
 ## Git workflow
 
-Single dev, single line of history: **work on, commit to, and push whatever
-branch the repo is already checked out on** — even if that's `main`. Do **not**
-create a new branch, `git checkout -b`, or switch branches unless explicitly told
-to — no PRs, no surprise branches. If you think a different branch is warranted,
-**ask first**; never silently start working off a branch you created.
+Single dev, single line of history. The rule is **no branch without a way back
+to `main`**:
+
+- **Ad-hoc work stays on the checked-out branch**, even if that's `main`. Starting
+  a task is not a reason to `git checkout -b`, switch branches, or open a PR. This
+  overrides any default to "branch first".
+- **A branch may exist only inside a workflow that lands it.** Two do:
+  - **`/spinoff`** (one task at a time): an `issue-<n>` branch + worktree
+    (`../wow-wt-<n>`) from local `main`, worked by a background session I can attach
+    to from `claude agents`. It never touches the main checkout; it reports ready and
+    waits. **The main session lands it** (`/spinoffs`): reviews the diff, and on my
+    say-so fast-forwards `main` (`merge --ff-only`) and cleans up. Rules:
+    `.claude/spinoff-brief.md`; tool: `wowkb.spinoff`.
+  - **`/gh-coordinate`** (a batch) in `direct` mode: the same branch and worktree
+    names, forked from `origin/main`, fast-forwarded onto `main` when I say land.
+
+  Neither kind of session ever creates a second branch, and landing never pushes.
+- **Anything else is ask-first:** a branch outside such a workflow, a PR, a merge
+  commit, a force-push. Never silently start working off a branch you created.
 
 **Don't mother-hen the git state.** This is a scratch-history repo; uncommitted
 work sitting in the tree is the normal resting state, not a problem to flag.
@@ -279,6 +293,7 @@ uv run python -m wowkb.plan [--minutes N | --gear --character <name>]   # ranked
 uv run python -m wowkb.gen_addon_quests | gen_candidates | gen_verify   # regen generated artifacts (edit the source .md/.json, not the output; --check in CI)
 uv run python -m wowkb.kbpass current|allocate|check                    # pass identity for /update runs (check = did a claimed regen actually happen)
 uv run python -m wowkb.restamp --patch X --date D --from LIST          # re-date files a sweep's skim cleared (patch: + reviewed:, never fetched:)
+python3 -m wowkb.spinoff start|status|land|cleanup|sweep               # one task in its own worktree + bg session, landed by the main session (/spinoff, /spinoffs)
 uv run python -m wowkb.spec_inventory [--spec X] [--validate CHAR]      # per-spec ability inventory, all 40 specs (feeds BucketBinds floats)
 uv run python -m wowkb.kblint [--gate N] [--all]                        # the 6 KB gates (exit 1 on any hit)
 uv run python -m wowkb.citecheck [--lines] [--verbose]                  # do the Tier-1 `[T1 src …]` citations still resolve? symbol-anchored fails hard; line-anchored counted, not failed

@@ -33,6 +33,7 @@ index plus the cross-cutting doctrine (staleness, provenance, front matter). Run
 - `wowkb.gen_verify` — regen `_meta/verify-in-game.md` from `@verify-ingame` markers.
 - `wowkb.kbpass` — pass identity for maintenance runs (mint / stamp / check IDs).
 - `wowkb.restamp` — re-date files a sweep's skim cleared (`patch:` + `reviewed:`, never `fetched:`).
+- `wowkb.spinoff` — one task in its own worktree + background session; the main session lands it.
 - `wowkb.kblint` — the 6 KB current-state / evidence-class gates.
 - `wowkb.spec_inventory` — per-spec ability inventory as a union.
 
@@ -174,6 +175,9 @@ regen `_meta/verify-in-game.md` from `@verify-ingame` markers (`--check` for CI;
 
 ### `uv run python -m wowkb.restamp --patch X --date YYYY-MM-DD [--from LIST] [--dry-run] FILE...`
 re-date knowledge files a `/update` full-path skim agent read and found still true: sets `patch:` and `reviewed:` (adds `reviewed:` if missing), leaves `fetched:` alone because nothing was re-sourced. Refuses, by name, a file with no front matter or no `patch:` line, and exits 1 if it refused any. Replaces the old per-file RESTAMP agent pair, which was most of a full sweep's cost.
+
+### `python3 -m wowkb.spinoff start|status|land|cleanup|sweep`
+**one task off the main line, back onto it when done** — the tool behind `/spinoff` and `/spinoffs`. `start` files (or takes) a GitHub issue, makes `../wow-wt-<n>` on branch `issue-<n>` from local `main`, links `.env` and each `raw/` entry from the main checkout, writes deny rules (no push, no branches, no releases) into the worktree's `.claude/settings.local.json`, optionally clones addon sub-repos (`--addons`), and launches `claude --bg --name wow-<n>` on `.claude/spinoff-brief.md`. The spinoff reports through `.coord/status` (`working` / `question` / `blocked` / `ready <sha>`), which survives the main session going away, and by SendMessage to the session that launched it. `land <n>` is the main session's step: it refuses unless the status names the branch head and the worktree is clean, exits 2 if `main` moved (the spinoff rebases), fast-forwards `main`, closes the issue, and cleans up (notes archived to `.coord/spinoffs/<n>/`). It never pushes. `sweep` cleans up any spinoff already in `main`. Stdlib only, so `python3 -m` from `tools/` works without the uv env. Same worktree/branch names as the gh-coordinate skill; `status` lists only worktrees carrying `.coord/spinoff`.
 
 ### `uv run python -m wowkb.kblint`
 the 6 KB gates: 1-3 + 6 = README §7's current-state rule, 4-5 = §0's evidence classes. **1, 3 and 6 are KB-WIDE** (`--all`); 2, 4 and 5 stay scoped to knowledge/addon-dev, whose evidence classes are stricter — gate 2 would fire on every legitimate game date in the gameplay KB. Gate 6 = no correction in the LEDE (the text above the first `##`, which is what a reader who stops after the first screen sees) — scoped to retrospective prose only, so a lede warning about the CURRENT state is fine. Gate 4 = no negative existential ("there is no way to…") in a claim unit tagged [client] — a negative takes [searched YYYY-MM-DD: <instruments>], which names where we looked. Gate 5 = no claim citing OBS-nnn / projects/** / a capture path / one of OUR addons in any of its three names: repo (CDMProbe), slash command (/cdmp, /clab, /bb, /ps, /cap) or capture reader (wowkb.capture/.cdmp/.lab/.obs/.addon/.diagnostics) — but NOT wowkb.uiapi/.wiki/.wago, which reach admissible sources. `--gate N` for one; exit 1 on any hit
