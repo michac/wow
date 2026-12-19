@@ -1,8 +1,8 @@
 ---
 title: Player Housing (Midnight)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/en-us/news/24293281   # 12.1 "Curse of Ula'tek" content update notes (Tier 1)
   - https://worldofwarcraft.blizzard.com/news/24295382/        # Blueprints preview (Tier 1)

@@ -1,8 +1,8 @@
 ---
 title: Patch-Notes Archive — verbatim official notes
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources: []
 confidence: high
 ---
@@ -46,7 +46,9 @@ The pipeline: **archive (verbatim) → changelog (distilled diff) → KB topic f
 |---|---|---|---|---|
 | 12.0.5 | Lingering Shadows | 2026-04-21 | ✅ captured | ✅ 17 batches (Apr 23 – Jun 9) |
 | 12.0.7 | Revelations | 2026-06-16 | ✅ captured | ✅ 9 batches (Jun 18 – Jul 28) + 3 tuning + reward |
-| 12.1 | Curse of Ula'tek | 2026-08-11 | ✅ captured | — none yet (captured on patch day) |
+| 12.1 | Curse of Ula'tek | 2026-08-11 | ✅ captured | ✅ rolling thread (Aug 14 – Oct 6) + 9 tuning / reward posts |
+| 12.1.5 | 12.1.5 | 2026-10-13 | ✅ captured | ✅ rolling thread (Oct 15 – Nov 25) + tuning posts |
+| 12.1.7 | Echoes of the Worldcore | 2026-12-01 | ✅ captured, + Talebound rewards and S2 reward retrospective | ✅ rolling thread (Dec 3 – Dec 15) + settings-restore post |
 
 ⚠ **12.1 shipped into a pre-season week.** Its notes describe both the
 2026-08-11 launch state *and* the Midnight Season 2 state that does not open

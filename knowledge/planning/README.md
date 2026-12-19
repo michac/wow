@@ -1,8 +1,8 @@
 ---
 title: Session Planner — System Overview & Resume Runbook
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-07-02
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - knowledge/planning/scoring-model.md
   - addon-manager/README.md

@@ -1,8 +1,8 @@
 ---
 title: Midnight Raids — Overview
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - Blizzard Game Data API, journal-expansion/516 + journal-instance/{1307,1314,1308,1305,1312} (tier 1)
   - Blizzard Game Data API, journal-instance/1320 "The Venomous Abyss" + 1317 "The Tidebound Grotto", namespace static-12.1.0 (tier 1)
@@ -14,25 +14,22 @@ sources:
   - https://news.blizzard.com/en-us/article/24272110/prepare-to-face-rotmire-in-the-sporefall-raid (tier 1)
   - https://wago.tools/db2/CurrencyTypes?build=12.1.0.69214 (tier 1 — Mistcrest currency IDs 3437–3441 + per-track upgrade bands; the floor for every S2 ilvl number here)
   - https://worldofwarcraft.com/en-us/news/24293281 (tier 1 — 12.1 Content Update Notes; the four global class changes that apply in every instance)
+  - https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-hall-of-fame-is-closing-soon/2380548/1 (tier 1 — Hall of Fame full, closed at the 2026-10-13 reset)
+  - https://worldofwarcraft.com/en-us/news/24304162 (tier 1 — 12.1.5 Content Update Notes: The Unbinding of Kith'ix, Ascendant Venomstones)
 confidence: high
 ---
 
 # Midnight Raids
 
-Patch **12.1 "Curse of Ula'tek"** went live **2026-08-11**, but **Midnight
-Season 2 does not open until 2026-08-18**. The week in between is an official
-**pre-season week**, and for raiding it is the quietest week of the expansion:
-
-> ⚠ **During pre-season (Aug 11–17) there is no current-tier raid.** The
-> Venomous Abyss does **not** open until the week of **Aug 18**. The Season 1
-> raids below are still enterable but are now **previous tier**. The only new
-> instanced boss content live this week is the **Tidebound Grotto lair on World
-> difficulty** (see *Lairs*).
+**Midnight Season 2** has been live since **2026-08-18** (12.1 "Curse of Ula'tek";
+12.1.5 added a second current-tier raid on 2026-10-13). The Season 1 raids below
+are still enterable but are **previous tier**.
 
 | Instance | Journal ID | Bosses | Status | File |
 |---|---|---|---|---|
-| **The Venomous Abyss** | 1320 | 8 | **current tier** — opens 2026-08-18 | `venomous-abyss.md` |
-| The Tidebound Grotto | 1317 | 1 | lair (new format) — World live now, N/H/M Aug 18 | `../lairs.md` |
+| **The Unbinding of Kith'ix** | — | 1 (Kith'ix) | **current tier** — added 12.1.5 (2026-10-13) | `the-unbinding-of-kithix.md` |
+| **The Venomous Abyss** | 1320 | 8 | **current tier** — open since 2026-08-18 | `venomous-abyss.md` |
+| The Tidebound Grotto | 1317 | 1 | lair (new format) — World / Normal / Heroic / flexible Mythic | `../lairs.md` |
 | The Voidspire | 1307 | 6 | previous tier (S1) | `the-voidspire.md` |
 | The Dreamrift | 1314 | 1 | previous tier (S1) | `the-dreamrift.md` |
 | March on Quel'Danas | 1308 | 2 | previous tier (S1) | `march-on-quel-danas.md` |
@@ -79,7 +76,6 @@ Boss order (names + encounter IDs from the in-game journal, `journal-instance/13
 
 | Date | What opens |
 |---|---|
-| Week of **Aug 11** (pre-season) | **Nothing.** The raid is closed. |
 | Week of **Aug 18** | **Normal / Heroic / Mythic** all at once, plus **LFR Wing 1 "The Soulcoilers"** (Nek'zali, Twin Fangs) |
 | Week of **Aug 25** | **LFR Wing 2 "The Essence of Venom"** (Entombed Sentinels, Vashnik) + **Story Mode** |
 | Week of **Sep 1** | **LFR Wing 3 "The Serpent Warren"** (Lost Explorers, Sszorak) |
@@ -95,8 +91,9 @@ Mythic all open on day one of the season.
   from the March on Quel'Danas entrance to **beside the Catalyst in Silvermoon**
   and stocks the Season 2 sets for **Slumbering Coil Curios**.
 - **Primeval Skyfriend** mount — drops from **Mythic Ula'tek** (3 copies per kill).
-- Title **"Venom's End"** for killing Mythic Ula'tek; **"Famed Slayer of
-  Ula'tek"** for the Hall of Fame (first 200 guilds world-wide).
+- Title **"Venom's End"** for killing Mythic Ula'tek. **"Famed Slayer of
+  Ula'tek"** (Hall of Fame, first 200 guilds world-wide) is **no longer
+  obtainable** — the Hall of Fame filled and closed at the **2026-10-13** reset.
 - Battle pet **Ula'took** from the "No Egg Scramble" achievement.
 - **Great Vault tracks changed in 12.1**: LFR / Normal / Heroic raid vault
   rewards now arrive at **the first step of the next harder difficulty's track**
@@ -132,6 +129,15 @@ several published in the patch-launch week carry a ladder about 6 ilvl low
 
 See `venomous-abyss.md` for boss mechanics.
 
+## The Unbinding of Kith'ix (12.1.5)
+
+Single-boss raid added in **12.1.5** (live **2026-10-13**), hidden **beneath the
+Venomous Abyss**: Ula'tek's defeat weakened the Amani's bindings on the C'Thraxxi
+general **Kith'ix**, and you face him with **Lady Liadrin** at your side. It caps
+the 12.1.5 campaign *"The Promise of Tomorrow"*. Difficulties: **Story Mode /
+Raid Finder / Normal / Heroic / Mythic**; Mythic is **flexible 15–25** players.
+Detail in `the-unbinding-of-kithix.md`.
+
 ## Lairs — a new raid-adjacent format (12.1)
 
 **Lairs** are Blizzard's "evolution of world bosses": instanced single-boss
@@ -166,8 +172,7 @@ the difficulty tiers.
 All four rows are Tier 1, verbatim from the Lairs preview table (re-read
 2026-08-11) — this is the source that names all four Mistcrest tiers.
 
-**Availability:** World difficulty is live **now** (pre-season, Aug 11);
-**Normal / Heroic / flexible Mythic arrive the week of Aug 18.** Full detail in
+**Availability:** World, Normal, Heroic and flexible Mythic. Full detail in
 `../lairs.md`.
 
 ## Sporefall (12.0.7) — previous tier
@@ -209,7 +214,7 @@ collectors and completionists. See `../world-events.md`.
 
 - [ ] World boss zones/locations and loot
 - [ ] Confirm **which step within its track** each Venomous Abyss difficulty
-      actually drops at, against live loot once Season 2 opens (Aug 18). The
+      actually drops at, against live loot. The
       track ladder itself is settled Tier-1 (DB2 bands + the Lairs 1/6 anchors);
       what is unconfirmed is only whether raid drops land on 1/6 like the lair
       rows do, or a step or two higher. *(The Tidebound Grotto Mythic crest name

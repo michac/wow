@@ -1,8 +1,8 @@
 ---
 title: Prey System (Midnight)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-27
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - IN-GAME field test 2026-07-10 (Uncomplete) — Nightmare available on fresh 90; trap-grind slow
   - https://www.icy-veins.com/wow/news/tank-tuning-class-fixes-prey-improvements-midnight-12-0-5-hotfixes-may-12th/  # 12.0.5: buffed non-trap progress
@@ -18,7 +18,9 @@ sources:
   - https://www.wowhead.com/currency=3387/preyseekers-journey  # S1 track + 4,000-progress-per-reward (Tier 3, game data)
   - https://warcraft.wiki.gg/wiki/Preyhunter%27s_Journey  # S2 track name + currency 3515 + rank-4 unlocks (Tier 3)
   - https://warcraft.wiki.gg/wiki/Prey  # quotes the 2026-03-21 hotfix: first 4 hunts "on an account" (Tier 3 relaying Tier 1)
-  - IN-GAME field observation 2026-08-27 (Pollynomial + alts) — alt Nightmare hunts paying 50 progress while below Rank 4 ⇒ allowance is account-wide, catch-up not live in S2
+  - IN-GAME field observation 2026-08-27 (Pollynomial + alts) — alt Nightmare hunts paying 50 progress ⇒ allowance is account-wide (12.1.0; pre-catch-up)
+  - https://worldofwarcraft.com/en-us/news/24304162  # 12.1.5 Content Update Notes — Prey catch-up, Souls between hunts, Venomstones from Nightmare chests (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts.json?category_id=171  # hotfix 2026-11-24 — Nightmare Prey Equipment Caches drop 1 Ascendant Venomstone (Tier 1)
   - https://www.method.gg/guides/prey-in-wow-midnight-season-2  # S2 target names, 100 Ossified Relics, Curse of the Isle toggle (Tier 3)
   - https://www.icy-veins.com/wow/prey-rewards-guide  # S2 rank unlocks (R4 Afflicted / R9 Tormented), vendors (Tier 3)
   - https://www.icy-veins.com/wow/news/this-wow-midnight-prey-boss-drops-a-mount-worth-the-hunt/  # Ral'kala summon + drops (Tier 3)
@@ -30,35 +32,26 @@ confidence: medium
 Repeatable hunt system introduced with Midnight. **Season 2 ("Prey: A
 Slithering Threat") extends it onto the Coiled Isle.**
 
-## ⚠ 12.1 timing — Prey ships in two steps
+## Season 2 — what's live
 
-12.1 went live **2026-08-11** into a **pre-season week**; Midnight Season 2
-opens with maintenance the week of **2026-08-18**. For Prey specifically
-(Tier 1, "Season 1 Ending and Season 2 Information"):
-
-| Now (week of Aug 11, pre-season) | Week of Aug 18 (Season 2) |
-|---|---|
-| **Normal + Hard Prey only.** Hard Prey drops **Season 2 Veteran** gear | **Nightmare Prey** returns, awarding **Season 2 Champion** gear |
-| No Coiled Isle Nightmare hunts, no Ral'kala, no Curse of the Isle | *"A Slithering Threat"* questline, 4 new serpent targets, Ral'kala, **"The Curse of the Isle"** toggle |
-| No Bountiful Delves ⇒ **no Afflicted / Tormented Souls** | Bountiful Delves return; T6+ Heavy Trunks drop the Souls |
-
-Everything under "Season 2 additions" below is **upcoming, dated** — do not
-plan around it before Aug 18.
+Season 2 has been live since **2026-08-18** (Tier 1, "Season 1 Ending and Season 2
+Information"): **Normal, Hard and Nightmare** Prey; Nightmare awards **Season 2
+Champion** gear; the *"A Slithering Threat"* questline with four serpent targets on
+the Coiled Isle, **Ral'kala**, and the **"The Curse of the Isle"** toggle; Afflicted /
+Tormented Souls from Tier 6+ Bountiful Delve Heavy Trunks. 12.1.5 (2026-10-13)
+added Journey catch-up and moved Soul use to between hunts (below).
 
 ## The basics (unchanged in 12.1)
 
 - **Unlock**: Astalor Bloodsworn, Murder Row, Silvermoon City.
 - **Where**: hunts across the 4 Midnight zones — **Eversong Woods, Zul'Aman,
-  Harandar, Voidstorm** — plus, from Aug 18, **the Coiled Isle** (Season 2's
-  serpent targets hunt there).
+  Harandar, Voidstorm** — plus **the Coiled Isle** (Season 2's serpent
+  targets hunt there).
 - **Weekly**: complete **3 Nightmare Prey hunts** for the weekly objective.
-  (Not doable during pre-season week — Nightmare is off until Aug 18.
-  @verify-ingame: what the weekly objective reads as during the pre-season week.)
 - **Rewards**: **Season 2 crests** (12.1 re-pointed every Midnight crest source
   off Season 1 Dawncrests — see `dawncrests.md`), Restored Coffer Keys (delve
-  chests), Great Vault slot progress. ⚠ Coffer Keys do **not** drop during
-  pre-season, and 12.1 retuned Coffer Key Shard amounts across sources —
-  Blizzard calls that tuning "ongoing and a work in progress."
+  chests), Great Vault slot progress. 12.1 retuned Coffer Key Shard amounts across
+  sources — Blizzard called that tuning "ongoing and a work in progress."
 - **The random gear map piece is low value once you out-gear its track.** Don't
   run Prey *for* the weekly gear roll — the durable draw is the **Nightmare
   terminal** and the Preyseeker's Journey ranks. That terminal, not the map, is
@@ -77,21 +70,23 @@ plan around it before Aug 18.
   string in game data as proof you're looking at the S1 track.
 - **10 ranks per season** (Season 2 track confirmed at 10 levels, Tier 1);
   **a new reward unlocks every 4,000 progress**.
-- Points: **the first 4 hunts each week = 1,000 pts each; every hunt after that
-  = 50 pts** (20× falloff).
+- Points depend on your rank (12.1.5 catch-up, live 2026-10-13):
+  - **Below Rank 4: 4,000 pts (a full rank) per hunt.** This takes precedence
+    over the first-four-a-week bonus and does not trigger it.
+  - **Ranks 4–9: the first 4 hunts each week = 2,000 pts each.**
+  - Every other hunt (past the weekly 4 at Rank 4+) = **50 pts**.
 - ⚠ **THE 4-HUNT ALLOWANCE IS ACCOUNT-WIDE, NOT PER CHARACTER.** Blizzard's own
   hotfix wording is *"the amount of Journey progress awarded by your first 4
-  hunts **on an account** remains unchanged at 1000."* So hunts run on alts
-  after the account's 4 are spent pay **50** — three alt Nightmare hunts are
-  worth **150 progress**, not 3,000. Confirmed in the field 2026-08-27 (alt
-  Nightmare hunts paying 50 while the account sat below Rank 4).
-  Practical rule: **4 full-value hunts per WEEK per ACCOUNT = one rank/week**,
-  so a rank-4 unlock is ~4 weekly allowances on hunts alone.
+  hunts **on an account**."* So hunts run on alts after the account's 4 are
+  spent pay **50**. Confirmed in the field 2026-08-27 (alt Nightmare hunts
+  paying 50). Practical rule since 12.1.5: **below Rank 4, each hunt is a rank**
+  (four hunts reach Rank 4); **Ranks 4–9, the account's 4 weekly hunts = 8,000 pts =
+  two ranks a week.**
 - ⚠ **Count allowances from the PATCH, not the season.** The S2 track was added
-  in 12.1.0 on **2026-08-11** — the pre-season week — and Normal/Hard hunts were
-  live that week, so **the pre-season week granted a full 4-hunt allowance**.
-  Anyone counting from the Season 2 opener (Aug 18) is one whole rank behind the
-  real progress. Field-corroborated 2026-08-27: a character at Rank 3 with
+  in 12.1.0 on **2026-08-11**, a week before Season 2 opened, and Normal/Hard hunts
+  were live that week, so **that week granted a full 4-hunt allowance**. Counting
+  from the Season 2 opener (Aug 18) puts you one whole rank behind the real
+  progress. Field-corroborated 2026-08-27: a character at Rank 3 with
   2,300/4,000 (≈14,300 total) after only two *seasonal* weeks — which needs the
   Aug 11 allowance plus a couple of thousand of one-off quest progress to add up.
 - **Journey progress is NOT a datamined quest reward.** Checked 2026-08-27:
@@ -105,12 +100,10 @@ plan around it before Aug 18.
   (96525) · *Attending the Attendant* (96532) · *A Crimson Summons* (95114) ·
   *Something for Astalor* (96474). @verify-ingame the per-quest amounts — they
   are not readable from any source we have.
-- ⚠ **A March 2026 catch-up hotfix does NOT appear to be live in Season 2.**
-  Hotfix 2026-03-21 made hunts past the weekly 4 keep paying 1,000 *until you
-  reach Journey Rank 4* — it was written for S1, where Rank 4 gated Nightmare
-  difficulty. In S2 Nightmare is gated by the *A Slithering Threat* questline
-  instead, and field observation on 2026-08-27 (below Rank 4, extra hunts paying
-  50) says the catch-up is gone. @verify-ingame if a later hotfix restores it.
+- **Catch-up is live in Season 2 since 12.1.5** (2026-10-13; Tier 1): the
+  below-Rank-4 4,000-per-hunt rate and the Ranks 4–9 2,000-per-hunt rate above.
+  Blizzard's stated aim is letting new, returning and light Prey players finish
+  the Journey (decor and Hero-track gear with Delves).
 - **Season 1's Rank 4 → Nightmare difficulty**, via Astalor questline *Dark
   Mending* → *The Sheep or the Wolf*. Season 2's entry point is the
   *Prey: A Slithering Threat* questline from Astalor instead
@@ -123,8 +116,10 @@ plan around it before Aug 18.
   weekly is doable.**
 - One hunt per difficulty per zone weekly gives the full gear chest;
   repeats give a gear-less sack.
-- **Nightmare rewards**: Champion-track gear (**Season 2 Champion** from Aug 18),
-  Season 2 crests, Voidlight Marl, Tormented Tantalum chance — and, in Season 1,
+- **Nightmare rewards**: Champion-track gear (**Season 2 Champion**),
+  Season 2 crests, Voidlight Marl, Tormented Tantalum chance, **1 Ascendant
+  Venomstone** per Nightmare Prey Equipment Cache (hotfix 2026-11-24; the
+  Venomstone unlock is Orin's "Ascending with Venomstones", 12.1.5) — and, in Season 1,
   **Ascendant Voidshards** (`../systems/void-forge.md`). @verify-ingame whether
   Voidshards are still on the S2 Nightmare table or were replaced by an S2 mat.
 - **Track rewards are bought, not granted.** Reaching a rank *unlocks* the item;
@@ -181,10 +176,11 @@ plan around it before Aug 18.
 
 ### Afflicted / Tormented Souls — the delve ⇄ Prey crossover
 
-- Both drop from **Heavy Trunks in Tier 6+ Bountiful Delves** (so: nothing
-  during pre-season week, which has no Bountiful Delves).
-- Used **during an active Nightmare hunt**: instantly reveals the next target's
-  location (skipping the trap grind) **and** awards an extra piece of gear.
+- Both drop from **Heavy Trunks in Tier 6+ Bountiful Delves**.
+- Used **between hunts**: since 12.1.5 a Soul **can no longer be used while a
+  hunt is active**. It awards an extra piece of gear. Whether it still reveals
+  the next target's location the way the mid-hunt use did is unconfirmed
+  @verify-ingame.
 - **Afflicted Soul → Champion-track** bonus piece; **Tormented Soul →
   Hero-track**. **Once per week per character each** — i.e. up to two extra
   pieces a week, one of each track.
@@ -192,7 +188,7 @@ plan around it before Aug 18.
   (Tier 3 — corroborate).
 - ⚠ This is the actual reason to keep Prey on the list in S2: a Hero-track piece
   a week that no other outdoor activity hands out. Route Bountiful Delves
-  **before** the Nightmare hunt so you have the Soul in hand.
+  **before** Prey, and use the Soul **before you start** the Nightmare hunt.
 
 ### "The Curse of the Isle" — permanent Nightmare toggle
 
@@ -236,10 +232,8 @@ plan around it before Aug 18.
     piece:** its Hidden Trove **shares the one-per-week reward lockout** with a delve-dropped
     Bounty map (see `delves/overview.md`). Using both in one week on one char = **one** trove,
     not two. Funnel spare maps to *other* characters.
-  - Prey hunts accept **Nebulous Voidcore bonus rolls**. ⚠ 12.1: S1 Voidcores
-    **converted to gold** at season end; S2 Voidcores come from the Great Vault
-    and are **not available in the first S2 vault** (they arrive the week of
-    Aug 25). So there is no Voidcore to spend on Prey until then.
+  - Prey hunts accept **Nebulous Voidcore bonus rolls** (S2 Voidcores: Great Vault
+    with ≥3 panes, plus Orin Straylight's one extra a week).
   - Still a Liadrin spark-weekly objective option (3 hunts).
 
 ## Running a hunt efficiently (2026-07-10 loop; unchanged by 12.1)
@@ -255,9 +249,8 @@ The fast loop the guides converge on (T3 Icy Veins/Wowhead + T4, Midnight):
    flee/riposte. **The fix for slow single-target kills** (undergeared/tank).
 5. **Kill the terminal target before Torment climbs** — the final arena **locks you in, no reset**.
 
-From Aug 18, add: **hold an Afflicted/Tormented Soul** and pop it on the
-Nightmare hunt to skip straight to the target — that is the intended shortcut
-around steps 2–4 once a week.
+Since 12.1.5, a held **Afflicted/Tormented Soul** must be used **between hunts**,
+not mid-hunt — use it before you start the Nightmare hunt (see Souls above).
 
 ### Torment — the stacking "Nightmare" debuff
 - **+4% damage taken per stack, 1 stack / 60s**; on **Nightmare** it's **doubled and on a pure

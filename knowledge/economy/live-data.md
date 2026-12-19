@@ -1,8 +1,8 @@
 ---
 title: Economy — Live Data Only
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-06-19
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://community.developer.battle.net/documentation/world-of-warcraft/game-data-apis  # AH / token / commodities endpoints (develop.battle.net 301s here as of 2026-08-11)
   - https://undermine.exchange/  # live AH price reference

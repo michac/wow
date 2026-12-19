@@ -1,9 +1,9 @@
 ---
 title: Midnight Enchanting — leveling 1–100, knowledge points, specs
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
 fetched: 2026-08-29
-reviewed: 2026-08-29
+reviewed: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/profession/333/skill-tier/2909?namespace=static   # full Midnight Enchanting recipe catalog (Tier 1, game data)
   - https://us.api.blizzard.com/data/wow/recipe/52940?namespace=static                     # per-recipe reagents (Tier 1, game data)

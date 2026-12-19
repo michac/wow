@@ -1,9 +1,12 @@
 ---
 title: M+ Rating & Seasonal Rewards — Midnight Season 2 (Season 1 archived)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1
+  - https://us.forums.blizzard.com/en/wow/t/season-1-mythic-01-and-1-rewards-arriving-this-week/2350346/1
   - https://worldofwarcraft.blizzard.com/en-us/news/24294369
   - https://us.forums.blizzard.com/en/wow/posts/29850460
   - https://www.icy-veins.com/wow/midnight-mythic-season-2-guide
@@ -90,9 +93,9 @@ portals stay earned; Season 2's are a fresh set of eight.
 |---|---|---|
 | Midnight Keystone Conqueror: Season 2 | **1,500** | Title **"the Venomous"** |
 | Midnight Keystone Master: Season 2 | **2,000** | Mount **Breath of Blight** |
-| Midnight Keystone Hero: Season 2 | **2,500** | Criterion toward "Sssensational!" *(reward item **Insidious Venomstone** per secondary sources — unverified)* |
+| Midnight Keystone Hero: Season 2 | **2,500** | Criterion toward "Sssensational!" |
 | Midnight Keystone Legend: Season 2 | **3,000** | Mount **Breath of Ruin** |
-| Midnight Keystone Myth: Season 2 | **not announced** | Title **"the Venomous Contender"** |
+| Midnight Keystone Myth: Season 2 | **3,600** | Title **"the Venomous Contender"** + mount **Timelost Saddle** |
 
 Percentile titles, awarded **at the end of the season** against the final
 regional ladder (not a fixed number you can chase):
@@ -105,9 +108,10 @@ regional ladder (not a fixed number you can chase):
 Notes:
 - **1500 / 2000 / 3000 and the two mounts are Tier-1 confirmed** (Blizzard's
   Season 2 announcement); Icy Veins corroborates 2000 and 3000.
-- The **Keystone Myth threshold is genuinely unannounced.** Secondary guides
-  note Season 1's Myth tier sat at **3,400** and that Season 2 may reuse it —
-  do **not** treat 3,400 as a Season 2 number until it's confirmed.
+- **Keystone Myth: 3,600** — added with the 12.1.5 mid-season refresh
+  (2026-10-13 patch notes, Tier 1): "Attain a Mythic+ rating of at least 3600
+  during Midnight Season 2. Rewards: 'the Venomous Contender' title and
+  Timelost Saddle."
 - **Breath of Blight** and **Breath of Ruin** are the two headline seasonal
   mounts (skeletal birds) and are **seasonal** — they stop being obtainable
   when Season 2 ends.
@@ -119,8 +123,12 @@ dungeons in a week fills the M+ vault row. ⚠ Season 2 changed several vault
 tracks (raid rows, the world row's pre-season cap, Voidcores as a vault
 reward) — read **`../great-vault.md`** for the current table rather than
 carrying a Season 1 ilvl over. End-of-run drop tracks are in `loot.md`.
-Note also that during the **pre-season week the Great Vault pays out on your
-final Season 1 week**, and Season 2 credit only starts accruing now.
+
+**Ascendant Venomstones** (12.1.5 mid-season refresh; quantities hotfixed
+2026-11-24, Tier 1): Mythic+ Keystone dungeons drop **1 at +10, 2 at
++14, 3 at +18**. Ten of them raise the item level of a fully upgraded Season 2
+Hero / Myth / max-quality Tidal-crafted weapon, trinket or necklace at the
+Catalyst — see `season-2-overview.md`.
 
 ## What to chase first (new player)
 
@@ -146,13 +154,16 @@ Season 1's ladder closed when realms went down for the week-of-Aug-11
 maintenance; percentile cutoffs were calculated at that maintenance. Its
 rewards are **no longer obtainable**. Kept here as history.
 
-**Final Season 1 M+ title cutoffs, US region** (Blizzard forum post,
-2026-08-04, updated 2026-08-10):
+**Final Season 1 M+ title cutoffs** (Blizzard forum post "Season 1 Mythic+
+0.1% and 1% Rewards Arriving This Week", 2026-09-15):
 
-| Title | Cutoff | Final US rating |
+| Region | **Umbral Champion** (top 1%) | **Umbral Hero** (top 0.1%) |
 |---|---|---|
-| **Umbral Champion** | top 1% | **3,960** |
-| **Umbral Hero** | top 0.1% | **4,211** |
+| NA | **3,935** | **4,185** |
+| EU | 3,981 | 4,204 |
+| KR | 4,019 | 4,257 |
+| TW | 4,059 | 4,280 |
+| CN | 4,012 | 4,256 |
 
 Season 1's rating ladder was:
 
@@ -174,13 +185,14 @@ they remain farmable outside the M+ rotation.
 - Blizzard — "The Shadows Deepen: Midnight Season 2 Begins August 18"
   (news/24294369): S2 rating ladder, titles, mounts, +10 portals, dungeon
   rotation (tier 1)
-- Blizzard forums — Midnight Season 1 M+ title cutoffs, final US values
-  (posts/29850460) (tier 1)
+- Blizzard forums — "Season 1 Mythic+ 0.1% and 1% Rewards Arriving This
+  Week" (2026-09-15): final S1 cutoffs, all regions (tier 1)
+- Blizzard — 12.1.5 patch notes (news/24304162): Keystone Myth S2 = 3,600;
+  Midnight Hotfixes Nov 24: Venomstone drop quantities (tier 1)
 - `_meta/patch-notes/12.1.md` — pre-season vs Aug-18 availability, S2
   dungeon rotation list (tier 1 verbatim archive)
 - Icy Veins — Midnight M+ Season 2 guide: corroborates 2,000 / 3,000 and the
   +10 teleport rule (tier 3)
-- Conquest Capped — Midnight M+ Season 2 guide: 2,500 Hero tier; confirms the
-  Keystone Myth threshold is unannounced (tier 3)
+- Conquest Capped — Midnight M+ Season 2 guide: 2,500 Hero tier (tier 3)
 - Icy Veins / Wowhead — Season 1 guides + achievement=61256, for the archived
   Season 1 ladder (tier 3 / tier 1 achievement data)

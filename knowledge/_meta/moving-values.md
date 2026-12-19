@@ -1,14 +1,17 @@
 ---
 title: Moving Values — flattened stale-data catcher
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/en-us/news/24244888/revelations-content-update-notes
   - https://us.forums.blizzard.com/t/showdown-reward-changes-june-26-and-june-30/2320707/1  # world-boss loot + rare/crest changes (hotfix 6/26–30)
   - https://worldofwarcraft.com/en-us/news/24293281   # 12.1 Curse of Ula'tek content update notes
   - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 information (pre-season rules)
   - https://worldofwarcraft.com/en-us/news/24295085   # Lairs preview (Tidebound Grotto reward table)
+  - knowledge/_meta/patch-notes/12.1.5.md   # 12.1.5 notes + hotfixes (verbatim)
+  - knowledge/_meta/patch-notes/12.1.7.md   # 12.1.7 notes + hotfixes (verbatim)
+  - https://us.forums.blizzard.com/en/wow/t/season-1-mythic-01-and-1-rewards-arriving-this-week/2350346/1  # final S1 cutoffs
 confidence: high
 ---
 
@@ -67,7 +70,7 @@ Legend: WT = World Tier · ilvl ranges are the drop/purchase band, not upgrades.
 | **Raid Great Vault track** | LFR/Normal/Heroic vault rewards come in at the **first step of the next harder difficulty's track** (Heroic → **Myth 1/6**); Mythic vault at **Myth 6/6**, except Very Rare items and penultimate/final-boss loot which are **Myth 9** from either source | Vault matched the difficulty's own track | 12.1 | endgame/great-vault.md |
 | **Great Vault World row (Season 2)** | **Champion 3/6** max in the *first* S2 vault; **Hero 1/6** max in every vault after | — | 12.1 | endgame/great-vault.md |
 | **Nebulous Voidcore raid re-roll cost** | **1** | 2 | 12.1 | planning/activities/voidcores.md |
-| **Nebulous Voidcores — availability** | S1 Voidcores **convert to gold** at S1 end and are unusable in S1 content; from S2 they are a **Great Vault reward**; bonus rolls are **absent from the first S2 vault** and arrive the week of **2026-08-25**, requiring **≥3 panes** unlocked; Orin Straylight (now near the Catalyst) grants **+1 per week from week 8 of S2** | S1: earned from Voidforge weeklies, 2/roll | 12.1 | planning/activities/voidcores.md |
+| **Nebulous Voidcores — availability** | Great Vault reward in S2 (bonus rolls from the week of 2026-08-25, **≥3 panes** unlocked). **Orin Straylight** sells **+1 per week** from the week of **2026-10-06**, for gold, Voidlight Marl or Veteran Mistcrests, after the quests "In the Catalyst's Shadow" → "Prismatic Potential" → "Umbral Blessings of the Catalyst" | S1: earned from Voidforge weeklies, 2/roll; S1 cores converted to gold at season end | 12.1.5 notes | planning/activities/voidcores.md |
 | **Catalyst conversion** | Converted class-set armor now **inherits secondary and tertiary stats plus certain special cantrip effects** of the source item | Converted to base set stats | 12.1 | endgame/catalyst.md |
 | **Class-set vendor Kirana** | **Near the Catalyst in Silvermoon**; stocks **Season 2** class sets for **Slumbering Coil Curios** | Near the March on Quel'danas raid entrance, S1 sets | 12.1 | endgame/catalyst.md |
 | **Ritual Sites — recommended ilvl** | **T4 259 · T5 268 · T6 275**; T1–3 unchanged from S1. Tier 1–6 vault rewards + crests now match **Season 2 Delve** tiers 1–6 | T4 257 · T5 264 · T6 274; S1 Dawncrests | 12.1 | systems/ritual-sites.md |
@@ -80,16 +83,23 @@ Legend: WT = World Tier · ilvl ranges are the drop/purchase band, not upgrades.
 | **Venomous Abyss — LFR minimum ilvl** | **273** | — (new raid) | 12.1 | endgame/raids/venomous-abyss.md |
 | **Prey — Anguish housing prices** | **Substantially reduced**, for both Season 1 and Season 2 items | Higher S1 pricing | 12.1 | endgame/prey.md |
 | **Prey — Nightmare rewards** | **Season 2 Champion** gear; Nightmare Mode is **not available until 2026-08-18** (Hard Prey drops **S2 Veteran** during the pre-season) | Champion-track (~ilvl 259–279) + Veteran Dawncrests | 12.1 | endgame/prey.md |
-| **Gladiator's Distinction (PvP trinket set bonus)** | Tank/DPS **+15% primary** and **+5% Stamina**; healer **+10% Stamina** | Tank/DPS +12% primary, +10% Stam; healer +15% Stam | 12.1 | factions/slayers-rise.md |
+| **Gladiator's Distinction (PvP trinket set bonus)** | Tank/DPS **+20% primary** and **+5% Stamina**; healer **+5% primary**, **+10% Stamina** | Tank/DPS +15% primary (12.1 launch), +12% before that; healer +10% primary | 12.1 class tuning (Aug 18) | factions/slayers-rise.md |
 | **Battleground healing received** | **−20%** | Unreduced | 12.1 | factions/slayers-rise.md |
-| **Spoils of War Conquest bonus** | **+50%** once Conquest is uncapped for the season | +30% | 12.1 | planning/activities/pvp-conquest.md |
+| **Spoils of War** | **Live since 2026-10-20**: Conquest **+50%**, Honor **+40%** in Battlegrounds and Arenas | +30% Conquest | 12.1.5 hotfix (10/20) | planning/activities/pvp-conquest.md |
 | **Max-level player health & creature damage** | **+25%** at max level; health-consumable values rescaled to match. Several DPS/Tank healing and absorb spells retuned to keep relative impact | Pre-12.1 baseline | 12.1 | changelog-12.1.md (Classes preamble) |
 | **Diminishing-return reset timer** | **20 seconds** | 16 seconds | 12.1 | factions/slayers-rise.md |
 | **Earthen zone-exploration XP** | Baseline exploration XP **−60%**; **low-level zones no longer reduced**; Ingest Minerals' Well Fed **+30%** | Full baseline exploration XP | 12.1 | systems/leveling-notes.md |
 | **Houses — max level** | **12** | 10 | 12.1 | systems/housing.md |
 | **Mythic+ dungeon pool** | **Season 2 (8):** Altar of Fangs · Murder Row · Den of Nalorakk · The Blinding Vale · Voidscar Arena · Ruby Life Pools · Kings' Rest · Temple of Sethraliss | S1 (8): Algeth'ar Academy · Magisters' Terrace · Maisara Caverns · Nexus-Point Xenas · Pit of Saron · Seat of the Triumvirate · Skyreach · Windrunner Spire | 12.1 | endgame/mythic-plus/season-2-overview.md |
-| **Midnight S1 M+ title cutoffs (US, FINAL)** | Umbral Champion (top 1%) **3960** · Umbral Hero (top 0.1%) **4211** — historical, season closed | earlier in-season estimates | 12.1 (posted 8/4, updated 8/10) | endgame/mythic-plus/season-1-overview.md |
-| **Turbulent Timeways** | **Ended 2026-08-11** | Ran Jun 30 – Aug 11 | 12.1 | planning/activities/turbulent-timeways.md |
+| **Midnight S1 M+ title cutoffs (FINAL, distributed 2026-09-15)** | Umbral Champion (top 1%) NA **3935** · EU 3981 · KR 4019 · TW 4059 · Umbral Hero (top 0.1%) NA **4185** · EU 4204 · KR 4257 · TW 4280 — historical, season closed | US 3960 / 4211 (pre-final numbers posted 8/4–8/10) | blue post 2026-09-15 | endgame/mythic-plus/season-1-overview.md |
+| **Turbulent Timeways** | **Running again** 2026-12-01 for eight weeks (to ~2027-01-26); mount *Markeet of the Infinite* | Ran Jun 30 – Aug 11 (ended with 12.1) | 12.1.7 notes | planning/activities/turbulent-timeways.md |
+| **Season 2 crest / Conquest caps** | **Uncapped** since **2026-10-20**: Mistcrests, Conquest, Bloody Tokens | Mistcrests held to a weekly-raising cap (100 at S2 start) | 12.1.5 hotfix (10/20) | endgame/dawncrests.md |
+| **Ascendant Venomstones** (S2 ilvl raise) | **10** at the Catalyst raise a fully upgraded S2 Hero / Myth / max-quality Tidal crafted **weapon, trinket or necklace**. Drops (since 2026-11-24): Mythic raid boss **4**, Heroic raid boss **2**, M+ **+10 / +14 / +18 = 1 / 2 / 3**, Tier 11 Bountiful Coffer **1**, Nightmare Prey champion cache **1** | Smaller quantities, not tabled (10/20 – 11/24) | 12.1.5 notes + hotfix (11/24) | endgame/ascendant-venomstones.md |
+| **Max Sparks** | **4** from the 2026-08-18 reset | 3 (some characters only 2) | blue post 2026-08-14 | systems/professions.md |
+| **Ancient Hash'ey Battle Art (glove enchant) max ilvl** | **344** | 334 | 12.1.5 hotfix | systems/professions.md |
+| **Prey Journey catch-up** | **Live since 12.1.5**: below Rank 4, **4000** Journey (a full rank) per hunt; Ranks 4–9, **2000** from each of the first four hunts a week | Not live in S2 at 12.1.0 | 12.1.5 notes | endgame/prey.md |
+| **Omnium Folio — Rune of Empowerment** | Secondary-stat rune **+50%** of its stat; damage/healing runes **+200%** | +20% (12.1.7 launch) | 12.1.7 hotfix (12/15) | systems/omnium-folio.md |
+| **Ula'tek Hall of Fame** | **Closed 2026-10-13** (full) — *Famed Slayer of Ula'tek* no longer obtainable | Open | blue post | endgame/raids/venomous-abyss.md |
 | **Cooldown Manager tracked types** | Now also tracks **trinkets, potions, and racial ability cooldowns/durations** | Spells/abilities only | 12.1 | addon-dev/cooldown-manager.md |
 | **Delve Coffer Key Shards** | Amounts **retuned across multiple sources**, weighted toward Coiled Isle content. ⚠ Blizzard calls this **ongoing / a work in progress** — treat any specific number as volatile | S1 shard rates | 12.1 | endgame/delves/overview.md |
 | Field Accolades — Maren Silverwing vendor | Sells **slot-targeted Hero-track gear (~ilvl 259)** | Accolades = transmog/decor **only** | 12.0.7 | endgame/world-events.md |

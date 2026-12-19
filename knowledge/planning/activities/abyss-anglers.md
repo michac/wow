@@ -11,9 +11,9 @@ status: active
 gate: { type: always }
 reward: { type: [collectible, currency], detail: "diver-gear upgrades + fishing collectibles off the Zul'Aman coast" }
 time_blocks: 1
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources: ["https://worldofwarcraft.com/en-us/news/24293963", "knowledge/_meta/patch-notes/12.0.5.md", "https://www.icy-veins.com/wow/news/renown-and-vendor-rewards-zone-talents-corrosive-powers-new-coiled-isle-zone-in-12-1-and-everything-on-it-detailed/", "knowledge/endgame/world-events.md"]
 confidence: medium
 ---

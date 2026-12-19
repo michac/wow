@@ -1,9 +1,10 @@
 ---
 title: Marksmanship Hunter — Talents & Builds (Midnight S1)
-patch: 12.0.7
-fetched: 2026-07-11
-reviewed: 2026-07-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162  # tier 1, 12.1.5 patch notes (Unload removed, Blood Fletching added)
   - https://raw.githubusercontent.com/simulationcraft/simc/midnight/profiles/MID1/MID1_Hunter_Marksmanship.simc  # tier 1 simc talent string + gear, 2026-07-11
   - https://www.method.gg/guides/marksmanship-hunter/talents  # tier 3, 12.0.7 (upd. 2026-06-16)
   - https://www.method.gg/guides/marksmanship-hunter  # tier 3, 12.0.7 intro (hero-tree framing)
@@ -13,9 +14,10 @@ sources:
 confidence: medium
 ---
 
-> ⚠ **NOT RE-VERIFIED FOR 12.1 (as of 2026-08-11).** This file still describes
-> **Midnight Season 1 / patch 12.0.7** and its `patch:`/`reviewed:` stamps are
-> deliberately left at that, because nobody checked its claims against 12.1.
+> ⚠ **ONLY PARTLY RE-VERIFIED (2026-12-19, 12.1.7).** The 12.1.5 talent change
+> (Unload removed, Blood Fletching added) is applied below; the rest of the
+> narrative still describes **Midnight Season 1 / patch 12.0.7** and was not
+> re-checked against 12.1.
 > Patch **12.1 "Curse of Ula'tek"** went live 2026-08-11 and changed things that
 > affect **every** spec:
 >
@@ -79,7 +81,7 @@ be confirmed on import — a single bad char breaks the string). Method/Icy Vein
 publish per-content variants (raid ST vs M+/AoE vs defensive); pull the current
 string from those pages when building for a specific slot. @verify-ingame
 
-## Spec-tree backbone (12.0.7)
+## Spec-tree backbone (12.0.7; 12.1.5 talent swap applied)
 
 Near-universal picks across top guides + murlok top-key data:
 
@@ -94,7 +96,10 @@ Near-universal picks across top guides + murlok top-key data:
 - **Trick Shots** (vs **Aspect of the Hydra** choice) — Trick Shots is the true
   AoE build (Multi-Shot on 3+ → Aimed/Rapid cleave); Aspect of the Hydra is the
   low-target-count / cleave-without-setup alternative.
-- **Salvo / Volley / Focus Fire / Unload / Windrunner Quiver** — the AoE cluster.
+- **Salvo / Volley / Focus Fire / Windrunner Quiver** — the AoE cluster.
+- **Blood Fletching** (new in 12.1.5, replaced Unload) — Aimed Shot crits apply
+  the Master Marksman bleed at 20% of the damage dealt, and for 4 s after a crit
+  Aimed Shot the target takes extra bleed damage whenever your abilities hit it.
 - **Kill Shot** (Sentinel) / **Deathblow** → **Black Arrow** + **Withering Fire**
   + **Wailing Dead** (Dark Ranger).
 

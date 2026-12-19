@@ -1,15 +1,15 @@
 ---
 title: Current Game Version — Single Source of Truth
-patch: 12.1
-build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868   # 12.1.7 "Echoes of the Worldcore" content update notes (Tier 1)
+  - https://worldofwarcraft.com/en-us/news/24304162   # 12.1.5 content update notes (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281   # Curse of Ula'tek content update notes (Tier 1)
-  - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 information — the pre-season split (Tier 1)
-  - https://news.blizzard.com/en-us/article/24295090/midnight-curse-of-ula-tek-pre-season-details  # pre-season details (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24294369   # Midnight Season 2 overview + unlock schedule (Tier 1)
-  - https://wago.tools/api/builds                     # live client build (Tier 1)
+  - https://wago.tools/api/builds                     # live + PTR client builds (Tier 1)
 confidence: high
 ---
 
@@ -21,46 +21,46 @@ confidence: high
 | Field | Value |
 |-------|-------|
 | Expansion | **Midnight** (WoW's 11th expansion, 10th in numbering: 12.x) |
-| Live patch | **12.1 "Curse of Ula'tek"** (live client build `12.1.0.69214`, pushed 2026-08-10, live 2026-08-11) |
-| PTR patch | **none** — the `wowt` PTR line converged onto `12.1.0.69214`, the same build as live. No next patch announced. |
+| Live patch | **12.1.7 "Echoes of the Worldcore"** (live client build `12.1.7.71586`, live 2026-12-01) |
+| PTR patch | **12.2 "Eclipse"** — `wowxptr` build `12.2.0.71569` (2026-12-18). PTR only; brings Season 3. See `next-patch.md`. |
 | Level cap | **90** |
-| Current season | ⚠ **Midnight Season 2 — PRE-SEASON WEEK** (see below). Season 1 ended with the week of 2026-08-11 maintenance. |
-| Season 2 opens | **2026-08-18** (weekly maintenance) |
+| Current season | **Midnight Season 2** — live since 2026-08-18 |
 | Weekly reset | Tuesday (US region) |
 
-> ⚠ **Game Data API namespace lag (measured 2026-08-11):** the Blizzard Game
-> Data API's `static-12.1.0` namespace reports build **12.1.0.68914** while the
-> live client is **12.1.0.69214**. The Trait\* DB2 exports at the two builds are
-> **byte-identical** (verified by md5 on `TraitNodeEntry`), so API-sourced talent
-> data is valid for live — but do not report 68914 as the live build.
+> ⚠ **Game Data API namespace lag** (measured at 12.1.0, 2026-08-11): the
+> Blizzard Game Data API's `static-` namespace has trailed the live client build.
+> Don't report the namespace's build as the live build; take the live build from
+> wago.tools.
 
----
+## 12.1.7 "Echoes of the Worldcore" highlights (live 2026-12-01)
 
-## ⚠ THE THING TO GET RIGHT THIS WEEK: 12.1 shipped in two steps
+- **Campaign "The Return to Dornogal"** — the Worldcore, through the damaged
+  Coreway in Dornogal.
+- **Talebound** — a PvE action-RPG game mode, hub **Quillgrave**; currencies
+  Bound Silver (cosmetics store) and Ducats (`systems/talebound.md`).
+- **Lorewalking** — Li Li Stormstout, four storylines (Jaina, Thrall, Titans, Tyr).
+- **Turbulent Timeways** — running again, eight weeks from 2026-12-01 (ends about
+  2027-01-26); mount *Markeet of the Infinite* (`endgame/world-events.md`).
+- **Omnium Folio**: two more Motes of Omnial Inquiry; new **Rune of Empowerment**
+  (hotfixed to 50%) and **Rune of Critical Mass**.
 
-**12.1 went live 2026-08-11 into an official pre-season week. Midnight Season 2
-does not open until 2026-08-18.** Most published 12.1 coverage describes the
-Aug-18 state. Answering "what's live?" from the content-update notes alone will
-be wrong all week.
+## 12.1.5 highlights (live 2026-10-13)
 
-| | **Week of Aug 11 — LIVE NOW** | **Week of Aug 18 — Season 2 opens** |
-|---|---|---|
-| Zone | Coiled Isle, Curse Surges, Vaults of Atal'Utek, Venom Fishing, Zul'jarra's Forces renown | — |
-| Dungeons | New S2 pool on Heroic + Mythic 0. **M0 on a WEEKLY lockout, this week only**, drops Champion 1/6 (ilvl 292) | Mythic+ opens, keystones drop, **M0 back to daily** |
-| Raid | **none** | Venomous Abyss — Normal / Heroic / Mythic + LFR Wing 1 |
-| Lair | Tidebound Grotto — **World difficulty only** | Tidebound Grotto — Normal / Heroic / Mythic (flex 15–25) |
-| Delves | Tiers 1–11 + **"?" Nemesis**. **No Bountiful, no Coffer Keys.** Max **Adventurer 3/6 + Veteran Mistcrests** | Bountiful Delves, Coffer Keys, **"??" Nemesis** |
-| Prey | Normal + Hard. Hard Prey drops S2 Veteran | Nightmare Mode (Champion gear) + "Curse of the Isle" |
-| PvP | Training Grounds: Arenas; **unrated only** | PvP Season 2, all rated |
-| Great Vault | Pays out on your **final Season 1 week**. S2 credit starts accruing now | First S2 vault. **World row capped Champion 3/6**, then Hero 1/6 |
-| Other | Pinnacle Caches drop S2 Veteran; **Crafting Sparks begin dropping** | Voidcore bonus rolls arrive **week of Aug 25** (needs ≥3 panes) |
+- **Campaign "The Promise of Tomorrow"** and the single-boss raid **The Unbinding
+  of Kith'ix**, beneath the Venomous Abyss (`endgame/raids/the-unbinding-of-kithix.md`).
+- **The Labyrinth of Kindo'jan** — a nine-chamber Delve-like mega-dungeon with
+  Valeera (`endgame/labyrinths.md`).
+- **Aqir Invasions** — hourly ten-minute public events in Eversong / Zul'Aman
+  (`endgame/aqir-invasions.md`).
+- **Season 2 mid-season refresh**: Orin Straylight sells one extra Nebulous
+  Voidcore a week (from 2026-10-06); **Ascendant Venomstones** raise fully upgraded
+  weapons, trinkets and necklaces (from 2026-10-20, `endgame/ascendant-venomstones.md`);
+  **Mistcrests, Conquest and Bloody Tokens uncapped** (2026-10-20); Prey Journey
+  catch-up.
+- Talent changes for several specs (MM Hunter's **Unload removed**, Devourer and
+  Holy Priest position swaps) — `changelog-12.1.7.md`.
 
-Later LFR wings: **Wing 2 + Story** Aug 25 · **Wing 3** Sep 1 · **Wing 4** Sep 8.
-
-**A follow-up `/update` pass is owed on or after 2026-08-18** to flip this file
-and the activity catalog from pre-season to Season 2.
-
-## 12.1 "Curse of Ula'tek" highlights (live 2026-08-11)
+## 12.1 "Curse of Ula'tek" highlights (live 2026-08-11; Season 2 opened 2026-08-18)
 
 - **New zone: The Coiled Isle** — island off the east coast of Zul'Aman.
   **Vaults of Atal'Utek** (group content + rotating public events), **Curse
@@ -74,7 +74,7 @@ and the activity catalog from pre-season to Season 2.
   (flex 15–25), Delve-like locations with a summoning stone. First lair: **the
   Tidebound Grotto** (boss Nymrissa Wavecaller). (`endgame/lairs.md`)
 - **New dungeon: Altar of Fangs** (3 bosses) and **new raid: The Venomous
-  Abyss** (8 bosses, final boss Ula'tek) — the raid opens Aug 18.
+  Abyss** (8 bosses, final boss Ula'tek), open since 2026-08-18.
 - **Three new Delves**: The Ring of Glory, Gnarldor Isle, and the **Venomfall
   Deeps** Nemesis delve.
 - **Season 2 crests are Mistcrests**, and the whole gear ladder shifts **+45**:
@@ -93,7 +93,7 @@ and the activity catalog from pre-season to Season 2.
 - **Earthen**: zone-exploration XP **−60%** baseline (low-level zones no longer
   reduced); Ingest Minerals' Well Fed **+30%**.
 
-## 12.0.7 "Revelations" highlights (historical — superseded by 12.1)
+## 12.0.7 "Revelations" highlights (historical)
 
 - New zones **Val and Naigtal**; the **Omnium Folio** runic-power system;
   the single-boss **Sporefall** raid; **Ritual Sites Tier 6** (3-site rotation);

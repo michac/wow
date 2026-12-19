@@ -12,14 +12,16 @@ gate: { type: manual }
 breakpoint: { type: vault, track: pvp, thresholds: [1, 4, 8] }
 reward: { type: [power, currency], detail: "Conquest → Champion-track PvP gear + tier; fills the Vault's PvP column" }
 time_blocks: 2
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-09-15
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/en-us/news/24293281   # 12.1 Content Update Notes, PLAYER VERSUS PLAYER (Tier 1)
   - https://us.forums.blizzard.com/en/wow/posts/29833350       # S1 ending / S2 pre-season information (Tier 1)
   - https://worldofwarcraft.blizzard.com/en-us/news/24294369   # Midnight Season 2 overview (Tier 1)
   - knowledge/_meta/patch-notes/12.1.md
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1  # rolling hotfix thread — 2026-10-20 Conquest/Bloody Token uncap, Spoils of War, Venomous Equipment Chest (Tier 1)
+  - knowledge/_meta/patch-notes/12.1.5.md
   - knowledge/factions/slayers-rise.md                         # game-wide PvP rules + the 12.0.7 +9 as HISTORICAL
   - https://www.icy-veins.com/wow/midnight-pvp-season-2-guide  # Tier 3 — S2 mount thresholds (2300 / 1000), corroborates the Tier-1 mount names
   - https://www.icy-veins.com/wow/midnight-pvp-gearing-guide   # Tier 3 — S1-era rating thresholds (1800 / 1950), not yet re-confirmed for S2
@@ -45,12 +47,11 @@ Season 2 gear ladder** — nothing in the 12.1 notes re-confirms it for S2.
 See `factions/slayers-rise.md` ("Historical — 12.0.7 PvP gearing changes") and
 `_meta/moving-values.md`.
 
-**Conquest cap, and the Spoils of War change.** Season 1's weekly Conquest cap was removed
-by hotfix for the rest of that season; Season 2 is capped again and uncaps later in the
-season, which is what the 12.1 buff keys off — **Spoils of War now grants +50% increased Conquest once
-Conquest has been uncapped for the season (was 30%)**, explicitly aimed at players gearing
-up late in a season. So it is a **late-season catch-up accelerator**, not something that
-changes the first weeks of S2.
+**Conquest is uncapped, and Spoils of War is live** (hotfix **2026-10-20**). Season 2's
+weekly cap on **Conquest and Bloody Tokens** is gone, and the **Spoils of War** buff is on:
+**+50% Conquest and +40% Honor in Battlegrounds and Arenas** — a late-season catch-up
+accelerator for anyone gearing up now. The same hotfix put the **Venomous Equipment Chest**
+on sale at the conquest quartermaster, **Irissa Bloodstar**.
 
 **Other 12.1 rules that change how rated feels:** **Gladiator's Distinction** gives tank/DPS **+15% primary** (was 12%) and **+5%
 Stamina** (was 10%), healers **+10% Stamina** (was 15%); **Battlegrounds give 20% less

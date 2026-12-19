@@ -17,8 +17,8 @@ confidence: high
 
 Every zone's level band **outside Chromie Time**, read from the live client, plus the
 zone's storyline achievement where the game links one. Inside a band, mobs and quests
-scale to you; above the top, the zone goes grey. **In Chromie Time almost every old zone
-scales to 80, and the dungeon finder changes with it** — see *In Chromie Time* below.
+scale to you; above the top, the zone goes grey. **In Chromie Time every leveling zone
+from vanilla through Shadowlands scales to 81, and the dungeon finder changes with it** — see *In Chromie Time* below.
 
 ## The shape
 

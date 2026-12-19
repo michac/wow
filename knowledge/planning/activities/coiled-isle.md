@@ -16,10 +16,10 @@ reward: { type: [power, currency, collectible], detail: "Curse Surges → Corros
 # 2026-08-18. Add the keys there first, then declare amounts — don't fabricate
 # them (_facets.md, "Amounts … don't fabricate").
 time_blocks: 3
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/news/24293963/     # Coiled Isle / Vaults of Atal'Utek preview (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281         # 12.1 Content Update Notes (Tier 1)
@@ -28,8 +28,10 @@ sources:
   - https://www.icy-veins.com/wow/vaults-of-atalutek-guide  # Tier 3 — patrol/strike/incursion tiers
   - https://www.wowhead.com/guide/midnight/vaults-of-atalutek-patch-12-1-zone-activities-rewards-player-power  # Tier 4 — corroboration only
   - https://wago.tools/db2/CurrencyTypes?build=12.1.0.69214  # Mistcrest names + upgrade bands, currency IDs 3437-3441 (Tier 1 game data)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-october-6/2336376/1  # rolling hotfix thread — Sep 15 Curse Surge 30-min rotation (Tier 1)
   - knowledge/_meta/changelog-12.1.md
-confidence: medium   # structure is Tier-1; cadences/counts are day-one Tier-3 and unverified in game
+  - knowledge/_meta/changelog-12.1.7.md
+confidence: medium   # structure and the Curse Surge rotation are Tier-1; the other cadences/counts are day-one Tier-3 and unverified in game
 ---
 The **Coiled Isle** — the fog-shrouded island off the east coast of Zul'Aman, added by
 **12.1 "Curse of Ula'tek" (live 2026-08-11)**. This row is the **zone farm**: the standing,
@@ -55,8 +57,8 @@ pre-2026-08-11 read on how survivable this zone's rares and elites are solo is s
 
 **Three loops, all repeatable:**
 
-- **Curse Surges** — waves of corruption at **five rotating locations** *(spawn cadence
-  reported as roughly hourly — **Tier 3, unverified in game**)*; each is a
+- **Curse Surges** — waves of corruption at **five rotating locations**, rotating **every
+  30 minutes** (Tier-1 hotfix, 2026-09-15); each is a
   clear-the-objectives public event capped by a **rare elite**. Tier-1 payout is
   **Corrosive Souls and other loot**, and killing the rare elite **unlocks Venom Fishing
   (a "Cursed Fishing" pool) at that location**. This is the cheapest per-minute thing on the isle — and the only Curse
@@ -148,6 +150,6 @@ no `breakpoint:` is declared here yet; if they do, the World row is the **same s
 counter** `delve-bountiful` and `val-naigtal` advance, never a second one.
 @verify-ingame: does completing a Curse Surge or a Temple Incursion advance the World row
 of the Great Vault, and at what threshold?
-@verify-ingame: Coiled Isle Tier-3 cadences and counts — Curse Surge spawn interval, Temple
+@verify-ingame: Coiled Isle Tier-3 cadences and counts — Temple
 Patrol/Strike/Incursion timings and group sizes, and the 12 rares / ~22 treasures / ~10
 lore objects and their rep values. None of these appear in any Tier-1 source.

@@ -1,66 +1,71 @@
 ---
-title: Next Patch — none confirmed (12.1 shipped 2026-08-11)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+title: Next Patch — 12.2 "Eclipse" (PTR)
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
-  - https://wago.tools/api/builds  # Tier 1 — retail + PTR build feeds
-  - https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts.json?category_id=171  # Tier 1 blue-post tracker
-confidence: high
+  - https://wago.tools/api/builds  # Tier 1 — retail + PTR build feeds (wowxptr 12.2.0.71569)
+  - https://worldofwarcraft.com/en-us/news/24315285  # Midnight: "Eclipse" Overview (2026-12-01)
+  - https://worldofwarcraft.com/en-us/news/24316984  # Reflecting on S2 Rewards and Upcoming Reward Changes (2026-12-01)
+  - https://worldofwarcraft.com/en-us/news/24307305  # Season 3 dungeon pool preview
+  - https://worldofwarcraft.com/en-us/news/24316737  # Season 3 Delves: Astalor's Challenge (PTR)
+confidence: medium
 ---
 
-# Next Patch Watch — nothing confirmed
+# Next Patch Watch — 12.2 "Eclipse"
 
-> **12.1 "Curse of Ula'tek" went live 2026-08-11** (build `12.1.0.69214`). It was
-> the patch this file used to track; that content now lives in
-> `game-version.md`, `changelog-12.1.md` and the topic files.
->
-> **There is no next patch on PTR.** As of the 2026-08-11 feed review the `wowt`
-> PTR line has converged onto `12.1.0.69214` — the same build as live — which is
-> the normal post-launch state, not a signal. No 12.1.5 / 12.2 build, blue post
-> or datamining recap exists yet.
+> **Live is 12.1.7 "Echoes of the Worldcore"** (build `12.1.7.71586`, live 2026-12-01).
+> **12.2 "Eclipse" is on the PTR** (`wowxptr` build `12.2.0.71569` as of 2026-12-19).
+> **No release date announced.** Season 3 starts "shortly after" Eclipse launches;
+> until then **Season 2 is live**. Everything below is **PTR / announced, not live**:
+> never answer a live question from it. (Planned changes are archived verbatim in
+> `patch-notes/12.1.7.md`, "Reflecting on Midnight Season 2 Rewards…".)
 
-## What IS still ahead inside 12.1
+## Content (Eclipse overview, 2026-12-01)
 
-These are dated, confirmed unlocks — not a future patch, but the things that
-change the live state without a new build:
+- **The Midnight campaign concludes** — confront Xal'atath in the Worldcore.
+- **New zone: The Mantle Vault** (a Titan vault; new allies, the crystalline Thraegar).
+  New enemy faction: the **Deepskar Empire** (kobolds, troggs, drogbar, led by niffen).
+- **New raid: The Worldcore** — 8 bosses, ending with Xal'atath.
+- **New dungeon: Thraegar's Stand** — 3 bosses; in the Season 3 M+ pool.
+- **New lair: The Gearhold** — Noctinaxx; World / Normal / Heroic / flexible Mythic.
+- **First Midnight legendary: Midnight's Edge** — a caster dagger from the Worldcore,
+  a multi-step unlock.
+- New features: **Calibration Chamber**, **Radiant Screams** (outdoor), **Agony**
+  (an optional Prey challenge mode). **Paladin** opens to Night Elf, Forsaken and
+  Darkspear Troll. Housing: showcase, copy-paste, multi-select, decor repurchasing.
 
-| Date | What opens |
-|---|---|
-| **2026-08-18** | **Midnight Season 2**: Venomous Abyss (Normal/Heroic/Mythic + LFR Wing 1), Mythic+ S2 + keystones, rated PvP S2, Bountiful Delves + Coffer Keys + "??" Nemesis, Nightmare Prey + Curse of the Isle, Tidebound Grotto on Normal/Heroic/Mythic, first S2 Great Vault |
-| **2026-08-25** | Venomous Abyss LFR Wing 2 + Story Mode; **Voidcore bonus rolls return** to the Great Vault (needs ≥3 panes) |
-| **2026-09-01** | Venomous Abyss LFR Wing 3 |
-| **2026-09-08** | Venomous Abyss LFR Wing 4 |
-| **week 8 of S2** | Orin Straylight begins granting +1 Nebulous Voidcore per week |
+## Season 3 (announced)
 
-⚠ **The 2026-08-18 rollover is a real KB event**, not just a date: it flips
-`game-version.md` out of pre-season, re-activates the planner activities parked
-as `status: invalidated`, and turns a large set of "opens Aug 18" claims into
-present tense. Run `/update` (or at minimum a targeted pass over
-`endgame/weekly-checklist.md` + `planning/activities/`) that week.
+- **M+ pool:** Thraegar's Stand, Magisters' Terrace, Maisara Caverns (both reworked),
+  The Underrot, Iron Docks, Sanguine Depths, The Stonecore, Uldaman: Legacy of Tyr
+  (cut to 4 bosses in Heroic/Mythic/M+).
+- **M+ rewards:** a new **top 5%** reward tier. Top 1% / 5% are now ranked **within your
+  specialization**. New spec achievement **Keystone Paragon** (top 5% of a spec → a spec
+  title).
+- **Class sets** return for Season 3 PvP and the Worldcore raid.
+- **Delves:** new delve **Coreway Descent**, new variants, a "heat" system, a higher
+  Valeera level cap, new Curios; the **Labyrinth returns** with updated rewards. New
+  Nemesis **Astalor Bloodsworn** → **Astalor's Challenge** (Journey Rank 5, Tier 11
+  Bountiful): four optional modifiers, two per run until Renown 8. Rewards include
+  weekly Heroic Agony Fragments (6 → a random Hero 2/6 item) and a ring from
+  "Trial by Anguish". S3 Tier 11 recommended ilvl **354**.
+- **Rewards (from the S2 retrospective):**
+  - **Fabled items** — Fabled Embers from Mythic raid bosses and +16 keys, combined at
+    the Catalyst into gear with an extra Fabled stat.
+  - **Ascendant Mantlestones** — the Venomstone successor, unlocked partway through S3.
+  - **Voidcores start later** — weekly purchase and Vault Voidcores arrive with the
+    update *after* Eclipse.
+  - **Less Versatility** on M+ loot.
 
-## PTR-era claims that did NOT ship in 12.1
+## Watch-list
 
-Recorded so a stale pre-release source is recognisable. These appeared in the
-pre-launch dev notes / Tier-3 recaps and are **absent from the final
-content-update notes**:
+- [ ] Eclipse release date and the Season 3 start date.
+- [ ] The S2 **Venomstone → "Mantlestone"** question: the retrospective says the new
+      drop structure was "hotfixed to apply to Season 2". The live S2 currency is still
+      **Ascendant Venomstones** in every Tier-1 hotfix. Don't rename it without a source.
+- [ ] Eclipse content-update notes → full `/update` on patch day.
 
-- **One-time Profession Knowledge reset** — no mention in the shipped notes.
-- **Account-wide user-interface settings** — only **Auto Loot** became account
-  wide, plus Auction House filters persisting across sessions.
-- **"No gear-upgrade cost scaling"** (Tier-3 report) — unconfirmed; the shipped
-  notes say nothing about upgrade costs.
+## Changelog
 
-The PTR items that *did* ship, and are now live claims, are in
-`changelog-12.1.md` — notably the **+25% player health / creature damage** retune
-(reported pre-launch and confirmed in the shipped CLASSES preamble).
-
-## Watch list (where the next signal will land)
-
-- `https://wago.tools/api/builds` → a `wowt` build with a version **above**
-  `12.1.0` is the earliest signal of the next patch (Tier 1).
-- The `?product=wow` retail feed flipping to a new minor version = **go-live** →
-  trigger `/update` Full path.
-- Blizzard blue-post tracker + PTR development notes (Tier 1).
-- Wowhead PTR hub / Icy Veins dev-note recaps (Tier 3 — corroborate numbers,
-  never let them overwrite Tier-1 feed data).
+- 2026-12-19: rebuilt for 12.2 "Eclipse" on PTR (was "none confirmed" since 12.1).

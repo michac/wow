@@ -1,10 +1,13 @@
 ---
 title: Murder Row — Midnight S2 M+ dungeon guide (STUB, day-1)
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-october-6/2336376/1   # Aug 25 hotfix — Fingers of Gul'dan targets/imps (tier 1)
+  - https://worldofwarcraft.com/en-us/news/24304162   # 12.1.5 patch notes — Murder in a Row safe-spot fix (tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1   # Oct 16 hotfix — barrel safe-zone visual (tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281   # 12.1 "Curse of Ula'tek" content update notes — S2 M+ rotation (tier 1)
   - https://worldofwarcraft.com/en-us/news/24294369   # "The Shadows Deepen: Midnight Season 2 Begins August 18" (tier 1)
   - https://us.api.blizzard.com/data/wow/journal-instance/1304   # instance + boss list + description (tier 1 game data, static-12.1.0_68914)
@@ -92,7 +95,7 @@ Oversees the shipments of illegal fel artifacts. The signature cast is a
 
 | Ability | What the journal says |
 |---|---|
-| **Murder in a Row** | At **100 energy** Zaen casts it at **all** players — **get to cover** or take heavy damage |
+| **Murder in a Row** | At **100 energy** Zaen casts it at **all** players — **get to cover** or take heavy damage. Since 12.1.5 you must stand **close** to a barrel to be protected (a fix stopped the game assigning your safe spot to a barrel you weren't hiding behind); each barrel now shows a **visual ring** for its safe radius (hotfix 2026-10-16) |
 | **Forbidden Freight** | Shipment crates that **provide the cover** for Murder in a Row |
 | **Freight Explosion** / **Fel-Infused Freight** | Freight-related follow-ups (named; no description published) |
 | **Same-Day Delivery** | Avoid its damage |
@@ -121,7 +124,7 @@ a slowly expanding wave and her own **Demonic Gateway**.
 
 | Ability | What the journal says |
 |---|---|
-| **Fingers of Gul'dan** | Summons **Wild Imps** near **every** target (imps cast **Felfire Burst**) |
+| **Fingers of Gul'dan** | Hits **4 targets**, **preferring non-tank players**, and summons **4 Wild Imps** (imps cast **Felfire Burst**) — hotfix 2026-08-25 (was 5 targets, 3 imps) |
 | **Demonic Gateway** | Lithiel casts it to escape after Fingers of Gul'dan. Players who travel through it are **immune to Malefic Wave's initial impact** — but passing through the Wave that way still applies the lingering DoT (healer callout) |
 | **Malefic Wave** | Slowly **expands over a large area**, heavy damage plus a lingering damage-over-time. Grants **Malefic Empowerment** to any summoned demons still alive when it passes over them |
 | **Chaos Bolt** | High damage to a random target **if not interrupted** |
@@ -140,7 +143,7 @@ Only what the Tier-1 journal actually supports:
   when Illicit Infusion comes off, so the infusion is the thing to act on, not
   the wyrm.
 - **Zaen is a cover fight**, not a dodge fight: watch his **energy to 100** and
-  put a **Forbidden Freight** crate between you and him.
+  stand **right behind** a **Forbidden Freight** barrel, inside its safe-zone ring.
 - **Xathuux's Axe Toss is a kill-the-object check** — Fel Lightning ticks on
   everyone *until the axe is destroyed*, so it is a stop-and-swap.
 - **Lithiel's Demonic Gateway is usable by the group** and is the stated answer
@@ -166,10 +169,8 @@ Only what the Tier-1 journal actually supports:
       spell data (`wowkb.blizzard spell <id>` / wago DB2) or a live pull.
 - [ ] **Warcraft Logs encounter IDs** for the four bosses, once an S2 zone
       exists on WCL (the S1 dungeon files carry theirs).
-- [ ] Confirm whether the dungeon received any **12.1 tuning or QoL changes**.
-      Blizzard only announced updates for the three *returning* dungeons (Ruby
-      Life Pools / Kings' Rest / Temple of Sethraliss) — Murder Row was not
-      named, but it has never been keystone-tuned before.
+- [ ] Sweep the rest of the Season 2 hotfix log for Murder Row tuning beyond
+      Fingers of Gul'dan and Murder in a Row (`_meta/patch-notes/12.1*.md`).
 - [ ] Confirm the **Follower Dungeon** row in game (currently tier-3 inference).
 - [ ] Re-check the M0 / M+ **loot ilvls** against live drops; the 292 figure is
       Tier-1 for M0 but the +2→+10 ladder in `loot.md` is tier-3 today.

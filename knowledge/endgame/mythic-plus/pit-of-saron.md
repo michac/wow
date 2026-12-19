@@ -1,8 +1,8 @@
 ---
 title: Pit of Saron — Midnight Season 1 M+ dungeon guide (rotated out for S2)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.com/en-us/news/24294369   # Midnight Season 2 overview — S2 M+ dungeon pool (tier 1)
   - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 information (tier 1)

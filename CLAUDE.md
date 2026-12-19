@@ -49,9 +49,9 @@ this is just "don't leave addon commits stranded on one machine."
 
 ## Current game state
 
-- **Live: patch 12.1 "Curse of Ula'tek"** — Midnight expansion, level cap **90**,
-  build `12.1.0.69214`, live 2026-08-11. **Season 1 has ended**; Season 2 opens
-  **2026-08-18**, so the week of 2026-08-11 is pre-season. No PTR currently.
+- **Live: patch 12.1.7 "Echoes of the Worldcore"** — Midnight expansion, level cap
+  **90**, build `12.1.7.71586`, live 2026-12-01. **Midnight Season 2** has been live
+  since 2026-08-18. PTR: **12.2 "Eclipse"** (Season 3), not live.
 - `knowledge/_meta/game-version.md` is the **single source of truth** for
   game state and must be updated on patch days. If anything in this file
   disagrees with it, that file wins.

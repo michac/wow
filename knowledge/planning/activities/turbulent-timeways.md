@@ -7,18 +7,19 @@ group: flex
 cadence: event
 time: time-boxed
 scope: character
-status: invalidated
-ended: 2026-08-11
+status: active            # Turbulent Timeways VI: 2026-12-01 → ~2027-01-26 (12.1.7, eight weeks). Flip back to invalidated when it ends.
 gate: { type: event_active, match: "Timewalking" }
-reward: { type: [collectible, power], detail: "HISTORICAL (event over). Was: Spawn of Vyranoth mount (Mastery in 4 of 6 event weeks); weekly Heroic Cache of Quel'Thalas (ilvl 259–276)" }
+reward: { type: [collectible, power], detail: "Markeet of the Infinite Skyriding mount (Master of the Turbulent Timeways VI = Mastery of Timeways in any 4 of the 8 event weeks); Aethas Sunreaver's Silvermoon Timewalking quests give a Heroic-level Cache of Quel'Thalas Treasures; new housing decor on Timewalking vendors; +30% XP (Mastery of Timeways)" }
 yields:
   slots:
-    - { track: hero, ilvl: 259, chance: 1.0, slots: [all] }   # HISTORICAL — Heroic Cache LANDED at 259 (S1 1/6); not obtainable post-event
+    - { track: hero, ilvl: 305, chance: 1.0, slots: [all] }   # "Heroic-level" cache (Tier 1); 305 = S2 Hero 1/6 floor (dawncrests.md) — the cache's exact ilvl is unverified
 time_blocks: 2
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868   # 12.1.7 "Echoes of the Worldcore" notes — TAKE SOME TIME FOR TURBULENT TIMEWAYS (Tier 1)
+  - knowledge/_meta/patch-notes/12.1.7.md
   - "yt:rliFXbEHghU"
   - "yt:kUP8oqI7Ekc"
   - knowledge/endgame/world-events.md
@@ -27,22 +28,34 @@ sources:
   - https://www.wowhead.com/achievement=61463/master-of-the-turbulent-timeways-v
   - https://www.wowhead.com/quest=93497/a-soaring-path-through-time
   - https://www.icy-veins.com/wow/turbulent-timeways-guide
-confidence: high
+confidence: medium   # the VI run is Tier-1; the weekly-quest count, cache ilvl and achievement ID are unverified for this run
 ---
-⛔ **ENDED 2026-08-11 — historical, not a rankable activity.** Turbulent Timeways V ran
-**2026-06-30 → 2026-08-11** and closed with the 12.1 "Curse of Ula'tek" patch day.
-`status: invalidated` is what keeps `wowkb.gen_candidates` from emitting it, so the ranker
-no longer sees it; the gate below is kept only so this file is ready to re-arm if a
-**Turbulent Timeways VI** is announced (flip `status:` back to `active`, re-date the run,
-re-check the achievement ID — the meta is versioned per run). Everything past this banner
-is a record of the run that finished, in past tense.
+**Live: Turbulent Timeways VI, 2026-12-01 → ~2027-01-26.** 12.1.7 "Echoes of the
+Worldcore" brought the event back for **eight weeks** from its launch (Tier 1), so it ends
+around **2027-01-26**. `status: active` is what puts it back in front of the ranker —
+flip it to `invalidated` when the run closes. ⚠ Do **not** rely on the gate to retire it:
+`event_active` / "Timewalking" matches *any* Timewalking holiday in the calendar dump, and
+an ordinary Timewalking week is not this event — `status:` is the thing doing the work.
 
-The recurring Timewalking event — **Turbulent Timeways V**, six weeks, **Dragonflight**-
-bookended. While live, `time: time-boxed` drove U up (1.5, recurring) so the fun survived
-efficiency-first, and the collectible R-floor kept a rare mount in the tail. ⚠ Do **not**
-rely on the gate to retire it: `event_active` / "Timewalking" matches *any* Timewalking
-holiday in the calendar dump, and an ordinary Timewalking week is not this event —
-`status: invalidated` is the thing doing the work.
+**This run (Tier 1, 12.1.7 notes):**
+- **Mount:** *Markeet of the Infinite* (Skyriding), from the achievement **"Master of the
+  Turbulent Timeways VI"** — hold **Mastery of the Timeways in any four weeks** of the
+  eight. So you can miss up to four weeks; a late start still makes it if four weeks remain.
+- **XP buff:** each Timewalking dungeon grants **Knowledge of the Timeways** (5%, stacking);
+  after **four** dungeons it upgrades to **Mastery of Timeways** (**+30% XP**).
+- **Gear:** for a limited time **Archmage Aethas Sunreaver**'s Timewalking quests in
+  **Silvermoon City** reward an all-new **Heroic-level Cache of Quel'Thalas Treasures**.
+  The notes give no item level and no dungeon count for the quest — the 305 in `yields` is
+  the Season 2 Hero floor, not a measured drop. @verify-ingame
+- **Decor:** fresh housing decor on the Timewalking vendors.
+
+The achievement ID for VI is not in any Tier-1 source; the V recipe below (read the meta's
+week-counter criterion) is how to track it once the ID is known. @verify-ingame
+
+## Turbulent Timeways V (historical, 2026-06-30 → 2026-08-11)
+
+The previous run — six weeks, **Dragonflight**-bookended, closed on 12.1 patch day.
+Everything in this section is a record of that run, in past tense.
 
 **Mechanics measured during the run (`yt:rliFXbEHghU`, `yt:kUP8oqI7Ekc`):**
 - First TW dungeon of the week → **Knowledge of Timeways** (+5% XP). Four TW dungeons →
@@ -71,10 +84,12 @@ holiday in the calendar dump, and an ordinary Timewalking week is not this event
   Keep this: it's the reusable recipe for the *next* run's meta, whose achievement ID will
   differ (each Turbulent Timeways numbers its own).
 
-**Why it ranked the way it did (kept for the re-arm).** At **max level** the only value was the
-**mount** (collectible) and the **weekly Heroic Cache** — the +30% XP was worthless. On a
-**leveler** (Hallick) `goal:leveling` + +30% XP made it a top pick *while live* — the
-"1 hour → level the alt" flip. ⚠ The scorer does **not** suppress the `leveling` reward for a
-capped char (no level-conditional R until Phase 4's roster/level model), so on a 90 the
-`leveling` tag still nudged `reward_base` — a known over-count pending Phase 4, and one that
-now only matters if this file is re-armed for a future run.
+## Why it ranks the way it does
+
+At **max level** the value is the **mount** (collectible) and the **Heroic-level cache** —
+the +30% XP is worthless. On a **leveler** `goal:leveling` + +30% XP makes it a top pick
+*while live* — the "1 hour → level the alt" flip. `time: time-boxed` drives U up (1.5,
+recurring) so the fun survives efficiency-first. ⚠ The scorer does **not** suppress the
+`leveling` reward for a capped char (no level-conditional R until Phase 4's roster/level
+model), so on a 90 the `leveling` tag still nudges `reward_base` — a known over-count
+pending Phase 4.

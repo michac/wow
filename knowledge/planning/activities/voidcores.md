@@ -21,13 +21,15 @@ yields:
     # over-recommendation the owner warned against. Guidance lives in prose.
     - { track: hero, ilvl: 305, chance: 1.0, slots: [all] }
 time_blocks: 0.5
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-09-15
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - knowledge/planning/candidates.json
   - https://worldofwarcraft.com/en-us/news/24293281
   - https://us.forums.blizzard.com/en/wow/posts/29833350
+  - https://worldofwarcraft.com/en-us/news/24304162   # 12.1.5 content update notes — MID-SEASON REFRESH, Orin's extra Voidcore (Tier 1)
+  - knowledge/_meta/patch-notes/12.1.5.md
   - https://www.wowhead.com/guide/midnight/the-voidforge-patch-12-0-5-bonus-loot-rolls-upgrades
 confidence: medium
 ---
@@ -38,13 +40,16 @@ character with **at least 3 vault panes unlocked**.
 
 **Where they come from (Season 2).** A Voidcore is a **Great Vault selection** sitting
 alongside the gear options, so taking one costs you that week's vault pick. On top of that, **Orin Straylight** — who **relocated to near
-the Catalyst in Silvermoon** — provides **one additional Voidcore per week from week 8 of
-Season 2**, i.e. the week of **2026-10-06** (S2 week 1 was the week of Aug 18).
+the Catalyst in Silvermoon** — **sells one additional Voidcore a week** from the week of
+**2026-10-06** (the 12.1.5 mid-season refresh), paid for with **gold, Voidlight Marl or
+Veteran Mistcrests**. It is quest-gated, once per character: *"In the Catalyst's Shadow"*
+(**Decimus**, Voidstorm) → *"Prismatic Potential"* (Orin, Silvermoon) → Orin's research
+timer → *"Umbral Blessings of the Catalyst"*, which unlocks the trade.
 *(Historical, Season 1 / the Voidforge: cores were **bought from the vendor Decimus**
 in the Val/Naigtal base camps for gold + Voidlight Marl + Veteran Dawncrests, 2 per
 week with the cap ramping +2 each week, plus one extra for 6 Thalassian Tokens of
 Merit. Blizzard's notes do not say whether that vendor path survives into Season 2 —
-treat the vault as the only confirmed S2 source until someone checks Decimus in game.)*
+in Season 2 Decimus appears only as the first quest-giver of Orin's chain above.)*
 
 **What a roll gives.** Unchanged in principle: an item acquired with a Voidcore is
 **equivalent to a Great Vault reward in item level** for the content you spend it on —
@@ -61,7 +66,7 @@ reward table.
   weekly lockout, so the core is the only second bite.
 - The **Ritual Sites Tier 6 "Advanced Ritual Studies" quests do not award a Voidcore
   bonus roll**; they remain completable for the achievement. There is no off-content
-  source — the vault, and Orin from week 8, are the whole supply.
+  source — the vault and Orin's weekly purchase are the whole supply.
 
 **RNG caveat (why it's not a targeted fix).** The roll is a *guaranteed* piece
 (`chance: 1.0`), but the **slot is random** — so for closing a *specific* gap a targeted

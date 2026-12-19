@@ -7,14 +7,16 @@ group: solo
 cadence: weekly
 time: standing
 scope: account            # 12.1: row unlocks AND the intro questline are both account-wide — see "Alt cost" below
-status: invalidated       # ⚠ NOT "gone" — the Tier-1 five-week series ran out the reset week of 2026-07-14 and nothing confirms a Seeking Knowledge quest is offered on 2026-08-11. Not rankable until someone looks; RE-ACTIVATE on an in-game sighting.
+status: invalidated       # ⚠ NOT "gone" — 12.1.7 (2026-12-01) adds two more Motes and a Tier-1 hotfix names a live "Seeking Knowledge: Memories and Tales" quest, but its cadence and quest ID are unconfirmed. RE-ACTIVATE once the gate's quest ID is read off a live log.
 gate: { type: weekly_quest, quest: omnium_seeking_knowledge }
-reward: { type: [power], detail: "empower a folio rune — the Midnight runic-power track (added 12.0.7, runes persist through Midnight). ⚠ availability on 2026-08-11 unverified; see prose" }
+reward: { type: [power], detail: "Mote of Omnial Inquiry → empower a folio rune — the Midnight runic-power track (added 12.0.7, runes persist through Midnight; 12.1.7 adds two more Motes and two runes). ⚠ 12.1.7 quest cadence + ID unverified; see prose" }
 time_blocks: 1
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868        # 12.1.7 "Echoes of the Worldcore" notes — two more Motes, Rune of Empowerment, Rune of Critical Mass (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-15/2437078/1  # 12.1.7 rolling hotfixes — rune tuning 12-15, proc fixes 12-08, "Seeking Knowledge: Memories and Tales" fix (Tier 1)
   - https://worldofwarcraft.blizzard.com/news/24277442/   # Omnium Folio deep-dive — the system + weekly cadence (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281        # 12.1 content update notes — QUESTS: intro questline account-skippable (Tier 1)
   - https://us.forums.blizzard.com/t/world-of-warcraft-midnight-hotfixes-june-30/2296045/364  # 2026-06-25 hotfix — Seeking Knowledge prerequisites account-wide from Week 2; also names "Seeking Knowledge Week 4 of 5" (Tier 1)
@@ -32,17 +34,25 @@ parks a **Magister's Terrace portal right next to the Missive**, so the weekly n
 costs a run across the city. Full mechanics — rows, rune swapping, currency — live in
 `knowledge/systems/omnium-folio.md`; this file is only the planner row.
 
-**⚠ Not rankable today — the schedule ran out.** This is a **fixed five-week** series, one
-row per weekly reset. That count is Blizzard's own, not an inherited estimate: the Tier-1
-hotfix archive names the quest *"Seeking Knowledge Week 4 of 5: Magical Primessence"*
-(`_meta/patch-notes/12.0.7.md`). 12.0.7 went live **2026-06-16**, which puts Week 5 in the
-reset week of **2026-07-14** — four weeks before this sweep. **No source at any tier states
-whether a Seeking Knowledge quest is still offered on 2026-08-11, or whether a character
-behind the schedule restarts at Week 1.** So the row carries `status: invalidated` to keep
-`wowkb.plan` from proposing work that may not exist (`changelog-12.1.md` → planning/: an
-activity that is not available today must not be rankable today). Re-activate it on a
-sighting, not on an assumption.
-@verify-ingame Is a Seeking Knowledge weekly still offered after the five-week series ran out the reset week of 2026-07-14 — and does a character that never started get Week 1 or the current week?
+**12.1.7 reopened it — but the row stays unrankable until the gate resolves.** The 12.0.7
+series was a **fixed five-week** run (Tier-1 hotfix archive names *"Seeking Knowledge Week 4
+of 5: Magical Primessence"*, `_meta/patch-notes/12.0.7.md`), and it ran out the reset week
+of **2026-07-14**. **12.1.7 "Echoes of the Worldcore" (live 2026-12-01)** adds **two more
+Motes of Omnial Inquiry** to earn, and a Tier-1 hotfix fixes the quest *"Seeking Knowledge:
+Memories and Tales"* (it wrongly required exactly 40 Imprinted Tales) — so Folio questing is
+live again. What is **not** confirmed: whether the new Mote quests are **weekly**, how many
+weeks they run, and the **quest ID** behind `gate.quest: omnium_seeking_knowledge` (an S1 id
+reads as permanently "not done"). So `status: invalidated` stays until someone reads the
+live quest log; then re-point the slug and flip the row active.
+@verify-ingame 12.1.7 Omnium Folio Mote quests — weekly or one-off, how many weeks, and the quest ID of "Seeking Knowledge: Memories and Tales" (re-point `omnium_seeking_knowledge`).
+
+**What the two new Motes buy (12.1.7, Tier 1).** Two new runes — **Rune of Empowerment**
+(your stat rune grants **50% more of its stat**; launched at 20%, raised 2026-12-15) and
+**Rune of Critical Mass** (your Core Rune's damage/healing can proc **3 Void orbs** with
+Void-Touched Orbs, or a **Fire blast** with Unleashed Fire). Hotfixes: **2026-12-15** damage
+and healing runes **+200%** (also lifts Critical Mass), **2026-12-08** damage dealers no
+longer get fewer Folio procs than tanks/healers. Each Mote is a larger power step than it
+was at 12.1.7 launch — detail in `knowledge/systems/omnium-folio.md`.
 
 **Alt cost is near-zero (12.1) — hence `scope: account`.** Two changes stack:
 

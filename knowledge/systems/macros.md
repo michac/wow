@@ -1,8 +1,8 @@
 ---
 title: Macros (Midnight)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://warcraft.wiki.gg/wiki/Macro_commands
   - https://warcraft.wiki.gg/wiki/Macro_conditionals

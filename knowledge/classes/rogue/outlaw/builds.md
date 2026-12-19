@@ -1,9 +1,10 @@
 ---
 title: Outlaw Rogue — Builds & Talents (Midnight S1)
-patch: 12.0.7
-fetched: 2026-07-11
-reviewed: 2026-07-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162  # tier 1, 12.1.5 patch notes (Deft Maneuvers change); archived in knowledge/_meta/patch-notes/12.1.5.md
   - simc midnight branch profiles/MID1/MID1_Rogue_Outlaw.simc  # tier 1 talent string (Fatebound), 2026-07-11
   - https://www.method.gg/guides/outlaw-rogue/talents  # tier 3, updated 2026-06-16, 12.0.7
   - https://www.method.gg/guides/outlaw-rogue  # tier 3, 12.0.7 (Trickster recommendation)
@@ -100,7 +101,9 @@ Outlaw has two supported builder cores; pick one, don't mix:
 
 Keep the core; swap in **Dancing Steel** (Blade Flurry duration) and **Grand
 Melee** (target cap), and **Deft Maneuvers** so Blade Flurry itself builds combo
-points at 3+ targets. Single-target-focused apex/support points shift toward the
+points at 3+ targets. Since 12.1.5, Deft Maneuvers raises Blade Flurry's Energy
+cost by **5 per target hit, up to 30** (it was a flat +30), so the tax is light on
+small pulls. Single-target-focused apex/support points shift toward the
 cleave enablers.
 
 ## Class-tree staples

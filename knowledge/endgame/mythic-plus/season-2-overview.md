@@ -1,10 +1,12 @@
 ---
 title: Midnight Season 2 Mythic+ Overview
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162   # 12.1.5 patch notes — mid-season refresh, Venomstones, Keystone Myth S2 = 3600 (tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1  # Nov 24 hotfix — Venomstone drop quantities (tier 1)
   - https://worldofwarcraft.com/en-us/news/24294369   # "The Shadows Deepen: Midnight Season 2 Begins August 18" (tier 1)
   - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 pre-season details (tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281   # 12.1 Content Update Notes (tier 1)
@@ -17,9 +19,11 @@ confidence: medium
 
 # Mythic+ — Midnight Season 2
 
-Season 2 ships in **two steps**, and almost everything on this page is dated:
+Season 2 opened in **two steps** (now history — Mythic+ has been live since
+2026-08-18, and the **mid-season refresh** shipped with 12.1.5 on 2026-10-13;
+see below):
 
-| | **Week of 2026-08-11 (live now — pre-season)** | **Week of 2026-08-18 (Season 2 opens)** |
+| | **Week of 2026-08-11 (pre-season)** | **Week of 2026-08-18 (Season 2 opens)** |
 |---|---|---|
 | Dungeon pool | The S2 pool is active on **Heroic and Mythic 0 only** | unchanged pool; **Mythic+ difficulties open** |
 | Keystones | **none — keys do not drop** | Mythic Keystones begin dropping |
@@ -27,10 +31,28 @@ Season 2 ships in **two steps**, and almost everything on this page is dated:
 | M0 reward | **Champion 1/6 (292)** | Champion 1/6 (292), daily |
 | Rating / titles | no M+ rating is earned | rating ladder live (see below) |
 
-So: **right now there is no Mythic+**, only Heroic and a once-per-week Mythic 0
-clear of each of the eight dungeons. Everything below the pool table describes
-the **Aug 18** state unless it says otherwise. (Blizzard, "Midnight Season 1
+During the pre-season week there was no Mythic+, only Heroic and a
+once-per-week Mythic 0 clear of each of the eight dungeons. (Blizzard, "Midnight Season 1
 Ending / Season 2 Information", 2026-08-01.)
+
+## Mid-season refresh (12.1.5, live since 2026-10-13)
+
+The refresh adds **Ascendant Venomstones** (unlocked through Orin's quest chain,
+ending in "Ascending with Venomstones", the week of 2026-10-20 — when the crest
+cap was also lifted). Collect **10** and use them near the **Catalyst in
+Silvermoon City** to raise the item level of a fully upgraded Season 2 **Hero,
+Myth or maximum-quality Tidal-crafted weapon, trinket or necklace**.
+
+Mythic+ drop quantities (hotfix 2026-11-24, Tier 1):
+
+| Keystone level | Ascendant Venomstones |
+|---|---|
+| +10 | 1 |
+| +14 | 2 |
+| +18 | 3 |
+
+(Other sources: Heroic raid boss 2, Mythic raid boss 4, Tier 11 Bountiful
+Delve coffer 1, Nightmare Prey equipment cache 1.)
 
 ## Dungeon pool (8)
 
@@ -149,24 +171,20 @@ Full detail (how rating is computed, what to chase first) lives in
 |---|---|---|
 | Keystone Conqueror: Season 2 | **1,500** | title **"the Venomous"** |
 | Keystone Master: Season 2 | **2,000** | mount **Breath of Blight** |
-| Keystone Hero: Season 2 | 2,500 | criterion toward *Sssensational!* (*Insidious Venomstone* per secondary sources) — **rating + reward unverified** |
+| Keystone Hero: Season 2 | 2,500 | criterion toward *Sssensational!* — **rating secondary-source only** |
 | Keystone Legend: Season 2 | **3,000** | mount **Breath of Ruin** |
-| Keystone Myth: Season 2 | **not announced** | title **"the Venomous Contender"** (Tier-1) |
+| Keystone Myth: Season 2 | **3,600** | title **"the Venomous Contender"** + **Timelost Saddle** (Tier-1, 12.1.5 notes) |
 | Venomous Champion | **top 1%** | Feat of Strength |
 | Venomous Hero | **top 0.1%** | title **"the Venomous Hero"** |
 
-**What is Tier-1 here:** the 1,500 / 2,000 / 3,000 rows, both percentile rows,
-**and the existence of Midnight Keystone Myth: Season 2 with the title "the
-Venomous Contender"** — all listed in the Season 2 blog. Keystone Myth is **not**
+**What is Tier-1 here:** the 1,500 / 2,000 / 3,000 rows and both percentile
+rows (Season 2 blog), and **Keystone Myth: Season 2 at 3,600** with "the
+Venomous Contender" and the Timelost Saddle (12.1.5 patch notes). Keystone Myth is **not**
 a new rung: it shipped in Season 1 (12.0.5 notes, "New Achievement: Midnight
 Keystone Myth: Season One").
 
-**What is not:** the blog gives Keystone Myth **no rating threshold**, so do not
-carry Season 1's **3,400** across. The S1 dev note is explicit that the number
-"will not remain fixed forever" and may be adjusted in future seasons; the
-*Timelost Saddle* reward is likewise an S1 detail with no S2 restatement. The
-**2,500 Keystone Hero** row appears in no Tier-1 12.1 capture at all — treat both
-its rating and its reward as secondary-source only. `rating-and-rewards.md` is
+**What is not:** the **2,500 Keystone Hero** row appears in no Tier-1 12.1
+capture — treat its rating as secondary-source only. `rating-and-rewards.md` is
 the file of record for this ladder and carries the same split.
 
 Mount and title rewards are **seasonal**: they stop being obtainable when
@@ -202,10 +220,8 @@ design/QoL updates.
 - [ ] Confirm the **S2 affix ladder** in game / from a Tier-1 source, and settle
       whether the blog's "Season 2 brings about new Affixes" line reaches Mythic+
       or only Prey; if it differs from S1, fix this file and `affixes.md` together.
-- [ ] Read the **Keystone Hero** and **Keystone Myth** *rating thresholds* off
-      achievement game data (Blizzard achievement API / wago) — Blizzard published
-      neither number for S2. The Keystone Myth achievement and its title are
-      Tier-1; only its threshold is open.
+- [ ] Read the **Keystone Hero** *rating threshold* off achievement game data
+      (Blizzard achievement API / wago) — Blizzard published no number for it in S2.
 - [ ] Record **Warcraft Logs encounter IDs** for the eight S2 dungeons (the S1
       file carries them; WCL's S2 zone needs to be read once logs exist).
 - [ ] Re-check the **+2 → +10 end-of-run and vault ilvl table** against live

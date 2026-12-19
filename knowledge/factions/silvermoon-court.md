@@ -1,8 +1,8 @@
 ---
 title: Silvermoon Court (Renown Faction — Midnight)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://wago.tools/db2/Faction          # Tier 1 — faction/house IDs, 2500 ReputationMax_0, ParagonFactionID 2727
   - https://worldofwarcraft.com/en-us/news/24293281  # Tier 1 — 12.1 content update notes (no Silvermoon Court entry)

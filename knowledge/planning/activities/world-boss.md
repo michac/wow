@@ -14,9 +14,9 @@ yields:
   slots:
     - { track: hero, ilvl: 263, chance: 1.0, slots: [all] }   # S1 Hero 1/6 = 263 (dawncrests.md S1 bands: Champion 250–263 · Hero 263–276; 259 is Champion 5/6, NOT Hero 1/6 — the old 259 here was wrong and was corrected in the 12.1 sweep). This is the Warbound Normal-WT drop; Heroic WT lands Hero 4/6, and each kill also gives a per-character Soulbound piece (Champion 4/6 Normal WT / Hero 1/6 Heroic WT). chance carried for Phase-3 EV, unused in 2a
 time_blocks: 0.5
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.com/en-us/news/24293281   # Curse of Ula'tek Content Update Notes — VAL AND NAIGTAL (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24295085   # "Step Into Lairs and Face the Foes Inside" (Tier 1)

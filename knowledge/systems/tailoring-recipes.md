@@ -1,8 +1,8 @@
 ---
 title: Midnight Tailoring — full recipe inventory, sources, buy/skip verdicts
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - Blizzard API /data/wow/profession/197/skill-tier/2918 + per-recipe (tier 1, static-12.0.5_66741)
   - wago.tools SkillLineAbility + SpellName, SkillLine 2918 (tier 1)

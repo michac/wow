@@ -1,8 +1,8 @@
 ---
 title: Midnight Tailoring — leveling 1–100, knowledge points, specs
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://www.wow-professions.com/guides/wow-tailoring-leveling-guide
   - https://www.wow-professions.com/midnight/tailoring-specialization-guide-and-builds

@@ -1,9 +1,10 @@
 ---
 title: Voidforge — Bonus Rolls & Ascendant Upgrades (12.1)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162  # Tier 1, 12.1.5 notes — Orin's extra weekly Voidcore + Ascendant Venomstone research chain
   - https://worldofwarcraft.blizzard.com/en-us/news/24293281/curse-of-ulatek-content-update-notes  # Tier 1, 12.1
   - https://news.blizzard.com/en-us/article/24295090/midnight-curse-of-ula-tek-pre-season-details  # Tier 1, pre-season split
   - https://www.youtube.com/watch?v=e6GLeeqwV4U  # SignsOfKelani, 2026-04-26
@@ -89,8 +90,13 @@ You must **build** the forge before any of the rewards below exist.
     from the **week of 2026-08-25**, and only for a character who has
     **unlocked at least 3 panes** that week.
 - **Raid re-roll now costs 1 core** (was 2).
-- **Orin Straylight relocated near the Catalyst in Silvermoon** and will grant
-  **one extra Voidcore per week starting week 8 of Season 2**.
+- **Orin Straylight** (near the Catalyst in Silvermoon) sells **one extra
+  Nebulous Voidcore a week**, available since the week of **2026-10-06**
+  (Tier 1, 12.1.5 notes). To unlock it, take **"In the Catalyst's Shadow"** from
+  Decimus in Voidstorm, then **"Prismatic Potential"** from Orin. Orin then runs
+  a research timer, after which he offers **"Umbral Blessings of the
+  Catalyst"**. Once that is done you can buy the weekly core with **gold,
+  Voidlight Marl or Veteran Mistcrests**.
 - **Lairs** (the new instanced world-boss format) are a spend target: a Voidcore
   may be used **once per week per lair**.
 - **Removed source:** the **Tier 6 Advanced Ritual Studies** quests no longer
@@ -143,6 +149,16 @@ You must **build** the forge before any of the rewards below exist.
 - Weapons and trinkets **only**; item must already be maxed.
 - The Ascendant chain itself (Nilhammer questline, 5 shards → 1 core, the shard
   sources) is **unchanged by 12.1** — no mention in the notes. @verify-ingame
+
+### Season 2 — Ascendant Venomstones (Orin Straylight, 12.1.5)
+
+Orin's second research chain is **"Ancient Depths, Ancient Venom"** (offered
+from the week of 2026-10-13), then **"Ascending with Venomstones"** (from
+2026-10-20). Completing it lets you collect **Ascendant Venomstones**. Spend
+**10** of them at the Catalyst in Silvermoon to raise the item level of a
+fully upgraded **Season 2 Hero, Myth or max-quality Tidal crafted weapon,
+trinket or necklace** (Tier 1, 12.1.5 notes). For drop sources and per-source
+quantities (hotfix 2026-11-24), see `endgame/ascendant-venomstones.md`.
 
 ### 12.0.7 change — crafted eligibility fix
 

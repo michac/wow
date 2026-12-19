@@ -1,10 +1,12 @@
 ---
 title: Altar of Fangs — Midnight S2 M+ dungeon guide (day-1 stub)
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
-fetched: 2026-08-20
-reviewed: 2026-08-20
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-october-6/2336376/1   # tier 1 — Aug 21 hotfix: Feeding Frenzy no longer speeds Messy Eater / Carrion Burst
+  - https://us.forums.blizzard.com/en/wow/t/dungeon-and-raid-tuning-october-13/2380514/1             # tier 1 — Oct 13 tuning: Carrion Burst periodic damage -10%
   - https://us.api.blizzard.com/data/wow/journal-instance/1322   # tier 1 — instance, bosses, modes, location
   - https://us.api.blizzard.com/data/wow/journal-encounter/2878  # tier 1 — Rav'i
   - https://us.api.blizzard.com/data/wow/journal-encounter/2879  # tier 1 — The Writhing Coil
@@ -97,8 +99,8 @@ on it, she escalates into a **Feeding Frenzy** instead.
 | Ability | What the journal says | Archetype | Tier | Role |
 |---|---|---|---|---|
 | **Ssscavenging** (1298221) | Begun when Rav'i runs out of energy; she eats from the nearest Carrion Pile. Continuously applies **Carrion Burst** to all players until stopped. **Stops when her absorb shield is removed.** | burn-window; raid-damage | 🟠 | all |
-| **Feeding Frenzy** (1307765) | The escalated form of Ssscavenging, entered if the pile she eats from holds **Fresh Meat**. Also applies **Carrion Burst** to everyone until stopped; likewise ends when the absorb is broken. | burn-window; raid-damage | 🔴 | all |
-| **Carrion Burst** (1307700) | Stacking group damage applied continuously while Rav'i is eating — journal calls out "increasing applications". | pulsing-aura | 🔴 | healer |
+| **Feeding Frenzy** (1307765) | The escalated form of Ssscavenging, entered if the pile she eats from holds **Fresh Meat**. Also applies **Carrion Burst** to everyone until stopped; likewise ends when the absorb is broken. Since the 2026-08-21 hotfix it **no longer increases the rate of Messy Eater or Carrion Burst**. | burn-window; raid-damage | 🔴 | all |
+| **Carrion Burst** (1307700) | Stacking group damage applied continuously while Rav'i is eating — journal calls out "increasing applications". Periodic damage **reduced 10%** (2026-10-13 tuning). | pulsing-aura | 🔴 | healer |
 | **Messy Eater** (1306345) | Her chomping throws chunks of rotting meat across the pit; each chunk hits enemies within **3.5 yd** of its impact for Nature damage, and **every chunk not caught by a player explodes into a Carrion Burst** on the group. | soak | 🟠 | all |
 | **Ravenous Stomp** (1307915) | Drops **Fresh Meat** (1307703) onto some Carrion Piles. Fresh Meat carries **Scent of Blood** (1310378). | positional-gimmick | 🟠 | tank |
 | **Regurgitate** (1296069) | Hurls waves of acid **in a player's direction**. | frontal-cone | 🟠 | all |
@@ -112,8 +114,9 @@ so she does not reach a fed pile.
 
 **Messy Eater is a soak, not just healer damage.** The spell tooltip is explicit:
 while she eats, chunks of meat land around the pit, and **a chunk nobody stands
-in explodes into a Carrion Burst** — the stacking group-wide Nature DoT (29,095
-per 3 s for 9 s, stacking). So the small circles that appear during her eating
+in explodes into a Carrion Burst** — the stacking group-wide Nature DoT (ticks
+every 3 s for 9 s, stacking; its periodic damage was cut 10% on 2026-10-13, so
+the 12.1.0 tooltip figure no longer applies). So the small circles that appear during her eating
 phases are caught on purpose: each player eats one 3.5-yd hit instead of the
 whole group eating another Carrion Burst stack. Journal callout tiers are
 role-agnostic here — everyone soaks.
@@ -271,6 +274,7 @@ Fill from these, in trust order, once they exist:
 
 ## Changelog
 
+- **2026-12-19** — Carrion Burst was quoted at the 12.1.0 tooltip value (29,095 per 3 s); dropped after the Oct 13 −10% tuning. Feeding Frenzy's Aug 21 hotfix added.
 - **2026-08-20** — **Messy Eater** was written as a pulsing healer-damage aura
   ("additional Carrion Burst on top"), which is what the Adventure Guide says.
   The spell tooltip says it drops **soakable chunks** and that an unsoaked chunk

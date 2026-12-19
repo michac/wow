@@ -1,9 +1,9 @@
 ---
 title: M+ Mechanic Archetypes (Midnight)
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - Taxonomy derived from the 8 Midnight S1 M+ dungeon files in knowledge/endgame/mythic-plus/ (boss + trash corpus, 380 abilities)
   - Rotation-coverage table re-scanned 2026-08-11 against all 8 S2 dungeon files in knowledge/endgame/mythic-plus/ — ability names Tier-1 (12.1 dungeon journal), archetype slugs our provisional reading

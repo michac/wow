@@ -1,9 +1,10 @@
 ---
 title: Protection Warrior — Talents & Builds (Midnight S1)
-patch: 12.0.7
-fetched: 2026-07-11
-reviewed: 2026-07-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162  # tier 1, 12.1.5 patch notes (Prot Execute +30%, Colossus Practiced Strikes rage-cost effect); archived in knowledge/_meta/patch-notes/12.1.5.md
   - https://raw.githubusercontent.com/simulationcraft/simc/midnight/profiles/MID1/MID1_Warrior_Protection.simc  # tier 1 talent string + APL, 2026-07-11
   - https://www.method.gg/guides/protection-warrior/talents  # tier 3, Midnight 12.0.7, 2026-07-11
   - https://www.icy-veins.com/wow/protection-warrior-pve-tank-guide  # tier 3, 12.0.7, 2026-07-11
@@ -11,9 +12,10 @@ sources:
 confidence: medium
 ---
 
-> ⚠ **NOT RE-VERIFIED FOR 12.1 (as of 2026-08-11).** This file still describes
-> **Midnight Season 1 / patch 12.0.7** and its `patch:`/`reviewed:` stamps are
-> deliberately left at that, because nobody checked its claims against 12.1.
+> ⚠ **ONLY PARTLY RE-VERIFIED FOR 12.1.** The 2026-12-19 pass applied the
+> 12.1.5 Protection changes (Execute +30%, Colossus Practiced Strikes rage-cost
+> effect) and stamped the file 12.1.7; the rest still describes **Midnight
+> Season 1 / patch 12.0.7** and was not checked against 12.1.
 > Patch **12.1 "Curse of Ula'tek"** went live 2026-08-11 and changed things that
 > affect **every** spec:
 >
@@ -61,7 +63,10 @@ node, widening a gap that already favored the storm tree.
   a fixed sequence (see `rotation.md` proc watch-list).
 - **Colossus** adds the channeled nuke **`Demolish`** (spend at ≥3 `Colossal
   Might`) and leans on **`Revenge`** over Thunder Clap. It plays more like a
-  cooldown-burst tank. Viable, currently behind Mountain Thane; pick it for
+  cooldown-burst tank. Since 12.1.5 its **`Practiced Strikes`** also cuts the
+  Rage cost of **Execute and Revenge by 10**, so Colossus is the more
+  Rage-efficient tree for Revenge/Execute spam (Blizzard's stated intent: a more
+  distinct rotation and better threat tools). Viable, currently behind Mountain Thane; pick it for
   feel or a Demolish-centric single-target profile.
 
 ## Reference talent string (Tier-1, simc `midnight`)
@@ -86,7 +91,8 @@ The rage/mitigation backbone the APL assumes is present:
   Shield Slam / Shield Block damage cluster (the APL's Ignore Pain conditions
   explicitly key off `talent.heavy_repercussions` + `talent.practiced_strikes`).
   Practiced Strikes got a 12.0.7 buff (+15% to Shield Slam / Revenge / Thunder
-  Clap).
+  Clap); on Colossus it also reduces Execute and Revenge Rage cost by 10
+  (12.1.5).
 - **Violent Outburst** (+ Seeing Red) — empowers the next Shield Slam / Thunder
   Clap; a proc the AoE list checks (`buff.violent_outburst.up`).
 - **Ravager** (over Whirling Blade) — the AoE-DoT cooldown + big rage generator
@@ -96,7 +102,8 @@ The rage/mitigation backbone the APL assumes is present:
 - **Shield Charge** — the ~45s gap-close/burst that also grants a Shield-Block
   buff; always on CD offensively.
 - **Sudden Death** (vs Bloodborne) — free/anytime Execute procs, referenced
-  throughout the Execute lines.
+  throughout the Execute lines. Protection's Execute damage was raised **30%**
+  in 12.1.5.
 - Defensive core: **Last Stand**, **Shield Wall**, **Enduring Defenses**,
   **Brace For Impact**, **Tough as Nails**, **Bloodsurge**.
 
@@ -121,7 +128,8 @@ with **Javelineer** (the APL uses the thrown attack when Javelineer is talented)
   Wounds carry the execute phase.
 - **Colossus (alt):** swap the hero tree for **Demolish + Colossal Might +
   Dominance of the Colossus**; play Revenge-forward with Thunder Clap only for
-  Rend upkeep. Behind Mountain Thane in 12.0.7 sims but fine for content.
+  Rend upkeep — Practiced Strikes makes Revenge and Execute 10 Rage cheaper
+  (12.1.5). Behind Mountain Thane in 12.0.7 sims but fine for content.
 
 ## Key interactions (why the loop works)
 

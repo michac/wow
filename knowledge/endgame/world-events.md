@@ -1,9 +1,11 @@
 ---
 title: World Events & Open-World Weeklies (Midnight 12.1)
-patch: 12.1
-fetched: 2026-08-25
-reviewed: 2026-08-25
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868  # 12.1.7 Echoes of the Worldcore Content Update Notes — Turbulent Timeways returns, Lorewalking (Tier 1)
+  - https://worldofwarcraft.com/en-us/news/24304162  # 12.1.5 Content Update Notes — Hallow's End (Neighborhoods) hotfixes, Oct 2026 (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281  # 12.1 "Curse of Ula'tek" Content Update Notes (Tier 1)
   - https://us.forums.blizzard.com/en/wow/posts/29833350  # S1 ending / S2 pre-season information (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24295085  # Lairs preview (Tier 1)
@@ -158,10 +160,10 @@ See `planning/activities/val-naigtal.md` (zone farm) and `showdown-weekly.md`
 
 ## Timewalking
 
-### LIVE NOW — Northrend (Wrath of the Lich King) Timewalking, Aug 25 → Sep 1, 2026
+### Northrend (Wrath of the Lich King) Timewalking, Aug 25 → Sep 1, 2026 (past)
 
-The **ordinary weekly-bonus Timewalking rotation has resumed** now that Turbulent
-Timeways is over. The week of **2026-08-25** is **Northrend Timewalking**
+The ordinary weekly-bonus Timewalking rotation resumed after the 12.0.7 Turbulent
+Timeways run. The week of **2026-08-25** is **Northrend Timewalking**
 (`event=562`), confirmed live in the in-game calendar ("Timewalking Dungeon
 Event", 2026-08-25 → 2026-09-01) and by Wowhead news #382601 (2026-08-25).
 
@@ -256,35 +258,37 @@ Finder and it is **not** an LFR-style solo queue — you need a raid group.
   Impossible**, **Northrend Cup** (Aug 25 → Sep 8, skyriding races).
   **Midnight Dungeon Event** is next-but-one (Sep 8 → Sep 15).
 
-### Turbulent Timeways (12.0.7) — ⛔ **ENDED 2026-08-11**
+### Turbulent Timeways (12.1.7) — LIVE 2026-12-01 → ~2027-01-26
 
-⛔ **This event is over.** Turbulent Timeways V ran **Jun 30 → the weekly reset on
-Aug 11, 2026** and ended with the 12.1 maintenance. *Spawn of Vyranoth* is no
-longer obtainable, and nothing below is actionable — it is kept as the historical
-record of the event and its rewards.
-Remove it from any ranking (`planning/activities/turbulent-timeways.md`).
+Turbulent Timeways is **running again**, from the launch of 12.1.7 *Echoes of the
+Worldcore* (**2026-12-01**) for **eight weeks**, so it ends around **2027-01-26**
+(Tier 1, 12.1.7 content update notes). Rank it again
+(`planning/activities/turbulent-timeways.md`).
 
-- **Dates:** Jun 30 – Aug 11, 2026 (six consecutive weeks). **Ended.**
-- Timewalk a previous expansion each week, **Dragonflight bookended** (begins and
-  ends with Dragonflight dungeons): Algeth'ar Academy, Halls of Infusion,
-  Neltharus, Ruby Life Pools, The Azure Vaults, Brackenhide Hollow.
-- Weekly Timewalking quest (**5 Timewalking dungeons**) grants a **Heroic Cache of
-  Quel'Thalas Treasures** (ilvl **259–276**) — one Heroic-track piece per week.
-- **XP buff loop:** 1st TW dungeon → *Knowledge of Timeways* (+5% XP); 4 dungeons →
-  *Mastery of Timeways* (**+30% XP** to kills and quest turn-ins, 3h, **persists through
-  death**; refresh by re-queuing). **Stacks with Darkmoon Faire** and other XP buffs, so
-  banked delve/WQ quest turn-ins under Mastery are the fastest alt XP in the patch.
-- **Mount:** *Spawn of Vyranoth* (new proto-drake, only from **Master of the Turbulent
-  Timeways V**, achievement **61463**) requires earning **Mastery of Timeways in 4 of the
-  event's 6 weeks** — you may **miss up to two** (the requirement was **reduced from 5 to 4**
-  near launch, Wowhead #381738). Progress is **account-wide** and can be spread across alts;
-  the achievement's week-counter criterion is what the planner/addon reads for progress.
-- Note: this is a timewalking event, **not** a Mythic+ Season 1 structural change.
-- Source note: the 4-of-6 requirement + IDs (achievement 61463, DF weekly quest 93497,
-  cache item 250116) are tier-3 (Wowhead, 2026-07-09); mechanics corroborated by community
-  guides (`yt:rliFXbEHghU` "Yeti", `yt:kUP8oqI7Ekc` "Two Angry Frogs"); the ilvl/window
-  numbers are from the Revelations notes (tier-1). The older "4 of 5 / miss at most one"
-  wording predates the launch reduction.
+- **Mount:** *Markeet of the Infinite* (Skyriding), from the achievement **Master
+  of the Turbulent Timeways VI**: hold **Mastery of the Timeways in any four
+  weeks** of the event's eight.
+- **XP buff loop:** each TW dungeon grants *Knowledge of the Timeways*, a **5%
+  stacking** buff; after **four** TW dungeons it upgrades to *Mastery of Timeways*
+  (**+30% XP** for the buff's duration).
+- **Weekly reward:** for the event, the Timewalking quests in **Silvermoon City**
+  from **Archmage Aethas Sunreaver** offer an all-new **Heroic-level Cache of
+  Quel'Thalas Treasures**.
+- **New housing decor** on the Timewalking vendors.
+- Not in the notes: the weekly dungeon rotation, the cache's item level and the
+  achievement/quest IDs. Don't carry the 12.0.7 run's numbers forward.
+
+**The previous run (12.0.7, historical):** Turbulent Timeways V ran **Jun 30 →
+Aug 11, 2026** (six weeks, Dragonflight bookended). Its mount *Spawn of Vyranoth*
+(**Master of the Turbulent Timeways V**, achievement **61463**, Mastery in 4 of 6
+weeks) is no longer obtainable; its weekly cache was ilvl 259–276 (Season 1).
+
+## Lorewalking (12.1.7)
+
+**Apprentice Lorewalker Li Li Stormstout** in Stormwind, Orgrimmar or Silvermoon
+City runs four curated storylines for level 10+: **Jaina**, **Thrall**, **Titans**,
+**Tyr**. Story content rather than a weekly; you can leave a story at any time from
+the Lorewalking UI under the minimap (Tier 1, 12.1.7 notes).
 
 ## Darkmoon Faire (monthly)
 
@@ -295,9 +299,9 @@ barkers outside Elwynn/Mulgore (or the monthly-recurring in-game prompt).
 
 What it offers each month:
 - **+5 profession skill** quest per profession — a small permanent skill bump.
-- **Darkmoon rep/XP buff ("WHEE!"/carousel)** — +10% rep & XP for an hour. *(The
-  old "stacks with Turbulent Timeways" alt-leveling overlap is gone — that event
-  ended 2026-08-11.)*
+- **Darkmoon rep/XP buff ("WHEE!"/carousel)** — +10% rep & XP for an hour. It
+  stacked with *Mastery of Timeways* in the 12.0.7 Turbulent Timeways run; the
+  event is running again 2026-12-01 → ~2027-01-26.
 - **Pet-battle** daily.
 - **Darkmoon Prize Tickets** from carnival games + turn-in quests → **mounts, pets,
   heirlooms, transmog** at the ticket vendors.
@@ -311,7 +315,10 @@ the activity file are the live source.
 
 - **Darkspear Dash** (**Jun 27, 2026 — past**) — race from Echo Isles to
   Silvermoon City with the Darkspear trolls and Zandalari allies. Dated entry,
-  not a standing activity; none is live as of 2026-08-11.
+  not a standing activity.
+- **Hallow's End** ran in **October 2026** (past), including a Neighborhoods
+  event around the *Shade of Seabreaker Skoloth* (12.1.5 hotfixes: one chest per
+  capture, and you can now exit combat with it).
 
 ## Rotating events
 

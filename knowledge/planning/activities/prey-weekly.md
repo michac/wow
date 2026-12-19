@@ -20,15 +20,18 @@ yields:
     - { track: champion, ilvl: 292, chance: 1.0, slots: [all] }   # S2 Nightmare = Champion gear (Tier 1); 292 = S2 Champion 1/6 (dawncrests.md — DB2 + Lairs reward table); exact step unverified
 time_blocks: 1.5
 enjoyment: 1.1
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-09-15
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://us.forums.blizzard.com/en/wow/posts/29833350   # S1 ending / S2 information — pre-season Prey state (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281        # 12.1 "Curse of Ula'tek" content update notes (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24294369        # Midnight Season 2 overview — Aug 18 (Tier 1)
   - https://wago.tools/db2/CurrencyTypes?build=12.1.0.69214      # Mistcrest names/IDs 3437-3441 + upgrade bands (Tier 1 game data — the floor)
   - https://www.method.gg/guides/prey-in-wow-midnight-season-2   # S2 target names, Ral'kala relic cost, Coiled Nightmares achievement (Tier 3, corroboration)
+  - https://worldofwarcraft.com/en-us/news/24304162        # 12.1.5 content update notes, PREY — catch-up + Soul-use restriction (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1  # 2026-11-24 hotfix — Nightmare Prey Equipment Cache drops 1 Ascendant Venomstone (Tier 1)
+  - knowledge/_meta/patch-notes/12.1.5.md
   - knowledge/endgame/prey.md
 confidence: medium
 ---
@@ -102,18 +105,20 @@ creature damage, so an S1-comfortable hunt is not automatically the same fight �
   not this solo row's business; it is the reason to keep a group handy on the isle. Its
   guaranteed drops are *reported* to include **Champion Mistcrests** — the crest name and
   band are Tier-1 game data (currency **3439**), but **the drop claim itself is Tier 3**.
-- **Afflicted / Tormented Souls** drop from **Tier 6+ Bountiful Delves** and **accelerate an
-  active Nightmare hunt**, plus grant bonus **Champion-track** (Afflicted) / **Hero-track**
+- **Afflicted / Tormented Souls** drop from **Tier 6+ Bountiful Delves** and are used
+  **between hunts** — since 12.1.5 they **cannot be used while a hunt is active** — granting bonus **Champion-track** (Afflicted) / **Hero-track**
   (Tormented) equipment, **once per week per character**. That makes `delve-bountiful.md` a
   *prerequisite* to running Prey efficiently, not a parallel chore — and it is the one
   **solo** Hero-track equipment grant outside a delve's own rewards.
   ⚠ **The delve drops them only once the Prey Journey has unlocked them** — Tier 1 states the
   Journey grants the ability to collect Souls from delves; the ranks (**4** Afflicted, **9**
   Tormented) are **Tier 3 and uncorroborated**. So the Hero-track piece is gated behind Prey
-  progress, not delve progress, and the account-wide 4-hunt allowance means rank 9 is roughly
-  nine weeks of full-value hunts (`../../endgame/prey.md`).
+  progress, not delve progress (`../../endgame/prey.md`).
 - **Season 2 Prey Journey track: 10 levels** (vendors Construct Ali'a and Construct V'anore
   at Astalor's Sanctum, Silvermoon; track viewable in the Adventure Guide, Shift+J).
+  **12.1.5 catch-up (live 2026-10-13):** below **Rank 4**, *every* hunt gives **4000 Journey
+  — a full rank** (in place of the first-four-hunts-a-week bonus); at **Ranks 4–9**, each of
+  the **first four hunts a week** gives **2000**. A late starter reaches Rank 4 in four hunts.
 - **Anguish costs for housing items are substantially cut**, for both S1 and S2 items — so
   a stockpiled Anguish balance buys noticeably more than the KB's old prices imply.
 
@@ -123,7 +128,10 @@ The forced hunt gear piece is a **Champion-track** roll (S2 Champion, 292 floor)
 tier S1 paid, so it deflates for a geared main exactly as it did last season and the
 slot-target R will discount it fast. The durable reason to keep running Prey is the **Journey
 track terminal** (10 ranks of decor, cosmetics, mounts), **Ral'kala's rare drops**, and the
-cheaper Anguish spend — not the weekly gear roll.
+cheaper Anguish spend — not the weekly gear roll. Since the 2026-11-24 hotfix the
+**Nightmare Prey champion chest (Equipment Cache) also drops 1 Ascendant Venomstone** — the
+12.1.5 currency that raises a fully upgraded S2 weapon, trinket or necklace (10 per item;
+`../../endgame/ascendant-venomstones.md`).
 
 The S1 draw was **Nightmare → Ascendant Voidshards** (weapon/trinket overcap mats,
 `../../systems/void-forge.md`). The 12.1 notes don't mention the Void Forge at all, so that
@@ -134,5 +142,6 @@ Full system detail: `../../endgame/prey.md`.
 
 ## Changelog
 
+2026-12-19 — 12.1.5 Prey catch-up and the between-hunts Soul rule; Nightmare champion chest drops an Ascendant Venomstone (2026-11-24).
 2026-09-15 — Season 2 is live; the pre-season section is gone and `gate` moved to `manual` (the S2 weekly's quest ID is still unknown).
 2026-08-17 — S2 Nightmare Prey pays Champion track and so did S1; this row previously called it a tier drop from a Hero roll.

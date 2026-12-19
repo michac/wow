@@ -1,9 +1,9 @@
 ---
 title: The Venomous Abyss (Raid — Midnight Season 2, added 12.1) — STUB
-patch: 12.1
+patch: 12.1.7
 build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/en-us/news/24294062/ (tier 1 — Venomous Abyss raid preview)
   - https://worldofwarcraft.com/en-us/news/24294369 (tier 1 — Midnight Season 2 overview)
@@ -11,19 +11,20 @@ sources:
   - https://us.forums.blizzard.com/en/wow/posts/29833350 (tier 1 — end of S1 / start of S2 information)
   - Blizzard Game Data API, journal-instance/1320 "The Venomous Abyss", namespace static-12.1.0 (tier 1 — instance + encounter IDs)
   - wago.tools CurrencyTypes DB2 @ 12.1.0.69214, currency IDs 3437–3441 (tier 1 — Mistcrest upgrade bands; raw/wago/CurrencyTypes-12.1.0.69214.csv)
+  - https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-hall-of-fame-is-closing-soon/2380548/1 (tier 1 — Hall of Fame full, closed at the 2026-10-13 reset)
+  - https://worldofwarcraft.com/en-us/news/24304162 (tier 1 — 12.1.5 Content Update Notes: The Unbinding of Kith'ix, Ascendant Venomstones)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1 (tier 1 — Ascendant Venomstone drop quantities, hotfix 2026-11-24)
 confidence: medium
 ---
 
 # The Venomous Abyss
 
-> ⚠ **NOT OPEN YET.** Written on patch day (**2026-08-11**), a week before the
-> raid exists. **The raid opens with maintenance the week of 2026-08-18**, when
-> Midnight Season 2 begins; 12.1 shipped on Aug 11 in a **pre-season** state
-> with no raid available. Everything below is from Tier-1 Blizzard previews,
-> patch notes and game data (journal + DB2) — **nothing here has been seen in
-> game**. Boss *names*, encounter IDs, room grouping and a set of *named*
-> mechanics (via achievement criteria) are known; full ability lists, routes and
-> loot tables are not. Re-source after Aug 18 (see `## TODO`).
+> ⚠ **Still a stub.** The raid has been open since **2026-08-18** (all Raid Finder
+> wings and Story Mode since 2026-09-08), but this file was written before launch
+> from Tier-1 previews, patch notes and game data (journal + DB2) and has not been
+> filled in since. Boss *names*, encounter IDs, room grouping, a set of *named*
+> mechanics (via achievement criteria) and the post-launch hotfixes are here;
+> full ability lists, routes and observed loot are not (see `## TODO`).
 
 The **8-boss** Midnight **Season 2** raid, added in patch **12.1 "Curse of
 Ula'tek"**. Located on **The Coiled Isle**, level **90**. The raid ends with
@@ -38,7 +39,6 @@ lockout. Raid Finder **minimum item level: 273**.
 
 | Date | What opens |
 |------|-----------|
-| 2026-08-11 (12.1 launch) | **Nothing** — pre-season week, no raid |
 | week of 2026-08-18 | **Normal / Heroic / Mythic** (all 8 bosses) + **Raid Finder Wing 1** |
 | week of 2026-08-25 | Raid Finder **Wing 2** + **Story Mode** |
 | week of 2026-09-01 | Raid Finder **Wing 3** |
@@ -152,6 +152,11 @@ What *is* known:
   **Very Rare** items and loot from the **penultimate and final bosses**, which
   are **Myth 9** whether they came from the boss or the vault.
   See `endgame/great-vault.md`.
+- **Ascendant Venomstones** (from 2026-10-20, after Orin's "Ascending with
+  Venomstones" quest) drop from every **Heroic** and **Mythic** boss here:
+  **2 per Heroic boss, 4 per Mythic boss** (hotfix 2026-11-24). **10** at the
+  Catalyst in Silvermoon raise the item level of a fully upgraded S2 Hero / Myth /
+  max-quality Tidal crafted weapon, trinket or necklace. See `../great-vault.md`.
 - **Nebulous Voidcore** raid re-roll now costs **1** (was 2), but Voidcore bonus
   rolls are **not available in the first Season 2 Great Vault** — they arrive the
   week of **2026-08-25** and need at least 3 vault panes unlocked.
@@ -164,7 +169,8 @@ What *is* known:
 - **"Venom's End"** (title) — the reward on *Mythic: Ula'tek*, defeat **Ula'tek
   on Mythic**.
 - **"Famed Slayer of Ula'tek"** (title) — *Hall of Fame: Ula'tek*, the first
-  **200 guilds** world-wide to kill Mythic Ula'tek.
+  **200 guilds** world-wide to kill Mythic Ula'tek. **No longer obtainable**: the
+  Hall of Fame filled and closed to further entries at the **2026-10-13** reset.
 - **Ula'took** (battle pet) — the reward on **"No Egg Scramble"**: *defeat
   Ula'tek before the Greasy Hatchling breaks*, on **Normal difficulty or
   higher**.
@@ -199,25 +205,25 @@ before the next tier releases.
 
 *(Achievement names are transcribed from the Tier-1 preview, which contains
 several obvious typos in boss names — "Ssorak", "Ulatek", "Unnerving Fication".
-Confirm exact strings against the in-game achievement UI after Aug 18.)*
+Confirm exact strings against the in-game achievement UI.)*
 
 ## See also
 
+- `the-unbinding-of-kithix.md` — **The Unbinding of Kith'ix** (12.1.5, live
+  2026-10-13), the single-boss raid **hidden beneath the Venomous Abyss**, fought
+  with Lady Liadrin; Ula'tek's defeat weakened the bindings on the C'Thraxxi general.
 - `overview.md` — the raid lineup, updated for 12.1. It carries this raid's
   journal/encounter IDs, the same unlock schedule, and the **per-difficulty
   track ladder** pointed at under *Loot*.
 - `endgame/lairs.md` — **Tidebound Grotto**, the new instanced world-boss format
-  that opens alongside this raid (World difficulty was already live in the
-  pre-season week).
+  that opened alongside this raid.
 - `systems/coiled-isle.md` — the zone this raid sits in.
 - `_meta/changelog-12.1.md` — the 12.1 change ledger.
 
 ## TODO
 
-This file is a **day-1 stub**. It was written on 2026-08-11 from Blizzard
-previews and game data; Tier-3 guides (Icy Veins, Wowhead) had not been updated
-because the raid did not exist yet. Fill it in **on or after 2026-08-18** from,
-in order:
+This file is a **day-1 stub**, written on 2026-08-11 from Blizzard previews and
+game data before the raid opened. Fill it in from, in order:
 
 1. **Tier 1 — game data.** `wowkb.blizzard journal-encounter <id>` for each of
    the eight encounter IDs tabled above — this is the outstanding pull, and it
@@ -242,5 +248,5 @@ difficulty-to-track mapping), **each encounter's ability list and any strategy**
 notable trinkets/weapons, and the class-set piece-to-boss mapping. Once the drop
 bands are confirmed against live drops, add them to `_meta/moving-values.md`
 beside the existing LFR-minimum row (Sporefall's band row is the model), confirm
-or correct `overview.md`'s inferred mapping against them, and drop the "NOT OPEN
-YET" banner + the `— STUB` title suffix.
+or correct `overview.md`'s inferred mapping against them, and drop the stub
+banner + the `— STUB` title suffix.

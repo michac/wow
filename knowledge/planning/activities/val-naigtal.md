@@ -17,9 +17,9 @@ yields:
     - { track: veteran, ilvl: 279, targeted: true, slots: [all] }    # 750 Field Accolades → slot-SPECIFIC S2 Veteran Void-Touched Cache (Bind-on-Pickup): YOU pick the weak slot. Landing = Veteran 1/6 = 279 (track step inferred from the S2 ladder; Tier 1 states the tier, not the ilvl)
     - { track: adventurer, ilvl: 276, chance: 0.5, slots: [all] }    # rare / WQ / elite Warbound-until-Equipped drop on HEROIC World Tier = S2 Adventurer 4/6 = 276; on Normal WT it lands 1/6 = 266. Random slot.
 time_blocks: 2
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.com/en-us/news/24293281   # 12.1 "Curse of Ula'tek" Content Update Notes — VAL AND NAIGTAL / VOID-TOUCHED CACHES (Tier 1)
   - https://wago.tools/db2/CurrencyTypes?build=12.1.0.69214   # Mistcrest currency IDs 3437-3441 + upgrade bands (Tier 1 game data)

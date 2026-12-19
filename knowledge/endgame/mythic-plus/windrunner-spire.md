@@ -1,8 +1,8 @@
 ---
 title: Windrunner Spire — Midnight S1 M+ dungeon guide (historical)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://www.method.gg/guides/dungeons/windrunner-spire        # upd. 2026-03-23
   - https://www.icy-veins.com/wow/windrunner-spire-dungeon-guide   # upd. 2026-06-15 (12.0.7)

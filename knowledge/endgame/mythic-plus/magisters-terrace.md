@@ -1,8 +1,8 @@
 ---
 title: Magisters' Terrace — Midnight S1 M+ dungeon guide (rotated out for S2)
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources:
   - https://www.method.gg/guides/dungeons/magisters-terrace
   - https://www.icy-veins.com/wow/magisters-terrace-dungeon-guide

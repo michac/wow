@@ -1,19 +1,22 @@
 ---
 title: Priest Holy — Talents & Builds (Midnight S1)
-patch: 12.0.7
-fetched: 2026-07-11
-reviewed: 2026-07-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - https://www.method.gg/guides/holy-priest/talents  # tier 3, upd. 2026-06-16
   - https://www.method.gg/guides/holy-priest  # tier 3, 2026-06-16
   - https://www.icy-veins.com/wow/holy-priest-pve-healing-rotation-cooldowns-abilities  # tier 3, 12.0.7
+  - https://worldofwarcraft.com/en-us/news/24304162  # tier 1, 12.1.5 patch notes
+  - knowledge/_meta/patch-notes/12.1.5.md  # tier 1, Holy: Holy Celerity / Ultimate Serenity swap
   - knowledge/classes/priest/holy/talents.md  # tier 1, Blizzard talent-tree API @ 12.0.7.67808
 confidence: medium
 ---
 
-> ⚠ **NOT RE-VERIFIED FOR 12.1 (as of 2026-08-11).** This file still describes
-> **Midnight Season 1 / patch 12.0.7** and its `patch:`/`reviewed:` stamps are
-> deliberately left at that, because nobody checked its claims against 12.1.
+> ⚠ **ONLY PARTLY RE-VERIFIED FOR 12.1.** The 12.1.7 pass (2026-12-19) applied the
+> one change the 12.1.x notes name for this file (Ultimate Serenity / Holy
+> Celerity node swap, 12.1.5); the rest still describes **Midnight Season 1 /
+> patch 12.0.7** and has not been checked against 12.1.
 > Patch **12.1 "Curse of Ula'tek"** went live 2026-08-11 and changed things that
 > affect **every** spec:
 >
@@ -76,9 +79,11 @@ Holy Word: Chastise, Apotheosis, Divine Hymn, Prayer of Healing**. On top:
 - **Benediction** (apex active, node 12,19) — take **all three baseline points**
   for a ~12% healing increase; the **4th point is optional** (adds cooldown
   potency). High priority.
-- **Ultimate Serenity** (11,18) — merges Sanctify's group effect into
-  **Holy Word: Serenity**, consolidating your two big Holy Words into one
-  stronger heal. Core of the Archon "Serenity" build and the M+ build.
+- **Ultimate Serenity** (9,20 — swapped with Holy Celerity in 12.1.5, so it
+  now sits above the second gate and costs less pathing to reach) — merges
+  Sanctify's group effect into **Holy Word: Serenity**, consolidating your two
+  big Holy Words into one stronger heal. Core of the Archon "Serenity" build and
+  the M+ build.
 - **Lightweaver** (11,17) — Flash Heal buffs the next Prayer of Healing; strong
   but **requires management** (never cast Prayer of Healing without a stack).
 - **Divine Image** (11,19) — summons a Naaru that mirrors your Holy Words;

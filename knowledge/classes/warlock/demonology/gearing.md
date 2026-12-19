@@ -1,9 +1,11 @@
 ---
 title: Demonology Warlock — gearing (stats, trinkets, tier set, consumables) (Midnight S2)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-22
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts.json?category_id=171  # Tier 1 blue tracker — "Class Tuning Incoming – August 18" (posted 2026-08-15), archived verbatim in _meta/patch-notes/12.1.md; Venomous Abyss Implode 350/315
+  - https://maxroll.gg/wow/resources/midnight-season-2-tier-sets  # maxroll.gg, Tier 3, updated 2026-10-20 — S2 set text
   - https://worldofwarcraft.com/en-us/news/24293281  # 12.1 "Curse of Ula'tek" content update notes, Tier 1
   - https://worldofwarcraft.com/en-us/news/24294369  # Midnight Season 2 overview, Tier 1
   - https://maxroll.gg/wow/class-guides/demonology-warlock-raid-guide  # maxroll.gg, Tier 3, updated 2026-08-11
@@ -98,10 +100,12 @@ not move the priority across the season boundary. Secondaries are fairly flat �
 
 ## Tier set — Midnight Season 2
 
-Verbatim from maxroll (sim-verify):
+From maxroll (updated 2026-10-20); the Implode percentages are the Tier-1 Aug 18 tuning values (`_meta/patch-notes/12.1.md`, "Class Tuning Incoming – August 18"):
 
 - **2-Set:** [Wild Imp](https://www.wowhead.com/spell=104317) damage increased by 10%. [Implosion](https://www.wowhead.com/spell=196277) damage increased by 20%.
-- **4-Set:** When their energy depletes, [Wild Imps](https://www.wowhead.com/spell=104317) have a 20% chance to fling themselves at their target and [Implode](https://www.wowhead.com/spell=196277) at 250% effectiveness to their main target and 225% effectiveness to other targets.
+- **4-Set:** When their energy depletes, [Wild Imps](https://www.wowhead.com/spell=104317) have a 20% chance to fling themselves at their target and [Implode](https://www.wowhead.com/spell=196277) at **350% effectiveness to their main target and 315% effectiveness to other targets**.
+
+Label conflict, not yet resolved from game data: Blizzard's Aug 18 post calls the Implode-proc bonus the **"Venomous Abyss 2-set"**, and maxroll lists it as the **4-set**. The percentages agree in both sources. Which slot it is (2pc or 4pc) matters when you are deciding whether to run 2pc or 4pc, so check the set tooltip in game or the wago `ItemSetSpell` DB2 before you rely on it.
 
 See [Midnight Season 2 Tier Sets](https://maxroll.gg/wow/resources/midnight-season-2-tier-sets).
 ### ⚠ The Season 1 set bonuses are STILL ACTIVE in Season 2
@@ -333,5 +337,7 @@ and combat potions are also now trackable and pingable on the Cooldown Manager.
       exist; the figures removed from "Stat priority" above were Season 1.
 
 ## Changelog
+
+2026-12-19 — The Aug 18 tuning raised the S2 Implode proc from 250%/225% to 350%/315%. Blizzard's post calls that bonus the 2-set and maxroll lists it as the 4-set, which is still unresolved.
 
 2026-08-22 — Gems section rewritten. The old entry flagged maxroll's Flawless Quick Amethyst as suspicious "because a Haste gem sits oddly against Mastery ≈ Crit > Haste". That reasoning was wrong: the STONE carries the larger stat (Amethyst = Mastery), so Quick Amethyst is a mastery gem. Added the full stone/adjective mapping, the 278-vs-295 quality split, and the three unresolvable S2 Amani gems.

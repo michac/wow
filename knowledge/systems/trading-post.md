@@ -1,8 +1,8 @@
 ---
 title: Trading Post & Trader's Tender
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-09-02
-reviewed: 2026-09-02
+reviewed: 2026-12-19
 sources:
   - https://worldofwarcraft.blizzard.com/en-us/news/24294061/
   - https://warcraft.wiki.gg/wiki/Trader%27s_Tender

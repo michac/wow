@@ -1,10 +1,14 @@
 ---
 title: Professions & Spark Crafting (Midnight)
-patch: 12.1
-build: 12.1.0.69214
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868            # 12.1.7 Content Update Notes — Patron Order cooldowns, Deftness (Tier 1)
+  - https://worldofwarcraft.com/en-us/news/24304162            # 12.1.5 Content Update Notes — Delve recipe drops, pre-Midnight decor cost (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/1  # Hash'ey Battle Art max ilvl 344 (hotfix 10/14) (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/t/some-people-can-get-3-sparks-this-week-and-others-only-2/2335523/2  # spark cap 4 from Aug 18 (Tier 1)
   - https://worldofwarcraft.blizzard.com/en-us/news/24293963   # Coiled Isle — Zul'jarra renown recipes, Tokka's Crew, Er'inye vendor (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281            # 12.1 Content Update Notes — dye streamline (Tier 1)
   - https://news.blizzard.com/en-us/article/24295090           # 12.1 pre-season details — "Crafting Sparks will also begin dropping" (Tier 1)
@@ -40,8 +44,12 @@ Icy Veins' spark guide was restamped "updated for Midnight Season 2 launch" on
   Sparks will also begin dropping during the pre-season."*). Acquisition is
   otherwise the same shape as S1 — a capped weekly from **Lady Liadrin** plus
   catch-up — but the exact S2 quest list is **not** in the Tier-1 notes.
-  @verify-ingame: read Liadrin's weekly options and the seasonal spark cap on
-  or after 2026-08-18.
+- **Spark cap: 4 at the 2026-08-18 reset** (Tier 1 blue post, 2026-08-14: the
+  maximum number of Sparks was brought to 4 with the Aug 18 weekly reset, after
+  some players could hold 3 and others only 2). Missing Sparks of Tides were
+  restored by hotfix (2026-08-25 → 2026-09-15). The cap after that week is not
+  published at Tier 1. @verify-ingame: read Liadrin's weekly options and the
+  current seasonal spark cap.
 - **Season 2 gear runs ilvl 269 → 334** across the five tracks — this is the
   Tier-1 floor, derived from the `CurrencyTypes` DB2 Mistcrest upgrade bands at
   build 12.1.0.69214 (`_meta/moving-values.md`). ⚠ Icy Veins' S2 item-level
@@ -148,6 +156,19 @@ treat as corroborate-before-quoting:
 - New Blacksmithing alloy **Odious Alloy** (Umbral Tin Ore + Luminant Flux +
   Refulgent Copper Ingot); Enchanting's **Enchant Weapon — Rite of the Hash'ey**
   is the enchant behind the R5 formula above.
+- **Ancient Hash'ey Battle Art** (glove enchantments) — max item level **344**
+  (Tier 1 hotfix 2026-10-14). Effects only trigger inside Delves and The
+  Labyrinth of Kindo'jan, and since 2026-10-20 they can be applied to Warbound
+  Until Equipped items.
+
+## Patch changes (12.1.5 / 12.1.7)
+
+- **12.1.7:** Patron Orders requesting a recipe with a cooldown **no longer
+  trigger that cooldown** when you complete the order. Midnight Herbalism's
+  **Bountiful Harvests** and Midnight Mining's **Plentiful Ores** specializations
+  grant **more Deftness** (Tier 1 notes; no number published).
+- **12.1.5:** higher **recipe drop rates in Delves**; **all crafted decor from
+  pre-Midnight professions costs less** (Tier 1 notes).
 
 ## Profession knowledge reset (12.1)
 
@@ -359,7 +380,7 @@ reagents. It does not touch Blacksmithing/Engineering recipes.
 - [ ] **S2 crafted-gear ilvl brackets + Spark of Tides costs** — not published
       at Tier 1. Open a spark recipe after 2026-08-18 and read the optional
       reagents + quality ladder. (Also: Liadrin's S2 weekly spark options and
-      the seasonal cap.)
+      the current seasonal cap — it was 4 at the 2026-08-18 reset.)
 - [ ] **Jan'sari knowledge-tome prices** — Tier-4 quote is 750 Voidlight Marl
       + 75/150 matching Artisan Moxie; confirm at the vendor at R6.
 - [ ] **Profession knowledge reset** — confirm the reset control exists in the

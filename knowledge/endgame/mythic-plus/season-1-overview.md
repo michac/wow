@@ -1,9 +1,10 @@
 ---
 title: Midnight Season 1 Mythic+ Overview (historical)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/t/season-1-mythic-01-and-1-rewards-arriving-this-week/2350346/1
   - https://us.forums.blizzard.com/en/wow/t/m-umbral-champion-and-umbral-hero-scores-updated-august-10/2333001/1
   - https://us.forums.blizzard.com/en/wow/posts/29833350
   - https://www.icy-veins.com/wow/midnight-mythic-season-1-guide
@@ -27,25 +28,27 @@ confidence: high
 Season 1 ran **2026-03-17 → 2026-08-11**; M+ itself unlocked the week of
 **2026-03-24**. Roughly 21 weeks.
 
-## Final title cutoffs (US region)
+## Final title cutoffs
 
-Calculated when realms went into maintenance the week of Aug 11. Blizzard
-published a running "moving target" thread through the last weeks of the
-season; these are the **final** posted values (posted 2026-08-04, last updated
-2026-08-10) — Tier 1, Blizzard CM post.
+Calculated when realms went into maintenance the week of Aug 11. These are the
+**final** values from Blizzard's "Season 1 Mythic+ 0.1% and 1% Rewards Arriving
+This Week" post (2026-09-15) — Tier 1, Blizzard CM post; rewards were distributed
+in that week's maintenance.
 
-| Title | Bracket | US rating |
+| Region | **Umbral Champion: Midnight Season One** (top 1%) | **Umbral Hero: Midnight Season One** (top 0.1%) |
 |---|---|---|
-| **Umbral Champion: Midnight Season One** (top 1%) | top 1% of region | **3960** |
-| **Umbral Hero: Midnight Season One** (top 0.1%) | top 0.1% of region | **4211** |
+| NA | **3935** | **4185** |
+| EU | 3981 | 4204 |
+| KR | 4019 | 4257 |
+| TW | 4059 | 4280 |
+| CN | 4012 | 4256 |
 
 Umbral Champion also rewarded an exclusive mount (per the 12.0.5 achievement
-text). Cutoffs are **per region** — only the US figures were captured here;
-EU/KR/TW had their own thread and their own numbers.
+text). Cutoffs are **per region**.
 
-⚠️ Beware stale secondary reporting: several Tier-3/4 articles from **2026-08-06**
-still quote **3915 / 4184**, which was an intermediate snapshot, not the final
-number. The Blizzard forum thread above supersedes them.
+⚠️ Beware stale reporting: the in-season "moving target" thread (last updated
+2026-08-10) and Tier-3/4 articles from August quote earlier snapshots — none
+of those is the final number; the Sep 15 post above supersedes them.
 
 ## Dungeon pool (8) — all rotated OUT for Season 2
 
@@ -162,4 +165,5 @@ Normal / Heroic / Mythic 0) — just not as M+ route notes.
 
 ## Changelog
 
+2026-12-19 — final cutoffs were recorded as 3960/4211 (US) from the Aug 10 moving-target thread; the Sep 15 final post is NA 3935/4185.
 2026-08-17 — whether the S1 affix ladder carries into S2 is unsettled (see affixes.md); this file previously asserted, unsourced, that it does not carry forward unchanged.

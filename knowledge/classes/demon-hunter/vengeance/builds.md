@@ -1,9 +1,10 @@
 ---
 title: Vengeance Demon Hunter — Talents & Builds (Midnight 12.1)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-october-6/2336376/1  # tier 1, rolling hotfix thread — Sep 22 Vengeance Aldrachi Reaver buffs (Art of the Glaive 15/30%, Reaver's Glaive +25%, Reaver's Mark 8%); verbatim in ../../../_meta/patch-notes/12.1.md
   - https://worldofwarcraft.com/en-us/news/24293281  # tier 1, 12.1 "Curse of Ula'tek" Content Update Notes — CLASSES ▶ DEMON HUNTER ▶ Vengeance
   - ../../../_meta/patch-notes/12.1.md  # tier 1, verbatim archive of the above (Vengeance block + the four global CLASSES changes)
   - ./talents.md  # tier 1, generated from Blizzard Game Data API + wago Trait* DB2 @ 12.1.0.68914 — node rows/cols, choice pairs, Sigil of Chains verified ABSENT
@@ -90,8 +91,9 @@ live tooltip. @verify-ingame
 - **Aldrachi Reaver** — the **Reaver's Glaive** empower cycle. Consuming 20 Soul
   Fragments, or casting Sigil of Spite, converts your next Throw Glaive into
   **Reaver's Glaive**, which enhances your next **Fracture** and **Soul Cleave**:
-  the first enhanced cast deals **+10%**, the second **+20%**. **Reaver's Mark**
-  puts a **7% damage-taken debuff for 20s, max 2 stacks**, on the target (an
+  the first enhanced cast deals **+15%**, the second **+30%** (Reaver's Glaive
+  itself also hits 25% harder since the Sep 22 hotfix). **Reaver's Mark**
+  puts an **8% damage-taken debuff for 20s, max 2 stacks**, on the target (an
   extra stack when the enhanced cast follows Soul Cleave). **Aldrachi Tactics**
   shatters an extra fragment on the second enhanced ability; **Thrill of the
   Fight** (after consuming both enhancements) gives **+30% next Reaver's Glaive

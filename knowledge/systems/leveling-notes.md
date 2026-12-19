@@ -1,9 +1,10 @@
 ---
 title: Leveling Notes — Midnight Alt & Endgame Path
-patch: 12.1
-fetched: 2026-08-25
-reviewed: 2026-08-25
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24317868  # 12.1.7 notes — Turbulent Timeways (again), Lorewalking (Tier 1)
   - https://worldofwarcraft.com/en-us/news/24293281
   - https://warcraft.wiki.gg/wiki/Timewalking_Campaigns
   - https://warcraft.wiki.gg/wiki/Experience_Eliminated
@@ -31,15 +32,17 @@ data works* (level vs required level, gating, how to fetch it reliably).
 
 | Levels | Content | Notes |
 |--------|---------|-------|
-| 10–70  | **Chromie Time** — nine timelines: The Cataclysm, Portal to Outland, Fall of the Lich King, Wilds of Pandaria, Draenor, The Legion Invasion, Battle for Azeroth, Shadowlands, Dragonflight (recommended) [client 2026-12-17] | Scales every old zone from vanilla through Shadowlands to 81, whichever timeline you pick, and limits the dungeon finder to that timeline's dungeons (see `zone-scaling.md` § In Chromie Time) [client 2026-12-19]. The exit level is disputed: the wiki says 12.0.1 moved it to 81, and `C_PlayerInfo.CanPlayerEnterChromieTime` reads true on a level-90 character. @verify-ingame (talk to Chromie on a level 71+ character) |
-| **70** | **Chromie Time ends** | Past 70 you leave Chromie Time. Old-expansion quests (e.g. Dragonflight) now award **trivial XP** — this is expected, not a bug. |
+| 10–80  | **Chromie Time** — nine timelines: The Cataclysm, Portal to Outland, Fall of the Lich King, Wilds of Pandaria, Draenor, The Legion Invasion, Battle for Azeroth, Shadowlands, Dragonflight (recommended) [client 2026-12-17] | Scales every old zone from vanilla through Shadowlands to 81, whichever timeline you pick, and limits the dungeon finder to that timeline's dungeons (see `zone-scaling.md` § In Chromie Time) [client 2026-12-19]. The exit level is disputed: the wiki says 12.0.1 moved it to 81, and `C_PlayerInfo.CanPlayerEnterChromieTime` reads true on a level-90 character. @verify-ingame (talk to Chromie on a level 71+ character) |
+| **80 / 81** | **Chromie Time ends** (exit level disputed, see the row above) | Past 70 the original Dragon Isles zones go grey even inside Chromie Time, because Chromie Time leaves the Dragon Isles bands alone (10–70; the 10.1–10.2 zones 10–80). Their quests award **trivial XP**. This is expected, not a bug. |
 | 70–80  | **The War Within** campaign | Most-recently-tuned, linear; the smooth path 70→80. |
 | **78** | Midnight intro unlocks | You *can* peel into Midnight at 78 instead of finishing TWW to 80. |
 | 80–90  | **Midnight** zones/campaign | Adventure Mode scales all Midnight content to your level. |
 
-> **Symptom → cause:** "Chromie Time stopped giving good XP around 71–77" =
-> you aged out of Chromie Time at 70. The fix is to move to War Within / Midnight
-> content, not to toggle anything.
+> **Symptom → cause:** "Chromie Time stopped giving good XP around 71–77" means
+> you are questing in the original Dragon Isles zones, which top out at 70 in or out
+> of Chromie Time. Vanilla-through-Shadowlands zones scale to 81 in Chromie Time and
+> don't do this. The fix is to move to the 10.1–10.2 Dragon Isles zones, an older
+> timeline, War Within or Midnight content. Toggling anything won't help.
 
 ## Locking XP — Experience Eliminated
 
@@ -114,22 +117,19 @@ itself was not touched** — the baseline it multiplies was.
   > practice — a player on this account **could not find or start the TWW
   > campaign at all** and skipped 70→80 entirely (see next bullet). The
   > auto-offer may not reliably fire. Verify in-game before repeating as fact. @verify-ingame
-- **70→80 without TWW — available again in a Timewalking bonus week.**
+- **70→80 without TWW: Timewalking, live every week during Turbulent Timeways.**
   Timewalking dungeon spam gives large XP and needs no TWW campaign start; it is
-  the route this account used to clear the last few levels to 80. Turbulent
-  Timeways V (the six-week special event) ended 2026-08-11, but the **ordinary
-  weekly-bonus Timewalking rotation resumed** — **Northrend/Wrath Timewalking is
-  live 2026-08-25 → 09-01**, and a **Midnight Dungeon Event** week follows
-  Sep 8 → Sep 15. So this route is usable **in a TW week, not every week**;
-  check the in-game calendar first. The mechanic: 4 TW dungeons grants
-  **Mastery of Timeways, +30% XP** to kills and quest turn-ins for 3h, stacking
-  with other XP buffs — bank quest turn-ins and hand them in under it.
-  See `endgame/world-events.md` (§ Timewalking).
-  > **Live 70→80 options as of 2026-08-25:** a **Timewalking bonus week** when one
-  > is up (Wrath TW is up now), the TWW campaign (bullet above), or Khaz Algar
-  > questing / dungeons outside Chromie Time. **Turbulent Timeways V** specifically
-  > is over — don't take a "Turbulent Timeways is running" line from any other file
-  > as current; `endgame/world-events.md` is the one to trust on this event.
+  the route this account used to clear the last few levels to 80. **Turbulent
+  Timeways is running again in 12.1.7**: eight weeks from **2026-12-01**, so it
+  ends around **2027-01-26** (Tier 1, 12.1.7 notes). Each TW dungeon grants
+  **Knowledge of the Timeways**, a 5% stacking buff. After four dungeons it
+  becomes **Mastery of Timeways, +30% XP** for the rest of the buff (3h), stacking
+  with other XP buffs, so bank quest turn-ins and hand them in under it. After the
+  event ends, this route is back to the ordinary weekly-bonus TW rotation (a TW
+  week, not every week). Check the in-game calendar.
+  > **Live 70→80 options as of 2026-12-19:** Timewalking under Turbulent Timeways
+  > (through ~2027-01-26), the TWW campaign (bullet above), or Khaz Algar questing /
+  > dungeons outside Chromie Time.
 - **Midnight (80→90):** pick up **"Midnight"** (quest **91281**) from **Lady
   Liadrin** (Dornogal / Stormwind / Orgrimmar), then use the same **"I have heard
   this tale before"** dialogue to skip the **Sunwell intro** and portal to
@@ -139,6 +139,16 @@ itself was not touched** — the baseline it multiplies was.
 - **One more alt skip, new in 12.1:** the **Omnium Folio introduction questline is
   now account-skippable** once any one character has completed it — a fresh 90 no
   longer re-runs the intro to reach the system. Details: `systems/omnium-folio.md`.
+
+## Lorewalking (12.1.7)
+
+**Apprentice Lorewalker Li Li Stormstout** in Stormwind, Orgrimmar or Silvermoon
+runs four story replays (Jaina, Thrall, Titans, Tyr) for characters **level 10
+and up**. They are **repeatable** as often as you like. While a Lorewalk is active
+you **can't take or progress any other quest**, so pause it before you go back to
+leveling quests. Starting a different story before you finish one resets your
+progress (Tier 1, 12.1.7 notes). The notes don't say whether it awards XP, so
+don't plan a leveling route around it.
 
 ## Follow the Arrow (FTA) — route structure
 

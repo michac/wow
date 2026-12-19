@@ -12,9 +12,9 @@ gate: { type: event_active, match: "Darkmoon Faire" }
 reward: { type: [currency, collectible, power], detail: "Darkmoon tokens → mounts/pets/heirlooms/transmog; +5 profession skill; +10% rep/XP WHEE! buff" }
 time_blocks: 1
 urgency: 1.5
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-11
-reviewed: 2026-08-11
+reviewed: 2026-12-19
 sources: ["yt:rliFXbEHghU", "https://www.wowhead.com/event=479/darkmoon-faire", "https://boostmatch.gg/blog/wow/articles/wow-midnight-darkmoon-faire-complete-guide"]
 confidence: medium
 ---

@@ -1,9 +1,10 @@
 ---
-title: Demon Hunter Devourer — Talents & Builds (12.1 pre-season; S2 opens Aug 18)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+title: Demon Hunter Devourer — Talents & Builds (12.1.7, Midnight Season 2)
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162  # tier 1, 12.1.5 notes (talent reshuffle, Void-Scarred rework; archived: _meta/patch-notes/12.1.5.md)
   - https://worldofwarcraft.com/en-us/news/24293281  # tier 1, 12.1 "Curse of Ula'tek" content update notes (archived: _meta/patch-notes/12.1.md)
   - https://www.icy-veins.com/wow/devourer-demon-hunter-pve-dps-spec-builds-talents  # tier 3, upd. 2026-08-10, explicitly 12.1 (Void-Scarred loadouts)
   - https://maxroll.gg/wow/class-guides/devourer-demon-hunter-raid-guide  # tier 3, upd. 2026-08-11, 12.1 (captured verbatim as maxroll-raid.md)
@@ -55,7 +56,7 @@ Blizzard rebalanced Devourer *away from* the Void Metamorphosis window
 inside Meta" is no longer the whole game. Out-of-Meta throughput is now a much
 larger share of the damage, which is exactly the axis **Void-Scarred** builds on
 (Enduring Torment: +20% Mastery effectiveness outside demon form; Monster
-Rising: +15% Intellect outside demon form) — see the contested hero-tree call
+Rising: +10% Intellect outside demon form as of 12.1.5) — see the contested hero-tree call
 below.
 
 **Global 12.1 changes that touch build/utility picks:** player health **+25%**
@@ -66,6 +67,26 @@ now wait 20s, not 16, before a CC category returns to full duration, so repeat
 class-tree CC (Imprison / Sigil of Misery / Void Nova) comes back to full
 strength *later*, not sooner;
 interrupts now show a **"missed"** visual + sound when the target was not casting.
+
+## What 12.1.5 changed (2026-10-13)
+
+Tier 1, 12.1.5 notes (archived in `_meta/patch-notes/12.1.5.md`):
+
+- **Talents moved.** Blizzard said the final gate was too crowded. **The Hunt** and
+  **Eradicate** moved from the final-gate capstones to the **middle gate**, and other
+  talents took their old spots. So any loadout string from before 2026-10-13 encodes
+  the old tree (see the loadouts section).
+- **Soulforged Blades**: Hungering Slash and Voidblade get **+18%** crit chance (was 15%).
+- **Voidpurge**: cuts Void Ray's cooldown during Void Metamorphosis by **2.5 s** (was 2 s).
+- **Void-Scarred**: some bonuses that used to need a Void Metamorphosis entry now
+  come from casting Collapsing Star. Blizzard's reason: the old setup made
+  Void-Scarred players avoid Collapsing Star.
+  - **Demonic Intensity**: Collapsing Star now **resets The Hunt's cooldown**, and
+    the empowered Hunt deals **+30%** damage.
+  - **Violent Transformation**: now **resets Soul Immolation**. It no longer
+    resets The Hunt or buffs its damage (was +25%).
+  - **Monster Rising**: **+10% Intellect** out of demon form (was 15%), and
+    **+20% Collapsing Star damage** (was 15%).
 
 ## Hero tree: **contested in 12.1 — was Annihilator-everywhere in S1**
 
@@ -99,9 +120,11 @@ matching the guide you follow, and re-check against WCL/murlok once S2 starts.
 ## Recommended loadouts (talent strings)
 
 ⚠ Strings below are **as published by their source** — Icy Veins' are 12.1
-(2026-08-10); the simc string is **12.0.7 and has not been re-pulled at 12.1**. Devourer's tree had no node moves in the 12.1 notes (unlike Havoc and
-Vengeance), so the old strings should still import — but they encode an S1 build
-made before the Mastery rebalance.
+(2026-08-10); the simc string is **12.0.7 and has not been re-pulled at 12.1**.
+⚠ **12.1.5 moved Devourer talents** (The Hunt and Eradicate went to the middle
+gate), and every string below predates that. Expect them to import wrong or not
+at all. Treat them as a record of the build shape, and take a current export
+from your guide.
 
 - **Void-Scarred — single target (Icy Veins, 12.1):**
   `CgcBAAAAAAAAAAAAAAAAAAAAAAAWMzMzMzMjBmBAAAAAAY5BGz2gZAAAAAAAAYGzw8AzMzMzMzMjZ2mZM202CACYAMmZmtZmpZbmlZmxYGA`
@@ -139,7 +162,7 @@ Tooltip text below is from `ability-inventory.md` (Tier 1, Blizzard Game Data AP
 - **Devourer's Bite** — Voidblade and The Hunt damage increase the damage the
   target takes from you by **12% for 10s**, and applications may overlap. The
   priority-target amp; the single-target swap opposite Eradicate.
-- **Eradicate** — fully channelling **Void Ray** upgrades **Reap** into
+- **Eradicate** (middle gate since 12.1.5) — fully channelling **Void Ray** upgrades **Reap** into
   **Eradicate**: primary-target damage plus a **25 yd frontal cone**, reduced
   beyond **5 targets**. Still the multi-target backbone; 12.1 cut it **−6%**
   (**−15%** on secondary targets).
@@ -178,9 +201,14 @@ Tooltip text below is from `ability-inventory.md` (Tier 1, Blizzard Game Data AP
 - **Student of Suffering** (Void-Scarred, choice vs *Flamebound*) — buff window
   for out-of-Meta damage; worth more after the 12.1 shift toward out-of-Meta.
 - **Enduring Torment / Monster Rising** (Void-Scarred) — **+20% Mastery
-  effectiveness** outside demon form and **+15% Intellect** while not in demon
-  form. Counter-intuitive next to "stay in Meta", and the main reason
+  effectiveness** outside demon form and **+10% Intellect** while not in demon
+  form (12.1.5; was 15%). Monster Rising also gives **+20% Collapsing Star
+  damage** (was 15%). Counter-intuitive next to "stay in Meta", and the main reason
   Void-Scarred gained from the 12.1 rebalance.
+- **Demonic Intensity / Violent Transformation** (Void-Scarred, 12.1.5) — Collapsing
+  Star resets **The Hunt** (Demonic Intensity, empowered Hunt +30%). Violent
+  Transformation resets **Soul Immolation** and no longer touches The Hunt. So
+  each Collapsing Star cast brings a Hunt back.
 - **Meteoric Fall / Voidfall** (Annihilator) — Consume has a **35%** chance to
   grant a Voidfall stack; at **3 stacks**, Reap consumes all 3 to call down that
   many meteors. The Annihilator damage identity (see `rotation.md` — "Reap at
@@ -214,6 +242,10 @@ Tooltip text below is from `ability-inventory.md` (Tier 1, Blizzard Game Data AP
       6s or 8s live.
 
 ## Changelog
+
+2026-12-19 — 12.1.7 pass: added the 12.1.5 talent moves (The Hunt and Eradicate to
+the middle gate) and the Void-Scarred rework. Monster Rising's Intellect bonus is
+10% (was 15%). The "no node moves, strings still import" claim is gone.
 
 2026-08-17 — Moment of Craving resets Reap's cooldown and adds up to 6 Soul Fragments
 (it was once written as gating an "Eradicate spend at 10 souls"), and Second Helping's

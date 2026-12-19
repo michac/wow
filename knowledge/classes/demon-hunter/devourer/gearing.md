@@ -1,9 +1,11 @@
 ---
 title: Devourer Demon Hunter — gearing (stats, weapons, trinkets, tier set, consumables) (Midnight S2)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-08-11
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-august-18/2336820/1  # Tier 1 — Devourer 4-set nerf (2 fragments, Reap +10%)
+  - https://us.forums.blizzard.com/en/wow/t/item-adjustment-incoming-august-25/2338382/1  # Tier 1 — Aqirbane Reliquary rework (all secondaries)
   - https://worldofwarcraft.com/en-us/news/24293281  # 12.1 "Curse of Ula'tek" content update notes (Tier 1 — daggers, Mastery rescale)
   - https://maxroll.gg/wow/class-guides/devourer-demon-hunter-raid-guide  # maxroll.gg, Tier 3 — re-captured 2026-08-11, author-updated for 12.1
   - https://www.icy-veins.com/wow/devourer-demon-hunter-pve-dps-stat-priority  # Icy Veins, Tier 3 — updated 2026-08-10 for 12.1
@@ -116,9 +118,13 @@ few pieces once Haste is high.
 > (further Haste)** — i.e. a Haste breakpoint then a pivot to Crit. The
 breakpoint is **~800 Haste (17–20%)**, to smuggle Hunt and cycle Void
 Metamorphosis faster; **above it Haste becomes your worst stat**, so cap it and
-split the rest evenly between Crit and Mastery. Icy Veins' own FAQ notes Mastery
-overtakes Crit once you hold **Aqirbane Reliquary** + **Freightrunner's Flask**,
-which is why geared players look Mastery-heavy.
+split the rest evenly between Crit and Mastery. Icy Veins' FAQ (captured
+2026-08-11) had Mastery overtaking Crit once you hold **Aqirbane Reliquary** +
+**Freightrunner's Flask**, because the Reliquary then gave a large chunk of Crit.
+The Aug 25 hotfix changed it to a smaller amount of **all** secondaries, and its
+second on-equip effect now raises a **random** secondary while lowering the other
+three. So that Crit-surplus reasoning no longer holds. Sim your own gear rather
+than reading the stat order off the neck.
 
 > **This reverses the pre-12.1 ordering.** The 12.0.7 KB carried Method's
 > *"Mastery > Haste; prioritize Mastery into Haste"*. The 66% Mastery-scaling cut
@@ -148,14 +154,15 @@ which is why geared players look Mastery-heavy.
 
 ## Tier set — Midnight Season 2
 
-**Abyssal Doomhound's** set (verbatim from maxroll). Tier pieces drop from the
+**Abyssal Doomhound's** set (maxroll wording, numbers as of the Aug 18 hotfix). Tier pieces drop from the
 **Venomous Abyss**, so the raid route opens **Aug 18**:
 
 - **2-Set:** Harvesting 4 or more Soul Fragments with **Reap** has a 20% chance to
   make your next **Consume** instant-cast and explode in a **Soulburst**, dealing
   Cosmic damage to nearby enemies.
-- **4-Set:** **Soulburst** generates 8 Soul Fragments and grants **Moment of
-  Craving**. **Reap** deals 20% increased damage.
+- **4-Set:** **Soulburst** generates 2 Soul Fragments and grants **Moment of
+  Craving**. **Reap** deals 10% increased damage. (Blizzard cut both numbers on
+  Aug 18 and raised all Devourer ability damage by 14% to compensate.)
 
 Tier pieces in the S2 BiS below: **Shoulder, Chest, Gloves, Legs**. See maxroll's
 [Midnight Season 2 Tier Sets](https://maxroll.gg/wow/resources/midnight-season-2-tier-sets).

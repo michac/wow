@@ -1,9 +1,11 @@
 ---
 title: Crests — Mistcrests (Midnight S2) & Dawncrests (S1, historical)
-patch: 12.1
-fetched: 2026-08-11
-reviewed: 2026-09-10
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
+  - https://worldofwarcraft.com/en-us/news/24304162            # 12.1.5 Content Update Notes — crest cap lifted week of Oct 20; Orin's extra Voidcore takes Veteran Mistcrests (Tier 1)
+  - https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts.json?category_id=171  # hotfix 2026-10-20 "Mistcrests are now uncapped" (Tier 1)
   - https://worldofwarcraft.blizzard.com/en-us/news/24295085   # Lairs preview — Tidebound Grotto reward table, the Tier-1 Mistcrest names + track 1/6 ilvls
   - https://us.forums.blizzard.com/en/wow/posts/29833350       # S1 ending / S2 information — pre-season week reward caps
   - https://worldofwarcraft.com/en-us/news/24293281            # 12.1 Content Update Notes — crest sources re-pointed to S2
@@ -22,7 +24,7 @@ sources:
   - IN-GAME 2026-07-11 (Encomplete) — all-slots-263 → Champion of the Dawn → 50% Champion **Dawncrest** discount (S1 only; does not carry to S2)
   - https://blizzardwatch.com/2026/03/02/upgrade-gear-midnight-no-valorstones-required/   # Valorstones removed
   - https://www.wowhead.com/currency=3343/champion-dawncrest         # S1 Champion track 246→263
-confidence: high   # crest names, ilvl bands, track 1/6s, and the per-activity source map are Tier-1 DB2; only the per-run/per-boss AMOUNTS and the cap semantics remain Tier-3, and both are marked as such
+confidence: high   # crest names, ilvl bands, track 1/6s, and the per-activity source map are Tier-1 DB2; only the per-run/per-boss AMOUNTS remain Tier-3 and are marked as such; the cap is gone (Tier-1 hotfix 2026-10-20)
 ---
 
 # Crests — the gear-upgrade currency
@@ -134,31 +136,22 @@ the upgrade ladder.)*
 Tier-1 notes do not state a cost. The "150 crests per piece" figure this file
 carried for S1 was never sourced and is dropped.)*
 
-### ⚠ Cap machinery is back in Season 2 — do not carry S1's "caps removed" forward
+### Mistcrests are uncapped (since 2026-10-20)
 
-The May-19-2026 hotfix that removed accumulation caps was a **Season 1** action.
-*Some* cap machinery is back in S2 — but read the DB2 fields precisely, because they
-do **not** say "per week":
+**There is no Mistcrest cap.** The 2026-10-20 hotfix made Mistcrests uncapped
+(the 12.1.5 notes: crest cap lifted the week of Oct 20). Earn and hold as many
+of each tier as you like.
 
-- The **duplicate rows 3442–3446** carry **`MaxQty` = 100**, gated by
-  **`MaxQtyWorldStateID`** — **30933** (Adventurer/Veteran/Champion) and **30934**
-  (Hero/Myth). `MaxQty` is a **holding cap** (how many you may have at once), and a
-  world-state gate means the live number is whatever Blizzard sets that world state
-  to and can be changed by hotfix without a patch — the same machinery S1 used to
-  *raise* its cap over time.
-- **`MaxEarnablePerWeek` = 0 on every Mistcrest row** — the field that would encode a
-  literal per-week earn cap is **unset**.
-- The **base rows 3437–3441** carry `MaxQty` 0 / `MaxQtyWorldStateID` 0 outright.
+Before that, Season 2 launched with a world-state-gated cap: the duplicate rows
+3442–3446 carry **`MaxQty` = 100** behind **`MaxQtyWorldStateID`** 30933
+(Adventurer/Veteran/Champion) / 30934 (Hero/Myth), with `MaxEarnablePerWeek` = 0.
+That world-state gate is how Blizzard lifted it by hotfix without a patch. The
+May-19-2026 hotfix that removed **Season 1** caps was a separate, earlier action.
 
-So **do not read `MaxQty` 100 as proof of a weekly cap.** Tier-3 guides report the
-familiar **100 per tier per week, cumulative** (unearned cap rolls forward as
-catch-up) with excess crests **downgrading to the tier below** — that framing is
-*editorial*, and the only thing game data actually supports is a world-state-gated
-holding cap of 100.
-
-**Not Tier-1 confirmed as a weekly cap.** @verify-ingame — read the actual cap text
-off a Mistcrest tooltip in week 1 of S2 and record whether it says "this week" or
-"maximum", and whether it accumulates.
+**A Mistcrest sink outside gear:** **Veteran Mistcrests** are one of the three
+ways to pay for the **extra weekly Nebulous Voidcore** Orin Straylight sells in
+Silvermoon (12.1.5, from the week of 2026-10-06; the others are gold and
+Voidlight Marl).
 
 ## Where Mistcrests come from
 
@@ -307,10 +300,8 @@ trade-unlock half is Tier-1 from the achievement reward text.)*
   Assaults (Adventurer) + Tidebound Grotto World (Veteran, weekly) +
   Trovehunter's Bounty in the Vaults of Atal'Utek (Veteran → Hero by tier).**
   That is the whole list — no M+, no raid, no Bountiful.
-- **Pre-season is a gear-up week, not a crest-bank week** — DB2 shows a 100-per-tier
-  cap gated by a world state (weekly or holding is unconfirmed), so hoarding past
-  100 of a tier risks being wasted either way. Spend on the S2 pieces you actually
-  pick up.
+- **Pre-season is a gear-up week** — spend on the S2 pieces you actually pick up.
+  (Mistcrests have been uncapped since 2026-10-20, so banking no longer wastes any.)
 - Ritual Sites remain the solo repeatable engine, now at rec. **T4 259 / T5 268 /
   T6 275**.
 
@@ -326,8 +317,8 @@ Void-Touched Cache vendor.
   Veteran 237–250 · Champion 250–263 · Hero 263–276 · Myth 276–289.
 - **Champion track: 246 (1/6) → 250 → 253 → 256 → 259 (5/6) → 263 (6/6).**
 - **Accumulation caps were REMOVED by the May-19-2026 hotfix** (they had been
-  100/tier/week and were headed for 1,000). **This was Season-1-specific — see the
-  S2 cap section above; do not carry it forward.**
+  100/tier/week and were headed for 1,000). This was Season-1-specific; Season 2's
+  own cap was lifted on 2026-10-20 (see above).
 - "…of the Dawn" achievements: Adventurer **61809** (237) · Veteran **42767** (250) ·
   Champion **42768** (263) · Hero **42769** (276) · Myth **42770** (285 avg).
   Encomplete earned **Champion of the Dawn** on 2026-07-11 by clearing the last three
@@ -337,10 +328,8 @@ Void-Touched Cache vendor.
   92600, 20 Hero + 20 Myth) and the **Nullaeus first kill** (30 Hero).
 
 ## TODO
-- [ ] **Read the live cap off a Mistcrest tooltip in S2 week 1** @verify-ingame
-      — DB2 gives `MaxQty` 100 behind world states 30933/30934 with
-      `MaxEarnablePerWeek` **unset**, so game data supports a *holding* cap, not a
-      weekly one. Confirm which the tooltip says, and whether it accumulates.
+- [x] ~~Read the live cap off a Mistcrest tooltip~~ — **moot 2026-12-19**:
+      Mistcrests were uncapped by the 2026-10-20 hotfix.
 - [x] ~~Resolve the M+ crest-tier conflict~~ — **closed 2026-08-11 from DB2**:
       +2–3 Champion · +4–8 Hero · +9+ Myth (Method's "+2–6 → Hero" is wrong).
 - [x] ~~Confirm the Adventurer Mistcrest 1/6 ilvl~~ — **closed 2026-08-11**: DB2
