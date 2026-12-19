@@ -1,0 +1,59 @@
+# The Alliance route: hand-edited. tool/gen_route.py turns it into RetailForever/Route.lua.
+# Voice and limits: README § The narrator. Quest lists come from the game data, not from here.
+
+faction = "Alliance"
+
+[guide]
+greeting = """So you're the one. I am the Guide, made to lead travellers through the ages \
+of this world, and I had hoped for a better class of traveller. Never mind. Keep this page \
+open and I'll tell you where you are, what is wrong with it, and where to go next."""
+
+[[expansion]]
+id = "vanilla"
+name = "The old world"
+warmth = 1
+stop = 30
+
+[[chapter]]
+id = "elwynn"
+expansion = "vanilla"
+map = 37
+questline = 566
+intro = """The heart of the kingdom: kobolds in its mines, murlocs in its lake, and gnolls \
+in the woods under a brute called Hogger. Stormwind's walls are an afternoon's walk away, \
+and still the farms want rescuing. Report to Marshal Dughan in Goldshire; he has a list."""
+history = [
+  { text = "Launch zone (2004), and the first zone for human characters.", source = "https://warcraft.wiki.gg/wiki/Elwynn_Forest" },
+  { text = "Reworked in Cataclysm (2010), which opened Northshire with a Blackrock orc invasion.", source = "https://warcraft.wiki.gg/wiki/Northshire" },
+  { text = "Hogger, the gnoll the zone is famous for, became a boss in the Stormwind Stockade in Cataclysm.", source = "https://warcraft.wiki.gg/wiki/Hogger" },
+]
+next = "westfall"
+
+[[chapter]]
+id = "westfall"
+expansion = "vanilla"
+map = 52
+questline = 421
+achievement = 4903
+intro = """Farmers, starving, being organised into a gang by someone with a grudge, and a \
+murdered couple by the road to prove it. I was made to catalogue worlds, and here I am \
+explaining turnips. Find the lieutenant at the crime scene, and do try to keep up."""
+history = [
+  { text = "Launch zone (2004): the Defias Brotherhood and Edwin VanCleef's Deadmines.", source = "https://warcraft.wiki.gg/wiki/Westfall" },
+  { text = "Rebuilt in Cataclysm (2010) around the Defias' return under Vanessa VanCleef, Edwin's daughter.", source = "https://warcraft.wiki.gg/wiki/Vanessa_VanCleef" },
+]
+next = "redridge"
+
+[[chapter]]
+id = "redridge"
+expansion = "vanilla"
+map = 49
+questline = 433
+achievement = 4902
+intro = """Lakeshire is losing citizens to gnolls, and behind the gnolls are Blackrock orcs \
+with a dragon of Deathwing's brood to guide them. Stormwind sends help one adventurer at a \
+time, and today, regrettably, that is you. Report to Magistrate Solomon in Lakeshire."""
+history = [
+  { text = "Launch zone (2004): Blackrock orcs and Shadowhide gnolls held Stonewatch Keep, and Lakeshire begged passers-by for help.", source = "https://warcraft.wiki.gg/wiki/Redridge_Mountains" },
+  { text = "Rebuilt in Cataclysm (2010): Bravo Company reformed, Render's Valley blown up, the Dark Horde driven back to the Burning Steppes.", source = "https://warcraft.wiki.gg/wiki/Redridge_Mountains" },
+]

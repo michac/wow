@@ -1,0 +1,20 @@
+## Interface: 120107
+## Title: Retail Forever
+## Notes: A storyline-level journey through the old world, in expansion order.
+## Author: Michael Christiansen
+## Version: 0.0.1
+## SavedVariables: RetailForeverDB
+## SavedVariablesPerCharacter: RetailForeverCharDB
+
+Core.lua
+Capture.lua
+JournalLogic.lua
+Journal.lua
+Route.lua
+JourneyLogic.lua
+Panel.lua
+Commands.lua
+
+# --- probes (delete on close) ---
+probes/ZoneScan.lua
+probes/Cinematic.lua

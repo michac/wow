@@ -40,7 +40,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-from .charstate import DEFAULT_WOW
 
 REPO = Path(__file__).resolve().parents[2]  # wow/
 GAME_VERSION = REPO / "knowledge" / "_meta" / "game-version.md"
@@ -312,64 +311,10 @@ def cmd_check(args) -> int:
     return 1 if any_local else 0
 
 
-def dev_deploy(a: Addon) -> int:
-    """Copy the WORKING TREE into the live client, bypassing the release path.
-
-    `ghaddons update` installs from the latest GitHub *release*, which is the right
-    granularity for shipping and the wrong one for "does this widget draw".  Without
-    this, every UI iteration costs a commit + version bump + `gh release create`, so
-    uncommitted work simply never runs in the game and the only way to see it is to
-    ask the person at the keyboard what they saw.  That asymmetry is what this exists
-    to remove: an agent can deploy, the person plays, and the addon's own captures and
-    screenshots carry the answer back.
-
-    Modelled directly on `wowkb.lab`'s deploy (`lab.py:891-904`) — rmtree + copytree so
-    a DELETED source file disappears from the client too, which a plain copy would leave
-    behind to load and throw.  The luacheck gate is not optional here for the same reason
-    it is not optional there: a deleted constant once reached a live client and threw at
-    a person mid-pull.
-    """
-    name = a.lua_glob.split("/")[0]          # e.g. "SmartGlo"
-    src = a.path / name
-    if not src.is_dir():
-        sys.exit(f"error: {src} is not a directory")
-
-    if (a.path / ".luacheckrc").exists():
-        luacheck = which_lua_tool("luacheck")
-        if luacheck:
-            print(f"[{a.short}] luacheck {name}/ …")
-            cp = run([luacheck, name], cwd=str(a.path), check=False)
-            if cp.returncode != 0:
-                print(cp.stdout, cp.stderr, file=sys.stderr)
-                sys.exit("error: luacheck FAILED — refusing to deploy a dev build "
-                         "(this gate exists because a bad deploy throws at a PERSON)")
-        else:
-            print(f"[{a.short}] ⚠ luacheck not found — deploying UNCHECKED", file=sys.stderr)
-
-    dest = Path(DEFAULT_WOW) / "Interface" / "AddOns" / name
-    if not dest.parent.is_dir():
-        sys.exit(f"error: {dest.parent} not found — is the WoW path right?")
-    if dest.exists():
-        shutil.rmtree(dest)
-    shutil.copytree(src, dest)
-
-    ver = ".".join(str(n) for n in toc_version(a))
-    print(f"[{a.short}] DEV build {ver} → {dest}")
-    # Loud, because `addon list`'s drift column is the version signal people trust and a
-    # dev build makes it lie: the .toc says one thing and the release tag says another.
-    print(f"[{a.short}] ⚠ the installed copy is now the WORKING TREE, not release v{ver}. "
-          f"`addon list` drift is meaningless until you deploy without --dev.",
-          file=sys.stderr)
-    print(f"[{a.short}] In-game: /reload, then {a.reload_hint}")
-    return 0
-
-
 def cmd_deploy(args) -> int:
     a = resolve(args.name)
     if not a.path.exists():
         sys.exit(f"error: {a.rel} not present — run `addon pull {a.short}`")
-    if getattr(args, "dev", False):
-        return dev_deploy(a)
     print(f"[{a.short}] ghaddons update {a.repo} …")
     cp = ghaddons("update", a.repo, check=False, capture=False)
     if cp.returncode != 0:
@@ -551,9 +496,6 @@ def main(argv=None) -> int:
 
     dp = sub.add_parser("deploy", help="redeploy the latest release via ghaddons (no new cut)")
     dp.add_argument("name", help="short name or checkout path")
-    dp.add_argument("--dev", action="store_true",
-                    help="copy the WORKING TREE into the client instead of the latest "
-                         "release (luacheck-gated; makes `list` drift meaningless)")
 
     args = p.parse_args(argv)
     return {

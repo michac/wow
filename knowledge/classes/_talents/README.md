@@ -7,6 +7,8 @@ reviewed: 2026-07-07
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
   - https://wago.tools/db2 Trait* tables (Tier 1)
+  - https://wago.tools/db2/TraitCurrencySource (Tier 1; points-per-level schedule)
+  - https://wago.tools/db2/TraitCond (Tier 1; gate amounts per class tree)
 confidence: high
 ---
 
@@ -69,12 +71,19 @@ horizontal divider lines drawn across a tree).
 - **Hero trees are NOT point-gated.** They gate by **character level** (the tree
   unlocks at level **71**) plus prereq edges (`locked_by`) within the tree —
   never by points spent. Hence the forced `req 0` above.
-- **When points unlock (by level):** class/spec talents begin at **level 10** and
-  award 1 point per level, alternating class→spec, up through the cap. Hero
-  talents award 1 point per level from **71**. Midnight (cap **90**) adds **10**
-  new points across levels 81–90: **+3 class, +4 spec, +3 hero**. (Exact level-90
-  per-tree budgets come from `TraitCurrencySource` — Stage A′, not yet fetched;
-  the app uses a provisional hardcode until then.)
+- **When points unlock (by level)** — `TraitCurrencySource`, the same schedule for
+  every class (currency 2801 = class, 2800 = spec; which is which follows from the
+  +3 class / +4 spec split Blizzard announced for 81–90):
+
+  | Tree | Points at | Total |
+  |---|---|---|
+  | Class | every even level 10–70, then 82, 85, 88 | 31 at 70, **34** at 90 |
+  | Spec | every odd level 11–69, then 81, 84, 87, 90 | 30 at 70, **34** at 90 |
+  | Hero | every level 71–80, then 83, 86, 89 | 10 at 80, **13** at 90 |
+
+  So, spending every point in its own tree, the gates open at: class middle **24**,
+  spec middle **25**, spec bottom (20) **49**, class bottom (23) **54**; for a class
+  whose deepest gate is 20 (Mage), **48**. Apex talents unlock at **81**.
 
 Sources: [Level Up Your Talents in Midnight](https://news.blizzard.com/en-us/article/24230699/level-up-your-talents-in-midnight)
 (Tier 1) · [Dragonflight Talent Preview](https://news.blizzard.com/en-us/world-of-warcraft/23797209/world-of-warcraft-dragonflight-talent-preview)

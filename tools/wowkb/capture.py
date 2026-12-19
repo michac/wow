@@ -11,6 +11,12 @@ because none is needed.
     uv run python -m wowkb.capture cdmp decision
     uv run python -m wowkb.capture cdmp --list
     uv run python -m wowkb.capture bb dump --out raw/bb-dump.log
+    uv run python -m wowkb.capture rf --journal
+
+`--journal` reads the other kind of addon data: a per-character journal kept in
+`<name>CharDB.journal` (`{v, entries, last}`, entries `{t=<server epoch>, k=<kind>, ...}`).
+It is product data, not a capture — unbounded and never rotated — but it leaves the client
+through this same door.
 
 Graders stay per-addon (`wowkb.cdmp flight` and friends). They consume `load()` and never
 glob a path themselves.
@@ -20,6 +26,7 @@ glob a path themselves.
 
 import argparse
 import glob
+import re
 import os
 import sys
 from dataclasses import dataclass, field
@@ -44,6 +51,7 @@ ADDONS = {
     "cdmp": "CDMProbe",
     "clab": "ClientLab",
     "ps": "PlannerState",
+    "rf": "RetailForever",
     "sg": "SmartGlo",
 }
 
@@ -235,6 +243,49 @@ def load(addon: str, wow_path: str = DEFAULT_WOW) -> Capture | None:
     return None
 
 
+@dataclass
+class Journal:
+    """One character's journal."""
+    realm: str
+    character: str
+    path: str
+    entries: list
+
+    def flatten(self, out: Path) -> int:
+        """One entry per line: local time, kind, then the rest as sorted k=v."""
+        from datetime import datetime
+        lines = [f"# journal {self.character}-{self.realm}  {len(self.entries)} entries"]
+        for e in self.entries:
+            t = e.get("t")
+            when = (datetime.fromtimestamp(t).strftime("%Y-%m-%d %H:%M:%S")
+                    if isinstance(t, (int, float)) else "?")
+            rest = " ".join(f"{k}={render_value(e[k])}" for k in sorted(e) if k not in ("t", "k"))
+            lines.append(f"{when}  {e.get('k', '?'):<8} {rest}")
+        out = Path(out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        return len(self.entries)
+
+
+def load_journals(addon: str, wow_path: str = DEFAULT_WOW) -> list[Journal]:
+    """Every character's journal for `addon`, from the per-character SavedVariables."""
+    name = ADDONS.get(addon)
+    if not name:
+        return []
+    out: list[Journal] = []
+    for pth in find_savedvars(name, wow_path):
+        parts = Path(pth).parts
+        if len(parts) < 4 or parts[-4] == "Account":
+            continue
+        db = parse_savedvar(Path(pth).read_text(encoding="utf-8", errors="replace"),
+                            f"{name}CharDB")
+        j = _asdict(db.get("journal")) if isinstance(db, dict) else {}
+        if j:
+            out.append(Journal(realm=parts[-4], character=parts[-3], path=pth,
+                               entries=[_asdict(e) for e in _aslist(j.get("entries"))]))
+    return out
+
+
 # ----------------------------------------------------------------------------- CLI
 
 
@@ -244,6 +295,8 @@ def main(argv=None) -> int:
         description="Read an addon capture stream off SavedVariables.")
     ap.add_argument("addon", choices=sorted(ADDONS), help="addon short name")
     ap.add_argument("stream", nargs="?", help="stream to flatten (omit with --list)")
+    ap.add_argument("--journal", action="store_true",
+                    help="flatten every character's journal to raw/<addon>-journal-<char>.log")
     ap.add_argument("--list", action="store_true",
                     help="list streams and their session counts, then exit")
     ap.add_argument("--out", type=Path,
@@ -251,6 +304,18 @@ def main(argv=None) -> int:
     ap.add_argument("--wow-path", default=DEFAULT_WOW,
                     help=f"WoW _retail_ path (default: {DEFAULT_WOW})")
     args = ap.parse_args(argv)
+
+    if args.journal:
+        journals = load_journals(args.addon, args.wow_path)
+        if not journals:
+            print(f"no journals for {ADDONS[args.addon]} yet — log in and /reload or log out")
+            return 0
+        for j in journals:
+            slug = re.sub(r"[^a-z0-9-]+", "", f"{j.character}-{j.realm}".lower())
+            out = REPO / "raw" / f"{args.addon}-journal-{slug}.log"
+            n = j.flatten(out)
+            print(f"{j.character}-{j.realm}: {n} entries -> {out.relative_to(REPO)}")
+        return 0
 
     cap = load(args.addon, args.wow_path)
     if cap is None:

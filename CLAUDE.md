@@ -99,6 +99,7 @@ game.** Defenses, in order:
   DH/Warlock specs (devourer/havoc/vengeance + affliction/demonology/destruction)
   as of 2026-07-14; rolling it out to the other 34 specs is a documented follow-up.
 - `knowledge/systems/` — housing, ritual sites, void incursions, professions
+- `knowledge/lore/` — story reference: `expansion-timeline.md` (each expansion's plot in brief, in-world years)
 - `knowledge/economy/` — pointers to live tools only; never cached prices
 - `knowledge/planning/` — **the session-planner system** (rank "what should I
   do this session?"). Start at `planning/README.md` (overview + roadmap +
@@ -214,6 +215,11 @@ crosses between them is **measured client facts**, and those travel through
   **Start at its `CLAUDE.md`** (project root); `README.md` owns the design and the rule
   vocabulary, `backlog.md` → `## Status` owns what is built. The addon (`michac/SmartGlo`) is at
   `addon/` — own git repo, **gitignored**, own `CLAUDE.md` for the release workflow.
+- `projects/retail-forever/` — **Retail Forever**: storyline-level journey guide through the
+  old world in expansion order, in Chromie Time with XP locked at talent milestones, narrated
+  by an in-world guide artifact. **Start at its `CLAUDE.md`**; `README.md` owns the design and the narrator's voice,
+  `backlog.md` the work list. Tracked in **this** repo (no sub-repo, no releases); deploy is
+  `deploy.sh`, a directory copy. Captures via `wowkb.capture rf`.
 - `todo/` — design docs / specs with milestone logs for the above
   (`rotation-trainer.md`, `talent-calculator-prototype.md`). The informal
   "what's unfinished" inventory, but not exhaustive (mplus_memory's spec lives
@@ -272,6 +278,7 @@ uv run python -m wowkb.plan [--minutes N | --gear --character <name>]   # ranked
 # KB generation & maintenance
 uv run python -m wowkb.gen_addon_quests | gen_candidates | gen_verify   # regen generated artifacts (edit the source .md/.json, not the output; --check in CI)
 uv run python -m wowkb.kbpass current|allocate|check                    # pass identity for /update runs (check = did a claimed regen actually happen)
+uv run python -m wowkb.restamp --patch X --date D --from LIST          # re-date files a sweep's skim cleared (patch: + reviewed:, never fetched:)
 uv run python -m wowkb.spec_inventory [--spec X] [--validate CHAR]      # per-spec ability inventory, all 40 specs (feeds BucketBinds floats)
 uv run python -m wowkb.kblint [--gate N] [--all]                        # the 6 KB gates (exit 1 on any hit)
 uv run python -m wowkb.citecheck [--lines] [--verbose]                  # do the Tier-1 `[T1 src …]` citations still resolve? symbol-anchored fails hard; line-anchored counted, not failed

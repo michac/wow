@@ -5,6 +5,9 @@ fetched: 2026-08-25
 reviewed: 2026-08-25
 sources:
   - https://worldofwarcraft.com/en-us/news/24293281
+  - https://warcraft.wiki.gg/wiki/Timewalking_Campaigns
+  - https://warcraft.wiki.gg/wiki/Experience_Eliminated
+  - "Live client read, build 12.1.7.71423: C_ChromieTime.GetChromieTimeExpansionOptions, C_PlayerInfo.CanPlayerEnterChromieTime"
   - https://www.icy-veins.com/wow/midnight-leveling-guide
   - https://warcraft.wiki.gg/wiki/Midnight_campaign
   - https://warcraft.wiki.gg/wiki/The_War_Within_campaign
@@ -28,7 +31,7 @@ data works* (level vs required level, gating, how to fetch it reliably).
 
 | Levels | Content | Notes |
 |--------|---------|-------|
-| 10–70  | **Chromie Time** (Dragonflight default; TWW/older selectable) | Scales a chosen expansion to your level. |
+| 10–70  | **Chromie Time** — nine timelines: The Cataclysm, Portal to Outland, Fall of the Lich King, Wilds of Pandaria, Draenor, The Legion Invasion, Battle for Azeroth, Shadowlands, Dragonflight (recommended) [client 2026-12-17] | Scales every old zone from vanilla through Shadowlands to 81, whichever timeline you pick, and limits the dungeon finder to that timeline's dungeons (see `zone-scaling.md` § In Chromie Time) [client 2026-12-19]. The exit level is disputed: the wiki says 12.0.1 moved it to 81, and `C_PlayerInfo.CanPlayerEnterChromieTime` reads true on a level-90 character. @verify-ingame (talk to Chromie on a level 71+ character) |
 | **70** | **Chromie Time ends** | Past 70 you leave Chromie Time. Old-expansion quests (e.g. Dragonflight) now award **trivial XP** — this is expected, not a bug. |
 | 70–80  | **The War Within** campaign | Most-recently-tuned, linear; the smooth path 70→80. |
 | **78** | Midnight intro unlocks | You *can* peel into Midnight at 78 instead of finishing TWW to 80. |
@@ -37,6 +40,17 @@ data works* (level vs required level, gating, how to fetch it reliably).
 > **Symptom → cause:** "Chromie Time stopped giving good XP around 71–77" =
 > you aged out of Chromie Time at 70. The fix is to move to War Within / Midnight
 > content, not to toggle anything.
+
+## Locking XP — Experience Eliminated
+
+A buff that stops all XP gain, bought for a **10 gold** fee from **Behsten** (Stormwind
+Keep, War Room) or **Slahtz** (Orgrimmar, Hall of the Brave); the same NPC turns it off.
+Only characters at **level 69 or below** can buy it. @verify-ingame (ask Behsten on a
+level 70+ character; the wiki's patch history records nothing after 8.2.0)
+
+- **It taxes friends.** In a manually formed group, everyone else's XP from quests and
+  kills drops by **95%** while one member is locked (8.2.0). Groups made by the Group
+  Finder's matchmaker are exempt.
 
 ## Exploration XP — rebalanced in 12.1 (2026-08-11)
 

@@ -32,6 +32,7 @@ index plus the cross-cutting doctrine (staleness, provenance, front matter). Run
 - `wowkb.gen_candidates` — regen `planning/candidates.json` from `activities/*.md`.
 - `wowkb.gen_verify` — regen `_meta/verify-in-game.md` from `@verify-ingame` markers.
 - `wowkb.kbpass` — pass identity for maintenance runs (mint / stamp / check IDs).
+- `wowkb.restamp` — re-date files a sweep's skim cleared (`patch:` + `reviewed:`, never `fetched:`).
 - `wowkb.kblint` — the 6 KB current-state / evidence-class gates.
 - `wowkb.spec_inventory` — per-spec ability inventory as a union.
 
@@ -170,6 +171,9 @@ regen `_meta/verify-in-game.md` from `@verify-ingame` markers (`--check` for CI;
 
 ### `uv run python -m wowkb.kbpass current|allocate|check`
 **pass identity for maintenance runs.** Every `/update` run mints an ID (`<date>.<n>`, never reused) recorded in `_meta/feed-watermark.md`'s pass ledger; every GENERATED artifact stamps that ID in its front matter. `check` compares them and exits 1 on any artifact behind the active pass — which catches the one failure a log cannot: a pass that claims to have regenerated something and didn't (the `spec_inventory.PINNED_BUILD` defect the 12.1 sweep found by hand). A no-op regeneration still RE-STAMPS, same rule `reviewed:` follows. Hand-written files are deliberately NOT stamped — they keep `reviewed:` as a parseable date; the residual limit is that two passes on the SAME DAY over overlapping scopes are indistinguishable to `grep -rL 'reviewed: <date>'`, and `allocate` warns when it mints a second ID for a day.
+
+### `uv run python -m wowkb.restamp --patch X --date YYYY-MM-DD [--from LIST] [--dry-run] FILE...`
+re-date knowledge files a `/update` full-path skim agent read and found still true: sets `patch:` and `reviewed:` (adds `reviewed:` if missing), leaves `fetched:` alone because nothing was re-sourced. Refuses, by name, a file with no front matter or no `patch:` line, and exits 1 if it refused any. Replaces the old per-file RESTAMP agent pair, which was most of a full sweep's cost.
 
 ### `uv run python -m wowkb.kblint`
 the 6 KB gates: 1-3 + 6 = README §7's current-state rule, 4-5 = §0's evidence classes. **1, 3 and 6 are KB-WIDE** (`--all`); 2, 4 and 5 stay scoped to knowledge/addon-dev, whose evidence classes are stricter — gate 2 would fire on every legitimate game date in the gameplay KB. Gate 6 = no correction in the LEDE (the text above the first `##`, which is what a reader who stops after the first screen sees) — scoped to retrospective prose only, so a lede warning about the CURRENT state is fine. Gate 4 = no negative existential ("there is no way to…") in a claim unit tagged [client] — a negative takes [searched YYYY-MM-DD: <instruments>], which names where we looked. Gate 5 = no claim citing OBS-nnn / projects/** / a capture path / one of OUR addons in any of its three names: repo (CDMProbe), slash command (/cdmp, /clab, /bb, /ps, /cap) or capture reader (wowkb.capture/.cdmp/.lab/.obs/.addon/.diagnostics) — but NOT wowkb.uiapi/.wiki/.wago, which reach admissible sources. `--gate N` for one; exit 1 on any hit
