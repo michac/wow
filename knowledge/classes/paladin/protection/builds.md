@@ -1,70 +1,77 @@
 ---
 title: Protection Paladin — Talents & Builds (Midnight)
-patch: 12.1
-fetched: 2026-08-23
-reviewed: 2026-08-31
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
-  - knowledge/_meta/patch-notes/12.1.md  # tier 1, verbatim 12.1 notes, Paladin ▶ Protection block
-  - knowledge/classes/paladin/protection/talents.md  # tier 1 tree structure (Blizzard API + wago @ 12.1.0.68914)
-  - knowledge/classes/paladin/protection/ability-inventory.tsv  # tier 1 @ 12.1.0.69214 (hero_tree + live tooltips)
-  - knowledge/classes/paladin/protection/simc-apl.md  # tier 1, simc APL, commit 0132642 (2026-08-18)
-  - https://www.method.gg/guides/protection-paladin/talents  # tier 3, upd. 2026-07-09, describes 12.0.7
-  - https://www.icy-veins.com/wow/protection-paladin-midnight-guide  # tier 3, 12.0.7
-  - https://maxroll.gg/wow/class-guides/protection-paladin-raid-guide  # tier 3, 12.0.7
-  - https://github.com/simulationcraft/simc/tree/midnight/profiles/MID1  # tier 1, MID1_Paladin_Protection.simc talent string (build 12.0.7.67808 — stale)
+  - knowledge/_meta/patch-notes/12.1.md  # tier 1, verbatim 12.1 notes + hotfixes, Paladin ▶ Protection blocks
+  - knowledge/_meta/patch-notes/12.1.5.md  # tier 1, no Protection changes
+  - knowledge/_meta/patch-notes/12.1.7.md  # tier 1, no Protection changes
+  - knowledge/classes/paladin/protection/talents.md  # tier 1 tree structure (Blizzard API + wago @ 12.1.7.71586)
+  - knowledge/classes/paladin/protection/ability-inventory.tsv  # tier 1 @ 12.1.7.71586 (hero_tree + live tooltips)
+  - knowledge/classes/paladin/protection/simc-apl.md  # tier 1, simc APL, commit 8f78e1e (2026-09-25)
+  - https://www.method.gg/guides/protection-paladin/talents  # tier 3, "Patch 12.1.7", last updated 2026-12-02
+  - https://www.icy-veins.com/wow/protection-paladin-midnight-guide  # tier 3, 12.0.7 (hero-tree descriptions only)
+  - https://maxroll.gg/wow/class-guides/protection-paladin-raid-guide  # tier 3, 12.0.7 (hero-tree descriptions only)
 confidence: medium
 ---
 
-# Protection Paladin — talents & builds (Midnight, 12.1)
+# Protection Paladin — talents & builds (Midnight, 12.1.7)
 
 Layer this over `talents.md` / `talents.json` (the full Tier-1 tree). This file
 is the **narrative**: which hero tree, which loadout, and why.
 
 ⚠ **The priority list is not here.** `simc-apl.md` in this directory is the
-Tier-1 12.1 priority source (simc commit `0132642`, 2026-08-18). Nothing below
+Tier-1 12.1 priority source (simc commit `8f78e1e`, 2026-09-25). Nothing below
 states or reorders a rotation priority — read that file instead.
 
 ## Hero tree
 
-**The pick for Mythic+ / dungeons is Lightsmith.**
+**The pick is Lightsmith, for Mythic+ and for raid.**
 
-**How strong that is, plainly:** it rests on **method.gg — Tier 3, updated
-2026-07-09, describing patch 12.0.7, not re-verified at 12.1.** No Tier-1 or
-Tier-2 12.1 source in this repo ranks the two hero trees against each other.
-Treat it as the Season-1 default carried forward, not a measured 12.1 result.
+**How strong that is, plainly:** it rests on **method.gg — Tier 3, "Patch
+12.1.7", last updated 2026-12-02**, which recommends Lightsmith in both content
+types and says Templar players can "simply swap hero specs and use the same
+build". That is a current Season-2 guide, but it is still one Tier-3 opinion: no
+Tier-1 or Tier-2 source in this repo (logs, Archon splits, a profileset sim)
+ranks the two hero trees against each other.
 
-**What the 12.1 APL does and does not settle.** `simc-apl.md` is Tier 1 and
+**What the APL does and does not settle.** `simc-apl.md` is Tier 1 and
 current, but it is written for **both** hero trees and so cannot pick between
-them: three `holy_armaments` rungs gated on `next_armament` are **Lightsmith**,
-while the `hammer_of_light` rung and the `buff.undisputed_ruling.up` condition
-are **Templar** *(Undisputed Ruling = Templar node, `talents.md` Hero: Templar
-4,23)*. It carries **no profileset results and no `talents=` string** — it is a
-priority list, not a comparison — so it is not evidence for either tree.
+them: the two `holy_armaments` rungs (precombat, `if=next_armament=holy_bulwark`;
+default, timed to Avenging Wrath) are **Lightsmith**, while the `hammer_of_light`
+rung and the `buff.undisputed_ruling` condition are **Templar** *(Undisputed
+Ruling = Templar node, `talents.md` Hero: Templar 4,23)*. It carries **no
+profileset results and no `talents=` string** — it is a priority list, not a
+comparison — so it is not evidence for either tree.
 
-**⚠ Reopening condition.** Season 1 has **ended** and Season 2 opened
-**2026-08-18** (`knowledge/_meta/game-version.md`), so every source behind this
-pick predates the season it will be used in — and 12.1 retuned Protection
-heavily (below). **Re-check the pick against a Season-2 source**: a post-12.1
-guide revision, Warcraft Logs / Archon M+ hero-tree splits, or a profileset sim.
-Any of those putting **Templar** ahead in M+ overrides this line; until one
-exists, Lightsmith stands on Tier-3 Season-1 evidence.
+**Reopening condition.** Warcraft Logs / Archon hero-tree splits or a
+profileset sim putting **Templar** ahead in either content type overrides this
+line.
 
 The two trees, for context:
 
 - **Lightsmith — Mythic+ / dungeons.** Adds the **Holy Armaments** system
   (**Sacred Weapon** damage buff + **Holy Bulwark** absorb, 15% max-health shield
-  +2% every 2s for 20s, generating 3 Holy Power *[T1 tooltip @ 12.1.0.69214]*),
+  +2% every 2s for 20s, generating 3 Holy Power *[T1 tooltip @ 12.1.7.71586]*),
   the **Rite of Sanctification / Rite of Adjuration** choice, and
   **Blessing of the Forge** as the capstone. Absorb-heavy and forgiving.
-- **Templar — raid / single-target.** Converts **Divine Toll** into a **Hammer
-  of Light** burst button and layers **Shake the Heavens**, extended by **Higher
-  Calling**. Excels on single-target. ⚠ 12.1 cut **Hammer of Light −33%** and
-  **Empyrean Hammer −33%** *[T1 12.1 notes]*, so its 12.0.7 single-target edge
-  is itself unverified at 12.1.
+- **Templar — the swap-in alternative.** Converts **Divine Toll** into a
+  **Hammer of Light** burst button and layers **Shake the Heavens**, extended by
+  **Higher Calling**. In 12.0.7 it was the raid / single-target pick; 12.1 cut
+  **Hammer of Light −33%** and **Empyrean Hammer −33%** *[T1 12.1 notes]*, and
+  Method's 12.1.7 guide no longer recommends it for raid.
 
-## What 12.1 changed for this spec
+## What 12.1.x changed for this spec
 
-*All from `knowledge/_meta/patch-notes/12.1.md`, Paladin ▶ Protection (Tier 1).*
+*All from `knowledge/_meta/patch-notes/12.1.md`, Paladin ▶ Protection (Tier 1).
+**12.1.5 and 12.1.7 made no Protection changes** (`12.1.5.md`, `12.1.7.md`), and
+the talent tree is unchanged from 12.1.0 to 12.1.7.71586.*
+
+- **Hotfix tuning after launch, all damage increases:** **Sep 1** — Blaze of
+  Glory +150%, Consecration +30%, Divine Guidance +30% (developers' note: to keep
+  up with other tanks, "especially in dungeons"). **Sep 22** — all ability damage
+  +6% (not PvP).
 
 - **Power moved out of cooldown windows into baseline throughput** — the
   developers' note says so outright, and the numbers follow it: **Judgment
@@ -75,7 +82,7 @@ The two trees, for context:
   Divine Toll 80% (was 150%)**. ⚠ **Do not frame this spec as burst-window-shaped
   any more** — that framing described 12.0.7.
 - **Avenging Wrath now gives +10% damage and healing and +10% critical strike**
-  (was +20% damage/healing). ⚠ The **12.1.0.69214 spell tooltip in
+  (was +20% damage/healing). ⚠ The **12.1.7.71586 spell tooltip in
   `ability-inventory.tsv` still reads 20%** for all three — that is the generic
   spell text without the Protection aura; the per-spec patch note is Tier 1 and
   wins.
@@ -83,7 +90,7 @@ The two trees, for context:
   `talents.md` / `ability-inventory.tsv` — nothing in this file ever referenced
   it.)*
 - **Many talents have changed position in the talent tree.** Every position and
-  pairing below was re-read off `talents.md` @ 12.1.0.68914; older prose about
+  pairing below was re-read off `talents.md` @ 12.1.7.71586; older prose about
   pathing is not trustworthy.
 - **Guardian of Ancient Kings now has an 8 second initial cooldown.** This is a
   two-stage cooldown — our tooling reporting **`cd=8`** (`ability-inventory.tsv`)
@@ -108,10 +115,10 @@ The two trees, for context:
 
 ## Class + spec tree — the load-bearing talents
 
-*Positions and choice pairings from `talents.md` @ 12.1.0.68914 (Tier 1).*
+*Positions and choice pairings from `talents.md` @ 12.1.7.71586 (Tier 1).*
 
 - **Righteous Protector** (spec 11,21) — **Avenging Wrath *and Sentinel* have 50%
-  reduced cooldown and 40% reduced duration** *[T1 tooltip @ 12.1.0.69214]*. This
+  reduced cooldown and 40% reduced duration** *[T1 tooltip @ 12.1.7.71586]*. This
   is what makes the short-Wings cadence possible, and it is also what pays for
   Sentinel. Near-mandatory.
 - **Solace / Instrument of the Divine** (spec 6,20, **choice**) — Instrument lets
@@ -194,46 +201,72 @@ The two trees, for context:
 
 ## Build variants
 
-⚠ **Tier 3, method.gg, 2026-07-09, describing 12.0.7 — not re-verified at 12.1.**
-Kept because no Season-2 source has replaced it; the talent *names* below were
-re-checked against `talents.md` @ 12.1.0.68914 and all still exist, but the
-*recommendations* have not been re-derived after the 12.1 retune.
+*Tier 3: method.gg, "Patch 12.1.7", last updated 2026-12-02. Both builds are
+Lightsmith. Every talent named below was checked against `talents.md` @
+12.1.7.71586 and exists at the position given.*
 
-- **Mythic+ (Lightsmith):** Divine Toll + **Divine Resonance** (class 7,4 choice
-  vs Quickened Invocation) for interrupt coverage, **Blessed Hammer** over Hammer
-  of the Righteous (spec 3,19 choice) for AoE, **Punishment** (class 6,7) for
-  bonus casts on interrupt, **Divine Guidance** over Blessed Assurance on the
-  Lightsmith choice node.
-- **Raid single-target (Templar):** **Shake the Heavens** maintenance, **Hammer
-  of Light** windows, **Blessed Assurance** for the empowered Hammer of the
-  Righteous. ⚠ Both of that build's payoffs were nerfed in 12.1 (Hammer of Light
-  −33%, Blessed Assurance 200%→100%).
+- **Mythic+ (Lightsmith):**
+  - **Blessed Hammer** over Hammer of the Righteous (spec 3,19): "the default
+    talent in this choice node".
+  - **Divine Guidance** over Blessed Assurance (Lightsmith 8,11): "the default
+    choice in M+".
+  - **Punishment** (class 6,7): "an extremely important node in M+".
+  - **Imbued Shield** over Redoubt (spec 4,20) in general; **Redoubt** in
+    dungeons with very little magic damage.
+  - **Divine Resonance** (class 7,4): "very good value" in M+.
+  - **Instrument of the Divine** (spec 6,20): "a solid damage option if other
+    defensive talents aren't needed".
+- **Raid (Lightsmith):**
+  - **Blessed Assurance** with **Hammer of the Righteous**, the pairing Method
+    says is "often used in raid". Blessed Hammer still carries "significantly
+    more defensive upside".
+  - **Consecration in Flame** (spec 7,21) can be bought by dropping Bulwark of
+    Order and either Seal of Reprisal or Light of the Titans.
+  - **Sweeping Verdict** over Adjudication (spec 11,15) on cleave encounters.
+  - Spellwarding, Redoubt / Imbued Shield, Searing Sunlight and Blessed Word are
+    the flex points, adjusted per fight.
+- **Templar:** Method's advice is the same builds with the hero tree swapped.
+- **Both:** Righteous Protector is what makes **Sentinel** available "more
+  frequently, which is very nice in both M+ and Raid". Sentinel replaces the
+  Avenging Wrath button (see above).
 
-## Talent string (reference only)
+Method does not state a pick for Solace, Improved Ardent Defender vs Seal of
+Reprisal, Valiant Crusade vs Blessed Word, or Rite of Sanctification vs
+Adjuration. Read those off the import strings below.
 
-From the SimC **MID1_Paladin_Protection** profile, build **12.0.7.67808**:
+## Talent strings (reference only)
 
-```
-CIEAAAAAAAAAAAAAAAAAAAAAAsMzAzyMLmZMDLLDzYmFbzYAAAAAAAAg0MziZMmxYmt2AgBADsNAAwMTbzMbzAEYzADWMzMAzMAALzAMzAG
-```
+From method.gg, "Patch 12.1.7", 2026-12-02 (Tier 3):
 
-> ⚠ **This is a 12.0.7 string and is expected to be wrong at 12.1.** Import
-> strings are tree-version-sensitive and 12.1 states "many talents have changed
-> position in the talent tree" *and* removed Sanctified Wrath, so this may fail
-> to import or silently land on different nodes. The 12.1 APL source
-> (`simc-apl.md`) is the class module, which **carries no `talents=` string at
-> all**, so there is no Tier-1 12.1 loadout in this repo yet. Verify node-by-node
-> on import, and confirm which hero tree loads. @verify-ingame
+- **Lightsmith, Mythic+:**
+  ```
+  CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLLjxYWmlZMAADAAAAAAaamZZmxMDzMbtBgBGwAbAAAEgZmltlWmZsYbBDAYGGDAmZAwMDyYB
+  ```
+- **Lightsmith, raid:**
+  ```
+  CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyMzYmZmx2yYMLzithBAYAAAAAAQamZZmxMzYMbtBgBMwMYDAAgAMzsst0yMjFbbYAwYGGAwMDAmZQGL
+  ```
+
+These are current-patch strings, but they have not been imported here. The
+simc APL source carries no `talents=` string, so there is still no Tier-1 12.1
+loadout in this repo. Confirm the hero tree and the choice nodes on import.
+@verify-ingame
 
 ## TODO
 
-- [ ] Capture a verified **12.1** Lightsmith (M+) and Templar (raid) import
-      string — the 12.0.7 string above is the only one we have.
-- [ ] Re-sim the ST/AoE hero-tree gap on 12.1 (profilesets), which is what would
-      actually settle the Lightsmith pick above.
+- [ ] Re-sim the ST/AoE hero-tree gap on 12.1.7 (profilesets), or pull Archon
+      hero-tree splits. Either is what would turn the Lightsmith pick above from
+      Tier 3 into measured.
 - [ ] Resolve what **Reflection of Radiance**'s "Awakening" grants Protection.
 
 ## Changelog
+
+- **2026-12-19** — re-checked for 12.1.7. The hero-tree pick, the build variants
+  and the import strings now come from Method's 12.1.7 guide (2026-12-02), which
+  recommends Lightsmith for raid as well as M+; the 12.0.7 Templar-for-raid
+  advice and the 12.0.7 SimC string are gone. Corrected the APL claim (two
+  `holy_armaments` rungs, not three) and added the Sep 1 / Sep 22 hotfix tuning.
+  Tooltip and position citations re-read at 12.1.7.71586; none changed.
 
 - **2026-08-31** — **corrected the Avenging Wrath / Sentinel claim, which was
   wrong in a way that produced wrong advice.** The 2026-08-23 pass fixed a real

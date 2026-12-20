@@ -1,8 +1,8 @@
 ---
 title: Protection Paladin — Rotation
-patch: 12.1
+patch: 12.1.7
 fetched: 2026-08-17
-reviewed: 2026-08-17
+reviewed: 2026-12-19
 sources:
   - knowledge/classes/paladin/protection/simc-apl.md  # tier 1, the generated 12.1 priority list
 confidence: high
