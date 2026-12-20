@@ -1,22 +1,17 @@
 ---
-title: Warrior Protection — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Warrior Protection — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Warrior Protection — talents (12.1.7)
 
-# Warrior Protection — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -30,38 +25,38 @@ confidence: high
 | War Machine | 262231 | 1 | PASSIVE | 3,3 | — | 90261 |
 | Thunder Clap | 6343 | 1 | ACTIVE | 3,5 | — | 90330 |
 | Leeching Strikes | 382258 | 1 | PASSIVE | 3,7 | — | 90330 |
-| Impending Victory | 202168 | 1 | ACTIVE | 4,2 | — | 90344,90328 |
-| Heroic Leap | 6544 | 1 | ACTIVE | 4,4 | — | 90343,90328 |
+| Impending Victory | 202168 | 1 | ACTIVE | 4,2 | — | 90328,90344 |
+| Heroic Leap | 6544 | 1 | ACTIVE | 4,4 | — | 90328,90343 |
 | Crackling Thunder | 203201 | 1 | PASSIVE | 4,5 | — | 90343 |
-| Storm Bolt | 107570 | 1 | ACTIVE | 4,6 | — | 90371,90343 |
+| Storm Bolt | 107570 | 1 | ACTIVE | 4,6 | — | 90343,90371 |
 | Blood and Thunder | 384277 | 1 | PASSIVE | 5,1 | — | 90326,90344 |
 | Second Wind | 29838 | 1 | PASSIVE | 5,2 | — | 90326 |
-| Frothing Berserker | 392792 | 1 | PASSIVE | 5,3 | — | 90328,90326,90346 |
+| Frothing Berserker | 392792 | 1 | PASSIVE | 5,3 | — | 90326,90328,90346 |
 | Bounding Stride | 202163 | 1 | PASSIVE | 5,4 | — | 90346 |
 | Pain and Gain | 382549 | 1 | PASSIVE | 5,5 | — | 90337,90346 |
 | Intervene | 3411 | 1 | ACTIVE | 5,7 | — | 90337,90371 |
-| Shockwave | 46968 | 1 | ACTIVE | 6,2 | 8 | 110653,90352 |
+| Shockwave | 46968 | 1 | ACTIVE | 6,2 | 8 | 90352,110653 |
 | Overwhelming Rage | 382767 | 1 | PASSIVE | 6,3 | 8 | 90352 |
-| Rallying Cry | 97462 | 1 | ACTIVE | 6,4 | 8 | 90353,90352 |
+| Rallying Cry | 97462 | 1 | ACTIVE | 6,4 | 8 | 90352,90353 |
 | Field Dressing | 1271926 | 1 | PASSIVE | 6,5 | 8 | 90353 |
 | Spell Reflection | 23920 | 1 | ACTIVE | 6,6 | 8 | 90329,90353 |
-| Wrecking Throw / Shattering Throw | 384110 / 64382 | 1/1 | CHOICE | 7,1 | 8 | 110653,90375 |
+| Wrecking Throw / Shattering Throw | 384110 / 64382 | 1/1 | CHOICE | 7,1 | 8 | 90375,110653 |
 | Rumbling Earth | 275339 | 1 | PASSIVE | 7,2 | 8 | 90375 |
-| Berserker Shout / Fearless | 384100 / 1271925 | 1/1 | CHOICE | 7,3 | 8 | 90375,90331 |
-| Intimidating Shout / Piercing Howl | 5246 / 12323 | 1/1 | CHOICE | 7,5 | 8 | 90385,90331 |
+| Berserker Shout / Fearless | 384100 / 1271925 | 1/1 | CHOICE | 7,3 | 8 | 90331,90375 |
+| Intimidating Shout / Piercing Howl | 5246 / 12323 | 1/1 | CHOICE | 7,5 | 8 | 90331,90385 |
 | Honed Reflexes | 391271 | 1 | PASSIVE | 7,7 | 8 | 90329,90385 |
-| Armored to the Teeth | 384124 | 2 | PASSIVE | 8,2 | 8 | 90351,90348 |
-| Double Time | 103827 | 1 | PASSIVE | 8,4 | 8 | 108705,90348 |
+| Armored to the Teeth | 384124 | 2 | PASSIVE | 8,2 | 8 | 90348,90351 |
+| Double Time | 103827 | 1 | PASSIVE | 8,4 | 8 | 90348,108705 |
 | Reinforced Plates | 382939 | 2 | PASSIVE | 8,6 | 8 | 95956,108705 |
 | Barbaric Training | 383082 | 1 | PASSIVE | 9,1 | 23 | 90366 |
 | Javelineer | 1271948 | 1 | PASSIVE | 9,3 | 23 | 90366,90382 |
-| Resonant Voice | 1243660 | 1 | PASSIVE | 9,5 | 23 | 90382,90368 |
+| Resonant Voice | 1243660 | 1 | PASSIVE | 9,5 | 23 | 90368,90382 |
 | Crushing Force | 382764 | 1 | PASSIVE | 9,7 | 23 | 90368 |
 | Cruel Strikes | 392777 | 2 | PASSIVE | 10,2 | 23 | 90347,110118 |
 | One-Handed Weapon Specialization | 382895 | 2 | PASSIVE | 10,4 | 23 | 108685,110118 |
-| Wild Strikes | 382946 | 2 | PASSIVE | 10,6 | 23 | 108686,108685 |
+| Wild Strikes | 382946 | 2 | PASSIVE | 10,6 | 23 | 108685,108686 |
 | Anger Management | 152278 | 1 | PASSIVE | 11,1 | 23 | 90381 |
-| Champion's Spear | 376079 | 1 | ACTIVE | 11,3 | 23 | 90381,90324 |
+| Champion's Spear | 376079 | 1 | ACTIVE | 11,3 | 23 | 90324,90381 |
 | Stance Mastery | 1280961 | 1 | PASSIVE | 11,5 | 23 | 90324,90360 |
 | Battlefield Commander | 424742 | 1 | PASSIVE | 11,7 | 23 | 90360 |
 
@@ -92,8 +87,8 @@ confidence: high
 | Punish | 275334 | 1 | PASSIVE | 7,20 | 8 | 90309 |
 | Tough as Nails | 385888 | 1 | PASSIVE | 8,15 | 8 | 90308 |
 | Fueled by Violence | 383103 | 1 | PASSIVE | 8,16 | 8 | 90308,90318 |
-| Enduring Defenses | 386027 | 2 | PASSIVE | 8,18 | 8 | 90318,90264 |
-| Unyielding Stance | 1235047 | 1 | PASSIVE | 8,20 | 8 | 90448,90264 |
+| Enduring Defenses | 386027 | 2 | PASSIVE | 8,18 | 8 | 90264,90318 |
+| Unyielding Stance | 1235047 | 1 | PASSIVE | 8,20 | 8 | 90264,90448 |
 | Deep Wounds | 1261060 | 1 | PASSIVE | 8,21 | 8 | 90448 |
 | Heavy Repercussions / Into the Fray | 203177 / 202603 | 1/1 | CHOICE | 9,16 | 20 | 90319 |
 | Focused Vigor | 384067 | 1 | PASSIVE | 9,17 | 20 | 90311 |
@@ -101,12 +96,12 @@ confidence: high
 | Enduring Alacrity | 384063 | 1 | PASSIVE | 9,19 | 20 | 90311 |
 | Avatar | 107574 | 1 | ACTIVE | 9,20 | 20 | 90449 |
 | Massacre | 281001 | 1 | PASSIVE | 10,15 | 20 | 90312 |
-| Booming Voice | 202743 | 1 | PASSIVE | 10,17 | 20 | 90315,90315,90312 |
+| Booming Voice | 202743 | 1 | PASSIVE | 10,17 | 20 | 90312,90315,90315 |
 | Indomitable | 202095 | 1 | PASSIVE | 10,18 | 20 | 90315 |
 | Violent Outburst | 386477 | 1 | PASSIVE | 10,19 | 20 | 90315,90433 |
 | Heavy Handed | 1235088 | 1 | PASSIVE | 10,21 | 20 | 90433 |
 | Shield Charge | 385952 | 1 | ACTIVE | 11,16 | 20 | 90312 |
-| Battle-Scarred Veteran | 386394 | 1 | PASSIVE | 11,18 | 20 | 90265,90434,90314 |
+| Battle-Scarred Veteran | 386394 | 1 | PASSIVE | 11,18 | 20 | 90265,90314,90434 |
 | Whirling Blade / Ravager | 1235113 / 228920 | 1/1 | CHOICE | 11,20 | 20 | 90433 |
 | Phalanx | 1269311 | 1 | ACTIVE | 12,18 | 20 | — |
 
@@ -127,7 +122,7 @@ confidence: high
 | Gathering Clouds / Thorim's Might | 436201 / 436152 | 1/1 | CHOICE | 4,22 | — | 94817 |
 | Burst of Power | 437118 | 1 | PASSIVE | 4,23 | — | 94798 |
 | Capacitance | 1270724 | 1 | PASSIVE | 4,24 | — | 109810 |
-| Avatar of the Storm | 437134 | 1 | PASSIVE | 5,23 | — | 109809,94797,94792,94807 |
+| Avatar of the Storm | 437134 | 1 | PASSIVE | 5,23 | — | 94792,94797,94807,109809 |
 
 ## Hero: Colossus
 
@@ -146,4 +141,4 @@ confidence: high
 | Precise Might | 431548 | 1 | PASSIVE | 10,10 | — | 94811 |
 | Mountain of Muscle and Scars | 429642 | 1 | PASSIVE | 10,11 | — | 94815 |
 | Celeritous Conclusion | 1270710 | 1 | PASSIVE | 10,12 | — | 109813 |
-| Dominance of the Colossus | 429636 | 1 | PASSIVE | 11,11 | — | 94806,94794,94796,109812 |
+| Dominance of the Colossus | 429636 | 1 | PASSIVE | 11,11 | — | 94794,94796,94806,109812 |

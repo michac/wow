@@ -1,22 +1,17 @@
 ---
-title: Druid Guardian — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Druid Guardian — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Druid Guardian — talents (12.1.7)
 
-# Druid Guardian — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -30,34 +25,34 @@ confidence: high
 | Starfire | 197628 | 1 | ACTIVE | 2,9 | — | — |
 | Starfire | 197628 | 1 | ACTIVE | 2,9 | — | — |
 | Grievous Wounds | 474526 | 1 | PASSIVE | 3,2 | — | 82199 |
-| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82220,82199 |
+| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82199,82220 |
 | Ursoc's Spirit | 449182 | 1 | PASSIVE | 3,6 | — | 82217,82220 |
 | Wild Growth | 48438 | 1 | ACTIVE | 3,8 | — | 82217 |
 | Starsurge | 197626 | 1 | ACTIVE | 3,10 | — | 91044 |
 | Rip | 1079 | 1 | ACTIVE | 4,3 | — | 82199 |
-| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82223,82220 |
+| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82220,82223 |
 | Remove Corruption | 2782 | 1 | ACTIVE | 4,7 | — | 82217,82219 |
 | Moonkin Form | 24858 | 1 | ACTIVE | 4,9 | — | 91044 |
 | Moonkin Form | 197625 | 1 | ACTIVE | 4,9 | — | — |
 | Maim | 22570 | 1 | ACTIVE | 5,2 | — | 82222 |
-| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82222,82223,82218 |
+| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82218,82222,82223 |
 | Ironfur | 192081 | 1 | ACTIVE | 5,5 | — | 82218 |
-| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82219,82218,82241 |
+| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82218,82219,82241 |
 | Hibernate | 2637 | 1 | ACTIVE | 5,7 | — | 82241 |
-| Nurturing Instinct | 33873 | 2 | PASSIVE | 5,8 | — | 91047,82205,82208,82241 |
+| Nurturing Instinct | 33873 | 2 | PASSIVE | 5,8 | — | 82205,82208,82241,91047 |
 | Sunfire | 93402 | 1 | ACTIVE | 5,10 | — | 82208 |
 | Primal Fury | 159286 | 1 | PASSIVE | 6,3 | 8 | 82225 |
 | Thick Hide | 16931 | 1 | PASSIVE | 6,5 | 8 | 82225,104085 |
 | Skull Bash | 106839 | 1 | ACTIVE | 6,6 | 8 | 104085 |
-| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82214,104085,82211 |
+| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82211,82214,104085 |
 | Astral Influence | 197524 | 1 | PASSIVE | 6,9 | 8 | 82214 |
 | Wild Charge / Tiger Dash | 102401 / 252216 | 1/1 | CHOICE | 7,4 | 8 | 82225,82228 |
 | Soothe / Cyclone | 2908 / 33786 | 1/1 | CHOICE | 7,6 | 8 | 82206,82228 |
-| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82214,82206 |
+| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82206,82214 |
 | Starlight Conduit | 451211 | 1 | PASSIVE | 7,10 | 8 | 82210,93714 |
 | Feline Swiftness | 131768 | 1 | PASSIVE | 8,3 | 8 | 82198 |
 | Well-Honed Instincts | 377847 | 1 | PASSIVE | 8,4 | 8 | 82198 |
-| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82228,82198 |
+| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82198,82228 |
 | Stampeding Roar | 106898 | 1 | ACTIVE | 8,6 | 8 | 82229 |
 | Lingering Healing | 231040 | 1 | PASSIVE | 8,7 | 8 | 82206,82232 |
 | Typhoon | 132469 | 1 | ACTIVE | 8,8 | 8 | 82232 |
@@ -91,34 +86,34 @@ confidence: high
 | Persistence | 1251406 | 1 | PASSIVE | 4,19 | — | 82126 |
 | Dream of Cenarius / Dream Guide | 372119 / 1278886 | 1/1 | CHOICE | 4,21 | — | 82129 |
 | Infected Wounds | 345208 | 1 | PASSIVE | 4,22 | — | 82129 |
-| Innate Resolve | 377811 | 1 | PASSIVE | 5,18 | — | 109275,92227 |
+| Innate Resolve | 377811 | 1 | PASSIVE | 5,18 | — | 92227,109275 |
 | Berserk | 50334 | 1 | ACTIVE | 5,20 | — | 92227,92585 |
 | Vulnerable Flesh | 372618 | 1 | PASSIVE | 5,22 | — | 92585,109376 |
 | Survival of the Fittest | 203965 | 2 | PASSIVE | 6,17 | 8 | 82160 |
-| Reinvigoration | 372945 | 2 | PASSIVE | 6,19 | 8 | 82160,82149 |
+| Reinvigoration | 372945 | 2 | PASSIVE | 6,19 | 8 | 82149,82160 |
 | After the Wildfire | 371905 | 1 | PASSIVE | 6,20 | 8 | 82149 |
 | Memory of Ysera | 1250906 | 2 | PASSIVE | 6,21 | 8 | 82131,82149 |
 | Scintillating Moonlight | 238049 | 2 | PASSIVE | 6,23 | 8 | 82131 |
 | Ward of the Forest / Brambles | 1250923 / 203953 | 1/1 | CHOICE | 7,17 | 8 | 82143 |
-| Soul of the Forest | 158477 | 1 | PASSIVE | 7,18 | 8 | 82157,82143 |
+| Soul of the Forest | 158477 | 1 | PASSIVE | 7,18 | 8 | 82143,82157 |
 | Natural Resilience | 1278789 | 1 | PASSIVE | 7,19 | 8 | 82140,82157 |
 | Reinforced Fur / Bristling Fur | 393618 / 155835 | 1/1 | CHOICE | 7,20 | 8 | 82140 |
 | Gift of an Ancient Guardian / Guardian of Elune | 1251876 / 155578 | 1/1 | CHOICE | 7,21 | 8 | 82140,82144 |
-| Ursoc's Endurance / Gory Fur | 393611 / 200854 | 1/1 | CHOICE | 7,22 | 8 | 82146,82144 |
+| Ursoc's Endurance / Gory Fur | 393611 / 200854 | 1/1 | CHOICE | 7,22 | 8 | 82144,82146 |
 | Ursol's Warding | 471492 | 1 | PASSIVE | 7,23 | 8 | 82146 |
-| Rend and Tear / Untamed Savagery | 204053 / 372943 | 1/1 | CHOICE | 8,18 | 8 | 92226,82156,109378 |
+| Rend and Tear / Untamed Savagery | 204053 / 372943 | 1/1 | CHOICE | 8,18 | 8 | 82156,92226,109378 |
 | Raze | 400254 | 1 | ACTIVE | 8,20 | 8 | 82156,82161,109377 |
-| Lunar Beam | 204066 | 1 | ACTIVE | 8,22 | 8 | 82148,109377,109375 |
+| Lunar Beam | 204066 | 1 | ACTIVE | 8,22 | 8 | 82148,109375,109377 |
 | Ursoc's Fury | 377210 | 1 | PASSIVE | 9,17 | 20 | 82152,109378 |
 | Flashing Claws | 393427 | 2 | PASSIVE | 9,18 | 20 | 82152 |
 | Blood Frenzy | 203962 | 1 | PASSIVE | 9,19 | 20 | 82137,82152 |
-| Moonless Night | 400278 | 1 | PASSIVE | 9,21 | 20 | 92587,82137 |
+| Moonless Night | 400278 | 1 | PASSIVE | 9,21 | 20 | 82137,92587 |
 | Fury of Nature | 370695 | 2 | PASSIVE | 9,22 | 20 | 92587 |
 | Twin Moonfire / Red Moon | 372567 / 1252871 | 1/1 | CHOICE | 9,23 | 20 | 82148,92587 |
-| Harnessed Rage | 1253035 | 1 | PASSIVE | 10,18 | 20 | 82154,82142,82159 |
-| Incarnation: Guardian of Ursoc / Convoke the Spirits | 102558 / 391528 | 1/1 | CHOICE | 10,20 | 20 | 82142,92586,82137 |
+| Harnessed Rage | 1253035 | 1 | PASSIVE | 10,18 | 20 | 82142,82154,82159 |
+| Incarnation: Guardian of Ursoc / Convoke the Spirits | 102558 / 391528 | 1/1 | CHOICE | 10,20 | 20 | 82137,82142,92586 |
 | Elune's Favored | 370586 | 1 | PASSIVE | 10,22 | 20 | 82138,82147,92586 |
-| Killing Blow | 1252994 | 1 | PASSIVE | 11,17 | 20 | 109379,82159 |
+| Killing Blow | 1252994 | 1 | PASSIVE | 11,17 | 20 | 82159,109379 |
 | Sundering Roar | 1253799 | 1 | ACTIVE | 11,19 | 20 | 82136,109379 |
 | Ursoc's Guidance | 393414 | 1 | PASSIVE | 11,20 | 20 | 82136 |
 | Waking Nightmare | 1253461 | 1 | PASSIVE | 11,21 | 20 | 82134,82136 |
@@ -142,7 +137,7 @@ confidence: high
 | Aggravate Wounds | 441829 | 1 | PASSIVE | 11,2 | — | 94619 |
 | Strike for the Heart / Tear Down the Mighty | 441845 / 441846 | 1/1 | CHOICE | 11,3 | — | 94615 |
 | Twin Claw | 1271635 | 1 | PASSIVE | 11,4 | — | 109723 |
-| Claw Rampage | 441835 | 1 | PASSIVE | 12,2 | — | 94614,94616,94612,109721 |
+| Claw Rampage | 441835 | 1 | PASSIVE | 12,2 | — | 94612,94614,94616,109721 |
 
 ## Hero: Elune's Chosen
 
@@ -161,4 +156,4 @@ confidence: high
 | The Light of Elune / Astral Insight | 428655 / 429536 | 1/1 | CHOICE | 5,13 | — | 94607 |
 | Arcane Affinity / Lunation | 429540 / 429539 | 1/1 | CHOICE | 5,14 | — | 94597 |
 | Bask in Moonlight | 1271305 | 1 | PASSIVE | 5,15 | — | 109719 |
-| The Eternal Moon | 424113 | 1 | PASSIVE | 6,13 | — | 94590,94585,94586,109718 |
+| The Eternal Moon | 424113 | 1 | PASSIVE | 6,13 | — | 94585,94586,94590,109718 |

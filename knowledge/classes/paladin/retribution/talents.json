@@ -4,8 +4,9 @@
   "spec": "retribution",
   "spec_id": 70,
   "tree_id": 790,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 233,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 633,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_layonhands.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135928.jpg",
             "desc": "Heals a friendly target for an amount equal to 100% your maximum health.\r\n\r\nCannot be used on a target with Forbearance. Causes Forbearance for 30 sec."
           }
         ]
@@ -66,7 +67,7 @@
             "spell_id": 385633,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_devotionaura.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135893.jpg",
             "desc": "Learn Concentration Aura, Devotion Aura, and Crusader Aura:\r\n\r\nConcentration Aura:\r\nInterrupt and Silence effects on party and raid members within 40 yds are 30% shorter. \r\n\r\n Devotion Aura:\r\nParty and raid members within 40 yds are bolstered by their devotion, reducing damage taken by 3%.\r\n\r\n Crusader Aura:\r\nIncreases mounted speed by 20% for all party and raid members within 40 yds."
           }
         ]
@@ -88,7 +89,7 @@
             "spell_id": 1241288,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_paladin_hammerofwrath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439209.jpg",
             "desc": "During Avenging Wrath, Judgment is empowered into Hammer of Wrath.\r\n\r\n Hammer of Wrath\r\nHurls a divine hammer that strikes an enemy for 43 Holy damage.\r\n\r\nGenerates 1 Holy Power."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 213644,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_renew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135953.jpg",
             "desc": "Cleanses a friendly target, removing all Poison and Disease effects."
           }
         ]
@@ -136,7 +137,7 @@
             "spell_id": 387791,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_layonhands.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135928.jpg",
             "desc": "Lay on Hands grants the target 30% increased armor for 8 sec and now ignores healing reduction effects."
           }
         ]
@@ -151,8 +152,8 @@
         "serial_order": 222,
         "req_points": 0,
         "prereq_node_ids": [
-          81600,
-          81597
+          81597,
+          81600
         ],
         "entries": [
           {
@@ -161,7 +162,7 @@
             "spell_id": 234299,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_fistofjustice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135906.jpg",
             "desc": "Hammer of Justice's cooldown is reduced by 15 sec."
           }
         ]
@@ -186,7 +187,7 @@
             "spell_id": 115750,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_blindinglight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571553.jpg",
             "desc": "Emits dazzling light in all directions, blinding enemies within 10 yds, causing them to wander disoriented for 6 sec. Damage may cancel the effect."
           }
         ]
@@ -210,7 +211,7 @@
             "spell_id": 10326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_turnevil.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571559.jpg",
             "desc": "The power of the Light compels an Undead, Aberration, or Demon target to flee for up to 40 sec. Damage may break the effect. Lesser creatures have a chance to be destroyed. Only one target can be turned at a time."
           }
         ]
@@ -234,7 +235,7 @@
             "spell_id": 469411,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blindingheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135883.jpg",
             "desc": "After Cleanse successfully removes an effect from an ally, they are healed for 2,052."
           }
         ]
@@ -249,9 +250,9 @@
         "serial_order": 131,
         "req_points": 0,
         "prereq_node_ids": [
+          81507,
           103859,
-          109999,
-          81507
+          109999
         ],
         "entries": [
           {
@@ -260,7 +261,7 @@
             "spell_id": 385414,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_aspiration.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237537.jpg",
             "desc": "After you spend 20 Holy Power, your next Word of Glory echoes onto a nearby ally at 30% effectiveness."
           },
           {
@@ -269,7 +270,7 @@
             "spell_id": 326734,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_infusionoflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236254.jpg",
             "desc": "The cooldown of Lay on Hands is reduced up to 60%, based on the target's missing health.\r\n\r\nWord of Glory's healing is increased by up to 100% on yourself, based on your missing health."
           }
         ]
@@ -293,7 +294,7 @@
             "spell_id": 404357,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_crown_of_the_heavens_icon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839106.jpg",
             "desc": "When your health is brought below 25%, you instantly cast a free Word of Glory at 60% effectiveness on yourself.\r\n\r\nCannot occur more than once every 60 sec."
           }
         ]
@@ -308,9 +309,9 @@
         "serial_order": 107,
         "req_points": 0,
         "prereq_node_ids": [
-          109999,
           81598,
-          81600
+          81600,
+          109999
         ],
         "entries": [
           {
@@ -319,7 +320,7 @@
             "spell_id": 190784,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_divinesteed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360759.jpg",
             "desc": "Leap atop your Charger for 3 sec, increasing movement speed by 100%. Usable while indoors or in combat."
           }
         ]
@@ -343,7 +344,7 @@
             "spell_id": 469325,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_raidpaladindragon_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4869742.jpg",
             "desc": "The cooldown of Blinding Light is reduced by 15 sec."
           }
         ]
@@ -368,7 +369,7 @@
             "spell_id": 231663,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_righteousfury.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135959.jpg",
             "desc": "Judgment causes the target to take 20% increased damage from your next Holy Power ability.\r\n\r\nMultiple applications may overlap."
           }
         ]
@@ -392,7 +393,7 @@
             "spell_id": 460720,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_turnevil.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571559.jpg",
             "desc": "Turn Evil's cast time is reduced by 100%."
           },
           {
@@ -401,7 +402,7 @@
             "spell_id": 469317,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_excorcism.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135902.jpg",
             "desc": "Turn Evil now affects 5 additional enemies."
           }
         ]
@@ -426,7 +427,7 @@
             "spell_id": 469445,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofsalvation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135967.jpg",
             "desc": "Your Forbearance's duration is reduced by 10 sec."
           }
         ]
@@ -441,8 +442,8 @@
         "serial_order": 219,
         "req_points": 0,
         "prereq_node_ids": [
-          110012,
-          93189
+          93189,
+          110012
         ],
         "entries": [
           {
@@ -451,7 +452,7 @@
             "spell_id": 1261562,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_shieldofthetemplar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236264.jpg",
             "desc": "Divine Protection reduces damage taken by an additional 10% and casts Shield of Vengeance.\r\n\r\nShield of Vengeance\r\nCreates a barrier of holy light that absorbs 9,165 damage for 10 sec.\r\n\r\nWhen the shield expires, it bursts to inflict Holy damage equal to the total amount absorbed, divided among all nearby enemies."
           }
         ]
@@ -475,7 +476,7 @@
             "spell_id": 230332,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_divinesteed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360759.jpg",
             "desc": "Divine Steed now has 2 charges."
           }
         ]
@@ -499,7 +500,7 @@
             "spell_id": 469409,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_charger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132226.jpg",
             "desc": "Divine Steed's cooldown is reduced by 20%, but its duration is reduced by 40%."
           }
         ]
@@ -523,7 +524,7 @@
             "spell_id": 469304,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_crusaderaura.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135890.jpg",
             "desc": "Divine Steed also grants Blessing of Freedom for 3.0 sec.\r\n\r\n Blessing of Freedom:\r\nBlesses a party or raid member, granting immunity to movement impairing effects for 8 sec."
           },
           {
@@ -532,7 +533,7 @@
             "spell_id": 1044,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofvalor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135968.jpg",
             "desc": "Blesses a party or raid member, granting immunity to movement impairing effects for 8 sec."
           }
         ]
@@ -547,8 +548,8 @@
         "serial_order": 227,
         "req_points": 0,
         "prereq_node_ids": [
-          103855,
-          81603
+          81603,
+          103855
         ],
         "entries": [
           {
@@ -557,7 +558,7 @@
             "spell_id": 96231,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_rebuke.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/523893.jpg",
             "desc": "Interrupts spellcasting and prevents any spell in that school from being cast for 5 sec."
           }
         ]
@@ -572,9 +573,9 @@
         "serial_order": 105,
         "req_points": 8,
         "prereq_node_ids": [
-          109867,
           81605,
-          103860
+          103860,
+          109867
         ],
         "entries": [
           {
@@ -583,7 +584,7 @@
             "spell_id": 385427,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_speedoflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571558.jpg",
             "desc": "Speed increased by 2% and damage taken from area of effect attacks reduced by 2%."
           }
         ]
@@ -598,8 +599,8 @@
         "serial_order": 203,
         "req_points": 8,
         "prereq_node_ids": [
-          81631,
-          81605
+          81605,
+          81631
         ],
         "entries": [
           {
@@ -608,7 +609,7 @@
             "spell_id": 375576,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_paladin_divinetoll.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035315.jpg",
             "desc": "Instantly cast Holy Shock, Avenger's Shield, or Judgment on up to 5 targets within 30 yds."
           }
         ]
@@ -632,7 +633,7 @@
             "spell_id": 305394,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofvalor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135968.jpg",
             "desc": "Blessing of Freedom increases movement speed by 30%, and you gain Blessing of Freedom when cast on a friendly target."
           }
         ]
@@ -647,9 +648,9 @@
         "serial_order": 118,
         "req_points": 8,
         "prereq_node_ids": [
-          110093,
+          81603,
           81631,
-          81603
+          110093
         ],
         "entries": [
           {
@@ -658,7 +659,7 @@
             "spell_id": 402964,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chest_plate_raidpaladin_s_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1605807.jpg",
             "desc": "Armor increased by 10%, Stamina increased by 5% and damage taken from area of effect attacks reduced by 3%."
           }
         ]
@@ -682,7 +683,7 @@
             "spell_id": 403530,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_rebuke.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/523893.jpg",
             "desc": "Successfully interrupting an enemy with Rebuke casts an extra Crusader Strike."
           }
         ]
@@ -707,7 +708,7 @@
             "spell_id": 469476,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindvision.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135934.jpg",
             "desc": "The radius of your auras is increased by 20 yds."
           }
         ]
@@ -731,8 +732,8 @@
             "spell_id": 1265549,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/paladin_holy.jpg",
-            "desc": "Killing an enemy that yields experience or honor causes you to explode with holy energy, healing up to 5 nearby allies and yourself for 175, split evenly among them."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/535593.jpg",
+            "desc": "Killing an enemy that yields experience or honor causes you to explode with holy energy, healing up to 5 nearby allies and yourself for 218, split evenly among them."
           }
         ]
       },
@@ -746,9 +747,9 @@
         "serial_order": 98,
         "req_points": 8,
         "prereq_node_ids": [
+          81605,
           81630,
-          109368,
-          81605
+          109368
         ],
         "entries": [
           {
@@ -757,7 +758,7 @@
             "spell_id": 6940,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofsacrifice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135966.jpg",
             "desc": "Blesses a party or raid member, reducing their damage taken by 30%, but you suffer 100% of damage prevented.\r\n\r\nLast 12 sec, or until transferred damage would cause you to fall below 20% health."
           }
         ]
@@ -781,7 +782,7 @@
             "spell_id": 384027,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_goatmountwhite.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/656322.jpg",
             "desc": "After casting Divine Toll, you instantly cast Holy Shock every 5 sec for 15 sec."
           },
           {
@@ -790,7 +791,7 @@
             "spell_id": 379391,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_pureofheart.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135948.jpg",
             "desc": "Divine Toll's, Holy Armament's, and Holy Prism's cooldown is reduced by 15 sec."
           }
         ]
@@ -806,8 +807,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           93009,
-          109368,
-          93174
+          93174,
+          109368
         ],
         "entries": [
           {
@@ -816,7 +817,7 @@
             "spell_id": 1022,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofprotection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135964.jpg",
             "desc": "Blesses a party or raid member, granting immunity to Physical damage and harmful effects for 10 sec.\r\n\r\nCannot be used on a target with Forbearance. Causes Forbearance for 30 sec."
           }
         ]
@@ -840,7 +841,7 @@
             "spell_id": 1265541,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_bracer_plate_raidpaladin_r_01mythic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1581158.jpg",
             "desc": "Fear duration on you reduced by 20%. This effect is increased to 60% during Avenging Wrath."
           }
         ]
@@ -855,8 +856,8 @@
         "serial_order": 47,
         "req_points": 8,
         "prereq_node_ids": [
-          110091,
-          93009
+          93009,
+          110091
         ],
         "entries": [
           {
@@ -865,7 +866,7 @@
             "spell_id": 204054,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_righteousvengeance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236260.jpg",
             "desc": "Your Consecration is 15% larger, and enemies within it have 50% reduced movement speed."
           }
         ]
@@ -880,9 +881,9 @@
         "serial_order": 95,
         "req_points": 8,
         "prereq_node_ids": [
-          109998,
+          81614,
           93168,
-          81614
+          109998
         ],
         "entries": [
           {
@@ -891,7 +892,7 @@
             "spell_id": 385515,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_touchedbylight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236267.jpg",
             "desc": "Armor and critical strike chance increased by 4%."
           }
         ]
@@ -915,7 +916,7 @@
             "spell_id": 384820,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofsacrifice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135966.jpg",
             "desc": "Reduces the cooldown of Blessing of Sacrifice by 60 sec."
           },
           {
@@ -924,7 +925,7 @@
             "spell_id": 384914,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_foregedinflames.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1786407.jpg",
             "desc": "After your Blessing of Sacrifice ends, 50% of the total damage it diverted is added to your next Judgment as bonus damage, or your next Word of Glory as bonus healing.\r\n\r\nThis effect's bonus damage cannot exceed 30% of your maximum health and its bonus healing cannot exceed 100% of your maximum health."
           }
         ]
@@ -939,8 +940,8 @@
         "serial_order": 102,
         "req_points": 8,
         "prereq_node_ids": [
-          81616,
-          81614
+          81614,
+          81616
         ],
         "entries": [
           {
@@ -949,7 +950,7 @@
             "spell_id": 469337,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_righteousnessaura.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135960.jpg",
             "desc": "Holy Power spending abilities have 2% increased damage and healing."
           },
           {
@@ -958,7 +959,7 @@
             "spell_id": 408459,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinepurpose.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135897.jpg",
             "desc": "Holy Power spending abilities have a 10% chance to make your next Holy Power spending ability free and deal 10% increased damage and healing."
           }
         ]
@@ -982,7 +983,7 @@
             "spell_id": 384909,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofprotection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135964.jpg",
             "desc": "Reduces the cooldown of Blessing of Protection by 60 sec."
           }
         ]
@@ -997,9 +998,9 @@
         "serial_order": 99,
         "req_points": 8,
         "prereq_node_ids": [
-          109997,
           81543,
-          81616
+          81616,
+          109997
         ],
         "entries": [
           {
@@ -1008,7 +1009,7 @@
             "spell_id": 114154,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holyguidance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135921.jpg",
             "desc": "Reduces the cooldown of your Divine Shield, Divine Protection, and Lay on Hands by 30%."
           }
         ]
@@ -1023,8 +1024,8 @@
         "serial_order": 117,
         "req_points": 23,
         "prereq_node_ids": [
-          93168,
-          81609
+          81609,
+          93168
         ],
         "entries": [
           {
@@ -1033,8 +1034,8 @@
             "spell_id": 403479,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_circleofrenewal.jpg",
-            "desc": "Divine Storm heals you and up to 2 nearby allies for 35."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135887.jpg",
+            "desc": "Divine Storm heals you and up to 2 nearby allies for 43."
           }
         ]
       },
@@ -1048,8 +1049,8 @@
         "serial_order": 198,
         "req_points": 23,
         "prereq_node_ids": [
-          81609,
-          81607
+          81607,
+          81609
         ],
         "entries": [
           {
@@ -1058,7 +1059,7 @@
             "spell_id": 469780,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_plate_raidpaladin_r_01mythic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1581161.jpg",
             "desc": "Divine Steed reduces the cooldown of 4 nearby ally's major movement ability by 3.0 sec.\r\n\r\nYour movement speed is increased by 3%."
           }
         ]
@@ -1082,7 +1083,7 @@
             "spell_id": 469279,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_handoflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360761.jpg",
             "desc": "You automatically cast Blessing of Sacrifice onto an ally within 40 yds when they are below 35% health and you are not in a loss of control effect.\r\n\r\nThis effect activates 100% of Blessing of Sacrifice's cooldown."
           },
           {
@@ -1091,7 +1092,7 @@
             "spell_id": 469321,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blessingofprotection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135880.jpg",
             "desc": "Blessing of Sacrifice now removes and prevents all Poison and Disease effects."
           }
         ]
@@ -1106,8 +1107,8 @@
         "serial_order": 197,
         "req_points": 23,
         "prereq_node_ids": [
-          81618,
-          81607
+          81607,
+          81618
         ],
         "entries": [
           {
@@ -1116,8 +1117,8 @@
             "spell_id": 199422,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_libramoftruth.jpg",
-            "desc": "Allies are healed for 7,419 when you cast Blessing of Protection or Blessing of Sacrifice on them."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134917.jpg",
+            "desc": "Allies are healed for 7,529 when you cast Blessing of Protection or Blessing of Sacrifice on them."
           }
         ]
       },
@@ -1141,7 +1142,7 @@
             "spell_id": 469770,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementofthepure.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236256.jpg",
             "desc": "Allies affected by your Blessings have 15% increased movement speed."
           }
         ]
@@ -1156,8 +1157,8 @@
         "serial_order": 195,
         "req_points": 23,
         "prereq_node_ids": [
-          81617,
-          81615
+          81615,
+          81617
         ],
         "entries": [
           {
@@ -1166,7 +1167,7 @@
             "spell_id": 469439,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineprotection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/524353.jpg",
             "desc": "Divine Protection increases healing taken by 15% for its duration."
           }
         ]
@@ -1181,8 +1182,8 @@
         "serial_order": 94,
         "req_points": 23,
         "prereq_node_ids": [
-          81615,
-          81543
+          81543,
+          81615
         ],
         "entries": [
           {
@@ -1191,7 +1192,7 @@
             "spell_id": 146956,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/524354.jpg",
             "desc": "Removing harmful effects with Divine Shield heals you for 10% for each effect removed.  This heal cannot exceed 30% of your maximum health.\r\n\r\nDivine Shield may now be cast while Forbearance is active."
           }
         ]
@@ -1216,7 +1217,7 @@
             "spell_id": 406101,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shield_1h_newplayer_a_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3736878.jpg",
             "desc": "Word of Glory grants 20% bonus armor for 4.5 sec."
           }
         ]
@@ -1240,7 +1241,7 @@
             "spell_id": 469316,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_magearmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135995.jpg",
             "desc": "The duration of stun effects on you is reduced by 20%."
           }
         ]
@@ -1255,8 +1256,8 @@
         "serial_order": 103,
         "req_points": 23,
         "prereq_node_ids": [
-          103866,
           103865,
+          103866,
           103867
         ],
         "entries": [
@@ -1266,7 +1267,7 @@
             "spell_id": 385450,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofwrath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135971.jpg",
             "desc": "Mastery increased by 2% and Intellect increased by 2%."
           }
         ]
@@ -1281,8 +1282,8 @@
         "serial_order": 182,
         "req_points": 23,
         "prereq_node_ids": [
-          103866,
           103864,
+          103866,
           103868
         ],
         "entries": [
@@ -1292,7 +1293,7 @@
             "spell_id": 1241958,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_hammerofwrath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613533.jpg",
             "desc": "Hammer of Wrath deals up to 50% additional damage based on its target's health. Lower health targets receive more damage."
           }
         ]
@@ -1316,7 +1317,7 @@
             "spell_id": 469309,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_eyeforaneye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135904.jpg",
             "desc": "Melee and ranged attackers receive 133 Holy damage each time they strike you during Divine Protection and Divine Shield."
           }
         ]
@@ -1331,8 +1332,8 @@
         "serial_order": 187,
         "req_points": 23,
         "prereq_node_ids": [
-          103864,
-          81608
+          81608,
+          103864
         ],
         "entries": [
           {
@@ -1341,7 +1342,7 @@
             "spell_id": 377128,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_cascade.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/612098.jpg",
             "desc": "Consecration heals you and 5 allies within it for 2 every 0.9 sec."
           },
           {
@@ -1350,7 +1351,7 @@
             "spell_id": 469434,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_gaurdedbythelight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236252.jpg",
             "desc": "Flash of Light and Holy Light are 30% more effective on your allies and 40% of the healing done also heals you."
           }
         ]
@@ -1376,7 +1377,7 @@
             "spell_id": 183416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_valeofeternalblossoms.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/618798.jpg",
             "desc": "While you are above 85% health, 5% of all damage taken by allies within 20 yds is redirected to you, up to a maximum of 1,527 every 5 sec."
           }
         ]
@@ -1391,8 +1392,8 @@
         "serial_order": 192,
         "req_points": 23,
         "prereq_node_ids": [
-          103851,
-          81621
+          81621,
+          103851
         ],
         "entries": [
           {
@@ -1401,7 +1402,7 @@
             "spell_id": 469416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_clarityofpurpose.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461857.jpg",
             "desc": "10% of all healing done to you from other sources heals up to 4 nearby allies, divided evenly among them."
           }
         ]
@@ -1416,9 +1417,9 @@
         "serial_order": 194,
         "req_points": 23,
         "prereq_node_ids": [
+          81628,
           103851,
-          103856,
-          81628
+          103856
         ],
         "entries": [
           {
@@ -1427,7 +1428,7 @@
             "spell_id": 1241945,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_newshadowmoonvalley.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1048304.jpg",
             "desc": "Damage taken reduced by up to 10%, increasing as your health decreases."
           }
         ]
@@ -1451,8 +1452,8 @@
             "spell_id": 184575,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_bladeofjustice.jpg",
-            "desc": "Pierce an enemy with a blade of light, dealing 48 Holy damage.\r\n\r\nGenerates 1 Holy Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360757.jpg",
+            "desc": "Pierce an enemy with a blade of light, dealing 67 Holy damage.\r\n\r\nGenerates 1 Holy Power."
           }
         ]
       },
@@ -1475,8 +1476,8 @@
             "spell_id": 53385,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_divinestorm.jpg",
-            "desc": "Unleashes a whirl of divine energy, dealing 66 Holy damage to all nearby enemies. \r\n\r\nDeals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236250.jpg",
+            "desc": "Unleashes a whirl of divine energy, dealing 91 Holy damage to all nearby enemies. \r\n\r\nDeals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1499,7 +1500,7 @@
             "spell_id": 383344,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_bladeofjusticeblue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394971.jpg",
             "desc": "Your Blade of Justice causes the target to burn for 27 Radiant damage over 9 sec. When reapplied, any remaining damage is added to the new effect."
           }
         ]
@@ -1523,7 +1524,7 @@
             "spell_id": 383228,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementofthepure.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236256.jpg",
             "desc": "Reduces the cooldown of Judgment by 2 sec and Crusader Strike by 2 sec."
           },
           {
@@ -1532,7 +1533,7 @@
             "spell_id": 404436,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_offhand_1h_ulduarraid_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237432.jpg",
             "desc": "Reduces the cooldown of Blade of Justice by 2 sec."
           }
         ]
@@ -1547,8 +1548,8 @@
         "serial_order": 121,
         "req_points": 0,
         "prereq_node_ids": [
-          92689,
-          81527
+          81527,
+          92689
         ],
         "entries": [
           {
@@ -1557,7 +1558,7 @@
             "spell_id": 403495,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementblue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236255.jpg",
             "desc": "Judgment deals 10% increased damage and increases your movement speed by 10% for 5 sec.\r\n\r\nIf you have Greater Judgment, Judgment slows enemies by 30% for 8 sec."
           }
         ]
@@ -1581,7 +1582,7 @@
             "spell_id": 31884,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_avenginewrath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135875.jpg",
             "desc": "Call upon the Light to become an avatar of retribution, increasing your damage, healing, and critical strike chance by 20% for 20 sec."
           }
         ]
@@ -1605,8 +1606,8 @@
             "spell_id": 383328,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_templarsverdict.jpg",
-            "desc": "Unleashes a powerful weapon strike that deals 142 Holy damage to an enemy target,\r\n\r\nFinal Verdict has a 15% chance to reset the cooldown of Judgment."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461860.jpg",
+            "desc": "Unleashes a powerful weapon strike that deals 162 Holy damage to an enemy target,\r\n\r\nHas a 15% chance to reset the cooldown of Judgment."
           }
         ]
       },
@@ -1621,8 +1622,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           81521,
-          93161,
-          81544
+          81544,
+          93161
         ],
         "entries": [
           {
@@ -1631,7 +1632,7 @@
             "spell_id": 403745,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_bladeofjustice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360757.jpg",
             "desc": "Blade of Justice now has 2 charges."
           },
           {
@@ -1640,7 +1641,7 @@
             "spell_id": 383342,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_lightoftheprotector.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360763.jpg",
             "desc": "Blade of Justice generates 1 additional Holy Power."
           }
         ]
@@ -1664,7 +1665,7 @@
             "spell_id": 402912,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_133.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237483.jpg",
             "desc": "Each Holy Power spent has a 6% chance to reset the cooldown of Blade of Justice."
           },
           {
@@ -1673,7 +1674,7 @@
             "spell_id": 406064,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_artofwar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236246.jpg",
             "desc": "Your auto attacks have a 15% chance to reset the cooldown of Blade of Justice.\r\n\r\nCritical strikes increase the chance by an additional 10%."
           }
         ]
@@ -1697,7 +1698,7 @@
             "spell_id": 402971,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_longarmofthelaw.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571556.jpg",
             "desc": "Templar's Verdict and Blade of Justice deal 10% increased damage.\r\n\r\nThe range of Blade of Justice is increased to 20 yds."
           }
         ]
@@ -1712,8 +1713,8 @@
         "serial_order": 207,
         "req_points": 8,
         "prereq_node_ids": [
-          92838,
-          81532
+          81532,
+          92838
         ],
         "entries": [
           {
@@ -1722,7 +1723,7 @@
             "spell_id": 383396,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_malkorok_blightofyshaarj_yellow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/876916.jpg",
             "desc": "Divine Storm projects an additional wave of light, striking all enemies up to 20 yds in front of you for 20% of Divine Storm's damage."
           }
         ]
@@ -1746,7 +1747,7 @@
             "spell_id": 407067,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_borrowedtime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237538.jpg",
             "desc": "The critical strikes of your Holy Power generating abilities grant you 5% Haste for 10 sec."
           }
         ]
@@ -1771,7 +1772,7 @@
             "spell_id": 382536,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_firelands.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/514278.jpg",
             "desc": "Enemies hit by Divine Storm take 20% more damage from Consecration and Divine Hammers for 12 sec."
           }
         ]
@@ -1795,7 +1796,7 @@
             "spell_id": 406545,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_inferno.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460698.jpg",
             "desc": "You deal 5% increased Holy damage to targets burning from your Expurgation."
           }
         ]
@@ -1810,8 +1811,8 @@
         "serial_order": 42,
         "req_points": 8,
         "prereq_node_ids": [
-          81542,
           81532,
+          81542,
           109372
         ],
         "entries": [
@@ -1821,7 +1822,7 @@
             "spell_id": 405461,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_righteousfury.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135959.jpg",
             "desc": "Judgment now has 2 charges."
           },
           {
@@ -1830,7 +1831,7 @@
             "spell_id": 405278,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementofthewise.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236257.jpg",
             "desc": "Judgment has a 50% increased chance to trigger Mastery: Highlord's Judgment."
           }
         ]
@@ -1855,7 +1856,7 @@
             "spell_id": 403509,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_weaponmastery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135986.jpg",
             "desc": "Auto-attack speed increased by 20%."
           }
         ]
@@ -1880,7 +1881,7 @@
             "spell_id": 406154,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_brokenheart.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135767.jpg",
             "desc": "Crusader Strike and auto-attacks deal 10% increased damage and deal 10% increased critical strike damage."
           }
         ]
@@ -1895,9 +1896,9 @@
         "serial_order": 49,
         "req_points": 8,
         "prereq_node_ids": [
+          81523,
           109370,
-          109371,
-          81523
+          109371
         ],
         "entries": [
           {
@@ -1906,7 +1907,7 @@
             "spell_id": 403826,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_bladeofjustice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360757.jpg",
             "desc": "Blade of Justice now hits nearby enemies for 20 Holy damage. \r\n\r\nDeals reduced damage beyond 5 targets."
           }
         ]
@@ -1931,7 +1932,7 @@
             "spell_id": 326732,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_sheathoflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236263.jpg",
             "desc": "Crusader Strike has a 15% chance to make your next Divine Storm free and deal 15% additional damage."
           }
         ]
@@ -1956,7 +1957,7 @@
             "spell_id": 404512,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementred.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236258.jpg",
             "desc": "Mastery: Highlord's Judgment is 50% more effective on Judgment and Hammer of Wrath. Judgment applies an additional stack of Greater Judgment if it is known."
           }
         ]
@@ -1971,8 +1972,8 @@
         "serial_order": 209,
         "req_points": 8,
         "prereq_node_ids": [
-          93190,
-          92952
+          92952,
+          93190
         ],
         "entries": [
           {
@@ -1981,8 +1982,8 @@
             "spell_id": 406646,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_2h_artifactashbringer_d_01.jpg",
-            "desc": "Crusader Strike loses a charge but is now a combo ability.\r\n\r\nTemplar Strike slashes an enemy for 43 Radiant damage and gets followed up by Templar Slash that deals 50 Radiant damage. Templar Slash always critically strikes."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1109508.jpg",
+            "desc": "Crusader Strike loses a charge but is now a combo ability.\r\n\r\nTemplar Strike slashes an enemy for 65 Radiant damage and gets followed up by Templar Slash that deals 76 Radiant damage. Templar Slash always critically strikes."
           },
           {
             "entry_id": "136809",
@@ -1990,8 +1991,8 @@
             "spell_id": 404542,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_08.jpg",
-            "desc": "Crusader Strike replaces your auto-attacks and deals 80 Physical damage, but you auto-attack 20% slower."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135278.jpg",
+            "desc": "Crusader Strike replaces your auto-attacks and deals 82 Physical damage.\r\n\r\nAuto-attack speed is decreased by 15%."
           }
         ]
       },
@@ -2015,7 +2016,7 @@
             "spell_id": 403010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_bg_trueavshutout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236380.jpg",
             "desc": "Crusader Strike and Judgment hit an additional 4 targets but deal 25% reduced damage to secondary targets."
           }
         ]
@@ -2030,8 +2031,8 @@
         "serial_order": 113,
         "req_points": 8,
         "prereq_node_ids": [
-          109371,
-          81545
+          81545,
+          109371
         ],
         "entries": [
           {
@@ -2040,7 +2041,7 @@
             "spell_id": 403026,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_sealoffire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135824.jpg",
             "desc": "Your damage over time effects deal 10% more damage."
           }
         ]
@@ -2065,7 +2066,7 @@
             "spell_id": 403664,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_arena_3v3_7.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236336.jpg",
             "desc": "Crusader Strike, Judgment and Blade of Justice deal 10% increased damage."
           }
         ]
@@ -2080,9 +2081,9 @@
         "serial_order": 38,
         "req_points": 20,
         "prereq_node_ids": [
+          81534,
           81541,
-          109374,
-          81534
+          109374
         ],
         "entries": [
           {
@@ -2091,8 +2092,8 @@
             "spell_id": 255937,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_2h_artifactashbringerfire_d_03.jpg",
-            "desc": "Lash out at your enemies, dealing 112 Radiant damage to all enemies within 14 yds in front of you, and applying Truth's Wake, burning the targets for an additional 67 damage over 9 sec.\r\n\r\nDemon and Undead enemies are also stunned for 5 sec.\r\n\r\nGenerates 3 Holy Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1112939.jpg",
+            "desc": "Lash out at your enemies, dealing 113 Radiant damage to all enemies within 14 yds in front of you, and applying Truth's Wake, burning the targets for an additional 67 damage over 9 sec.\r\n\r\nDemon and Undead enemies are also stunned for 5 sec.\r\n\r\nGenerates 3 Holy Power."
           }
         ]
       },
@@ -2106,8 +2107,8 @@
         "serial_order": 120,
         "req_points": 20,
         "prereq_node_ids": [
-          92839,
-          81541
+          81541,
+          92839
         ],
         "entries": [
           {
@@ -2116,7 +2117,7 @@
             "spell_id": 406872,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_greaterblessingofkings.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135908.jpg",
             "desc": "Increases the duration of Avenging Wrath or Crusade by 4 sec."
           }
         ]
@@ -2140,8 +2141,8 @@
             "spell_id": 343527,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_executionsentence.jpg",
-            "desc": "Unleash a heavenly blast around the target, dealing 176 Holy damage to all enemies nearby, and call down a hammer that slowly falls from the sky upon the target. \r\n\r\nAfter 10 sec, they suffer 20% of the Holy damage you dealt to all targets affected by the initial blast during that time."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613954.jpg",
+            "desc": "Unleash a heavenly blast around the target, dealing 176 Holy damage to all enemies within 10 yds, and call down a hammer that slowly falls from the sky upon the target. \r\n\r\nAfter 10 sec, they suffer 20% of the Holy damage you dealt to all targets affected by the initial blast during that time."
           }
         ]
       },
@@ -2164,7 +2165,7 @@
             "spell_id": 405355,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_flamecannon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387353.jpg",
             "desc": "Wake of Ashes deals significantly reduced damage to secondary targets, but now causes you to lash out 2 extra times for 79 Radiant damage."
           }
         ]
@@ -2188,7 +2189,7 @@
             "spell_id": 387170,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/item_holyspark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1519263.jpg",
             "desc": "Avenging Wrath empowers your next Word of Glory to automatically activate Light of Dawn with 25% increased effectiveness."
           }
         ]
@@ -2212,7 +2213,7 @@
             "spell_id": 406157,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_sealofblood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135961.jpg",
             "desc": "Holy Power spending abilities deal 5% increased damage.\r\n\r\nAfter casting Execution Sentence, your next 1 Holy Power ability will refund its Holy Power cost."
           }
         ]
@@ -2236,7 +2237,7 @@
             "spell_id": 458359,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_gloryoftheraider.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/255346.jpg",
             "desc": "Avenging Wrath is replaced with Radiant Glory.\r\n\r\nRadiant Glory\r\nWake of Ashes activates Avenging Wrath for 8 sec."
           }
         ]
@@ -2260,7 +2261,7 @@
             "spell_id": 446663,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_burningsoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/429590.jpg",
             "desc": "When Truth's Wake critically strikes, its duration is extended by 2 sec.\r\n\r\nYour other damage over time effects deal 30% increased damage to targets affected by Truth's Wake."
           }
         ]
@@ -2284,7 +2285,7 @@
             "spell_id": 1253598,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_sanctifiedwrath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236262.jpg",
             "desc": "Avenging Wrath now grants you 2% Haste.\r\n\r\nEach Holy Power spent during Avenging Wrath increases Haste by an additional 2%, up to 20%."
           }
         ]
@@ -2306,8 +2307,8 @@
             "spell_id": 1261113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_paladin_lightwithin.jpg",
-            "desc": "Art of War increases the damage of your next Blade of Justice by 150%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514189.jpg",
+            "desc": "Art of War increases the damage of your next Blade of Justice by 80% and can now accumulate an additional time."
           }
         ]
       }
@@ -2333,7 +2334,7 @@
               "spell_id": 431551,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_intercession.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4726195.jpg",
               "desc": "When Empyrean Hammer critically strikes, 50% of its damage is dealt to nearby enemies.\r\n\r\nEnemies hit by this effect deal 5% reduced damage to you for 8 sec."
             }
           ]
@@ -2357,7 +2358,7 @@
               "spell_id": 431687,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_toweroflight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1360764.jpg",
               "desc": "Crusader Strike, Hammer of Wrath and Blade of Justice extend the duration of Shake the Heavens by 1 sec."
             }
           ]
@@ -2381,7 +2382,7 @@
               "spell_id": 431730,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_plate_raidpaladinprimalist_d_01_cape.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4558042.jpg",
               "desc": "Wake of Ashes surrounds you with a Holy barrier for 10% of your maximum health.\r\n\r\nHammer of Light heals you for 5% of your maximum health, increased by 1% for each additional target hit. Any overhealing done with this effect gets converted into a Holy barrier instead."
             }
           ]
@@ -2403,8 +2404,8 @@
               "spell_id": 427445,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_longarmofthelaw.jpg",
-              "desc": "Wake of Ashes is replaced with Hammer of Light for 20 sec after it is cast.\r\n\r\n Hammer of Light:\r\nHammer down your enemy with the power of the Light, dealing 242 Holy damage and 121 Holy damage up to 7 nearby enemies. \r\n\r\nAdditionally, calls down Empyrean Hammers from the sky to strike 3 nearby enemies for 16 Holy damage each.\r\n\r\nCosts 5 Holy Power."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/571556.jpg",
+              "desc": "Wake of Ashes is replaced with Hammer of Light for 20 sec after it is cast.\r\n\r\n Hammer of Light:\r\nHammer down your enemy with the power of the Light, dealing 360 Holy damage and 183 Holy damage up to 7 nearby enemies. \r\n\r\nAdditionally, calls down Empyrean Hammers from the sky to strike 3 nearby enemies for 18 Holy damage each.\r\n\r\nCosts 5 Holy Power."
             }
           ]
         },
@@ -2427,7 +2428,7 @@
               "spell_id": 432992,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_crusade.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135889.jpg",
               "desc": "You receive 20% less damage from Blessing of Sacrifice and each time its target takes damage, you gain 4% movement speed up to a maximum of 40%."
             },
             {
@@ -2436,7 +2437,7 @@
               "spell_id": 432990,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_mawhorsespikes_yellow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3636572.jpg",
               "desc": "Divine Steed lasts 2 sec longer and increases your movement speed by an additional 30% for the first 3 sec."
             }
           ]
@@ -2451,9 +2452,9 @@
           "serial_order": 157,
           "req_points": 0,
           "prereq_node_ids": [
-            95186,
             95184,
             95185,
+            95186,
             109745
           ],
           "entries": [
@@ -2463,7 +2464,7 @@
               "spell_id": 425518,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glove_plate_raidpaladinmythic_q_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1316218.jpg",
               "desc": "You gain a stack of Light's Deliverance when you call down an Empyrean Hammer.\r\n\r\nWhile Wake of Ashes and Hammer of Light are unavailable, you consume 60 stacks of Light's Deliverance, empowering yourself to cast Hammer of Light an additional time for free."
             }
           ]
@@ -2487,7 +2488,7 @@
               "spell_id": 431463,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135981.jpg",
               "desc": "Hammer of Light instantly calls down 2 Empyrean Hammers on your target when it is cast."
             }
           ]
@@ -2511,7 +2512,7 @@
               "spell_id": 432463,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_enlightenedjudgements.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236251.jpg",
               "desc": "Templar's Verdict calls down an Empyrean Hammer on a nearby enemy.\r\n\r\nWhile Shake the Heavens is active, this effect calls down an additional Empyrean Hammer."
             }
           ]
@@ -2535,7 +2536,7 @@
               "spell_id": 432615,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinepurpose.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135897.jpg",
               "desc": "Empyrean Hammer has a 10% increased chance to critically strike."
             },
             {
@@ -2544,7 +2545,7 @@
               "spell_id": 432977,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_blessedhands.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236248.jpg",
               "desc": "Casting Judgment increases the damage of Empyrean Hammer by 5% for 10 sec.\r\n\r\nMultiple applications may overlap."
             }
           ]
@@ -2568,7 +2569,7 @@
               "spell_id": 432626,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_righteousfury.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135959.jpg",
               "desc": "Hammer of Light applies Judgment to its targets, and increases your Haste by 12% for 6 sec."
             }
           ]
@@ -2592,7 +2593,7 @@
               "spell_id": 431533,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_holybolts01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1022948.jpg",
               "desc": "After casting Hammer of Light, you call down an Empyrean Hammer on a nearby target every 2 sec, for 8 sec."
             }
           ]
@@ -2616,8 +2617,8 @@
               "spell_id": 1260429,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_paladin_divinetoll.jpg",
-              "desc": "Divine Toll casts 2 additional times on your target at 150% effectiveness."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6035315.jpg",
+              "desc": "Divine Toll casts 2 additional times on your target at 100% effectiveness."
             },
             {
               "entry_id": "136184",
@@ -2625,7 +2626,7 @@
               "spell_id": 1263252,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_templarsverdict.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/461860.jpg",
               "desc": "Templar's Verdict damage increased by 25%."
             }
           ]
@@ -2649,7 +2650,7 @@
               "spell_id": 1261525,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_judgementofthepure.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236256.jpg",
               "desc": "Empyrean Hammer deals 20% increased critical strike damage and its critical strikes have 50% chance to grant an additional stack of Light's Deliverance."
             }
           ]
@@ -2673,7 +2674,7 @@
               "spell_id": 432929,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/classicon_paladin.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/626003.jpg",
               "desc": "Divine Toll summons Divine Hammers that spin around you for 8 sec.\r\n\r\nDivine Hammer\r\nStrikes all enemies nearby for 50 Holy damage every 2 sec. Deals reduced damage beyond 8 targets."
             }
           ]
@@ -2699,7 +2700,7 @@
               "spell_id": 439760,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_rune.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/252269.jpg",
               "desc": "After you cast Holy Prism or Divine Toll, gain Divine Purpose.\r\n\r\n Divine Purpose\r\nYour next Holy Power spending ability is free and deals 15% increased damage and healing."
             }
           ]
@@ -2723,7 +2724,7 @@
               "spell_id": 445200,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_holyfire_orb.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5764908.jpg",
               "desc": "The healing and damage of Holy Shock is increased by 15%."
             },
             {
@@ -2732,7 +2733,7 @@
               "spell_id": 431407,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindvision.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135934.jpg",
               "desc": "Dawnlight leaves an Eternal Flame for 6 sec on allies or a Greater Judgment on enemies when it expires or is extended."
             }
           ]
@@ -2756,7 +2757,7 @@
               "spell_id": 431413,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_burningwill.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/537078.jpg",
               "desc": "Holy Shock and Light of Dawn critical strikes cause the target to be healed for an additional 281 over 4 sec."
             }
           ]
@@ -2780,7 +2781,7 @@
               "spell_id": 431482,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_persecution.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237546.jpg",
               "desc": "Every 5.0 sec, your next Dawnlight's damage or healing is increased by 5%, stacking up to 10 times.\r\n\r\nMorning Star stacks twice as fast while out of combat."
             },
             {
@@ -2789,7 +2790,7 @@
               "spell_id": 431480,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_powerword.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1386546.jpg",
               "desc": "Your Holy Power spenders deal 3% additional damage and healing."
             }
           ]
@@ -2813,7 +2814,7 @@
               "spell_id": 431402,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_qirajidol_sun.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134909.jpg",
               "desc": "Critical Strike chance of Holy Shock and Light of Dawn increased by 5%."
             }
           ]
@@ -2837,7 +2838,7 @@
               "spell_id": 431474,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/632352.jpg",
               "desc": "Light of Dawn and Holy Shock have a 15% chance to cast again at 30% effectiveness."
             }
           ]
@@ -2861,7 +2862,7 @@
               "spell_id": 1263782,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_sheathoflight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236263.jpg",
               "desc": "Infusion of Light occurs 100% more often during Avenging Wrath."
             }
           ]
@@ -2885,7 +2886,7 @@
               "spell_id": 156322,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_torch_thrown.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135433.jpg",
               "desc": "Heals an ally for 1,436 and an additional 465 over 16 sec.\r\n\r\nHealing increased by 25% when cast on self."
             }
           ]
@@ -2909,7 +2910,7 @@
               "spell_id": 431423,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineillumination.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135895.jpg",
               "desc": "Dawnlight reduces the movement speed of enemies by 50% and increases the movement speed of allies by 20%."
             },
             {
@@ -2918,7 +2919,7 @@
               "spell_id": 431406,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineprovidence.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237541.jpg",
               "desc": "Movement speed increased by 5% while above 80% health.\r\n\r\nWhen your health is brought below 35%, your movement speed is increased by 40% for 5 sec. Cannot occur more than once every 1 min."
             }
           ]
@@ -2940,7 +2941,7 @@
               "spell_id": 431377,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_heraldofthesunpaladin_dawnlight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927633.jpg",
               "desc": "Casting Holy Prism or Divine Toll causes your next 2 Holy Power spending abilities to apply Dawnlight on your target, dealing 1,327 Radiant damage or 2,802 healing over 8 sec.\r\n\r\n8% of Dawnlight's damage and healing radiates to nearby allies or enemies, reduced beyond 5 targets.\r\n\r\nDawnlight's healing does not transfer to Beacon of Light."
             }
           ]
@@ -2955,9 +2956,9 @@
           "serial_order": 151,
           "req_points": 0,
           "prereq_node_ids": [
+            95069,
             95086,
             95094,
-            95069,
             109749
           ],
           "entries": [
@@ -2967,7 +2968,7 @@
               "spell_id": 431425,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_holyavenger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/571555.jpg",
               "desc": "You link to your Dawnlights within 30 yds, causing 82 Radiant damage to enemies or 141 healing to allies that pass through the beams, reduced beyond 5 targets."
             }
           ]
@@ -2991,7 +2992,7 @@
               "spell_id": 1263787,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_inquisition.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/461858.jpg",
               "desc": "Dawnlight's duration is increased by 0.5 sec when it heals an ally with full health."
             }
           ]
@@ -3015,7 +3016,7 @@
               "spell_id": 1263920,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_paladin_lightofdawn.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/461859.jpg",
               "desc": "Dawnlight's critical strike chance is increased by 15% during Avenging Wrath."
             }
           ]
@@ -3039,7 +3040,7 @@
               "spell_id": 431404,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_malkorok_blightofyshaarj_yellow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/876916.jpg",
               "desc": "Haste is increased by 5%."
             }
           ]

@@ -4,8 +4,9 @@
   "spec": "protection",
   "spec_id": 73,
   "tree_id": 850,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 209,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 386164,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_offensivestance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132349.jpg",
             "desc": "A balanced combat state that increases the critical strike chance of your abilities by 3% and reduces the duration of movement impairing effects by 10%. \r\n\r\nLasts until canceled."
           }
         ]
@@ -66,7 +67,7 @@
             "spell_id": 386208,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_defensivestance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132341.jpg",
             "desc": "A defensive combat state that reduces all damage you take by 15% and all damage you deal by 10%.\r\n\r\nLasts until canceled."
           }
         ]
@@ -90,7 +91,7 @@
             "spell_id": 382260,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_posthaste.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461119.jpg",
             "desc": "Movement speed increased by 5%."
           }
         ]
@@ -114,7 +115,7 @@
             "spell_id": 262231,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_rapidkilling.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132205.jpg",
             "desc": "Your auto-attacks generate 10% more Rage.\r\n\r\nKilling an enemy instantly generates 5 Rage and increases your movement speed by 30% for 8 sec."
           }
         ]
@@ -138,8 +139,8 @@
             "spell_id": 6343,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_thunderclap.jpg",
-            "desc": "Blasts all enemies within 8 yards for 81 Physical damage and reduces their movement speed by 20% for 10 sec. Deals reduced damage beyond 5 targets.\r\n\r\nIf you know Rend, inflicts Rend on all targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136105.jpg",
+            "desc": "Blasts all enemies within 8 yards for 81 Physical damage and reduces their movement speed by 20% for 10 sec. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -162,7 +163,7 @@
             "spell_id": 382258,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394887.jpg",
             "desc": "Leech increased by 3%."
           }
         ]
@@ -177,8 +178,8 @@
         "serial_order": 46,
         "req_points": 0,
         "prereq_node_ids": [
-          90344,
-          90328
+          90328,
+          90344
         ],
         "entries": [
           {
@@ -187,7 +188,7 @@
             "spell_id": 202168,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_impending_victory.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589768.jpg",
             "desc": "Instantly attack the target, causing 20 damage and healing you for 30% of your maximum health.\r\n\r\nKilling an enemy that yields experience or honor resets the cooldown of Impending Victory and makes it cost no Rage."
           }
         ]
@@ -202,8 +203,8 @@
         "serial_order": 56,
         "req_points": 0,
         "prereq_node_ids": [
-          90343,
-          90328
+          90328,
+          90343
         ],
         "entries": [
           {
@@ -212,7 +213,7 @@
             "spell_id": 6544,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_heroicleap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236171.jpg",
             "desc": "Leap through the air toward a target location, slamming down with destructive force to deal 8 Physical damage to all enemies within 8 yards."
           }
         ]
@@ -236,7 +237,7 @@
             "spell_id": 203201,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_overcharge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839979.jpg",
             "desc": "Thunder Clap's radius is increased by 50% and it reduces affected target's movement speed by an additional 20%."
           }
         ]
@@ -251,8 +252,8 @@
         "serial_order": 53,
         "req_points": 0,
         "prereq_node_ids": [
-          90371,
-          90343
+          90343,
+          90371
         ],
         "entries": [
           {
@@ -261,8 +262,8 @@
             "spell_id": 107570,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_stormbolt.jpg",
-            "desc": "Hurls your weapon at an enemy, causing 10 Physical damage and stunning for 4 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613535.jpg",
+            "desc": "Hurls your weapon at an enemy, causing 9 Physical damage and stunning for 4 sec."
           }
         ]
       },
@@ -310,7 +311,7 @@
             "spell_id": 29838,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_harass.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132175.jpg",
             "desc": "Restores 6% health every 1 sec when you have not taken damage for 5 sec.\r\n\r\nRestores 2% health every 1 sec while you are below 35% health. The amount restored increases the closer you are to death."
           }
         ]
@@ -325,8 +326,8 @@
         "serial_order": 60,
         "req_points": 0,
         "prereq_node_ids": [
-          90328,
           90326,
+          90328,
           90346
         ],
         "entries": [
@@ -336,7 +337,7 @@
             "spell_id": 392792,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_furyintheblood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458971.jpg",
             "desc": "Mortal Strike and Cleave have a 20% chance to immediately refund 10% of the Rage spent."
           }
         ]
@@ -360,7 +361,7 @@
             "spell_id": 202163,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_heroicleap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236171.jpg",
             "desc": "Reduces the cooldown of Heroic Leap by 15 sec and Heroic Leap also increases your movement speed by 70% for 3 sec."
           }
         ]
@@ -385,7 +386,7 @@
             "spell_id": 382549,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_painsupression.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135936.jpg",
             "desc": "When you take any damage, heal for 2.0% of your maximum health. \r\n\r\nThis can only occur once every 10 sec."
           }
         ]
@@ -410,7 +411,7 @@
             "spell_id": 3411,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_victoryrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132365.jpg",
             "desc": "Run at high speed toward an ally, intercepting all melee and ranged attacks against them for 6 sec while they remain within 10 yds."
           }
         ]
@@ -425,8 +426,8 @@
         "serial_order": 69,
         "req_points": 8,
         "prereq_node_ids": [
-          110653,
-          90352
+          90352,
+          110653
         ],
         "entries": [
           {
@@ -435,8 +436,8 @@
             "spell_id": 46968,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shockwave.jpg",
-            "desc": "Sends a wave of force in a frontal cone, causing 7 damage and stunning all enemies within 10 yards for 2 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236312.jpg",
+            "desc": "Sends a wave of force in a frontal cone, causing 6 damage and stunning all enemies within 10 yards for 2 sec."
           }
         ]
       },
@@ -459,7 +460,7 @@
             "spell_id": 382767,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/racial_orc_berserkerstrength.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135726.jpg",
             "desc": "Maximum Rage increased by 30."
           }
         ]
@@ -474,8 +475,8 @@
         "serial_order": 51,
         "req_points": 8,
         "prereq_node_ids": [
-          90353,
-          90352
+          90352,
+          90353
         ],
         "entries": [
           {
@@ -484,7 +485,7 @@
             "spell_id": 97462,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_rallyingcry.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132351.jpg",
             "desc": "Lets loose a rallying cry, granting all party or raid members within 40 yards 10% temporary and maximum health for 10 sec.\r\n\r\nHealth granted increased by 50% when not in a raid."
           }
         ]
@@ -508,7 +509,7 @@
             "spell_id": 1271926,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_bandage_08.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133678.jpg",
             "desc": "Healing received increased by 3% and all self-healing increased by an additional 10%."
           }
         ]
@@ -533,7 +534,7 @@
             "spell_id": 23920,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldreflection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132361.jpg",
             "desc": "Raise your weapon, reflecting the first spell cast on you and reducing magic damage you take by 20% for 5 sec."
           }
         ]
@@ -548,8 +549,8 @@
         "serial_order": 59,
         "req_points": 8,
         "prereq_node_ids": [
-          110653,
-          90375
+          90375,
+          110653
         ],
         "entries": [
           {
@@ -558,8 +559,8 @@
             "spell_id": 384110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_mastercleaver.jpg",
-            "desc": "Hurl your weapon at the enemy, causing 211 Physical damage, ignoring armor. Deals up to 500% increased damage to absorb shields."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460959.jpg",
+            "desc": "Hurl your weapon at the enemy, causing 209 Physical damage, ignoring armor. Deals up to 500% increased damage to absorb shields."
           },
           {
             "entry_id": "112214",
@@ -567,8 +568,8 @@
             "spell_id": 64382,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shatteringthrow.jpg",
-            "desc": "Hurl your weapon at the enemy,  removing any magical immunities and causing 208 Physical damage, ignoring armor. Deals up to 500% increased damage to absorb shields."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/311430.jpg",
+            "desc": "Hurl your weapon at the enemy,  removing any magical immunities and causing 214 Physical damage, ignoring armor. Deals up to 500% increased damage to absorb shields."
           }
         ]
       },
@@ -591,7 +592,7 @@
             "spell_id": 275339,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_earthquake.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451165.jpg",
             "desc": "Shockwave's range increased by 6 yards and when it strikes at least 3 targets its cooldown is reduced by 15 sec."
           }
         ]
@@ -606,8 +607,8 @@
         "serial_order": 58,
         "req_points": 8,
         "prereq_node_ids": [
-          90375,
-          90331
+          90331,
+          90375
         ],
         "entries": [
           {
@@ -616,7 +617,7 @@
             "spell_id": 384100,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ancestralguardian.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136009.jpg",
             "desc": "Go berserk, removing and granting immunity to Fear, Sap, and Incapacitate effects for 6 sec.\r\n\r\nAlso remove fear effects from group members within 12 yds."
           },
           {
@@ -625,7 +626,7 @@
             "spell_id": 1271925,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_endlessrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132344.jpg",
             "desc": "Cooldown of Berserker Rage is reduced by 50% and Berseker Rage removes all movement speed-impairing effects."
           }
         ]
@@ -640,8 +641,8 @@
         "serial_order": 171,
         "req_points": 8,
         "prereq_node_ids": [
-          90385,
-          90331
+          90331,
+          90385
         ],
         "entries": [
           {
@@ -650,7 +651,7 @@
             "spell_id": 5246,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_golemthunderclap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132154.jpg",
             "desc": "Causes the targeted enemy to cower in fear while all enemies within 8 yards flee from you and their movement speed is reduced by 70% for 8 sec.\r\nDamage may cancel the effect."
           },
           {
@@ -659,7 +660,7 @@
             "spell_id": 12323,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathscream.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136147.jpg",
             "desc": "Snares all enemies within 12 yards, reducing their movement speed by 70% for 8 sec.\r\n\r\nSpurs all allies within 6 yards, increasing their movement speed by 30% for 4 sec."
           }
         ]
@@ -684,7 +685,7 @@
             "spell_id": 391271,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_borrowedtime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237538.jpg",
             "desc": "Cooldown of Die By the Sword, Intervene, Interpose, Spell Reflection, Storm Bolt, and Pummel reduced by 10%.\r\n\r\nSuccessfully interrupting an enemy increases the damage you deal to them by 5% for 10 sec."
           }
         ]
@@ -699,8 +700,8 @@
         "serial_order": 64,
         "req_points": 8,
         "prereq_node_ids": [
-          90351,
-          90348
+          90348,
+          90351
         ],
         "entries": [
           {
@@ -709,7 +710,7 @@
             "spell_id": 384124,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_22.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135053.jpg",
             "desc": "Gain Strength equal to 5% of your Armor."
           }
         ]
@@ -724,8 +725,8 @@
         "serial_order": 73,
         "req_points": 8,
         "prereq_node_ids": [
-          108705,
-          90348
+          90348,
+          108705
         ],
         "entries": [
           {
@@ -734,7 +735,7 @@
             "spell_id": 103827,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_horn_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237377.jpg",
             "desc": "Charge gains 1 additional charge and its cooldown is reduced by 3 sec."
           }
         ]
@@ -759,7 +760,7 @@
             "spell_id": 382939,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chest_plate04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132739.jpg",
             "desc": "Stamina increased by 5% and Armor increased by 5%."
           }
         ]
@@ -783,7 +784,7 @@
             "spell_id": 383082,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_garrosh_whirling_corruption.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/892449.jpg",
             "desc": "Slam, Whirlwind, and Cleave deal 10% more damage and 5% increased critical strike damage."
           }
         ]
@@ -808,7 +809,7 @@
             "spell_id": 1271948,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/8026700.jpg",
             "desc": "Range of your thrown abilities is increased by 5 yards.\r\n\r\nDamage dealt by Champion's Spear, Shattering Throw, and Wrecking Throw increased by 20%.\r\n\r\nShattering Throw and Wrecking Throw silence non-players for 3 sec."
           }
         ]
@@ -823,8 +824,8 @@
         "serial_order": 169,
         "req_points": 23,
         "prereq_node_ids": [
-          90382,
-          90368
+          90368,
+          90382
         ],
         "entries": [
           {
@@ -833,7 +834,7 @@
             "spell_id": 1243660,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_disruptingshout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589118.jpg",
             "desc": "The effects of your shouts last 20% longer."
           }
         ]
@@ -857,7 +858,7 @@
             "spell_id": 382764,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholystrength.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136225.jpg",
             "desc": "Mortal Strike deals an additional 5% damage and deals 5% increased critical strike damage."
           }
         ]
@@ -882,7 +883,7 @@
             "spell_id": 392777,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_criticalstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132109.jpg",
             "desc": "Critical strike chance increased by 1% and critical strike damage of Execute increased by 5%."
           }
         ]
@@ -907,7 +908,7 @@
             "spell_id": 382895,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_20.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135321.jpg",
             "desc": "While wielding one-handed weapons your damage is increased by 3% and Leech increased by 2%."
           }
         ]
@@ -922,8 +923,8 @@
         "serial_order": 63,
         "req_points": 23,
         "prereq_node_ids": [
-          108686,
-          108685
+          108685,
+          108686
         ],
         "entries": [
           {
@@ -932,7 +933,7 @@
             "spell_id": 382946,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sprint.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132307.jpg",
             "desc": "Haste increased by 1% and your auto-attack critical strikes increase your auto-attack speed by 10% for 10 sec."
           }
         ]
@@ -956,7 +957,7 @@
             "spell_id": 152278,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_angermanagement.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/971080.jpg",
             "desc": "Every 20 Rage you spend on attacks reduces the remaining cooldown on Avatar and Colossus Smash by 1 sec."
           }
         ]
@@ -971,8 +972,8 @@
         "serial_order": 71,
         "req_points": 23,
         "prereq_node_ids": [
-          90381,
-          90324
+          90324,
+          90381
         ],
         "entries": [
           {
@@ -981,8 +982,8 @@
             "spell_id": 376079,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_warrior_championsspear.jpg",
-            "desc": "Throw a spear at the target location, chaining all enemies in the area to the spear's location and dealing 83 Physical damage instantly and an additional 128 Physical damage over 6 sec. \r\n\r\nWhile the spear is active, activating this ability will cause you to leap to the spear, dealing 16 Physical damage to all targets.\r\n\r\nAll damage dealt reduced beyond 5 targets.\r\n\r\nGenerates 10 Rage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035322.jpg",
+            "desc": "Throw a spear at the target location, chaining all enemies in the area to the spear's location and dealing 85 Physical damage instantly and an additional 128 Physical damage over 6 sec. \r\n\r\nWhile the spear is active, activating this ability will cause you to leap to the spear, dealing 16 Physical damage to all targets.\r\n\r\nAll damage dealt reduced beyond 5 targets.\r\n\r\nGenerates 10 Rage."
           }
         ]
       },
@@ -1006,7 +1007,7 @@
             "spell_id": 1280961,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/crest_warrior.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1362372.jpg",
             "desc": "Your stances have additional effects.\r\n\r\n Battle Stance\r\nIncreases the critical strike damage of your abilities by 3%.\r\n\r\n Defensive Stance\r\nWhen an attack deals 20% or more of your maximum health in damage, that damage is reduced by 15%."
           }
         ]
@@ -1030,7 +1031,7 @@
             "spell_id": 424742,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_commandingshout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132339.jpg",
             "desc": "Your Shout abilities have additional effects.\r\n\r\n Battle Shout:\r\nGrants you an additional 3% attack power.\r\n\r\n Rallying Cry:\r\nGrants an additional 2% health and duration increased by 3 sec.\r\n\r\n Piercing Howl:\r\nRadius increased by 100%\r\n\r\n Berserker Shout:\r\nRadius increased by 100%.\r\n\r\n Intimidating Shout:\r\nCooldown reduced by 15 sec."
           }
         ]
@@ -1054,8 +1055,8 @@
             "spell_id": 190456,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_renewedvigor.jpg",
-            "desc": "Fight through the pain, ignoring 50% of damage taken for 12 sec sec or until 451 damage has been prevented."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1377132.jpg",
+            "desc": "Fight through the pain, ignoring 50% of damage taken for 12 sec sec or until 564 damage has been prevented."
           }
         ]
       },
@@ -1078,7 +1079,7 @@
             "spell_id": 1160,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_warcry.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132366.jpg",
             "desc": "Demoralizes all enemies within 10 yards, reducing the damage they deal to you by 20% for 8 sec."
           }
         ]
@@ -1102,8 +1103,8 @@
             "spell_id": 6572,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_revenge.jpg",
-            "desc": "Swing in a wide arc, dealing 83 Physical damage to all enemies in front of you. Deals reduced damage beyond 5 targets.\r\n\r\nYour successful dodges and parries have a chance to make your next Revenge cost no Rage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132353.jpg",
+            "desc": "Swing in a wide arc, dealing 99 Physical damage to all enemies in front of you. Deals reduced damage beyond 5 targets.\r\n\r\nYour successful dodges, parries, and auto-attacks have a chance to make your next Revenge cost no Rage."
           }
         ]
       },
@@ -1126,7 +1127,7 @@
             "spell_id": 386030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldguard.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132359.jpg",
             "desc": "Using Shield Slam increases the damage of Shield Slam by 10% and the block value of your shield by 5% for 16 sec. Stacking up to 3 times."
           }
         ]
@@ -1150,7 +1151,7 @@
             "spell_id": 1234769,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chest_plate05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132740.jpg",
             "desc": "Armor increased by 6%."
           }
         ]
@@ -1174,8 +1175,8 @@
             "spell_id": 452494,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_foregedinflames.jpg",
-            "desc": "Defensive Stance additionally reduces magic damage you take by 6%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1786407.jpg",
+            "desc": "Defensive Stance additionally reduces magic damage you take by 8%."
           }
         ]
       },
@@ -1198,7 +1199,7 @@
             "spell_id": 236279,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_11.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135291.jpg",
             "desc": "Your auto-attacks deal an additional 46 Physical damage and have a 25% chance to reset the remaining cooldown on Shield Slam."
           }
         ]
@@ -1222,7 +1223,7 @@
             "spell_id": 386071,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bullrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132091.jpg",
             "desc": "Taunts all enemies within 14 yds to attack you for 6 sec, interrupts all spellcasting within 14 yds and prevents any spell in that school from being cast for 6 sec. Increases the threat you generate against the target by 800%."
           }
         ]
@@ -1247,7 +1248,7 @@
             "spell_id": 384041,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shield_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134951.jpg",
             "desc": "Devastate, Thunder Clap, Revenge, and Execute have a 25% chance to reset the remaining cooldown on Shield Slam."
           }
         ]
@@ -1271,8 +1272,8 @@
             "spell_id": 1264330,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_focusingshot.jpg",
-            "desc": "You focus on the target struck by your Devastator, dealing 30% additional Revenge damage to them.\r\n\r\nOnly one target can have your focus at a time."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033497.jpg",
+            "desc": "You focus on the target struck by your Devastator, dealing 30% additional Revenge and Execute damage to them.\r\n\r\nOnly one target can have your focus at a time."
           }
         ]
       },
@@ -1295,8 +1296,8 @@
             "spell_id": 384036,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_renewedvigor.jpg",
-            "desc": "8% of damage you deal adds to your active Ignore Pain or the next Ignore Pain you activate.\r\n\r\nYour next Ignore Pain can be increased by up to 4,582."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1377132.jpg",
+            "desc": "10% of damage you deal adds to your active Ignore Pain or the next Ignore Pain you activate.\r\n\r\nYour next Ignore Pain can be increased by up to 4,582."
           }
         ]
       },
@@ -1319,7 +1320,7 @@
             "spell_id": 394311,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_dismantle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236272.jpg",
             "desc": "Devastate deals 20% increased damage and generates 2 Rage.\r\n\r\nDevastator deals 10% increased damage and generates 2 Rage."
           }
         ]
@@ -1343,7 +1344,7 @@
             "spell_id": 871,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldwall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132362.jpg",
             "desc": "Reduces all damage you take by 40% for 8 sec."
           }
         ]
@@ -1367,7 +1368,7 @@
             "spell_id": 384361,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodsurge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236306.jpg",
             "desc": "Damage from Rend has a chance to generate 5 Rage."
           }
         ]
@@ -1391,8 +1392,8 @@
             "spell_id": 202560,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_revenge.jpg",
-            "desc": "Your dodges and parries make your Revenge cost no Rage 20% more frequently and increase the damage your free Revenges deal by 15%. Revenge increases the damage of your next Thunder Clap by 8%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132353.jpg",
+            "desc": "Your dodges, parries, and auto-attacks make your Revenge cost no Rage 20% more frequently and increase the damage your free Revenges deal by 15%. \r\n\r\nRevenge increases the damage of your next Thunder Clap by 8%."
           }
         ]
       },
@@ -1415,7 +1416,7 @@
             "spell_id": 1235023,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_armor_bloodelf_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2459461.jpg",
             "desc": "You have a 8% chance to disrupt magic damage dealt to you, reducing the damage it deals by 50%."
           },
           {
@@ -1424,7 +1425,7 @@
             "spell_id": 1235022,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldreflection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132361.jpg",
             "desc": "Damage you take from area of effect attacks is reduced by 2%. Spell Reflection reduces magic damage taken by an additional 10%."
           }
         ]
@@ -1448,7 +1449,7 @@
             "spell_id": 385840,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_electrocharge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252174.jpg",
             "desc": "Increases the radius of Demoralizing Shout by 5 yards.\r\n\r\nEach enemy hit by Thunder Clap reduces the remaining cooldown on Demoralizing Shout by 1.5 sec, up to 4.5 sec."
           }
         ]
@@ -1472,7 +1473,7 @@
             "spell_id": 397103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_stalwartprotector.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236313.jpg",
             "desc": "Shield Wall gains 1 additional charge and its cooldown is reduced by 60 sec."
           },
           {
@@ -1481,7 +1482,7 @@
             "spell_id": 384072,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldguard.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132359.jpg",
             "desc": "Shield Slam reduces the remaining cooldown of Shield Wall by 6 sec."
           }
         ]
@@ -1505,7 +1506,7 @@
             "spell_id": 1243659,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_ashestoashes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135871.jpg",
             "desc": "Activating Shield Wall increases your maximum health by 30% for 8 sec and instantly heals you for that amount."
           }
         ]
@@ -1529,8 +1530,8 @@
             "spell_id": 385704,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg",
-            "desc": "Your Deep Wounds and Rend deal 25% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394887.jpg",
+            "desc": "Your Bleed effects deal 25% increased damage."
           },
           {
             "entry_id": "132884",
@@ -1538,7 +1539,7 @@
             "spell_id": 29725,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_improveddisciplines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132346.jpg",
             "desc": "Your attacks have a chance to make your next Execute cost no Rage, be usable on any target regardless of their health, and deal damage as if you spent 40 Rage."
           }
         ]
@@ -1562,7 +1563,7 @@
             "spell_id": 275334,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_sanguinfortitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458719.jpg",
             "desc": "Shield Slam deals 15% increased damage and reduces enemies' damage against you by 3% for 9 sec. Multiple punishments may overlap."
           }
         ]
@@ -1586,7 +1587,7 @@
             "spell_id": 385888,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_titanium_shield_spike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237488.jpg",
             "desc": "Blocking an attack deals 42 Physical damage to the attacker. Critical blocks deal double damage.\r\n\r\nGenerates high threat."
           }
         ]
@@ -1611,7 +1612,7 @@
             "spell_id": 383103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_bloodlet.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1450139.jpg",
             "desc": "You are healed for 85% of the Bleed damage dealt by Rend and Deep Wounds."
           }
         ]
@@ -1626,8 +1627,8 @@
         "serial_order": 34,
         "req_points": 8,
         "prereq_node_ids": [
-          90318,
-          90264
+          90264,
+          90318
         ],
         "entries": [
           {
@@ -1636,7 +1637,7 @@
             "spell_id": 386027,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_defend.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132110.jpg",
             "desc": "Shield Block lasts 1 sec longer."
           }
         ]
@@ -1651,8 +1652,8 @@
         "serial_order": 113,
         "req_points": 8,
         "prereq_node_ids": [
-          90448,
-          90264
+          90264,
+          90448
         ],
         "entries": [
           {
@@ -1661,8 +1662,8 @@
             "spell_id": 1235047,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_defensivestance.jpg",
-            "desc": "Defensive Stance reduces damage taken by an additional 4%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132341.jpg",
+            "desc": "Defensive Stance reduces damage taken by an additional 6%."
           }
         ]
       },
@@ -1685,7 +1686,7 @@
             "spell_id": 1261060,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_backstab.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132090.jpg",
             "desc": "Execute inflicts Deep Wounds on the target.\r\n\r\n Deep Wounds\r\nCauses the target to suffer 50 Bleed damage over 6 sec. If this effect is reapplied, any remaining damage will be added to the new Deep Wounds."
           }
         ]
@@ -1709,7 +1710,7 @@
             "spell_id": 203177,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shield_32.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134977.jpg",
             "desc": "Shield Slam generates 2 more Rage and extends the duration of Shield Block by 1.0 sec."
           },
           {
@@ -1718,7 +1719,7 @@
             "spell_id": 202603,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodfrenzy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132334.jpg",
             "desc": "You gain 2% Haste for each enemy or ally within 10 yards, up to 8% Haste."
           }
         ]
@@ -1742,7 +1743,7 @@
             "spell_id": 384067,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_strength.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136101.jpg",
             "desc": "Increases Strength by 3% and your critical strike chance by 1%."
           }
         ]
@@ -1766,7 +1767,7 @@
             "spell_id": 386011,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shield_76.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/331053.jpg",
             "desc": "Increases Block chance by 8% and your Block value by 16%."
           }
         ]
@@ -1790,7 +1791,7 @@
             "spell_id": 384063,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_unyeildingstamina.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136112.jpg",
             "desc": "Increases Stamina by 5% and your Haste by 2%."
           }
         ]
@@ -1814,7 +1815,7 @@
             "spell_id": 107574,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_avatar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613534.jpg",
             "desc": "Transform into a colossus, increasing all damage you deal by 20% and reducing damage you take from area of effect attacks by 5% for 20 sec."
           }
         ]
@@ -1838,7 +1839,7 @@
             "spell_id": 281001,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_axe_2h_orcwarrior_c_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/800997.jpg",
             "desc": "Execute is usable on targets below 35% health."
           }
         ]
@@ -1853,9 +1854,9 @@
         "serial_order": 37,
         "req_points": 20,
         "prereq_node_ids": [
+          90312,
           90315,
-          90315,
-          90312
+          90315
         ],
         "entries": [
           {
@@ -1864,7 +1865,7 @@
             "spell_id": 202743,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_commandingshout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132339.jpg",
             "desc": "Demoralizing Shout also generates 20 Rage and increases damage you deal to affected targets by 20%."
           }
         ]
@@ -1888,7 +1889,7 @@
             "spell_id": 202095,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_intensifyrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236310.jpg",
             "desc": "Your maximum health is increased by 10% and every 15 Rage you spend heals you for 1% of your maximum health."
           }
         ]
@@ -1913,7 +1914,7 @@
             "spell_id": 386477,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_furiousresolve.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236308.jpg",
             "desc": "Every 250 rage you spend triggers a Violent Outburst, causing your next Shield Slam to deal 200% increased damage, generate 50% more Rage and grant Ignore Pain."
           }
         ]
@@ -1937,7 +1938,7 @@
             "spell_id": 1235088,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_crushingblow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712966.jpg",
             "desc": "Execute hits up to 2 additional targets for 70% damage."
           }
         ]
@@ -1961,8 +1962,8 @@
             "spell_id": 385952,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shieldcharge.jpg",
-            "desc": "Charge to an enemy with your shield, granting you Shield Block and dealing 291 Physical damage to it and 93 Physical damage to all enemies within 10 yards.\r\n\r\nAlso stuns the primary target for 4 sec.\r\n\r\nGenerates 20 Rage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667427.jpg",
+            "desc": "Charge to an enemy with your shield, granting you Shield Block and dealing 298 Physical damage to it and 94 Physical damage to all enemies within 10 yards.\r\n\r\nAlso stuns the primary target for 4 sec.\r\n\r\nGenerates 20 Rage."
           }
         ]
       },
@@ -1977,8 +1978,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           90265,
-          90434,
-          90314
+          90314,
+          90434
         ],
         "entries": [
           {
@@ -1987,7 +1988,7 @@
             "spell_id": 386394,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_endlessrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132344.jpg",
             "desc": "When your health is brought below 30%, you take 80% less damage for 8 sec and healing you receive is increased by 100%.\r\n\r\nCannot occur more than once every 3 min."
           }
         ]
@@ -2011,7 +2012,7 @@
             "spell_id": 1235113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_ravager.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/970854.jpg",
             "desc": "Your attacks have a chance to target a nearby enemy with Ravager for 4 sec."
           },
           {
@@ -2020,8 +2021,8 @@
             "spell_id": 228920,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_ravager.jpg",
-            "desc": "Throws a whirling weapon at your target that chases nearby enemies, inflicting 245 Physical damage to all enemies over 10.7 sec. Deals reduced damage beyond 8 targets.\r\n\r\nCleave and Whirlwind deal 50% increased damage while Ravager is active"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/970854.jpg",
+            "desc": "Throws a whirling weapon at your target that chases nearby enemies, inflicting 383 Physical damage to all enemies over 12 sec. Deals reduced damage beyond 8 targets.\r\n\r\nEnemies damaged by Ravager take 50% additional damage from your Bleeds for 12 sec."
           }
         ]
       },
@@ -2042,7 +2043,7 @@
             "spell_id": 1269311,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_warrior_phalanx.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636571.jpg",
             "desc": "Thunder Clap causes your next Shield Slam to deal 10% additional damage and unleash a wave of force, dealing 69 Physical damage to all enemies in front of you."
           }
         ]
@@ -2069,8 +2070,8 @@
               "spell_id": 435607,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_bloodandthunder.jpg",
-              "desc": "Shield Slam and Bloodthirst have a 35% chance to grant you Thunder Blast, stacking up to 2 charges.\r\n\r\nThunder Blast\r\nYour next Thunder Clap becomes a Thunder Blast that deals 67 Stormstrike damage and generates 2 Rage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460957.jpg",
+              "desc": "Shield Slam and Bloodthirst have a 35% chance to grant you Thunder Blast, stacking up to 2 charges.\r\n\r\nThunder Blast\r\nYour next Thunder Clap becomes a Thunder Blast that deals 82 Stormstrike damage and generates 2 Rage."
             }
           ]
         },
@@ -2093,7 +2094,7 @@
               "spell_id": 436201,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stormreach.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136099.jpg",
               "desc": "Your attacks trigger Lightning Strikes 30% more often."
             },
             {
@@ -2102,7 +2103,7 @@
               "spell_id": 436152,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_mountainthanewarrior_thorimsmight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927639.jpg",
               "desc": "Lightning Strikes generate 3 Rage.\r\n\r\nRaging Blow and Execute damage increased by 25%."
             }
           ]
@@ -2126,7 +2127,7 @@
               "spell_id": 437079,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lightning_lightningbolt01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135990.jpg",
               "desc": "Thunder Blast calls down a Lightning Strike on an enemy it hits."
             },
             {
@@ -2135,7 +2136,7 @@
               "spell_id": 456270,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_thunderstruck.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839983.jpg",
               "desc": "Activating Recklessness grants a charge of Thunder Blast."
             }
           ]
@@ -2159,7 +2160,7 @@
               "spell_id": 438590,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_overcharge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839979.jpg",
               "desc": "Physical damage taken reduced by 2%.\r\n\r\nThunder Blast reduces damage you take by 8% for 5 sec."
             },
             {
@@ -2168,7 +2169,7 @@
               "spell_id": 434970,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_devastate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132342.jpg",
               "desc": "Stamina increased by 5%.\r\n\r\nVictory Rush increases your maximum health by 10% for 5 sec. When this health increase expires, you heal for any amount of the original Victory Rush that healed you in excess of your full health."
             }
           ]
@@ -2192,8 +2193,8 @@
               "spell_id": 436148,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_thunderstruck.jpg",
-              "desc": "Lightning Strikes also deal 15 Nature damage to enemies near their target. Damage reduced beyond 5 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458976.jpg",
+              "desc": "Lightning Strikes also deal 59 Nature damage to enemies near their target. Damage reduced beyond 5 targets."
             }
           ]
         },
@@ -2214,8 +2215,8 @@
               "spell_id": 434969,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_electrocharge.jpg",
-              "desc": "Damaging enemies with Thunder Clap, Raging Blow, or Execute has a 25% chance to also strike one with a lightning bolt, dealing 54 Nature damage.\r\n\r\nLightning Strikes occur 30% more often during Avatar."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/252174.jpg",
+              "desc": "Damaging enemies with Thunder Clap, Raging Blow, or Execute has a 25% chance to also strike one with a lightning bolt, dealing 81 Nature damage.\r\n\r\nLightning Strikes occur 30% more often during Avatar."
             }
           ]
         },
@@ -2229,10 +2230,10 @@
           "serial_order": 138,
           "req_points": 0,
           "prereq_node_ids": [
-            109809,
-            94797,
             94792,
-            94807
+            94797,
+            94807,
+            109809
           ],
           "entries": [
             {
@@ -2241,7 +2242,7 @@
               "spell_id": 437134,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_blackrockcaverns_ascendantlordobsidius.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/432002.jpg",
               "desc": "Casting Avatar grants you 2 charges of Thunder Blast and resets the cooldown of Thunder Clap.\r\n\r\nWhile Avatar is not active, Lightning Strikes have a 10% chance to grant you Avatar for 4 secs.\r\n\r\nThunder Blast\r\nYour next Thunder Clap becomes a Thunder Blast that deals Stormstrike damage."
             }
           ]
@@ -2265,7 +2266,7 @@
               "spell_id": 437118,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_pvp_thundercharge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1385916.jpg",
               "desc": "Lightning Strikes have a 15% chance to make your next 2 Bloodthirsts have no cooldown."
             }
           ]
@@ -2289,7 +2290,7 @@
               "spell_id": 437068,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_titansgrip.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236316.jpg",
               "desc": "Shield Slam damage increased by 15%.\r\n\r\nBloodthirst and Rampage damage increased by 25%."
             }
           ]
@@ -2313,8 +2314,8 @@
               "spell_id": 436707,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_thunderclap.jpg",
-              "desc": "Stormstrike or Nature damage your abilities deal is increased by 5%. Stormstrike damage ignores Armor.\r\n\r\nThunder Clap damage increased by 30%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136105.jpg",
+              "desc": "Stormstrike or Nature damage your abilities deal is increased by 5%. Stormstrike damage ignores Armor.\r\n\r\nThunder Clap damage increased by 10%."
             }
           ]
         },
@@ -2337,7 +2338,7 @@
               "spell_id": 436162,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_stormbolt.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/613535.jpg",
               "desc": "Storm Bolt also hits 2 additional nearby targets, stunning them for 2 sec, but its cooldown is increased by 10 sec."
             },
             {
@@ -2346,7 +2347,7 @@
               "spell_id": 438597,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_winston_bubble.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1320371.jpg",
               "desc": "Intervening a target grants them a shield for 5 sec that absorbs magic damage equal to 3 times your Armor."
             }
           ]
@@ -2370,7 +2371,7 @@
               "spell_id": 1270724,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_purge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136075.jpg",
               "desc": "During Avatar, Thunder Blast extends Avatar's duration by 2.0 sec."
             }
           ]
@@ -2394,7 +2395,7 @@
               "spell_id": 1270723,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_thunderstorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237589.jpg",
               "desc": "Lightning Strike damage increased by 10% and critical strike damage increased by 10%."
             }
           ]
@@ -2418,7 +2419,7 @@
               "spell_id": 275336,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_avatar.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132275.jpg",
               "desc": "Avatar increases the damage of Thunder Clap by 50% and reduces its cooldown by 50%."
             }
           ]
@@ -2444,7 +2445,7 @@
               "spell_id": 429639,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_brittlebones.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460686.jpg",
               "desc": "Shockwave's stun duration is increased by 1 sec and reduces the movement speed of affected enemies by 40% for 3 sec after the stun ends."
             },
             {
@@ -2453,7 +2454,7 @@
               "spell_id": 440992,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_earthquake.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/451165.jpg",
               "desc": "Shockwave also knocks enemies into the air and its cooldown is reduced by 5 sec."
             }
           ]
@@ -2468,9 +2469,9 @@
           "serial_order": 128,
           "req_points": 0,
           "prereq_node_ids": [
-            94806,
             94794,
             94796,
+            94806,
             109812
           ],
           "entries": [
@@ -2480,8 +2481,8 @@
               "spell_id": 429636,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_titansgrip.jpg",
-              "desc": "Colossal Might stacks up to 10 times. If you would gain a stack of Colossal Might and are at max stacks, the cooldown of Demolish is reduced by 5 sec.\r\n\r\nEnemies affected by Demolish take up to 10% more damage from you and deal up to 10% less damage to you for 10 sec based on the number of stacks of Colossal Might consumed by Demolish."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236316.jpg",
+              "desc": "Enemies affected by Demolish take up to 10% more damage from you and deal up to 20% less damage to you for 10 sec based on the number of stacks of Colossal Might consumed by Demolish.\r\n\r\nColossal Might stacks up to 10 times."
             }
           ]
         },
@@ -2504,7 +2505,7 @@
               "spell_id": 431548,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_focusingshot.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033497.jpg",
               "desc": "Mortal Strike critical strikes grant an additional stack of Colossal Might."
             }
           ]
@@ -2528,7 +2529,7 @@
               "spell_id": 429647,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warrior_sharpenblade.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1380678.jpg",
               "desc": "Mortal Strike and Slam damage increased by 25%.\r\n\r\nCleave and Whirlwind damage increased by 15%."
             }
           ]
@@ -2552,7 +2553,7 @@
               "spell_id": 429637,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_incite.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236309.jpg",
               "desc": "Shockwave, Cleave, and Whirlwind deal 5% more damage per target affected up to 5."
             },
             {
@@ -2561,7 +2562,7 @@
               "spell_id": 440995,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_butcher_gushingwounds.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/999950.jpg",
               "desc": "Colossal Might increases the damage of your Rend and Deep Wounds by 3% per stack."
             }
           ]
@@ -2585,7 +2586,7 @@
               "spell_id": 429642,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_intensifyrage.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236310.jpg",
               "desc": "You deal 5% more damage and take 5% less damage.\r\n\r\nSize increased by 5%."
             }
           ]
@@ -2609,8 +2610,8 @@
               "spell_id": 429641,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_weaponmastery.jpg",
-              "desc": "Colossal Might increases the damage of your Overpower by 3% per stack."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132367.jpg",
+              "desc": "Colossal Might increases the damage of your Overpower and Execute by 3% per stack."
             }
           ]
         },
@@ -2633,7 +2634,7 @@
               "spell_id": 429638,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_stalwartprotector.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236313.jpg",
               "desc": "Critical strike damage of your abilities is increased by 10% and the amount of damage blocked by your critical blocks is increased by 20%."
             }
           ]
@@ -2657,8 +2658,8 @@
               "spell_id": 429644,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_renewedvigor.jpg",
-              "desc": "Damage prevented by each use of Ignore Pain is increased by 20%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1377132.jpg",
+              "desc": "Damage prevented by each use of Ignore Pain is increased by 30%."
             },
             {
               "entry_id": "119857",
@@ -2666,7 +2667,7 @@
               "spell_id": 440993,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_harass.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132175.jpg",
               "desc": "When your health is brought below 35%, you gain a Second Wind, healing you for 12% of your max health over 2 sec.\r\n\r\nThis effect cannot occur more than once every 60 sec."
             }
           ]
@@ -2688,8 +2689,8 @@
               "spell_id": 436358,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_colossuswarrior_demolish.jpg",
-              "desc": "Unleash a series of precise and powerful strikes against your target, dealing 800 damage to it, and 436 damage to enemies within 10 yds of it. Deals reduced damage beyond 8 targets.\r\n\r\nWhile channeling Demolish, you take 10% less damage and are immune to stuns, knockbacks, and forced movement effects.\r\n\r\nYou can block, parry, dodge, and use certain defensive abilities while channeling Demolish."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927618.jpg",
+              "desc": "Unleash a series of precise and powerful strikes against your target, dealing 805 damage to it, and 427 damage to enemies within 10 yds of it. Deals reduced damage beyond 8 targets.\r\n\r\nWhile channeling Demolish, you take 10% less damage and are immune to stuns, knockbacks, and forced movement effects.\r\n\r\nYou can block, parry, dodge, and use certain defensive abilities while channeling Demolish."
             }
           ]
         },
@@ -2712,7 +2713,7 @@
               "spell_id": 429634,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_strengthofarms.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236314.jpg",
               "desc": "Colossal Might increases damage dealt by your next Demolish by 5%, stacking up to 5 times.\r\n\r\nMortal Strike grants a stack of Colossal Might and Cleave grants a stack of Colossal Might when it strikes 3 or more targets."
             }
           ]
@@ -2736,7 +2737,7 @@
               "spell_id": 1270710,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fasterreflexes.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6712968.jpg",
               "desc": "Demolish's final strike grants 10% Haste for 10 sec and increases the critical strike chance of your next Mortal Strike by 100%."
             }
           ]
@@ -2760,7 +2761,7 @@
               "spell_id": 1270709,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_deepcuts.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067373.jpg",
               "desc": "Mortal Strike critical strikes increase your Rend and Deep Wounds damage by 15% for 8 sec."
             }
           ]
@@ -2784,7 +2785,7 @@
               "spell_id": 1270704,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_blacksmithing_craftedbar_bloodyalloy.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4622283.jpg",
               "desc": "Demolish's final strike applies Deep Wounds to all targets at 100% effectiveness."
             }
           ]

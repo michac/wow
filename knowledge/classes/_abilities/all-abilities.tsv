@@ -48,8 +48,8 @@ Death Knight	Blood	250	Runeforging	53428	class-baseline	SkillLineAbility:960 (se
 Death Knight	Blood	250	Single-Button Assistant	1229376	class-baseline	SpecializationSpells	true	0	Rotational										api
 Death Knight	Blood	250	Strangulate	47476	pvp-talent	PvpTalent	true	45	Cooldown										api
 Death Knight	Blood	250	Death Chain	203173	pvp-talent	PvpTalent	true	30	Rotational						Utility	PvP 2	cdm-only:CooldownSetSpell		api
-Death Knight	Blood	250	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	20	Rotational						Utility	PvP	cdm-only:CooldownSetSpell		api
-Death Knight	Blood	250	Murderous Intent	207018	pvp-talent	PvpTalent	true	20	Rotational										api
+Death Knight	Blood	250	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	15	Rotational						Utility	PvP	cdm-only:CooldownSetSpell		api
+Death Knight	Blood	250	Murderous Intent	207018	pvp-talent	PvpTalent	true	15	Rotational										api
 Death Knight	Blood	250	Bloodforged Armor	410301	pvp-talent	PvpTalent	false	0	Rotational										api
 Death Knight	Blood	250	Decomposing Aura	199720	pvp-talent	PvpTalent	false	0	Rotational										api
 Death Knight	Blood	250	Last Dance	233412	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -215,7 +215,7 @@ Death Knight	Frost	251	Rune of the Stoneskin Gargoyle	62158	class-baseline	Skill
 Death Knight	Frost	251	Runeforging	53428	class-baseline	SkillLineAbility:960 (secondary)	true	0	Rotational										db2-plain
 Death Knight	Frost	251	Single-Button Assistant	1229376	class-baseline	SpecializationSpells	true	0	Rotational										api
 Death Knight	Frost	251	Strangulate	47476	pvp-talent	PvpTalent	true	45	Cooldown										api
-Death Knight	Frost	251	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	20	Rotational							PvP			api
+Death Knight	Frost	251	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	15	Rotational							PvP			api
 Death Knight	Frost	251	Bitter Chill	356470	pvp-talent	PvpTalent	false	0	Rotational										api
 Death Knight	Frost	251	Bloodforged Armor	410301	pvp-talent	PvpTalent	false	0	Rotational										api
 Death Knight	Frost	251	Death's Cold Embrace	1218603	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -376,7 +376,7 @@ Death Knight	Unholy	252	Rune of the Stoneskin Gargoyle	62158	class-baseline	Skil
 Death Knight	Unholy	252	Runeforging	53428	class-baseline	SkillLineAbility:960 (secondary)	true	0	Rotational										db2-plain
 Death Knight	Unholy	252	Single-Button Assistant	1229376	class-baseline	SpecializationSpells	true	0	Rotational										api
 Death Knight	Unholy	252	Strangulate	47476	pvp-talent	PvpTalent	true	45	Cooldown										api
-Death Knight	Unholy	252	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	20	Rotational							PvP			api
+Death Knight	Unholy	252	Dark Simulacrum	77606	pvp-talent	PvpTalent	true	15	Rotational						Utility	PvP	cdm-only:CooldownSetSpell		api
 Death Knight	Unholy	252	Bloodforged Armor	410301	pvp-talent	PvpTalent	false	0	Rotational						Buff		cdm-only:CooldownSetSpell		api
 Death Knight	Unholy	252	Doomburst	356512	pvp-talent	PvpTalent	false	0	Rotational										api
 Death Knight	Unholy	252	Life and Death	288855	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -498,7 +498,7 @@ Demon Hunter	Devourer	1480	The Hunt	1246167	talent-active	TraitNodeEntry	true	90
 Demon Hunter	Devourer	1480	Imprison	217832	talent-active	TraitNodeEntry	true	45	Cooldown	class		91007	112927	1	Buff/Utility	Class 6 (Dispel)	cdm-only:CooldownSetSpell		api
 Demon Hunter	Devourer	1480	Void Nova	1234195	talent-active	TraitNodeEntry	true	45	Cooldown	class		107347	132289	1	Buff/Utility	CC	cdm-only:CooldownSetSpell		api
 Demon Hunter	Devourer	1480	Consume Magic	278326	talent-active	TraitNodeEntry	true	10	Rotational	class		91006	112926	1	Utility	Class 5 (Purge)	cdm-only:CooldownSetSpell		api
-Demon Hunter	Devourer	1480	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.5	Rotational	class		90942	112853	1	Buff/Utility		cdm-only:CooldownSetSpell		api
+Demon Hunter	Devourer	1480	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.8	Rotational	class		90942	112853	1	Buff/Utility		cdm-only:CooldownSetSpell		api
 Demon Hunter	Devourer	1480	Collapsing Star	1221167	talent-active	TraitNodeEntry	true	0	Rotational	spec		107339	132281	1	Buff	Rotational 4	cdm-only:CooldownSetSpell		api
 Demon Hunter	Devourer	1480	Sigil of Misery	207684	talent-active	TraitNodeEntry	true	0	Rotational	class		90946	112859	1	Buff/Utility	CC 2	cdm-only:CooldownSetSpell		api
 Demon Hunter	Devourer	1480	Soul Immolation	1241937	talent-active	TraitNodeEntry	true	0	Rotational	spec		107344	132286	1	Buff/Essential	Rotational 5	cdm-only:CooldownSetSpell		api
@@ -639,8 +639,8 @@ Demon Hunter	Devourer	1480	Wave of Debilitation	452403	talent-passive	TraitNodeE
 Demon Hunter	Devourer	1480	Will of the Illidari	389695	talent-passive	TraitNodeEntry	false	0	Rotational	class		91000	112918	2					api
 Demon Hunter	Devourer	1480	Wings of Wrath	1266493	talent-passive	TraitNodeEntry	false	0	Rotational	class		110010	136500	1					api
 Demon Hunter	Devourer	1480	World Killer	1256353	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Annihilator	109442	135660	1					api
-Demon Hunter	Devourer	1480	Demon Hunter Devourer 12.1 Class Set 2pc	1296615	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
 Demon Hunter	Devourer	1480	Shattered Souls	1227619	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
+Demon Hunter	Devourer	1480	Soulburst	1297433	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
 Demon Hunter	Havoc	577	Darkness	196718	talent-active	TraitNodeEntry	true	300	Cooldown	class		91002	112921	1	Buff/Utility	Class 7 (Raid Defensive)	cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	The Hunt	370965	talent-active	TraitNodeEntry	true	90	Cooldown	spec		90921	112830	1	Buff/Essential		cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Chaos Nova	179057	talent-active	TraitNodeEntry	true	45	Cooldown	class		90993	112911	1	Buff/Utility	CC	cdm-only:CooldownSetSpell		api
@@ -649,7 +649,7 @@ Demon Hunter	Havoc	577	Essence Break	258860	talent-active	TraitNodeEntry	true	40
 Demon Hunter	Havoc	577	Eye Beam	198013	talent-active	TraitNodeEntry	true	30	Rotational	spec		91018	112939	1	Essential	Rotational 3	cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Felblade	232893	talent-active	TraitNodeEntry	true	12	Rotational	class		91008	112928	1	Utility		cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Consume Magic	278326	talent-active	TraitNodeEntry	true	10	Rotational	class		91006	112926	1	Utility	Class 5 (Purge)	cdm-only:CooldownSetSpell		api
-Demon Hunter	Havoc	577	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.5	Rotational	class		90942	112853	1	Utility		cdm-only:CooldownSetSpell		api
+Demon Hunter	Havoc	577	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.8	Rotational	class		90942	112853	1	Utility		cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Sigil of Misery	207684	talent-active	TraitNodeEntry	true	0	Rotational	class		90946	112859	1	Utility	CC 2	cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Metamorphosis	191427	class-baseline	SkillLineAbility:1848	true	120	Cooldown						Buff/Essential	Cooldown 1	cdm-only:CooldownSetSpell		api
 Demon Hunter	Havoc	577	Fury of the Illidari	201467	class-baseline	SkillLineAbility:1848	true	60	Cooldown										api
@@ -798,7 +798,7 @@ Demon Hunter	Vengeance	581	Fel Devastation	212084	talent-active	TraitNodeEntry	t
 Demon Hunter	Vengeance	581	Spirit Bomb	247454	talent-active	TraitNodeEntry	true	25	Rotational	spec		90990	112907	1	Essential		cdm-only:CooldownSetSpell		api
 Demon Hunter	Vengeance	581	Felblade	232893	talent-active	TraitNodeEntry	true	12	Rotational	class		108722	134271	1	Utility		cdm-only:CooldownSetSpell		api
 Demon Hunter	Vengeance	581	Consume Magic	278326	talent-active	TraitNodeEntry	true	10	Rotational	class		91006	112926	1	Utility	Class 5 (Purge)	cdm-only:CooldownSetSpell		api
-Demon Hunter	Vengeance	581	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.5	Rotational	class		90942	112853	1	Utility		cdm-only:CooldownSetSpell		api
+Demon Hunter	Vengeance	581	Vengeful Retreat	198793	talent-active	TraitNodeEntry	true	0.8	Rotational	class		90942	112853	1	Utility		cdm-only:CooldownSetSpell		api
 Demon Hunter	Vengeance	581	Fiery Brand	204021	talent-active	TraitNodeEntry	true	0	Rotational	spec		90951	112864	1	Essential/Other	Personal Defensive 1	cdm-only:CooldownSetSpell		api
 Demon Hunter	Vengeance	581	Sigil of Misery	207684	talent-active	TraitNodeEntry	true	0	Rotational	class		90946	112859	1	Buff/Utility	CC 2	cdm-only:CooldownSetSpell		api
 Demon Hunter	Vengeance	581	Sigil of Silence	202137	talent-active	TraitNodeEntry	true	0	Rotational	spec		90966	112881	1		Class 2 (CC)			api
@@ -1117,7 +1117,7 @@ Druid	Balance	102	Star Cascade	1271206	talent-passive	TraitNodeEntry	false	0	Rot
 Druid	Balance	102	Starlight Conduit	451211	talent-passive	TraitNodeEntry	false	0	Rotational	class		100223	123868	1					api
 Druid	Balance	102	Starlord	202345	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88207	109840	2	Other		cdm-only:CooldownSetSpell		api
 Druid	Balance	102	Starweaver	393940	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88236	109873	1	Buff		cdm-only:CooldownSetSpell		api
-Druid	Balance	102	Stellar Amplification	450212	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88212	109846	1					api
+Druid	Balance	102	Stellar Amplification	450212	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88212	109846	1	Buff		cdm-only:CooldownSetSpell		api
 Druid	Balance	102	Stellar Command	429668	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Elune's Chosen	94596	117190	1					api
 Druid	Balance	102	Sundered Firmament	394094	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88218	109852	1					api
 Druid	Balance	102	Sunseeker Mushroom	468936	talent-passive	TraitNodeEntry	false	0	Rotational	spec		88202	109834	1					api
@@ -1415,7 +1415,7 @@ Druid	Guardian	104	Emerald Slumber	329042	pvp-talent	PvpTalent	true	120	Cooldown
 Druid	Guardian	104	Grove Protection	354654	pvp-talent	PvpTalent	true	60	Cooldown						Utility		cdm-only:CooldownSetSpell		api
 Druid	Guardian	104	Demoralizing Roar	201664	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Druid	Guardian	104	Overrun	202246	pvp-talent	PvpTalent	true	25	Rotational						Utility		cdm-only:CooldownSetSpell		api
-Druid	Guardian	104	Alpha Challenge	207017	pvp-talent	PvpTalent	true	20	Rotational										api
+Druid	Guardian	104	Alpha Challenge	207017	pvp-talent	PvpTalent	true	15	Rotational										api
 Druid	Guardian	104	Charging Bash	228431	pvp-talent	PvpTalent	false	0	Rotational										api
 Druid	Guardian	104	Den Mother	236180	pvp-talent	PvpTalent	false	0	Rotational										api
 Druid	Guardian	104	Entangling Claws	202226	pvp-talent	PvpTalent	false	0	Rotational						Utility		cdm-only:CooldownSetSpell		api
@@ -2255,7 +2255,7 @@ Hunter	Beast Mastery	253	Wing Clip	195645	class-baseline	SkillLineAbility:795	tr
 Hunter	Beast Mastery	253	Chimaeral Sting	356719	pvp-talent	PvpTalent	true	60	Cooldown						Utility	PvP	cdm-only:CooldownSetSpell		api
 Hunter	Beast Mastery	253	Wild Kingdom	356707	pvp-talent	PvpTalent	true	60	Cooldown							PvP 3			api
 Hunter	Beast Mastery	253	Dire Beast: Hawk	208652	pvp-talent	PvpTalent	true	30	Rotational										api
-Hunter	Beast Mastery	253	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational										api
+Hunter	Beast Mastery	253	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Hunter	Beast Mastery	253	Diamond Ice	203340	pvp-talent	PvpTalent	false	0	Rotational										api
 Hunter	Beast Mastery	253	Hunting Pack	203235	pvp-talent	PvpTalent	false	0	Rotational										api
 Hunter	Beast Mastery	253	Interlope	248518	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -2447,7 +2447,7 @@ Hunter	Marksmanship	254	Track Undead	19884	class-baseline	SkillLineAbility:795	t
 Hunter	Marksmanship	254	Wailing Arrow	354831	class-baseline	SkillLineAbility:795	true	0	Rotational										api
 Hunter	Marksmanship	254	Wing Clip	195645	class-baseline	SkillLineAbility:795	true	0	Rotational						Buff/Utility		cdm-only:CooldownSetSpell		api
 Hunter	Marksmanship	254	Chimaeral Sting	356719	pvp-talent	PvpTalent	true	60	Cooldown						Utility	PvP	cdm-only:CooldownSetSpell		api
-Hunter	Marksmanship	254	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational										api
+Hunter	Marksmanship	254	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Hunter	Marksmanship	254	Aspect of the Fox	1219162	pvp-talent	PvpTalent	false	0	Rotational										api
 Hunter	Marksmanship	254	Consecutive Concussion	357018	pvp-talent	PvpTalent	false	0	Rotational										api
 Hunter	Marksmanship	254	Diamond Ice	203340	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -2465,6 +2465,7 @@ Hunter	Marksmanship	254	Banshee's Mark	467902	talent-passive	TraitNodeEntry	fals
 Hunter	Marksmanship	254	Bleak Arrows	467749	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Dark Ranger	94961	117558	1					api
 Hunter	Marksmanship	254	Bleak Powder	467911	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Dark Ranger	94974	117571	1					api
 Hunter	Marksmanship	254	Blighted Quiver	1264291	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Dark Ranger	94983	128238	1					api
+Hunter	Marksmanship	254	Blood Fletching	1319011	talent-passive	TraitNodeEntry	false	0	Rotational	spec		104095	128609	1	Buff/Other		cdm-only:CooldownSetSpell		api
 Hunter	Marksmanship	254	Born To Be Wild	266921	talent-passive	TraitNodeEntry	false	0	Rotational	class		102416	126481	2					api
 Hunter	Marksmanship	254	Bulletstorm	389019	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103962	128384	1	Other		cdm-only:CooldownSetSpell		api
 Hunter	Marksmanship	254	Bullseye	204089	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103985	128407	1	Buff		cdm-only:CooldownSetSpell		api
@@ -2559,7 +2560,6 @@ Hunter	Marksmanship	254	Twilight Requiem	1264904	talent-passive	TraitNodeEntry	f
 Hunter	Marksmanship	254	Umbral Reach	1235397	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Dark Ranger	94982	132888	1					api
 Hunter	Marksmanship	254	Unbreakable Bond	1223323	talent-passive	TraitNodeEntry	false	0	Rotational	spec		104127	129619	1					api
 Hunter	Marksmanship	254	Unerring Vision	474738	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103958	132194	1					api
-Hunter	Marksmanship	254	Unload	1277548	talent-passive	TraitNodeEntry	false	0	Rotational	spec		104095	128609	1					api
 Hunter	Marksmanship	254	Unmatched Precision	1232955	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103950	128370	2					api
 Hunter	Marksmanship	254	Unnatural Causes	459527	talent-passive	TraitNodeEntry	false	0	Rotational	class		102387	126450	1					api
 Hunter	Marksmanship	254	Unstable Trigger	473520	talent-passive	TraitNodeEntry	false	0	Rotational	spec		110573	137635	1	Other		cdm-only:CooldownSetSpell		api
@@ -2644,7 +2644,7 @@ Hunter	Survival	255	Wing Clip	195645	class-baseline	SkillLineAbility:795	true	0	
 Hunter	Survival	255	Chimaeral Sting	356719	pvp-talent	PvpTalent	true	60	Cooldown						Utility	PvP	cdm-only:CooldownSetSpell		api
 Hunter	Survival	255	Wild Kingdom	356707	pvp-talent	PvpTalent	true	60	Cooldown						Buff/Utility		cdm-only:CooldownSetSpell		api
 Hunter	Survival	255	Sticky Tar Bomb	407028	pvp-talent	PvpTalent	true	45	Cooldown						Utility		cdm-only:CooldownSetSpell		api
-Hunter	Survival	255	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational										api
+Hunter	Survival	255	Scatter Shot	213691	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Hunter	Survival	255	Mending Bandage	212640	pvp-talent	PvpTalent	true	25	Rotational						Essential/Utility		cdm-only:CooldownSetSpell		api
 Hunter	Survival	255	Tracker's Net	212638	pvp-talent	PvpTalent	true	25	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Hunter	Survival	255	Diamond Ice	203340	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -2775,6 +2775,7 @@ Mage	Arcane	62	Touch of the Magi	321507	talent-active	TraitNodeEntry	true	0.5	Ro
 Mage	Arcane	62	Arcane Missiles	5143	talent-active	TraitNodeEntry	true	0	Rotational	spec		102467	126537	1	Essential		cdm-only:CooldownSetSpell		api
 Mage	Arcane	62	Arcane Orb	153626	talent-active	TraitNodeEntry	true	0	Rotational	spec		104113	128689	1	Essential		cdm-only:CooldownSetSpell		api
 Mage	Arcane	62	Ice Block	45438	talent-active	TraitNodeEntry	true	0	Rotational	class		62122	80181	1	Buff/Utility	Immune/Spell Immune/Movement	cdm-only:CooldownSetSpell		api
+Mage	Arcane	62	Ice Cold	414658	talent-active	TraitNodeEntry	true	0	Rotational	class		62085	80141	1					api
 Mage	Arcane	62	Prismatic Barrier	235450	talent-active	TraitNodeEntry	true	0	Rotational	class		62121	80180	1	Buff/Utility	Personal Defensive 1	cdm-only:CooldownSetSpell		api
 Mage	Arcane	62	Spellsteal	30449	talent-active	TraitNodeEntry	true	0	Rotational	class		62084	80140	1		Class 5 (Purge)			api
 Mage	Arcane	62	Mass Polymorph	383121	talent-choice	TraitNodeEntry	true	60	Cooldown	class		62088	134198	1	Buff/Utility	Class 1 (Movement)	cdm-only:CooldownSetSpell		api
@@ -2904,7 +2905,6 @@ Mage	Arcane	62	Freezing Cold	386763	talent-passive	TraitNodeEntry	false	0	Rotati
 Mage	Arcane	62	Frost Conditioning	1250315	talent-passive	TraitNodeEntry	false	0	Rotational	class		62107	80165	1					api
 Mage	Arcane	62	Glorious Incandescence	449394	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Sunfury	109675	135926	1	Buff		cdm-only:CooldownSetSpell		api
 Mage	Arcane	62	High Voltage	461248	talent-passive	TraitNodeEntry	false	0	Rotational	spec		102472	126542	1					api
-Mage	Arcane	62	Ice Cold	414659	talent-passive	TraitNodeEntry	false	0	Rotational	class		62085	80141	1					api
 Mage	Arcane	62	Ice Ward	205036	talent-passive	TraitNodeEntry	false	0	Rotational	class		62110	136466	1					api
 Mage	Arcane	62	Illuminated Thoughts	384060	talent-passive	TraitNodeEntry	false	0	Rotational	spec		108551	134047	1					api
 Mage	Arcane	62	Impetus	383676	talent-passive	TraitNodeEntry	false	0	Rotational	spec		102453	126523	1					api
@@ -2973,7 +2973,6 @@ Mage	Arcane	62	Winter's Protection	382424	talent-passive	TraitNodeEntry	false	0	
 Mage	Arcane	62	Arcane Soul	451038	cdm-only	CooldownSetSpell	true	0	Rotational						Other				db2-template
 Mage	Arcane	62	Clearcasting	79684	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
 Mage	Arcane	62	Cumulative Power	1296930	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
-Mage	Arcane	62	Hypothermia	41425	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template
 Mage	Fire	63	Mass Invisibility	414664	talent-active	TraitNodeEntry	true	300	Cooldown	class		62092	115878	1	Buff/Utility	Class 4 (Special)	cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Combustion	190319	talent-active	TraitNodeEntry	true	120	Cooldown	spec		100995	124756	1	Essential/Other	Cooldown 1	cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Greater Invisibility	110959	talent-active	TraitNodeEntry	true	120	Cooldown	class		93524	115877	1		Taunt/Quick Access			api
@@ -2985,6 +2984,7 @@ Mage	Fire	63	Fire Blast	108853	talent-active	TraitNodeEntry	true	0.5	Rotational	
 Mage	Fire	63	Blazing Barrier	235313	talent-active	TraitNodeEntry	true	0	Rotational	class		62119	80178	1	Buff/Utility	Personal Defensive 1	cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Frostfire Bolt	431044	talent-active	TraitNodeEntry	true	0	Rotational	hero	Frostfire	94636	117239	1	Essential		talent-active:TraitNodeEntry;cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Ice Block	45438	talent-active	TraitNodeEntry	true	0	Rotational	class		62122	80181	1	Buff/Utility	Immune/Spell Immune/Movement	cdm-only:CooldownSetSpell		api
+Mage	Fire	63	Ice Cold	414658	talent-active	TraitNodeEntry	true	0	Rotational	class		62085	80141	1					api
 Mage	Fire	63	Pyroblast	11366	talent-active	TraitNodeEntry	true	0	Rotational	spec		100998	124759	1	Essential	Rotational 3	cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Scorch	2948	talent-active	TraitNodeEntry	true	0	Rotational	spec		110322	136879	1	Essential	Rotational 4	cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Spellsteal	30449	talent-active	TraitNodeEntry	true	0	Rotational	class		62084	80140	1		Class 5 (Purge)			api
@@ -3119,7 +3119,6 @@ Mage	Fire	63	Fuel the Fire	416094	talent-passive	TraitNodeEntry	false	0	Rotation
 Mage	Fire	63	Glorious Incandescence	449394	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Sunfury	109675	135926	1	Buff		cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Heat Shimmer	457735	talent-passive	TraitNodeEntry	false	0	Rotational	spec		109411	135621	1	Buff		cdm-only:CooldownSetSpell		api
 Mage	Fire	63	Heat Sink	1248002	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Frostfire	94638	117241	1					api
-Mage	Fire	63	Ice Cold	414659	talent-passive	TraitNodeEntry	false	0	Rotational	class		62085	80141	1					api
 Mage	Fire	63	Ice Ward	205036	talent-passive	TraitNodeEntry	false	0	Rotational	class		62110	136466	1					api
 Mage	Fire	63	Ignition	1254756	talent-passive	TraitNodeEntry	false	0	Rotational	spec		109407	135616	1					api
 Mage	Fire	63	Imbued Warding	431066	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Frostfire	94642	117245	1					db2-template
@@ -3179,7 +3178,6 @@ Mage	Fire	63	Winter's Protection	382424	talent-passive	TraitNodeEntry	false	0	Ro
 Mage	Fire	63	Kleptomania	198100	cdm-only	CooldownSetSpell	true	20	Rotational						Utility				api
 Mage	Fire	63	Chilled	205708	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template
 Mage	Fire	63	Hyperthermia	383874	cdm-only	CooldownSetSpell	true	0	Rotational						Other				db2-template
-Mage	Fire	63	Hypothermia	41425	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template
 Mage	Fire	63	Ice Barrier	11426	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				api
 Mage	Fire	63	Mastery: Ignite	12846	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
 Mage	Fire	63	Pyroblast Clearcasting Driver	44448	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				none
@@ -3193,6 +3191,7 @@ Mage	Frost	64	Flurry	44614	talent-active	TraitNodeEntry	true	0	Rotational	spec		
 Mage	Frost	64	Frostfire Bolt	431044	talent-active	TraitNodeEntry	true	0	Rotational	hero	Frostfire	94636	117239	1	Buff/Essential		talent-active:TraitNodeEntry;cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Ice Barrier	11426	talent-active	TraitNodeEntry	true	0	Rotational	class		62117	80176	1	Buff/Utility	Class 7 (Raid Defensive)	cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Ice Block	45438	talent-active	TraitNodeEntry	true	0	Rotational	class		62122	80181	1	Buff/Utility	Immune/Spell Immune/Movement	cdm-only:CooldownSetSpell		api
+Mage	Frost	64	Ice Cold	414658	talent-active	TraitNodeEntry	true	0	Rotational	class		62085	80141	1					api
 Mage	Frost	64	Ice Lance	30455	talent-active	TraitNodeEntry	true	0	Rotational	spec		62176	80241	1	Essential	Rotational 2	cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Ray of Frost	205021	talent-active	TraitNodeEntry	true	0	Rotational	spec		62153	80216	1	Essential		cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Spellsteal	30449	talent-active	TraitNodeEntry	true	0	Rotational	class		62084	80140	1		Class 5 (Purge)			api
@@ -3332,7 +3331,6 @@ Mage	Frost	64	Hailstones	1247742	talent-passive	TraitNodeEntry	false	0	Rotationa
 Mage	Frost	64	Hand of Frost	1262935	talent-passive	TraitNodeEntry	false	0	Rotational	spec		110422	137034	1	Buff		talent-passive:TraitNodeEntry;cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Heart of Ice	1247799	talent-passive	TraitNodeEntry	false	0	Rotational	spec		109916	136183	1					api
 Mage	Frost	64	Heat Sink	1248002	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Frostfire	94638	117241	1					api
-Mage	Frost	64	Ice Cold	414659	talent-passive	TraitNodeEntry	false	0	Rotational	class		62085	80141	1					api
 Mage	Frost	64	Ice Ward	205036	talent-passive	TraitNodeEntry	false	0	Rotational	class		62110	136466	1					api
 Mage	Frost	64	Icicles	1246832	talent-passive	TraitNodeEntry	false	0	Rotational	spec		109915	136182	1	Buff		cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Imbued Warding	431066	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Frostfire	94642	117245	1					db2-template
@@ -3376,7 +3374,7 @@ Mage	Frost	64	Spellfrost Teachings	444986	talent-passive	TraitNodeEntry	false	0	
 Mage	Frost	64	Splintering Orbs	444256	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Spellslinger	94661	117264	1					api
 Mage	Frost	64	Splintering Ray	418733	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103771	128077	1					api
 Mage	Frost	64	Splintering Sorcery	443739	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Spellslinger	94664	117267	1					api
-Mage	Frost	64	Splinterstorm	443783	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Spellslinger	94654	117257	1					api
+Mage	Frost	64	Splinterstorm	443783	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Spellslinger	94654	117257	1	Other		cdm-only:CooldownSetSpell		api
 Mage	Frost	64	Splitting Ice	56377	talent-passive	TraitNodeEntry	false	0	Rotational	spec		62163	80226	1					api
 Mage	Frost	64	Temporal Realignment	1244090	talent-passive	TraitNodeEntry	false	0	Rotational	class		108654	134182	1					api
 Mage	Frost	64	Thermal Conditioning	431117	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Frostfire	94640	117243	1					api
@@ -3393,7 +3391,6 @@ Mage	Frost	64	Mass Barrier	414660	cdm-only	CooldownSetSpell	true	180	Cooldown			
 Mage	Frost	64	Blazing Barrier	235313	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				api
 Mage	Frost	64	Chilled	205708	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template
 Mage	Frost	64	Glacial Spike!	1222865	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
-Mage	Frost	64	Hypothermia	41425	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template
 Mage	Frost	64	Rapid Refreezing	1310248	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
 Mage	Frost	64	Shatter	1246769	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
 Monk	Brewmaster	268	Fortifying Brew	115203	talent-active	TraitNodeEntry	true	360	Cooldown	class		101173	124968	1	Essential/Other	Personal Defensive 1	cdm-only:CooldownSetSpell		api
@@ -3423,7 +3420,7 @@ Monk	Brewmaster	268	Touch of Death	322109	class-baseline	SkillLineAbility:829	tr
 Monk	Brewmaster	268	Touch of Fatality	169340	class-baseline	SkillLineAbility:829	true	90	Cooldown										api
 Monk	Brewmaster	268	Leg Sweep	119381	class-baseline	SkillLineAbility:829	true	60	Cooldown						Utility	CC	cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Zen Pilgrimage	126892	class-baseline	SkillLineAbility:829	true	60	Cooldown										api
-Monk	Brewmaster	268	Expel Harm	322101	class-baseline	SkillLineAbility:829	true	15	Rotational							Self-Heal 2			api
+Monk	Brewmaster	268	Expel Harm	322101	class-baseline	SkillLineAbility:829	true	15	Rotational						Essential	Self-Heal 2	cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Provoke	115546	class-baseline	SkillLineAbility:829	true	8	Rotational						Utility	Taunt/Quick Access	cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Blackout Kick	100784	class-baseline	SkillLineAbility:829	true	3	Rotational						Essential	Rotational 2	cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Roll	109132	class-baseline	SkillLineAbility:829	true	0.8	Rotational						Utility	Movement Ability	cdm-only:CooldownSetSpell		api
@@ -3447,8 +3444,8 @@ Monk	Brewmaster	268	Zen Pilgrimage: Return	126895	class-baseline	SkillLineAbilit
 Monk	Brewmaster	268	Nimble Brew	354540	pvp-talent	PvpTalent	true	90	Cooldown						Buff/Utility	PvP	cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Avert Harm	202162	pvp-talent	PvpTalent	true	45	Cooldown						Utility		cdm-only:CooldownSetSpell		api
 Monk	Brewmaster	268	Double Barrel	202335	pvp-talent	PvpTalent	true	45	Cooldown						Utility	PvP 2	cdm-only:CooldownSetSpell		api
-Monk	Brewmaster	268	Mighty Ox Kick	202370	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
-Monk	Brewmaster	268	Admonishment	207025	pvp-talent	PvpTalent	true	20	Rotational										api
+Monk	Brewmaster	268	Mighty Ox Kick	202370	pvp-talent	PvpTalent	true	20	Rotational						Utility		cdm-only:CooldownSetSpell		api
+Monk	Brewmaster	268	Admonishment	207025	pvp-talent	PvpTalent	true	15	Rotational										api
 Monk	Brewmaster	268	Dematerialize	353361	pvp-talent	PvpTalent	false	0	Rotational										api
 Monk	Brewmaster	268	Eerie Fermentation	205147	pvp-talent	PvpTalent	false	0	Rotational										api
 Monk	Brewmaster	268	Hot Trub	410346	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -3636,7 +3633,7 @@ Monk	Mistweaver	270	Vivify	116670	class-baseline	SkillLineAbility:829	true	0	Rot
 Monk	Mistweaver	270	Zen Flight	125883	class-baseline	SkillLineAbility:829	true	0	Rotational										api
 Monk	Mistweaver	270	Zen Pilgrimage/Death Gate/Moonglade Storage Aura I	126893	class-baseline	SkillLineAbility:829	true	0	Rotational										none
 Monk	Mistweaver	270	Zen Pilgrimage: Return	126895	class-baseline	SkillLineAbility:829	true	0	Rotational										api
-Monk	Mistweaver	270	Mighty Ox Kick	202370	pvp-talent	PvpTalent	true	30	Rotational						Utility		cdm-only:CooldownSetSpell		api
+Monk	Mistweaver	270	Mighty Ox Kick	202370	pvp-talent	PvpTalent	true	20	Rotational						Utility		cdm-only:CooldownSetSpell		api
 Monk	Mistweaver	270	Absolute Serenity	455945	pvp-talent	PvpTalent	false	0	Rotational										api
 Monk	Mistweaver	270	Counteract Magic	353502	pvp-talent	PvpTalent	false	0	Rotational										api
 Monk	Mistweaver	270	Dematerialize	353361	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -4230,10 +4227,10 @@ Paladin	Protection	66	Summon Warhorse	13819	class-baseline	SkillLineAbility:800	
 Paladin	Protection	66	Word of Glory	85673	class-baseline	SkillLineAbility:800	true	0	Rotational						Essential	Rotational 7	cdm-only:CooldownSetSpell		api
 Paladin	Protection	66	Searing Glare	410126	pvp-talent	PvpTalent	true	60	Cooldown						Utility		cdm-only:CooldownSetSpell		api
 Paladin	Protection	66	Shield of Virtue	215652	pvp-talent	PvpTalent	true	45	Cooldown						Utility		cdm-only:CooldownSetSpell		api
-Paladin	Protection	66	Inquisition	207028	pvp-talent	PvpTalent	true	20	Rotational										api
+Paladin	Protection	66	Inquisition	207028	pvp-talent	PvpTalent	true	15	Rotational										api
+Paladin	Protection	66	Guardian of the Forgotten Queen	228049	pvp-talent	PvpTalent	true	6	Rotational										api
 Paladin	Protection	66	Bear the Burden	468454	pvp-talent	PvpTalent	false	0	Rotational										api
 Paladin	Protection	66	Guarded by the Light	216855	pvp-talent	PvpTalent	false	0	Rotational										api
-Paladin	Protection	66	Guardian of the Forgotten Queen	228049	pvp-talent	PvpTalent	true	0	Rotational										api
 Paladin	Protection	66	Hallowed Ground	216868	pvp-talent	PvpTalent	false	0	Rotational										api
 Paladin	Protection	66	Luminescence	556606	pvp-talent	PvpTalent	false	0	Rotational										api
 Paladin	Protection	66	Sacred Duty	216853	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -4550,8 +4547,8 @@ Paladin	Retribution	70	Wrathful Descent	431551	talent-passive	TraitNodeEntry	fal
 Paladin	Retribution	70	Wrench Evil	460720	talent-passive	TraitNodeEntry	false	0	Rotational	class		103855	128250	1					api
 Paladin	Retribution	70	Zealot's Fervor	403509	talent-passive	TraitNodeEntry	false	0	Rotational	spec		92952	115165	2					api
 Paladin	Retribution	70	Zealous Vindication	431463	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Templar	95183	117816	1					api
-Paladin	Retribution	70	Paladin Retribution 12.1 Class Set 2pc	1296660	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
-Paladin	Retribution	70	Paladin Retribution 12.1 Class Set 4pc	1296661	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
+Paladin	Retribution	70	Divine Arbiter	1306162	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
+Paladin	Retribution	70	Divine Power	1305230	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
 Priest	Discipline	256	Mass Dispel	32375	talent-active	TraitNodeEntry	true	120	Cooldown	class		109890	136157	1	Utility	Class 3 (Tag)	cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Power Infusion	10060	talent-active	TraitNodeEntry	true	120	Cooldown	class		82556	103834	1	Buff/Essential/Other	Class 4 (Special)	cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Desperate Prayer	19236	talent-active	TraitNodeEntry	true	90	Cooldown	class		109012	134846	1	Buff/Utility	Self-Heal 1	cdm-only:CooldownSetSpell		api
@@ -4582,7 +4579,7 @@ Priest	Discipline	256	Power Word: Shield	17	class-baseline	SkillLineAbility:804	
 Priest	Discipline	256	Mind Soothe	453	class-baseline	SkillLineAbility:804	true	5	Rotational						Utility	Class 8 (Lust/BRes)	cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Penance	47540	class-baseline	SpecializationSpells	true	1.5	Rotational						Essential	Rotational 5	cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Echo of Light	77489	class-baseline	SkillLineAbility:804	true	0	Rotational										api
-Priest	Discipline	256	Flash Heal	2061	class-baseline	SkillLineAbility:804	true	0	Rotational							Rotational 4			api
+Priest	Discipline	256	Flash Heal	2061	class-baseline	SkillLineAbility:804	true	0	Rotational						Essential	Rotational 4	cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Levitate	1706	class-baseline	SkillLineAbility:804	true	0	Rotational						Buff		cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Light of T'uure	208065	class-baseline	SkillLineAbility:804	true	0	Rotational										api
 Priest	Discipline	256	Mass Resurrection	212036	class-baseline	SpecializationSpells	true	0	Rotational										api
@@ -4594,7 +4591,7 @@ Priest	Discipline	256	Shadow Word: Pain	589	class-baseline	SkillLineAbility:804	
 Priest	Discipline	256	Single-Button Assistant	1229376	class-baseline	SpecializationSpells	true	0	Rotational										api
 Priest	Discipline	256	Smite	585	class-baseline	SkillLineAbility:804	true	0	Rotational							Rotational 1			api
 Priest	Discipline	256	Mindgames	375901	pvp-talent	PvpTalent	true	45	Cooldown						Essential		cdm-only:CooldownSetSpell		api
-Priest	Discipline	256	Inner Light	355897	pvp-talent	PvpTalent	true	6	Rotational										api
+Priest	Discipline	256	Inner Light	355897	pvp-talent	PvpTalent	true	6	Rotational						Buff/Utility		cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Absolute Faith	408853	pvp-talent	PvpTalent	false	0	Rotational						Buff		cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Dark Archangel	1218211	pvp-talent	PvpTalent	false	0	Rotational						Buff		cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Improved Mass Dispel	426438	pvp-talent	PvpTalent	false	0	Rotational										api
@@ -4715,7 +4712,6 @@ Priest	Discipline	256	Voidwraith	451234	talent-passive	TraitNodeEntry	false	0	Ro
 Priest	Discipline	256	Waste No Time	440681	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	94679	117282	1					api
 Priest	Discipline	256	Weal and Woe	390786	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82573	103698	1	Buff		cdm-only:CooldownSetSpell		api
 Priest	Discipline	256	Words of the Wise	1272352	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	109782	136040	1					api
-Priest	Discipline	256	Inner Light and Shadow	356085	cdm-only	CooldownSetSpell	false	15	Rotational						Buff/Utility				db2-template
 Priest	Discipline	256	Void Shield	1253593	cdm-only	CooldownSetSpell	true	7.5	Rotational						Other				db2-template
 Priest	Discipline	256	Dark Transference	1307795	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect
 Priest	Discipline	256	Focused Will	45243	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				api
@@ -4748,7 +4744,7 @@ Priest	Holy	257	Light's Wrath	207946	class-baseline	SkillLineAbility:804	true	90
 Priest	Holy	257	Void Torrent	205065	class-baseline	SkillLineAbility:804	true	60	Cooldown										api
 Priest	Holy	257	Purify	527	class-baseline	SpecializationSpells	true	8	Rotational						Utility	Class 6 (Dispel)	cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Purify Disease	440006	class-baseline	SpecializationSpells	true	8	Rotational										api
-Priest	Holy	257	Power Word: Shield	17	class-baseline	SkillLineAbility:804	true	7.5	Rotational										api
+Priest	Holy	257	Power Word: Shield	17	class-baseline	SkillLineAbility:804	true	7.5	Rotational						Other		cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Mind Soothe	453	class-baseline	SkillLineAbility:804	true	5	Rotational						Buff/Essential	Class 8 (Lust/BRes)	cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Prayer of Mending	33076	class-baseline	SpecializationSpells	true	1.5	Rotational						Essential/Other	Rotational 3	cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Echo of Light	77489	class-baseline	SkillLineAbility:804	true	0	Rotational										api
@@ -4774,7 +4770,7 @@ Priest	Holy	257	Afterlife	196707	talent-passive	TraitNodeEntry	false	0	Rotationa
 Priest	Holy	257	Angel's Mercy	238100	talent-passive	TraitNodeEntry	false	0	Rotational	class		82682	103831	1					api
 Priest	Holy	257	Angelic Bulwark	108945	talent-passive	TraitNodeEntry	false	0	Rotational	class		82675	103821	1	Buff		cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Angelic Touch	1250565	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82627	103762	1					api
-Priest	Holy	257	Assured Safety	440766	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	94691	117294	1	Other		cdm-only:CooldownSetSpell		api
+Priest	Holy	257	Assured Safety	440766	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	94691	117294	1					api
 Priest	Holy	257	Benediction	1262755	talent-passive	TraitNodeEntry	false	0	Rotational	spec		110409	136995	1	Buff		talent-passive:TraitNodeEntry;cdm-only:CooldownSetSpell		api
 Priest	Holy	257	Benevolence	415416	talent-passive	TraitNodeEntry	false	0	Rotational	class		82676	115884	1					api
 Priest	Holy	257	Binding Heals	368275	talent-passive	TraitNodeEntry	false	0	Rotational	class		82678	103825	1					api
@@ -4812,7 +4808,7 @@ Priest	Holy	257	Guardian Angel	200209	talent-passive	TraitNodeEntry	false	0	Rota
 Priest	Holy	257	Guiding Light	1248423	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	94683	117286	1					api
 Priest	Holy	257	Healing Focus	1247166	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82634	103770	1					api
 Priest	Holy	257	Heightened Alteration	453729	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Archon	109776	136687	1					api
-Priest	Holy	257	Holy Celerity	1215275	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82612	103745	1					api
+Priest	Holy	257	Holy Celerity	1215275	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103900	103733	1					api
 Priest	Holy	257	Improved Fade	390670	talent-passive	TraitNodeEntry	false	0	Rotational	class		82686	103836	2					api
 Priest	Holy	257	Improved Flash Heal	393870	talent-passive	TraitNodeEntry	false	0	Rotational	class		82717	103869	1					api
 Priest	Holy	257	Improved Purify	390632	talent-passive	TraitNodeEntry	false	0	Rotational	class		82705	103855	1					api
@@ -4872,7 +4868,7 @@ Priest	Holy	257	Twin Disciplines	1251077	talent-passive	TraitNodeEntry	false	0	R
 Priest	Holy	257	Twins of the Sun Priestess	373466	talent-passive	TraitNodeEntry	false	0	Rotational	class		108731	134284	1					api
 Priest	Holy	257	Twinsight	440742	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	94687	117290	1					api
 Priest	Holy	257	Twist of Fate	390972	talent-passive	TraitNodeEntry	false	0	Rotational	class		82684	103833	2	Buff		cdm-only:CooldownSetSpell		api
-Priest	Holy	257	Ultimate Serenity	1246517	talent-passive	TraitNodeEntry	false	0	Rotational	spec		103900	103733	1					api
+Priest	Holy	257	Ultimate Serenity	1246517	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82612	103745	1					api
 Priest	Holy	257	Unfolding Vision	1272363	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Oracle	109781	136039	1					api
 Priest	Holy	257	Unwavering Will	373456	talent-passive	TraitNodeEntry	false	0	Rotational	class		82697	103847	2					api
 Priest	Holy	257	Uplifting Words	1250562	talent-passive	TraitNodeEntry	false	0	Rotational	spec		82622	103756	1					api
@@ -4914,7 +4910,7 @@ Priest	Shadow	258	Silence	15487	class-baseline	SpecializationSpells	true	30	Rota
 Priest	Shadow	258	Power Word: Shield	17	class-baseline	SkillLineAbility:804	true	7.5	Rotational						Buff/Utility	Self-Heal 4 (Emergency/Overflow)	cdm-only:CooldownSetSpell		api
 Priest	Shadow	258	Mind Soothe	453	class-baseline	SkillLineAbility:804	true	5	Rotational						Buff/Utility	Class 8 (Lust/BRes)	cdm-only:CooldownSetSpell		api
 Priest	Shadow	258	Echo of Light	77489	class-baseline	SkillLineAbility:804	true	0	Rotational										api
-Priest	Shadow	258	Flash Heal	2061	class-baseline	SkillLineAbility:804	true	0	Rotational							Self-Heal 2			api
+Priest	Shadow	258	Flash Heal	2061	class-baseline	SkillLineAbility:804	true	0	Rotational						Essential	Self-Heal 2	cdm-only:CooldownSetSpell		api
 Priest	Shadow	258	Levitate	1706	class-baseline	SkillLineAbility:804	true	0	Rotational						Buff		cdm-only:CooldownSetSpell		api
 Priest	Shadow	258	Light of T'uure	208065	class-baseline	SkillLineAbility:804	true	0	Rotational										api
 Priest	Shadow	258	Mind Flay	15407	class-baseline	SpecializationSpells	true	0	Rotational						Essential	Overflow 1	cdm-only:CooldownSetSpell		api
@@ -6498,8 +6494,8 @@ Warlock	Destruction	267	Eye of Kilrogg	126	class-baseline	SkillLineAbility:849	t
 Warlock	Destruction	267	Fear	5782	class-baseline	SkillLineAbility:849	true	0	Rotational						Buff	CC 2	cdm-only:CooldownSetSpell		api
 Warlock	Destruction	267	Felsteed	5784	class-baseline	SkillLineAbility:849	true	0	Rotational										api
 Warlock	Destruction	267	Immolate	348	class-baseline	SpecializationSpells	true	0	Rotational						Buff/Essential	Rotational 4	cdm-only:CooldownSetSpell		api
-Warlock	Destruction	267	Incinerate	29722	class-baseline	SpecializationSpells	true	0	Rotational							Rotational 1			api
-Warlock	Destruction	267	Shadow Bolt	686	class-baseline	SkillLineAbility:849	true	0	Rotational						Essential		cdm-only:CooldownSetSpell		api
+Warlock	Destruction	267	Incinerate	29722	class-baseline	SpecializationSpells	true	0	Rotational						Essential	Rotational 1	cdm-only:CooldownSetSpell		api
+Warlock	Destruction	267	Shadow Bolt	686	class-baseline	SkillLineAbility:849	true	0	Rotational										api
 Warlock	Destruction	267	Single-Button Assistant	1229376	class-baseline	SpecializationSpells	true	0	Rotational										api
 Warlock	Destruction	267	Soul Leech	108366	class-baseline	SkillLineAbility:849	true	0	Rotational								talent-passive:TraitNodeEntry		api
 Warlock	Destruction	267	Subjugate Demon	1098	class-baseline	SkillLineAbility:849	true	0	Rotational										api
@@ -6920,7 +6916,7 @@ Warrior	Fury	72	Steadfast as the Peaks	434970	talent-passive	TraitNodeEntry	fals
 Warrior	Fury	72	Storm Bolts	436162	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Mountain Thane	94817	117414	1					api
 Warrior	Fury	72	Storm Shield	438597	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Mountain Thane	94817	118835	1					api
 Warrior	Fury	72	Storm Surge	275336	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Mountain Thane	109811	136070	1					api
-Warrior	Fury	72	Storm of Blood	1299025	talent-passive	TraitNodeEntry	false	0	Rotational	class		110654	137472	1					api
+Warrior	Fury	72	Storm of Blood	1299025	talent-passive	TraitNodeEntry	false	0	Rotational	class		110654	137472	1	Buff		cdm-only:CooldownSetSpell		api
 Warrior	Fury	72	Strength of the Mountain	437068	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Mountain Thane	94808	117405	1					api
 Warrior	Fury	72	Sudden Death	29725	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90430	112301	1	Buff		cdm-only:CooldownSetSpell		api
 Warrior	Fury	72	Surge of Adrenaline	1265359	talent-passive	TraitNodeEntry	false	0	Rotational	spec		109964	136449	1	Buff		cdm-only:CooldownSetSpell		api
@@ -6936,7 +6932,6 @@ Warrior	Fury	72	Warpaint	208154	talent-passive	TraitNodeEntry	false	0	Rotational
 Warrior	Fury	72	Wild Strikes	382946	talent-passive	TraitNodeEntry	false	0	Rotational	class		90360	112224	2					api
 Warrior	Fury	72	Wrath and Fury	392936	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90387	112255	1					api
 Warrior	Fury	72	Enrage	184361	cdm-only	CooldownSetSpell	false	0	Rotational						Other				api
-Warrior	Fury	72	Rend	772	cdm-only	CooldownSetSpell	true	0	Rotational						Buff/Essential				api
 Warrior	Protection	73	Rallying Cry	97462	talent-active	TraitNodeEntry	true	180	Cooldown	class		90331	112188	1	Buff/Utility	Class 7 (Raid Defensive)	cdm-only:CooldownSetSpell		api
 Warrior	Protection	73	Avatar	107574	talent-active	TraitNodeEntry	true	90	Cooldown	spec		90433	112305	1	Buff/Essential	Cooldown 1	cdm-only:CooldownSetSpell		api
 Warrior	Protection	73	Champion's Spear	376079	talent-active	TraitNodeEntry	true	90	Cooldown	class		90380	112247	1	Essential		cdm-only:CooldownSetSpell		api
@@ -6993,8 +6988,8 @@ Warrior	Protection	73	Trauma	215537	class-baseline	SkillLineAbility:840	true	0	R
 Warrior	Protection	73	Whirlwind	1680	class-baseline	SkillLineAbility:840	true	0	Rotational										api
 Warrior	Protection	73	Whirlwind Off-Hand	44949	class-baseline	SkillLineAbility:840	true	0	Rotational										api
 Warrior	Protection	73	Disarm	236077	pvp-talent	PvpTalent	true	45	Cooldown						Utility		cdm-only:CooldownSetSpell		api
-Warrior	Protection	73	Oppressor	205800	pvp-talent	PvpTalent	true	20	Rotational										api
 Warrior	Protection	73	Bodyguard	213871	pvp-talent	PvpTalent	true	15	Rotational						Utility		cdm-only:CooldownSetSpell		api
+Warrior	Protection	73	Oppressor	205800	pvp-talent	PvpTalent	true	15	Rotational										api
 Warrior	Protection	73	Berserker Roar	1227751	pvp-talent	PvpTalent	false	0	Rotational										api
 Warrior	Protection	73	Demolition	329033	pvp-talent	PvpTalent	false	0	Rotational										api
 Warrior	Protection	73	Dragon Charge	206572	pvp-talent	PvpTalent	true	0	Rotational										api
@@ -7014,7 +7009,7 @@ Warrior	Protection	73	Barbaric Training	383082	talent-passive	TraitNodeEntry	fal
 Warrior	Protection	73	Battle-Scarred Veteran	386394	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90435	112307	1	Buff		cdm-only:CooldownSetSpell		api
 Warrior	Protection	73	Battlefield Commander	424742	talent-passive	TraitNodeEntry	false	0	Rotational	class		108544	134033	1					api
 Warrior	Protection	73	Best Served Cold	202560	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90309	112163	1					api
-Warrior	Protection	73	Blood and Thunder	384277	talent-passive	TraitNodeEntry	false	0	Rotational	class		110653	137471	1					api
+Warrior	Protection	73	Blood and Thunder	384277	talent-passive	TraitNodeEntry	false	0	Rotational	class		110653	137471	1	Buff		cdm-only:CooldownSetSpell		api
 Warrior	Protection	73	Bloodborne	385704	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90264	112115	1					api
 Warrior	Protection	73	Bloodsurge	384361	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90300	112154	1					api
 Warrior	Protection	73	Boneshaker	429639	talent-passive	TraitNodeEntry	false	0	Rotational	hero	Colossus	94789	117386	1					api
@@ -7102,5 +7097,5 @@ Warrior	Protection	73	Violent Outburst	386477	talent-passive	TraitNodeEntry	fals
 Warrior	Protection	73	War Machine	262231	talent-passive	TraitNodeEntry	false	0	Rotational	class		90328	112185	1					api
 Warrior	Protection	73	Whirling Blade	1235113	talent-passive	TraitNodeEntry	false	0	Rotational	spec		90432	112304	1					api
 Warrior	Protection	73	Wild Strikes	382946	talent-passive	TraitNodeEntry	false	0	Rotational	class		90360	112224	2					api
-Warrior	Protection	73	Rend	772	cdm-only	CooldownSetSpell	true	0	Rotational						Buff/Essential				api
 Warrior	Protection	73	Revenge Trigger	5301	cdm-only	CooldownSetSpell	false	0	Rotational						Buff				none
+Warrior	Protection	73	Vengeful Shield	1300681	cdm-only	CooldownSetSpell	true	0	Rotational						Buff				db2-template+redirect

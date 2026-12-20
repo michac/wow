@@ -4,8 +4,9 @@
   "spec": "outlaw",
   "spec_id": 260,
   "tree_id": 852,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 206,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 5938,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_throwingknife_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135428.jpg",
             "desc": "Attack with your off-hand, dealing 2 Physical damage, dispelling all enrage effects and applying a concentrated form of your active Non-Lethal poison.\r\n\r\nAwards 1 combo point."
           }
         ]
@@ -66,7 +67,7 @@
             "spell_id": 2094,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindsteal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136175.jpg",
             "desc": "Blinds the target, causing it to wander disoriented for 1 min. Damage may interrupt the effect. Limit 1."
           }
         ]
@@ -88,7 +89,7 @@
             "spell_id": 31224,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_nethercloak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136177.jpg",
             "desc": "Provides a moment of magic immunity, instantly removing all harmful spell effects. The cloak lingers, causing you to resist harmful spells for 5 sec."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 1267182,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_poisonedknife.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373909.jpg",
             "desc": "Shiv's Energy cost is reduced by 20, its cooldown is reduced by 15 sec, and its range is increased by 3 yds."
           }
         ]
@@ -127,8 +128,8 @@
         "serial_order": 115,
         "req_points": 0,
         "prereq_node_ids": [
-          90740,
-          90684
+          90684,
+          90740
         ],
         "entries": [
           {
@@ -137,7 +138,7 @@
             "spell_id": 378813,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_quickrecovery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132301.jpg",
             "desc": "Movement speed increased by 15%."
           }
         ]
@@ -161,7 +162,7 @@
             "spell_id": 1776,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_gouge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132155.jpg",
             "desc": "Gouges the eyes of an enemy target, incapacitating for 4 sec. Damage may interrupt the effect.\r\n\r\nMust be in front of your target.\r\n\r\nAwards 1 combo point."
           },
           {
@@ -170,7 +171,7 @@
             "spell_id": 200733,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_bloodyeye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132284.jpg",
             "desc": "Blind has 50% reduced cooldown, 70% reduced duration, and applies to all nearby enemies."
           }
         ]
@@ -195,7 +196,7 @@
             "spell_id": 394931,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ragnaros_heart_shadowflame.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5415954.jpg",
             "desc": "Shadowstep has 1 additional charge."
           }
         ]
@@ -219,7 +220,7 @@
             "spell_id": 378807,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_stealth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132320.jpg",
             "desc": "While Stealth or Shadow Dance is active, you move 20% faster."
           }
         ]
@@ -244,7 +245,7 @@
             "spell_id": 378436,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_poison_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132108.jpg",
             "desc": "Increases the non-damaging effects of your weapon poisons by 20%."
           }
         ]
@@ -270,7 +271,7 @@
             "spell_id": 79008,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_turnthetables.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236284.jpg",
             "desc": "Evasion also reduces damage taken by 20%, and Feint also reduces non-area-of-effect damage taken by 20%."
           },
           {
@@ -279,7 +280,7 @@
             "spell_id": 31230,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_cheatdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132285.jpg",
             "desc": "Fatal attacks instead reduce you to 7% of your maximum health. For 3 sec afterward, you take 85% reduced damage. Cannot trigger more often than once per 6 min."
           }
         ]
@@ -304,7 +305,7 @@
             "spell_id": 57934,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_tricksofthetrade.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236283.jpg",
             "desc": "Redirects all threat you cause to the targeted party or raid member, beginning with your next damaging attack within the next 30 sec and lasting 6 sec."
           },
           {
@@ -313,7 +314,7 @@
             "spell_id": 379005,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_blackjack.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458797.jpg",
             "desc": "Enemies have 30% reduced damage and healing for 6 sec after Blind or Sap's effect on them ends."
           }
         ]
@@ -337,7 +338,7 @@
             "spell_id": 319066,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_16.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134197.jpg",
             "desc": "Wound Poison can now stack 2 additional times."
           }
         ]
@@ -361,7 +362,7 @@
             "spell_id": 378427,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_crimsonvial.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373904.jpg",
             "desc": "Energy cost of Feint and Crimson Vial reduced by 10."
           }
         ]
@@ -385,7 +386,7 @@
             "spell_id": 231719,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_nervesofsteel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132300.jpg",
             "desc": "Physical damage taken reduced by 5%."
           }
         ]
@@ -409,7 +410,7 @@
             "spell_id": 1267210,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_improvedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/457635.jpg",
             "desc": "Increases your Agility by 3%."
           }
         ]
@@ -433,7 +434,7 @@
             "spell_id": 231691,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sprint.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132307.jpg",
             "desc": "Reduces the cooldown of Sprint by 60 sec."
           }
         ]
@@ -457,7 +458,7 @@
             "spell_id": 423701,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_potionsete.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463547.jpg",
             "desc": "Crippling Poison reduces movement speed by an additional 10%."
           }
         ]
@@ -472,8 +473,8 @@
         "serial_order": 113,
         "req_points": 8,
         "prereq_node_ids": [
-          90745,
-          90637
+          90637,
+          90745
         ],
         "entries": [
           {
@@ -482,7 +483,7 @@
             "spell_id": 5277,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowward.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136205.jpg",
             "desc": "Increases your dodge chance by 100% for 10 sec."
           }
         ]
@@ -506,7 +507,7 @@
             "spell_id": 193546,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_organ_11.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237415.jpg",
             "desc": "Increases the healing you receive from Crimson Vial, healing potions, and healthstones by 25%."
           }
         ]
@@ -532,7 +533,7 @@
             "spell_id": 381543,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_poison_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132108.jpg",
             "desc": "Increases the damage of your weapon poisons by 10%."
           }
         ]
@@ -556,7 +557,7 @@
             "spell_id": 423662,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_shroudofconcealment.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/635350.jpg",
             "desc": "Shroud of Concealment has 50% reduced cooldown."
           }
         ]
@@ -571,8 +572,8 @@
         "serial_order": 106,
         "req_points": 8,
         "prereq_node_ids": [
-          90746,
-          90687
+          90687,
+          90746
         ],
         "entries": [
           {
@@ -581,7 +582,7 @@
             "spell_id": 423647,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ghostpirate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373905.jpg",
             "desc": "Feint has 1 additional charge."
           }
         ]
@@ -605,7 +606,7 @@
             "spell_id": 423683,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_featherfall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135992.jpg",
             "desc": "Sprint increases movement speed by an additional 30% and has 4 sec increased duration."
           }
         ]
@@ -630,7 +631,7 @@
             "spell_id": 5761,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136066.jpg",
             "desc": "Coats your weapons with a Non-Lethal Poison that lasts for 1 hour. Each strike has a 30% chance of poisoning the enemy, clouding their mind and slowing their attack and casting speed by 15% for 10 sec."
           },
           {
@@ -639,8 +640,8 @@
             "spell_id": 381637,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_nervesofsteel.jpg",
-            "desc": "Coats your weapons with a Non-Lethal Poison that lasts for 1 hour. Each strike has a 30% chance of poisoning the enemy, reducing their damage by 3.0% for 10 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132300.jpg",
+            "desc": "Coats your weapons with a Non-Lethal Poison that lasts for 1 hour. Each strike has a 30% chance of poisoning the enemy, reducing their damage by 4.0% for 1 min."
           }
         ]
       },
@@ -654,9 +655,9 @@
         "serial_order": 95,
         "req_points": 8,
         "prereq_node_ids": [
-          90762,
           90744,
-          90747
+          90747,
+          90762
         ],
         "entries": [
           {
@@ -665,7 +666,7 @@
             "spell_id": 381542,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_deadenednerves.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132286.jpg",
             "desc": "Increases the critical strike chance of your attacks that generate combo points by 5%."
           }
         ]
@@ -689,7 +690,7 @@
             "spell_id": 1293135,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_potiona5.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463862.jpg",
             "desc": "When you deal the killing blow to a target that yields experience or honor, the cooldown of Crimson Vial is reduced by 15 sec and your next use heals 5% of your health instantly."
           }
         ]
@@ -704,8 +705,8 @@
         "serial_order": 142,
         "req_points": 8,
         "prereq_node_ids": [
-          90754,
           90747,
+          90754,
           94563
         ],
         "entries": [
@@ -715,7 +716,7 @@
             "spell_id": 1267216,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_firstkilloftheday_firstkilloftheday.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6439626.jpg",
             "desc": "Your finishing moves deal 6% increased damage."
           }
         ]
@@ -740,7 +741,7 @@
             "spell_id": 400804,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_trip.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132309.jpg",
             "desc": "Reduces the duration of movement slowing effects 30%."
           }
         ]
@@ -765,7 +766,7 @@
             "spell_id": 1267220,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_wrongfullyaccused.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236287.jpg",
             "desc": "You have a 20% chance to partially evade any damage dealt to you, reducing the damage it deals by 20%."
           }
         ]
@@ -780,9 +781,9 @@
         "serial_order": 104,
         "req_points": 8,
         "prereq_node_ids": [
-          110576,
           90743,
-          94562
+          94562,
+          110576
         ],
         "entries": [
           {
@@ -791,7 +792,7 @@
             "spell_id": 381988,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_slicedice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132306.jpg",
             "desc": "Slice and Dice grants additional attack speed equal to 100% of your Haste."
           }
         ]
@@ -816,7 +817,7 @@
             "spell_id": 381620,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ambush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132282.jpg",
             "desc": "Ambush generates 1 additional combo point."
           },
           {
@@ -825,7 +826,7 @@
             "spell_id": 381621,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_coin_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133786.jpg",
             "desc": "Energy cost of finishing moves reduced by 6%."
           }
         ]
@@ -849,7 +850,7 @@
             "spell_id": 280716,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_leeching_poison.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538440.jpg",
             "desc": "Adds a Leeching effect to your Lethal poisons, granting you 3.0% Leech."
           }
         ]
@@ -864,8 +865,8 @@
         "serial_order": 101,
         "req_points": 23,
         "prereq_node_ids": [
-          90760,
-          90752
+          90752,
+          90760
         ],
         "entries": [
           {
@@ -874,7 +875,7 @@
             "spell_id": 382238,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_criticalstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132109.jpg",
             "desc": "Critical strike chance increased by 1%. Critical strike damage bonus of your attacks that generate combo points increased by 10%."
           }
         ]
@@ -898,7 +899,7 @@
             "spell_id": 378996,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_gizmo_runichealthinjector.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237031.jpg",
             "desc": "Slice and Dice heals you for up to 1% of your maximum health per 3 sec."
           }
         ]
@@ -923,7 +924,7 @@
             "spell_id": 193539,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_speedoflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571558.jpg",
             "desc": "Haste increased by 1.5%."
           }
         ]
@@ -947,7 +948,7 @@
             "spell_id": 393970,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_twilight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136223.jpg",
             "desc": "You are healed for 30% of your maximum health over 6 sec after activating Vanish."
           }
         ]
@@ -971,7 +972,7 @@
             "spell_id": 14983,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_vigor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458737.jpg",
             "desc": "Increases your maximum Energy by 50 and Energy regeneration by 5%."
           }
         ]
@@ -995,7 +996,7 @@
             "spell_id": 470347,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_engineering_90_electrifiedether.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3610503.jpg",
             "desc": "Kingsbane supercharges 1 combo point.\r\n\r\nDamaging finishing moves consume a supercharged combo point to function as if they spent 2 additional combo points."
           }
         ]
@@ -1019,7 +1020,7 @@
             "spell_id": 108208,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_subterfuge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571317.jpg",
             "desc": "Abilities requiring Stealth can be used for 3 sec after Stealth breaks.\r\n\r\nCombat benefits requiring Stealth persist for an additional 3 sec after Stealth breaks."
           }
         ]
@@ -1043,7 +1044,7 @@
             "spell_id": 381623,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_drink_milk_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132819.jpg",
             "desc": "Restore 100 Energy.\r\n\r\nWhen your Energy is reduced below 30, drink a Thistle Tea."
           },
           {
@@ -1076,7 +1077,7 @@
             "spell_id": 382245,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_lament.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135988.jpg",
             "desc": "Critically striking with an attack that generates combo points increases the critical strike chance of your next finishing move by 10%."
           }
         ]
@@ -1100,8 +1101,8 @@
             "spell_id": 470669,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_rogue_echoingreprimand.jpg",
-            "desc": "After consuming a supercharged combo point, your next Mutilate also strikes the target with an Echoing Reprimand dealing 40 Physical damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035317.jpg",
+            "desc": "After consuming a supercharged combo point, your next Mutilate also strikes the target with an Echoing Reprimand dealing 41 Physical damage."
           },
           {
             "entry_id": "112523",
@@ -1109,7 +1110,7 @@
             "spell_id": 470668,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_enggizmos_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133864.jpg",
             "desc": "Increase the bonus granted when a damaging finishing move consumes a supercharged combo point by 1."
           }
         ]
@@ -1133,7 +1134,7 @@
             "spell_id": 193531,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/archaeology_5_0_changkiboard.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/644377.jpg",
             "desc": "Gain 1 additional max combo point.\r\n\r\nYour finishing moves that consume more than 5 combo points have increased effects, and your finishing moves deal 5% increased damage."
           }
         ]
@@ -1157,7 +1158,7 @@
             "spell_id": 382513,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vanish.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132331.jpg",
             "desc": "Vanish has 1 additional charge."
           }
         ]
@@ -1181,7 +1182,7 @@
             "spell_id": 279876,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_pistolshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373908.jpg",
             "desc": "Sinister Strike has a 30% chance to hit an additional time and grant Opportunity.\r\n\r\n Opportunity\r\nYour next Pistol Shot costs 50% less Energy and deals 100% increased damage."
           }
         ]
@@ -1205,7 +1206,7 @@
             "spell_id": 196922,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_fleetfooted.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132296.jpg",
             "desc": "Movement speed increased by 15%."
           },
           {
@@ -1214,7 +1215,7 @@
             "spell_id": 381877,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460692.jpg",
             "desc": "Stamina increased by 5%."
           }
         ]
@@ -1238,7 +1239,7 @@
             "spell_id": 13750,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowworddominate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136206.jpg",
             "desc": "Increases your Energy regeneration rate by 75%, your maximum Energy by 50, and your attack speed by 20% for 15 sec."
           }
         ]
@@ -1262,7 +1263,7 @@
             "spell_id": 256188,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_grapplinghook.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373906.jpg",
             "desc": "Reduces the cooldown of Grappling Hook by 15 sec."
           },
           {
@@ -1271,7 +1272,7 @@
             "spell_id": 256165,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_ammo_gunpowder_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133592.jpg",
             "desc": "Reduces the cooldown of Blind by 25% and increases its range by 5 yds."
           }
         ]
@@ -1296,7 +1297,7 @@
             "spell_id": 1259498,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_rifle_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135610.jpg",
             "desc": "Between the Eyes increases your damage dealt by an additional 2%."
           }
         ]
@@ -1321,7 +1322,7 @@
             "spell_id": 61329,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_shortblade_38.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135673.jpg",
             "desc": "Increases your Energy regeneration rate by 16%."
           }
         ]
@@ -1345,7 +1346,7 @@
             "spell_id": 1259612,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_murderspree.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236277.jpg",
             "desc": "After spending 15 combo points, if you spend no combo points for 4 sec, abilities affected by Restless Blades will cool down 200% faster for 5 sec or until you spend a combo point."
           }
         ]
@@ -1369,7 +1370,7 @@
             "spell_id": 428377,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_legendary_gun.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/645221.jpg",
             "desc": "Between the Eyes and Pistol Shot have 10 yd increased range and deal 20% increased damage."
           }
         ]
@@ -1393,7 +1394,7 @@
             "spell_id": 1259499,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_dirtydeeds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460691.jpg",
             "desc": "Your finishing moves deal 10% increased damage."
           }
         ]
@@ -1417,8 +1418,8 @@
             "spell_id": 381878,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warrior_wildstrike.jpg",
-            "desc": "Blade Flurry's initial damage is increased by 100% and generates 1 combo point per target struck, but its Energy cost is increased by 30."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589068.jpg",
+            "desc": "Blade Flurry's initial damage is increased by 100% and it generates 1 combo point per target struck, but its Energy cost is increased by 5 for each target struck, up to 30."
           }
         ]
       },
@@ -1432,8 +1433,8 @@
         "serial_order": 44,
         "req_points": 8,
         "prereq_node_ids": [
-          90755,
-          90643
+          90643,
+          90755
         ],
         "entries": [
           {
@@ -1442,7 +1443,7 @@
             "spell_id": 394321,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/archaeology_5_0_changkiboard.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/644377.jpg",
             "desc": "Gain 1 additional max combo point.\r\n\r\nYour finishing moves that consume more than 5 combo points have increased effects, and your finishing moves deal 5% increased damage."
           }
         ]
@@ -1466,7 +1467,7 @@
             "spell_id": 35551,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_unfairadvantage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236285.jpg",
             "desc": "Your off-hand attacks and Pistol Shots have a 25% chance to generate 8 Energy."
           }
         ]
@@ -1481,8 +1482,8 @@
         "serial_order": 30,
         "req_points": 8,
         "prereq_node_ids": [
-          90661,
-          90647
+          90647,
+          90661
         ],
         "entries": [
           {
@@ -1491,7 +1492,7 @@
             "spell_id": 196938,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_rifle_40.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/331438.jpg",
             "desc": "Opportunity increases the damage of Pistol Shot by an additional 20%. Each charge of Opportunity consumed by Pistol Shot generates 1 combo point."
           }
         ]
@@ -1515,7 +1516,7 @@
             "spell_id": 14161,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_disembowel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132122.jpg",
             "desc": "Your finishing moves have a 20% chance per combo point spent to grant a combo point."
           }
         ]
@@ -1539,8 +1540,8 @@
             "spell_id": 271877,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_arakkoa_spinning_blade.jpg",
-            "desc": "Charge to your target with your blades out, dealing 304 Physical damage to the target and 132 to all other nearby enemies. Damage reduced beyond 8 targets.\r\n\r\nWhile Blade Flurry is active, damage to non-primary targets is increased by 100%.\r\n\r\nGenerates 25 Energy over 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1016243.jpg",
+            "desc": "Charge to your target with your blades out, dealing 303 Physical damage to the target and 128 to all other nearby enemies. Damage reduced beyond 8 targets.\r\n\r\nWhile Blade Flurry is active, damage to non-primary targets is increased by 100%.\r\n\r\nGenerates 25 Energy over 5 sec."
           }
         ]
       },
@@ -1554,8 +1555,8 @@
         "serial_order": 26,
         "req_points": 8,
         "prereq_node_ids": [
-          90679,
-          90662
+          90662,
+          90679
         ],
         "entries": [
           {
@@ -1564,7 +1565,7 @@
             "spell_id": 256170,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_rollthebones.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373910.jpg",
             "desc": "Activating Adrenaline Rush improves the result of your next Roll the Bones by one level."
           }
         ]
@@ -1579,8 +1580,8 @@
         "serial_order": 21,
         "req_points": 8,
         "prereq_node_ids": [
-          90663,
-          90662
+          90662,
+          90663
         ],
         "entries": [
           {
@@ -1589,7 +1590,7 @@
             "spell_id": 381839,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_dice_02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237285.jpg",
             "desc": "Roll the Bones has a 20% increased chance of granting more powerful results."
           }
         ]
@@ -1613,8 +1614,8 @@
             "spell_id": 235484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_rollthebones01.jpg",
-            "desc": "Critical strikes with Between the Eyes deal 3.0 times normal damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1269439.jpg",
+            "desc": "Critical strikes with Between the Eyes deal 2.5 times normal damage."
           }
         ]
       },
@@ -1637,7 +1638,7 @@
             "spell_id": 381619,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_versatility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636277.jpg",
             "desc": "Versatility increased by 3%."
           },
           {
@@ -1646,7 +1647,7 @@
             "spell_id": 1259492,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fastermeleeattacks.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712967.jpg",
             "desc": "Sinister Strike and Ambush deal 20% increased damage. They also generate 5 Energy when they grant you Opportunity."
           }
         ]
@@ -1670,8 +1671,8 @@
             "spell_id": 381845,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ambush.jpg",
-            "desc": "Using Pistol Shot with Opportunity has a 30% chance to make your next Ambush usable without Stealth.\r\n\r\nChance to trigger this effect matches the chance for Sinister Strike to grant Opportunity."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132282.jpg",
+            "desc": "Using Pistol Shot with Opportunity has a 30% chance to make your next Ambush usable without Stealth.\r\n\r\nChance to trigger this effect matches the chance for Sinister Strike to grant Opportunity.\r\n\r\nAmbush damage increased by 80%."
           }
         ]
       },
@@ -1685,9 +1686,9 @@
         "serial_order": 43,
         "req_points": 8,
         "prereq_node_ids": [
-          90680,
           90649,
-          90656
+          90656,
+          90680
         ],
         "entries": [
           {
@@ -1696,8 +1697,8 @@
             "spell_id": 381885,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_ritualofsacrifice.jpg",
-            "desc": "Attacks that generate combo points deal 10% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136189.jpg",
+            "desc": "Attacks that generate combo points deal 15% increased damage."
           }
         ]
       },
@@ -1720,7 +1721,7 @@
             "spell_id": 395422,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowworddominate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136206.jpg",
             "desc": "Generate full combo points when you gain Adrenaline Rush."
           }
         ]
@@ -1735,8 +1736,8 @@
         "serial_order": 35,
         "req_points": 8,
         "prereq_node_ids": [
-          90671,
           90651,
+          90671,
           90753
         ],
         "entries": [
@@ -1746,7 +1747,7 @@
             "spell_id": 381828,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_darkmooncard_putrescence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3717311.jpg",
             "desc": "Between the Eyes has a 3% chance per combo point spent to grant 4 combo points and reset its own cooldown."
           }
         ]
@@ -1770,7 +1771,7 @@
             "spell_id": 272026,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_punishingblow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132350.jpg",
             "desc": "Blade Flurry strikes 3 additional enemies and its duration is increased by 3 sec."
           }
         ]
@@ -1785,9 +1786,9 @@
         "serial_order": 42,
         "req_points": 20,
         "prereq_node_ids": [
-          90680,
           90641,
-          90678
+          90678,
+          90680
         ],
         "entries": [
           {
@@ -1796,7 +1797,7 @@
             "spell_id": 1259457,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_pistolshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373908.jpg",
             "desc": "Your chance for Sinister Strike to strike twice and grant Opportunity is increased by 10%"
           }
         ]
@@ -1811,8 +1812,8 @@
         "serial_order": 31,
         "req_points": 20,
         "prereq_node_ids": [
-          90678,
-          90654
+          90654,
+          90678
         ],
         "entries": [
           {
@@ -1821,7 +1822,7 @@
             "spell_id": 455143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warrior_wildstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589068.jpg",
             "desc": "Auto-attacks increase auto-attack damage by 3% and movement speed by 1% for 3 sec, stacking up to 10 times."
           }
         ]
@@ -1845,7 +1846,7 @@
             "spell_id": 1259465,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholyfrenzy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136224.jpg",
             "desc": "Adrenaline Rush's duration is increased by 4 sec."
           },
           {
@@ -1854,7 +1855,7 @@
             "spell_id": 1256630,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fasterreflexes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712968.jpg",
             "desc": "Adrenaline Rush magnifies your precision and power, increasing the damage your combo point generating abilities and finishers deal by 20%."
           }
         ]
@@ -1869,8 +1870,8 @@
         "serial_order": 37,
         "req_points": 20,
         "prereq_node_ids": [
-          90668,
-          90654
+          90654,
+          90668
         ],
         "entries": [
           {
@@ -1879,8 +1880,8 @@
             "spell_id": 1259485,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hisek_aim.jpg",
-            "desc": "Your auto-attack critical strikes increase the damage and critical strike chance of your next Between the Eyes by 3%, stacking up to 20 times."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878211.jpg",
+            "desc": "Your auto-attack critical strikes increase the damage and critical strike chance of your next Between the Eyes by 2%, stacking up to 20 times."
           }
         ]
       },
@@ -1894,9 +1895,9 @@
         "serial_order": 34,
         "req_points": 20,
         "prereq_node_ids": [
-          90671,
+          90668,
           90669,
-          90668
+          90671
         ],
         "entries": [
           {
@@ -1905,7 +1906,7 @@
             "spell_id": 1259469,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_rollthebones02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1269440.jpg",
             "desc": "Blade Flurry causes your attacks to hit nearby enemies for an additional 8% of their normal damage."
           }
         ]
@@ -1920,8 +1921,8 @@
         "serial_order": 41,
         "req_points": 20,
         "prereq_node_ids": [
-          90677,
-          90664
+          90664,
+          90677
         ],
         "entries": [
           {
@@ -1930,8 +1931,8 @@
             "spell_id": 381990,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_waylay.jpg",
-            "desc": "Dispatch deals 10% increased damage and costs 3 less Energy. This damage bonus is increased by 50% while your damage is enhanced by your Between the Eyes."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236286.jpg",
+            "desc": "Dispatch deals 15% increased damage and costs 3 less Energy. This damage bonus is increased by 50% while your damage is enhanced by your Between the Eyes."
           }
         ]
       },
@@ -1946,8 +1947,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           90655,
-          90670,
-          90664
+          90664,
+          90670
         ],
         "entries": [
           {
@@ -1956,7 +1957,7 @@
             "spell_id": 1259481,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_rollthebones.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373910.jpg",
             "desc": "The bonuses granted by your Roll the Bones are stronger.\r\n\r\nBonuses to chance for Sinister Strike to strike twice are 5% greater.\r\nBonuses to Sinister Strike and Ambush damage are 5% greater.\r\nBonuses to Restless Blades cooldown reduction are 10% greater.\r\nJackpot's bonus to critical strike chance is 5% greater."
           }
         ]
@@ -1981,7 +1982,7 @@
             "spell_id": 381846,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_pistolshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373908.jpg",
             "desc": "When you gain Opportunity, gain 1 additional charge. Max 6 charges.\r\n\r\nPistol Shot consumes 1 additional charge of Opportunity to fire 1 additional bullet. Additional shots deal 20% reduced damage."
           }
         ]
@@ -2005,8 +2006,8 @@
             "spell_id": 383281,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ambush.jpg",
-            "desc": "Ambush has a chance to grant Opportunity. Chance to trigger this effect is 80% of the chance for Sinister Strike to grant Opportunity."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132282.jpg",
+            "desc": "Ambush has a chance to grant Opportunity. Chance to trigger this effect is 100% of the chance for Sinister Strike to grant Opportunity.\r\n\r\nEnergy cost of Ambush reduced by 5."
           }
         ]
       },
@@ -2020,8 +2021,8 @@
         "serial_order": 144,
         "req_points": 20,
         "prereq_node_ids": [
-          90676,
-          90653
+          90653,
+          90676
         ],
         "entries": [
           {
@@ -2030,8 +2031,8 @@
             "spell_id": 51690,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_rogue_betweentheeyes.jpg",
-            "desc": "Finishing move that unleashes a barrage of gunfire, striking random enemies within 8 yards for Physical damage. Number of strikes increased per combo point.\r\n\r\nRestores 1 combo point every 0.45 sec.\r\n\r\n   1 point  : 196 over 0.45 sec\r\n   2 points: 295 over 0.89 sec\r\n   3 points: 393 over 1.34 sec\r\n   4 points: 491 over 1.78 sec\r\n   5 points: 589 over 2.23 sec"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6735718.jpg",
+            "desc": "Finishing move that unleashes a barrage of gunfire, striking random enemies within 8 yards for Physical damage. Number of strikes increased per combo point.\r\n\r\nRestores 1 combo point every 0.45 sec. Each combo point spent above 5 increases damage by 15%.\r\n\r\n   1 point  : 316 over 0.45 sec\r\n   2 points: 474 over 0.89 sec\r\n   3 points: 633 over 1.34 sec\r\n   4 points: 791 over 1.78 sec\r\n   5 points: 949 over 2.23 sec"
           }
         ]
       },
@@ -2054,7 +2055,7 @@
             "spell_id": 381989,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_keepitrolling.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667423.jpg",
             "desc": "Increase the remaining duration of your active Roll the Bones combat enhancement by 30 sec."
           }
         ]
@@ -2079,8 +2080,8 @@
             "spell_id": 1259480,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_musket_02.jpg",
-            "desc": "The cooldown of Between the Eyes is reduced by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134536.jpg",
+            "desc": "The cooldown of Between the Eyes is reduced by 8 sec.\r\n\r\nBetween the Eyes increases your damage dealt by an additional 1%."
           }
         ]
       },
@@ -2103,7 +2104,7 @@
             "spell_id": 1277933,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_preparation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460693.jpg",
             "desc": "Immediately reset the cooldowns of Adrenaline Rush, Between the Eyes, Blade Flurry, Blade Rush, and Killing Spree."
           }
         ]
@@ -2125,7 +2126,7 @@
             "spell_id": 1265861,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_rogue_gravedigger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636562.jpg",
             "desc": "Between the Eyes has a 45% chance to apply 2 stacks of its bonus to your damage dealt."
           }
         ]
@@ -2152,7 +2153,7 @@
               "spell_id": 441321,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_qiraj_jewelblessed.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134888.jpg",
               "desc": "Unseen Blade and Secret Technique increase the damage of your finishing moves by 4% for 12 sec. Max 5 stacks."
             }
           ]
@@ -2179,7 +2180,7 @@
               "spell_id": 441423,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_tricksterrogue_coupdegrace.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927656.jpg",
               "desc": "After 4 strikes with Unseen Blade, your next Eviscerate will be performed as a Coup de Grace, functioning as if it had consumed 5 additional combo points, and granting you 5 stacks of Flawless Form."
             }
           ]
@@ -2203,7 +2204,7 @@
               "spell_id": 441429,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_smoke.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458733.jpg",
               "desc": "Activating Shadow Blades creates a cloud of smoke for 6 sec, allowing attacks from within the cloud to apply Fazed, stacking up to 2 additional times.\r\n\r\nEffect persists for 6 sec after leaving the cloud."
             },
             {
@@ -2212,7 +2213,7 @@
               "spell_id": 441398,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_surpriseattack.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132308.jpg",
               "desc": "Finishing moves have 12% increased chance to critically strike Fazed targets."
             }
           ]
@@ -2236,7 +2237,7 @@
               "spell_id": 441274,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/petbattle_speed.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/648208.jpg",
               "desc": "Secret Technique has 10% reduced cooldown and allows your next 2 strikes of Unseen Blade to ignore its cooldown."
             }
           ]
@@ -2260,7 +2261,7 @@
               "spell_id": 441273,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_surpriseattack2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/643249.jpg",
               "desc": "Attacks that generate combo points deal 50% increased critical strike damage to Fazed targets."
             }
           ]
@@ -2284,7 +2285,7 @@
               "spell_id": 441367,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_bladetwisting.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132283.jpg",
               "desc": "Your auto-attacks, Unseen Blade, and Coup de Grace also strike up to 7 nearby enemies for 50% of normal damage while Flawless Form is active."
             }
           ]
@@ -2308,7 +2309,7 @@
               "spell_id": 441263,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_ghostpirate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1373905.jpg",
               "desc": "Secret Technique applies Fazed to any targets struck."
             }
           ]
@@ -2332,7 +2333,7 @@
               "spell_id": 441403,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_tricksofthetrade.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236283.jpg",
               "desc": "Tricks of the Trade's threat redirect duration is increased to 1 hour."
             },
             {
@@ -2341,7 +2342,7 @@
               "spell_id": 441415,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_disguise.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132288.jpg",
               "desc": "Blind and Shroud of Concealment have 10% reduced cooldown.\r\n\r\nPick Pocket and Sap have 10 yd increased range."
             }
           ]
@@ -2365,7 +2366,7 @@
               "spell_id": 441346,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_specialization_blacksmithing_blades_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4624383.jpg",
               "desc": "Slice and Dice grants 10% additional attack speed and gives your auto-attacks a chance to refresh your opportunity to strike with Unseen Blade."
             },
             {
@@ -2374,7 +2375,7 @@
               "spell_id": 441359,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_invisibilty.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136047.jpg",
               "desc": "Taking damage from an area-of-effect attack while Feint is active or dodging while Evasion is active refreshes your opportunity to strike with Unseen Blade.\r\n\r\nThis effect may only occur once every 5 sec."
             }
           ]
@@ -2396,8 +2397,8 @@
               "spell_id": 441146,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_shortblade_55.jpg",
-              "desc": "Backstab and Shadowstrike now also strike with an Unseen Blade dealing 99 damage. Targets struck are Fazed for 10 sec.\r\n\r\nFazed enemies take 5% more damage from you and cannot parry your attacks.\r\n\r\nThis effect may occur once every 20 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135690.jpg",
+              "desc": "Backstab and Shadowstrike now also strike with an Unseen Blade dealing 96 damage. Targets struck are Fazed for 10 sec.\r\n\r\nFazed enemies take 5% more damage from you and cannot parry your attacks.\r\n\r\nThis effect may occur once every 20 sec."
             }
           ]
         },
@@ -2420,7 +2421,7 @@
               "spell_id": 441247,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_dirtytricks.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/571694.jpg",
               "desc": "You take 5% reduced damage from Fazed targets."
             },
             {
@@ -2429,7 +2430,7 @@
               "spell_id": 441250,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/trade_archaeology_highbornesoulmirror.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458243.jpg",
               "desc": "Feint reduces damage taken from area-of-effect attacks by an additional 10%"
             }
           ]
@@ -2453,7 +2454,7 @@
               "spell_id": 1276679,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_versatility.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/636277.jpg",
               "desc": "Shuriken Storm has 10% increased critical strike chance and now triggers Unseen Blade when available."
             }
           ]
@@ -2477,7 +2478,7 @@
               "spell_id": 1276630,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fastermeleeattacks.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6712967.jpg",
               "desc": "Unseen Blade may now occur once every 15 sec and has 25% chance to strike twice."
             }
           ]
@@ -2501,7 +2502,7 @@
               "spell_id": 1276626,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_dizzy.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135899.jpg",
               "desc": "Fazed increases damage taken by an additional 3%."
             }
           ]
@@ -2527,8 +2528,8 @@
               "spell_id": 454419,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_preparation.jpg",
-              "desc": "Mutilate, Ambush, and Fan of Knives generate 1 additional combo point when they trigger Seal Fate."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460693.jpg",
+              "desc": "Mutilate, Ambush, and Fan of Knives have a 60% chance to generate 1 additional combo point when they trigger Seal Fate."
             }
           ]
         },
@@ -2551,7 +2552,7 @@
               "spell_id": 1249190,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_coinbag_special.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/901746.jpg",
               "desc": "Envenom has a 15% chance to flip 3 Fatebound Coins."
             },
             {
@@ -2560,7 +2561,7 @@
               "spell_id": 454435,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_boss_fatescribe_rune6.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067928.jpg",
               "desc": "Sinister Strike has 5% increased chance to strike an additional time and grant Opportunity and your Fatebound Coins flipped have an additional 5% chance to match the same face as the last flip."
             }
           ]
@@ -2584,7 +2585,7 @@
               "spell_id": 1249194,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossgorefiend_touchofdoom.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1120185.jpg",
               "desc": "Envenom deals 5% more damage when it consumes 5 or more combo points."
             }
           ]
@@ -2608,7 +2609,7 @@
               "spell_id": 453457,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/item_icecrownnecklacea.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/348281.jpg",
               "desc": "Activating Deathmark flips a Fatebound Coin and causes it to land on its edge, counting as both Heads and Tails."
             }
           ]
@@ -2632,7 +2633,7 @@
               "spell_id": 453428,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sigil_thorim.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/254885.jpg",
               "desc": "Fatebound Coins flipped by Envenom are 33% more likely to match the same face as the last flip."
             }
           ]
@@ -2654,7 +2655,7 @@
               "spell_id": 452536,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_fateboundrogue_handoffateheads.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927626.jpg",
               "desc": "Flip a Fatebound Coin each time a finishing move consumes 5 or more combo points. Heads increases the damage of your attacks by 10%, lasting 15 sec or until you flip Tails. Tails deals 59 Cosmic damage to your target.\r\n\r\nFor each time the same face is flipped in a row, Heads increases damage by an additional 2% and Tails increases its damage by 10%."
             }
           ]
@@ -2681,7 +2682,7 @@
               "spell_id": 1248970,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_markoftheworldtree.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/513195.jpg",
               "desc": "Every 7 coin flips, keep a lucky coin that bends you towards your fate for 12 sec. Your Agility is increased by 4%, the damage and bonuses of Fatebound Coins are increased by 50%, and coin flips are 15% more likely to match the same face as the last flip.\r\n\r\nCoin flips do not count toward finding a lucky coin while you have a lucky coin."
             }
           ]
@@ -2705,7 +2706,7 @@
               "spell_id": 1249204,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_vigor.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458737.jpg",
               "desc": "Gain 5 Energy every time you flip a Fatebound Coin. Gain 15 Energy for Coins that land on their edge."
             }
           ]
@@ -2729,7 +2730,7 @@
               "spell_id": 454432,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ridethewind.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381298.jpg",
               "desc": "You cannot be slowed below 70% of normal movement speed while your Fatebound Coin flips have an active streak of at least 2 flips matching the same face."
             },
             {
@@ -2738,7 +2739,7 @@
               "spell_id": 454433,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_guildperk_havegroupwilltravel.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/413583.jpg",
               "desc": "Grappling Hook may be used a second time within 3 sec with no cooldown, but its total cooldown is increased by 5 sec."
             }
           ]
@@ -2762,7 +2763,7 @@
               "spell_id": 1249201,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_heavanlyvoice.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458228.jpg",
               "desc": "Flipping a Fatebound Coin restores 10 health."
             },
             {
@@ -2771,7 +2772,7 @@
               "spell_id": 454286,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sabreslash.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1373911.jpg",
               "desc": "You have a 30% chance to absorb 10% of any damage taken."
             }
           ]
@@ -2795,7 +2796,7 @@
               "spell_id": 1249215,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_beam.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4913233.jpg",
               "desc": "Caustic Spatter causes an additional 5% of Nature damage dealt to be dealt to affected enemies."
             }
           ]
@@ -2819,7 +2820,7 @@
               "spell_id": 1276809,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_coin_02.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/133785.jpg",
               "desc": "Flipping Heads increases damage by an additional 4%. Damage dealt by flipping Tails is increased by 12%."
             }
           ]
@@ -2843,7 +2844,7 @@
               "spell_id": 1277030,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_celestialmap.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1519351.jpg",
               "desc": "Critical strike chance increased by 3%."
             }
           ]
@@ -2867,7 +2868,7 @@
               "spell_id": 1276816,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_blobofswirlingvoid_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137506.jpg",
               "desc": "After flipping a Fatebound Coin that ends a streak of 4 or more, flip another that matches the same face."
             }
           ]

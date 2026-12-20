@@ -4,8 +4,9 @@
   "spec": "affliction",
   "spec_id": 265,
   "tree_id": 720,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 202,
   "granted_serials": [
@@ -45,7 +46,7 @@
             "spell_id": 333889,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_felmending.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237564.jpg",
             "desc": "Your next Imp, Voidwalker, Incubus, Succubus, Felhunter, or Felguard Summon spell is free and has its casting time reduced by 90%."
           }
         ]
@@ -89,7 +90,7 @@
             "spell_id": 111400,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathwing_sealarmorbreachtga.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538043.jpg",
             "desc": "Increases your movement speed by 50%, but also damages you for 4% of your maximum health every 1 sec. Movement impairing effects may not reduce you below 100% of normal movement speed. Lasts until canceled."
           }
         ]
@@ -113,7 +114,7 @@
             "spell_id": 386113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_impphaseshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136164.jpg",
             "desc": "Reduces the cooldown of Fel Domination by 60 sec."
           }
         ]
@@ -128,8 +129,8 @@
         "serial_order": 21,
         "req_points": 0,
         "prereq_node_ids": [
-          71933,
-          71931
+          71931,
+          71933
         ],
         "entries": [
           {
@@ -138,7 +139,7 @@
             "spell_id": 219272,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_ragingscream.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136185.jpg",
             "desc": "Your Soul Leech absorption now passively recharges at a rate of 0.2% of maximum health every 1 sec, and may now absorb an additional 5% of maximum health.\r\n\r\nIncreases your armor by 45%."
           }
         ]
@@ -163,7 +164,7 @@
             "spell_id": 386124,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_felarmour.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136156.jpg",
             "desc": "When Soul Leech absorbs damage, 5% of damage taken is absorbed and spread out over 5 sec.\r\n\r\nReduces damage taken by 1.5%."
           }
         ]
@@ -187,7 +188,7 @@
             "spell_id": 386110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_moosehoof_fel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1508512.jpg",
             "desc": "Reduces the damage dealt by Burning Rush by 10%. Burning Rush increases your movement speed by an additional 20%."
           }
         ]
@@ -212,7 +213,7 @@
             "spell_id": 288843,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_metamorphosis.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136172.jpg",
             "desc": "Stamina increased by 10%."
           }
         ]
@@ -237,7 +238,7 @@
             "spell_id": 386648,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_possession.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136183.jpg",
             "desc": "Increases the amount of damage required to break your fear effects by 60%."
           },
           {
@@ -246,7 +247,7 @@
             "spell_id": 56244,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_bloodthirst.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163621.jpg",
             "desc": "Your Fear causes the target to tremble in place instead of fleeing in fear."
           }
         ]
@@ -271,7 +272,7 @@
             "spell_id": 386617,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_summonimpoutland.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615097.jpg",
             "desc": "Increases you and your pets' maximum health by 5%."
           }
         ]
@@ -295,7 +296,7 @@
             "spell_id": 710,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_cripple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136135.jpg",
             "desc": "Banishes an enemy Demon, Aberration, or Elemental, preventing any action for 30 sec. Limit 1. Casting Banish again on the target will cancel the effect."
           }
         ]
@@ -320,7 +321,7 @@
             "spell_id": 334275,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_grimward.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136162.jpg",
             "desc": "Reduces the target's movement speed by 50% for 12 sec.\r\n\r\nCurses: A warlock can only have one Curse active per target."
           }
         ]
@@ -345,7 +346,7 @@
             "spell_id": 1714,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseoftounges.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136140.jpg",
             "desc": "Forces the target to speak in Demonic, increasing the casting time of all spells by 30% for 1 min.\r\n\r\nCurses: A warlock can only have one Curse active per target."
           }
         ]
@@ -369,7 +370,7 @@
             "spell_id": 1265810,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_general_raidrepresentation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464118.jpg",
             "desc": "Healing done by Drain Life also heals your primary demon at 400% effectiveness."
           }
         ]
@@ -393,7 +394,7 @@
             "spell_id": 6789,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_mortalcoil.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607853.jpg",
             "desc": "Horrifies an enemy target into fleeing, incapacitating for 3 sec and healing you for 20% of maximum health."
           }
         ]
@@ -408,8 +409,8 @@
         "serial_order": 177,
         "req_points": 8,
         "prereq_node_ids": [
-          109847,
-          71944
+          71944,
+          109847
         ],
         "entries": [
           {
@@ -418,7 +419,7 @@
             "spell_id": 1270693,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_magtheridonshead.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/450904.jpg",
             "desc": "Increases your critical strike chance by 2%."
           }
         ]
@@ -443,7 +444,7 @@
             "spell_id": 268358,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demoniccirclesummon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237559.jpg",
             "desc": "Summons a Demonic Circle for 15 min. Cast Demonic Circle: Teleport to teleport to its location and remove all movement slowing effects.\r\n\r\nYou also learn:\r\n\r\n Demonic Circle: Teleport\r\nTeleports you to your Demonic Circle and removes all movement slowing effects."
           }
         ]
@@ -458,9 +459,9 @@
         "serial_order": 178,
         "req_points": 8,
         "prereq_node_ids": [
+          71942,
           109844,
-          109846,
-          71942
+          109846
         ],
         "entries": [
           {
@@ -469,7 +470,7 @@
             "spell_id": 1270691,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindshear.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237565.jpg",
             "desc": "Increases your haste by 2%."
           }
         ]
@@ -493,7 +494,7 @@
             "spell_id": 1265816,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_harvestoflife.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537517.jpg",
             "desc": "Increases the range of Mortal Coil by 10 yds and Mortal Coil now heals for an additional 5% of maximum health."
           }
         ]
@@ -517,7 +518,7 @@
             "spell_id": 108416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathpact.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136146.jpg",
             "desc": "Sacrifices 20% of your current health to shield you for 200% of the sacrificed health plus an additional 950 for 20 sec. Usable while suffering from control impairing effects."
           }
         ]
@@ -541,7 +542,7 @@
             "spell_id": 1265813,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132094.jpg",
             "desc": "Casting Curse of Exhaustion, Curse of Tongues, or Curse of Weakness now curses all enemies within 10 yds of the target."
           }
         ]
@@ -566,7 +567,7 @@
             "spell_id": 1271699,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_raid_creepingcoagulum_blue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5948203.jpg",
             "desc": "Healthstones heal you for an additional 5% additional health."
           }
         ]
@@ -590,7 +591,7 @@
             "spell_id": 389609,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_explore_argus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1714097.jpg",
             "desc": "Using Demonic Circle: Teleport or your Demonic Gateway reduces all damage you take by 4% for 10 sec."
           }
         ]
@@ -615,7 +616,7 @@
             "spell_id": 1271694,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonsoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463284.jpg",
             "desc": "Soul Leech may now absorb an additional 5% of your maximum health."
           }
         ]
@@ -639,7 +640,7 @@
             "spell_id": 385881,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_codexofxerrath_nochains.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/666475.jpg",
             "desc": "Your primary pets gain a bonus effect.\r\n\r\nImp: Successful Singe Magic casts grant the target 4% damage reduction for 5 sec.\r\n\r\nVoidwalker: Reduces the cooldown of Shadow Bulwark by 30 sec.\r\n\r\nFelhunter: Reduces the cooldown of Devour Magic by 5 sec.\r\n\r\nSayaad: Reduces the cooldown of Seduction by 10 sec and causes the target to walk faster towards the demon."
           }
         ]
@@ -664,7 +665,7 @@
             "spell_id": 1270701,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helmet_90.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133186.jpg",
             "desc": "Drain Life now channels 100% faster and restores health 100% faster."
           }
         ]
@@ -688,7 +689,7 @@
             "spell_id": 386664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_yorsahj_bloodboil_greenoil.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1129418.jpg",
             "desc": "Dark Pact sacrifices only 5% of your current health for the same shield value."
           },
           {
@@ -697,7 +698,7 @@
             "spell_id": 386686,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_bloodritual.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1035037.jpg",
             "desc": "Reduces the cooldown of Dark Pact by 15 sec."
           }
         ]
@@ -723,7 +724,7 @@
             "spell_id": 1270695,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_argus_femaleeredar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1711329.jpg",
             "desc": "Increases your Intellect by 3%."
           }
         ]
@@ -748,7 +749,7 @@
             "spell_id": 1270690,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_physical_taunt_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3086045.jpg",
             "desc": "Increases your Leech by 2%."
           }
         ]
@@ -764,8 +765,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           71923,
-          110074,
-          71938
+          71938,
+          110074
         ],
         "entries": [
           {
@@ -774,7 +775,7 @@
             "spell_id": 389590,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_avoidance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132332.jpg",
             "desc": "Reduces the chance you will be critically struck by 2%. All damage your primary demon takes is reduced by 8%."
           }
         ]
@@ -798,7 +799,7 @@
             "spell_id": 1271689,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_lifedrain02_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3154546.jpg",
             "desc": "Drain Life heals for an additional 200% of damage dealt and grants Soul Leech equal to 10% of damage dealt."
           }
         ]
@@ -813,8 +814,8 @@
         "serial_order": 24,
         "req_points": 23,
         "prereq_node_ids": [
-          109843,
-          71937
+          71937,
+          109843
         ],
         "entries": [
           {
@@ -823,7 +824,7 @@
             "spell_id": 317138,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonictactics.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136150.jpg",
             "desc": "Unending Resolve reduces damage taken by an additional 15%."
           },
           {
@@ -832,7 +833,7 @@
             "spell_id": 386659,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improveddemonictactics.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236299.jpg",
             "desc": "Reduces the cooldown of Unending Resolve by 45 sec."
           }
         ]
@@ -857,7 +858,7 @@
             "spell_id": 111771,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicportal_green.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607512.jpg",
             "desc": "Creates a demonic gateway between two locations. Activating the gateway transports the user to the other gateway. Each player can use a Demonic Gateway only once per 90 sec."
           }
         ]
@@ -883,7 +884,7 @@
             "spell_id": 5484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_howlofterror.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607852.jpg",
             "desc": "Let loose a terrifying howl, causing 5 enemies within 10 yds to flee in fear, disorienting them for 20 sec. Damage may cancel the effect."
           },
           {
@@ -892,7 +893,7 @@
             "spell_id": 30283,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_shadowfurytga.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607865.jpg",
             "desc": "Stuns all enemies within 8 yds for 3 sec."
           }
         ]
@@ -916,7 +917,7 @@
             "spell_id": 452902,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_destructivesoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136151.jpg",
             "desc": "Reduces the cast time of Soulstone and Create Healthstone by 50%."
           }
         ]
@@ -941,7 +942,7 @@
             "spell_id": 108415,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soullink.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607854.jpg",
             "desc": "5% of all damage you take is taken by your demon pet instead. \r\n\r\nWhile Grimoire of Sacrifice is active, your Stamina is increased by 3%."
           }
         ]
@@ -965,7 +966,7 @@
             "spell_id": 1265801,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_outland_dungeonmaster.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/255348.jpg",
             "desc": "Reduces the cast time of Demonic Gateway by 0.5 sec and you can now use Demonic Gateways twice before triggering a cooldown."
           }
         ]
@@ -980,8 +981,8 @@
         "serial_order": 5,
         "req_points": 23,
         "prereq_node_ids": [
-          71955,
-          71947
+          71947,
+          71955
         ],
         "entries": [
           {
@@ -990,7 +991,7 @@
             "spell_id": 389367,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_1h_felfireraid_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1112519.jpg",
             "desc": "Soul Leech also heals you for 8% and your pet for 25% of the absorption it grants."
           }
         ]
@@ -1014,7 +1015,7 @@
             "spell_id": 1270255,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowfury.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136201.jpg",
             "desc": "Reduces the cooldown of Shadowfury by 15 sec and increases its radius by 2 yds.\r\n\r\nReduces the cooldown of Howl of Terror by 5 sec and it now fears 5 additional enemies."
           }
         ]
@@ -1029,8 +1030,8 @@
         "serial_order": 6,
         "req_points": 23,
         "prereq_node_ids": [
-          109842,
-          71918
+          71918,
+          109842
         ],
         "entries": [
           {
@@ -1039,7 +1040,7 @@
             "spell_id": 386689,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_bloodstone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538744.jpg",
             "desc": "Healthstones you conjure for yourself are now Demonic Healthstones and can be used multiple times in combat. Demonic Healthstones cannot be traded.\r\n\r\n Demonic Healthstone\r\nInstantly restores 25% health. 60 sec cooldown."
           }
         ]
@@ -1054,9 +1055,9 @@
         "serial_order": 25,
         "req_points": 23,
         "prereq_node_ids": [
-          109842,
           71924,
-          109841
+          109841,
+          109842
         ],
         "entries": [
           {
@@ -1065,7 +1066,7 @@
             "spell_id": 385899,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_soulburn.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463286.jpg",
             "desc": "Consumes a Soul Shard, unlocking the hidden power of your spells.\r\n\r\nDemonic Circle: Teleport: Increases your movement speed by 50% and makes you immune to snares and roots for 6 sec.\r\n\r\nDemonic Gateway: Can be cast instantly.\r\n\r\nDrain Life: Gain an absorb shield equal to the amount of healing done for 30 sec. This shield cannot exceed 30% of your maximum health.\r\n\r\nHealthstone: Increases the healing of your Healthstone by 30% and increases your maximum health by 20% for 12 sec."
           }
         ]
@@ -1090,7 +1091,7 @@
             "spell_id": 1271748,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_curse_weakness_amplified.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5449820.jpg",
             "desc": "Call forth a cloud of cloying shadow mist that envelopes the target and all enemies within 10 yds, increasing the time between their attacks by 100% and reducing their critical strike chance by 10% for 12 sec.\r\n\r\nCurses: A warlock can only have one Curse or Blight active per target."
           },
           {
@@ -1099,7 +1100,7 @@
             "spell_id": 1271802,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseoftongues_amplified.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5449818.jpg",
             "desc": "Call forth a cloud of cloying shadow mist that envelopes the target and all enemies within 10 yds, increasing their casting time of all spells by 100% for 12 sec.\r\n\r\nCurses: A warlock can only have one Curse or Blight active per target."
           }
         ]
@@ -1123,8 +1124,8 @@
             "spell_id": 980,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseofsargeras.jpg",
-            "desc": "Inflicts increasing agony on the target, causing up to 2,379 Shadow damage over 18 sec. Damage starts low and increases over the duration. Refreshing Agony maintains its current damage level.\r\n\r\nAgony damage sometimes generates 1 Soul Shard."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136139.jpg",
+            "desc": "Inflicts increasing agony on the target, causing up to 2,854 Shadow damage over 18 sec. Damage starts low and increases over the duration. Refreshing Agony maintains its current damage level.\r\n\r\nAgony damage sometimes generates 1 Soul Shard."
           }
         ]
       },
@@ -1147,8 +1148,8 @@
             "spell_id": 1259790,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unstableaffliction_3.jpg",
-            "desc": "Afflicts the target with 1,287 Shadow damage over 8 sec. Multiple uses of this ability may overlap.\r\n\r\nIf dispelled, deals 14,850 damage to the dispeller and silences them for 4 sec. This damage is increased by 15% per stack on the target.\r\n\r\nGenerates 1 Soul Shard if the target dies while afflicted."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136228.jpg",
+            "desc": "Afflicts the target with 1,776 Shadow damage over 8 sec. Multiple uses of this ability may overlap.\r\n\r\nIf dispelled, deals 24,592 damage to the dispeller and silences them for 4 sec. This damage is increased by 15% per stack on the target.\r\n\r\nGenerates 1 Soul Shard if the target dies while afflicted."
           }
         ]
       },
@@ -1171,8 +1172,8 @@
             "spell_id": 27243,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_seedofdestruction.jpg",
-            "desc": "Embeds a demon seed in the enemy target that will explode after 10.7 sec, dealing 899 Shadow damage to all enemies within 10 yards and applying Corruption to them. Damage reduced beyond 8 targets.\r\n\r\nThe seed will detonate early if the target is hit by other detonations, or takes 190 damage from your spells."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136193.jpg",
+            "desc": "Embeds a demon seed in the enemy target that will explode after 10.7 sec, dealing 889 Shadow damage to all enemies within 10 yards and applying Corruption to them. Damage reduced beyond 8 targets.\r\n\r\nThe seed will detonate early if the target is hit by other detonations, or takes 190 damage from your spells."
           }
         ]
       },
@@ -1195,7 +1196,7 @@
             "spell_id": 108558,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_twilight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136223.jpg",
             "desc": "Corruption damage has a chance to cause your next Shadow Bolt or Malefic Grasp to deal 25% increased damage. \r\n\r\nShadow Bolt is instant cast and Malefic Grasp channels 50% faster when affected."
           }
         ]
@@ -1210,8 +1211,8 @@
         "serial_order": 44,
         "req_points": 0,
         "prereq_node_ids": [
-          109862,
-          72050
+          72050,
+          109862
         ],
         "entries": [
           {
@@ -1220,8 +1221,8 @@
             "spell_id": 48181,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_haunt.jpg",
-            "desc": "A ghostly soul haunts a single target, dealing 2,741 Shadow damage and increasing your damage dealt to the target by 12% for 18 sec.\r\n\r\n If the target dies, Haunt's cooldown is reset."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236298.jpg",
+            "desc": "A ghostly soul haunts a single target, dealing 2,712 Shadow damage and increasing your damage dealt to the target by 16% for 18 sec.\r\n\r\nIf the target dies, Haunt's cooldown is reset."
           }
         ]
       },
@@ -1244,7 +1245,7 @@
             "spell_id": 1259825,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseofsargeras.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136139.jpg",
             "desc": "Increases Agony damage by 10% and Agony now hits another nearby enemy within 15 yds of the target."
           }
         ]
@@ -1268,7 +1269,7 @@
             "spell_id": 453080,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136197.jpg",
             "desc": "Reduces the cast time of Shadow Bolt by 15% and increases its damage by 40%."
           },
           {
@@ -1277,7 +1278,7 @@
             "spell_id": 388667,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_haunting.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136163.jpg",
             "desc": "Replaces Shadow Bolt.\r\n\r\nDrains the target's soul, causing 2,117 Shadow damage over 4.5 sec.\r\n\r\nDamage is increased by 100% against enemies below 20% health.\r\n\r\nGenerates 1 Soul Shard if the target dies during this effect."
           }
         ]
@@ -1301,7 +1302,7 @@
             "spell_id": 458034,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_haunt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236298.jpg",
             "desc": "Increases the damage of Haunt by 35% and reduces its cast time by 0.3 sec."
           }
         ]
@@ -1325,7 +1326,7 @@
             "spell_id": 196103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossmannoroth_empoweredmannorothsgaze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1117878.jpg",
             "desc": "Corruption is now permanent and deals 15% increased damage.\r\n\r\nDuration reduced to 24 sec against players."
           },
           {
@@ -1334,7 +1335,7 @@
             "spell_id": 452999,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_requiem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136188.jpg",
             "desc": "Corruption deals 30% increased damage and its periodic damage heals you for 5% of the damage dealt."
           }
         ]
@@ -1358,8 +1359,8 @@
             "spell_id": 453172,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_coin_09.jpg",
-            "desc": "Shadow Bolt and Drain Soul have a chance to trigger a Shadow Bolt Volley, dealing 472 Shadow damage to 5 enemies within 10 yards of your current target."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133792.jpg",
+            "desc": "Shadow Bolt and Drain Soul have a chance to trigger a Shadow Bolt Volley, dealing 456 Shadow damage to 5 enemies within 10 yards of your current target."
           }
         ]
       },
@@ -1383,7 +1384,7 @@
             "spell_id": 386976,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136197.jpg",
             "desc": "Shadow Bolt and Drain Soul deal 5% increased damage, up to 15%, per damage over time effect you have active on the target."
           }
         ]
@@ -1408,7 +1409,7 @@
             "spell_id": 264000,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132095.jpg",
             "desc": "Your Agony, Corruption, and Unstable Affliction deal damage 10% faster."
           }
         ]
@@ -1432,7 +1433,7 @@
             "spell_id": 1257052,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_warlock_soulrot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035321.jpg",
             "desc": "Consume the life force of each target afflicted by your damaging periodic effects, dealing 12,764 Shadowflame damage over 2.7 sec.\r\n\r\nDamage dealt by Dark Harvest heals you for 50% of damage done."
           }
         ]
@@ -1447,8 +1448,8 @@
         "serial_order": 194,
         "req_points": 8,
         "prereq_node_ids": [
-          72055,
-          72054
+          72054,
+          72055
         ],
         "entries": [
           {
@@ -1457,7 +1458,7 @@
             "spell_id": 1259811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_agitatingtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136008.jpg",
             "desc": "Mastery increased by 2%."
           }
         ]
@@ -1482,8 +1483,8 @@
             "spell_id": 205180,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_beholderwarlock.jpg",
-            "desc": "Summons a Darkglare from the Twisting Nether that increases the damage of your Agony, Corruption, and Unstable Affliction by 20% while active.\r\n\r\nThe Darkglare will serve you for 20 sec, blasting its target for 1,891 Shadow damage, increased by 10% for every damage over time effect you have active on their current target."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1416161.jpg",
+            "desc": "Summons a Darkglare from the Twisting Nether that increases the damage of your Agony, Corruption, and Unstable Affliction by 20% while active.\r\n\r\nThe Darkglare will serve you for 20 sec, blasting its target for 1,824 Shadow damage, increased by 10% for every damage over time effect you have active on their current target."
           }
         ]
       },
@@ -1507,7 +1508,7 @@
             "spell_id": 453105,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unsummonbuilding.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136230.jpg",
             "desc": "Increases the damage dealt by your spells and your demon by 3%."
           },
           {
@@ -1516,8 +1517,8 @@
             "spell_id": 108503,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_grimoireofsacrifice.jpg",
-            "desc": "Sacrifices your demon pet for power, gaining its command demon ability, and causing your spells to sometimes also deal 142 additional Shadow damage.\r\n\r\nLasts until canceled or until you summon a demon pet."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538443.jpg",
+            "desc": "Sacrifices your demon pet for power, gaining its command demon ability, and causing your spells to sometimes also deal 139 additional Shadow damage.\r\n\r\nLasts until canceled or until you summon a demon pet."
           }
         ]
       },
@@ -1540,7 +1541,7 @@
             "spell_id": 1259886,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460700.jpg",
             "desc": "Casting Unstable Affliction or Seed of Corruption reduces the cooldown of Dark Harvest by 1.5 sec."
           }
         ]
@@ -1564,7 +1565,7 @@
             "spell_id": 453087,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseofachimonde.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136137.jpg",
             "desc": "Increases the critical strike chance of Agony, Corruption, and Unstable Affliction by 5%."
           }
         ]
@@ -1588,7 +1589,7 @@
             "spell_id": 1260209,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_curseofsargeras.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136139.jpg",
             "desc": "Agony damage is increased by 10% and starts at 3 stacks."
           }
         ]
@@ -1612,7 +1613,7 @@
             "spell_id": 1279521,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_scrollunrolled01c.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1500879.jpg",
             "desc": "Increases the duration of Summon Darkglare by 5.0 sec."
           }
         ]
@@ -1636,7 +1637,7 @@
             "spell_id": 1261149,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_everlastingaffliction.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236296.jpg",
             "desc": "While Darkglare is active, your Shadow Bolt becomes Malefic Grasp. \r\n\r\n Malefic Grasp\r\nBinds the target in twilight, dealing 4,003 Shadow damage over 3.6 sec.\r\n\r\nWhen Malefic Grasp deals damage, it causes all of your other periodic Affliction damage effects to instantly deal 30% of their normal periodic damage."
           }
         ]
@@ -1660,7 +1661,7 @@
             "spell_id": 1280733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_antorus_orange.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1729935.jpg",
             "desc": "Adorns your Darkglare with armor forged from within Antorus, increasing their armor by 10%. \r\n\r\nEye Beam now jumps to up to 4 additional targets within 10 yards and deals 10% increased damage."
           }
         ]
@@ -1684,7 +1685,7 @@
             "spell_id": 386986,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_fearofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163624.jpg",
             "desc": "Corruption damage is increased by 15%, and each time it deals damage any of your Curses active on the target are extended by 0.5 sec."
           }
         ]
@@ -1709,7 +1710,7 @@
             "spell_id": 453096,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_creepingplague.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136134.jpg",
             "desc": "Increases critical strike damage dealt by Agony, Corruption, and Unstable Affliction by 15%."
           }
         ]
@@ -1724,8 +1725,8 @@
         "serial_order": 165,
         "req_points": 20,
         "prereq_node_ids": [
-          109849,
-          72046
+          72046,
+          109849
         ],
         "entries": [
           {
@@ -1734,8 +1735,8 @@
             "spell_id": 1260264,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_focusshadow.jpg",
-            "desc": "Damage dealt by Shadow Bolt has a 20% chance to make your next Unstable Affliction cost no Soul Shards and cast instantly."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463285.jpg",
+            "desc": "Damage dealt by Shadow Bolt has a 20% chance to make your next Unstable Affliction or Seed of Corruption cost no Soul Shards and cast instantly."
           }
         ]
       },
@@ -1750,8 +1751,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           109849,
-          110270,
-          109858
+          109858,
+          110270
         ],
         "entries": [
           {
@@ -1760,7 +1761,7 @@
             "spell_id": 1279510,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_lightforgedmatrixability_felheartofargus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1717019.jpg",
             "desc": "Increases damage dealt by Agony and Corruption by 10%."
           }
         ]
@@ -1775,9 +1776,9 @@
         "serial_order": 172,
         "req_points": 20,
         "prereq_node_ids": [
+          71987,
           109850,
-          109858,
-          71987
+          109858
         ],
         "entries": [
           {
@@ -1786,7 +1787,7 @@
             "spell_id": 1259815,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_gem_amethyst_02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134075.jpg",
             "desc": "Increases damage dealt by Unstable Affliction and Seed of Corruption by 5%."
           }
         ]
@@ -1801,8 +1802,8 @@
         "serial_order": 160,
         "req_points": 20,
         "prereq_node_ids": [
-          109850,
-          72041
+          72041,
+          109850
         ],
         "entries": [
           {
@@ -1826,8 +1827,8 @@
         "serial_order": 173,
         "req_points": 20,
         "prereq_node_ids": [
-          109863,
-          109857
+          109857,
+          109863
         ],
         "entries": [
           {
@@ -1836,7 +1837,7 @@
             "spell_id": 416615,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindshear.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237565.jpg",
             "desc": "Reduces the cast time of Unstable Affliction by 0.15 sec and increases its damage by 5%."
           }
         ]
@@ -1851,8 +1852,8 @@
         "serial_order": 126,
         "req_points": 20,
         "prereq_node_ids": [
-          109864,
-          109863
+          109863,
+          109864
         ],
         "entries": [
           {
@@ -1861,7 +1862,7 @@
             "spell_id": 459440,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236300.jpg",
             "desc": "Critical strikes from your Agony, Corruption, and Unstable Affliction have a chance to grant Nightfall."
           }
         ]
@@ -1876,8 +1877,8 @@
         "serial_order": 174,
         "req_points": 20,
         "prereq_node_ids": [
-          109864,
-          109851
+          109851,
+          109864
         ],
         "entries": [
           {
@@ -1886,7 +1887,7 @@
             "spell_id": 1259838,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_inv_elemental_primal_shadow_nightmare.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1357799.jpg",
             "desc": "Reduces the cast time of Seed of Corruption by 0.20 sec and increases its damage by 5%."
           }
         ]
@@ -1910,7 +1911,7 @@
             "spell_id": 1260229,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unstableaffliction_3_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3033715.jpg",
             "desc": "When Unstable Affliction expires, it has a 10% chance to reapply itself."
           }
         ]
@@ -1934,7 +1935,7 @@
             "spell_id": 1261124,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unstableafllictions.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136229.jpg",
             "desc": "Casting Unstable Affliction on a target affected by your Unstable Affliction increases your Haste by 5% for 15 sec."
           }
         ]
@@ -1958,7 +1959,7 @@
             "spell_id": 234876,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathsembrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237557.jpg",
             "desc": "Agony, Corruption, Unstable Affliction, Seed of Corruption, and Shadow Bolt deal up to 40% increased damage on targets below 35% health. Damage increase is higher against lower health targets."
           }
         ]
@@ -2006,7 +2007,7 @@
             "spell_id": 196226,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_seedofdestruction.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136193.jpg",
             "desc": "Seed of Corruption now embeds demon seeds into 2 additional nearby enemies at 50% effectiveness."
           }
         ]
@@ -2028,8 +2029,8 @@
             "spell_id": 1261984,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_warlock_shadowsofnathreza.jpg",
-            "desc": "Haunt now calls upon a demonic soul from within the Twisting Nether to haunt your target.\r\n\r\nThe soul is unstable and ravenous, dealing 2,474 Shadow damage to its host and 3 enemies within 10 yards suffering from your Corruption over its duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636569.jpg",
+            "desc": "Haunt now calls upon a demonic soul from within the Twisting Nether to haunt your target.\r\n\r\nThe soul is unstable and ravenous, dealing 3,093 Shadow damage to its host and 3 enemies within 10 yards suffering from your Corruption over its duration."
           }
         ]
       }
@@ -2055,7 +2056,7 @@
               "spell_id": 449631,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_artifactdeadwind_d_05.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1304738.jpg",
               "desc": "Damage dealt by your demonic soul is increased by 10%.\r\n\r\nConsuming Demonic Core feeds the demonic entity within you, causing it to appear and deal 914 Shadow damage to your target."
             }
           ]
@@ -2079,8 +2080,8 @@
               "spell_id": 449704,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soullink.jpg",
-              "desc": "When you kill a target, its tortured soul is flung into a nearby enemy for 3 sec. This effect inflicts 190 Shadow damage to enemies within 10 yds every 0.9 sec.\r\n\r\nDeals reduced damage beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/607854.jpg",
+              "desc": "When you kill a target, its tortured soul is flung into a nearby enemy for 3 sec. This effect inflicts 194 Shadow damage to enemies within 10 yds every 0.9 sec.\r\n\r\nDeals reduced damage beyond 8 targets."
             },
             {
               "entry_id": "123839",
@@ -2088,7 +2089,7 @@
               "spell_id": 449706,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236300.jpg",
               "desc": "When you kill a target, you have a chance to generate a Soul Shard that is guaranteed to be a Succulent Soul."
             }
           ]
@@ -2112,7 +2113,7 @@
               "spell_id": 449707,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_infernalchains.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067363.jpg",
               "desc": "Fel Domination cooldown is reduced by 90 sec."
             },
             {
@@ -2121,7 +2122,7 @@
               "spell_id": 389623,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_masterofsubtlety.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132299.jpg",
               "desc": "Targets resurrected with Soulstone resurrect with 40% additional health and 80% additional mana."
             }
           ]
@@ -2145,7 +2146,7 @@
               "spell_id": 449620,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_deathall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2576086.jpg",
               "desc": "Shadow Bolt damage increased by 20%. Power Siphon increases the damage of Demonbolt by an additional 20%."
             }
           ]
@@ -2169,7 +2170,7 @@
               "spell_id": 449629,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_mask_zulgurub_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/133067.jpg",
               "desc": "Your demonic soul deals 100% increased damage to the main target of Hand of Gul'dan."
             }
           ]
@@ -2193,7 +2194,7 @@
               "spell_id": 449637,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_deathlyecho.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2576087.jpg",
               "desc": "Wild Imp damage increased by 35% and Wild Imps that are imploded have an additional 5% chance to grant a Demonic Core."
             }
           ]
@@ -2217,7 +2218,7 @@
               "spell_id": 449634,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_conclave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2576085.jpg",
               "desc": "Soul Anathema damage increased by 25% and is dealt 20% faster.\r\n\r\nConsuming Demonic Core activates Shared Fate or Feast of Souls."
             }
           ]
@@ -2241,7 +2242,7 @@
               "spell_id": 449624,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_inevitableend.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2576093.jpg",
               "desc": "Unleashing your demonic soul bestows a fiendish entity unto the soul of its targets, dealing 488 Shadow damage over 10 sec.\r\n\r\nIf this effect is reapplied, any remaining damage will be added to the new Soul Anathema."
             }
           ]
@@ -2265,7 +2266,7 @@
               "spell_id": 449701,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_consumemagic.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135888.jpg",
               "desc": "You always gain the benefit of Soulburn when consuming a Healthstone, increasing its healing by 30% and increasing your maximum health by 20% for 12 sec."
             },
             {
@@ -2274,7 +2275,7 @@
               "spell_id": 449703,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathpact.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136146.jpg",
               "desc": "Dark Pact now shields you for an additional 50% of the sacrificed health."
             }
           ]
@@ -2296,7 +2297,7 @@
               "spell_id": 449614,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_soulharvesterwarlock_demonicsoul.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927650.jpg",
               "desc": "A demonic entity now inhabits your soul, allowing you to detect if a Soul Shard has a Succulent Soul when it's generated.\r\n\r\nConsuming a Succulent Soul unleashes your demonic soul, dealing 1,342 Shadow damage to all enemies within 10 yds of the target. Damage reduced beyond 8 targets."
             }
           ]
@@ -2311,9 +2312,9 @@
           "serial_order": 100,
           "req_points": 0,
           "prereq_node_ids": [
+            94821,
             94838,
             94846,
-            94821,
             109837
           ],
           "entries": [
@@ -2323,7 +2324,7 @@
               "spell_id": 449638,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_prismaticcloak.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135752.jpg",
               "desc": "Your Summon Demonic Tyrant spell is empowered by the demonic entity within you, causing it to grant 3 Soul Shards that each contain a Succulent Soul."
             }
           ]
@@ -2347,7 +2348,7 @@
               "spell_id": 1268903,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_poison_01_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2120320.jpg",
               "desc": "Increases the duration of Manifested Avarice by 5 sec and increases the damage of Soul Swipe by 10%."
             }
           ]
@@ -2371,7 +2372,7 @@
               "spell_id": 1268889,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_priest_mindgames.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6035316.jpg",
               "desc": "Increases your Mastery by 2%.\r\n\r\nThis effect is doubled while the demonic entity is aiding you in combat."
             }
           ]
@@ -2395,7 +2396,7 @@
               "spell_id": 1268884,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_shadowyapparition.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458229.jpg",
               "desc": "Each Succulent Soul consumed has an increasing chance to unleash the Demonic Soul within you, enabling it to assault your enemies for 9 sec.\r\n\r\n Soul Swipe\r\nStrikes nearby enemies with a malevolent claw, dealing 742 Shadow damage to its target and 495 Shadow damage to other enemies in 10 yds."
             }
           ]
@@ -2421,7 +2422,7 @@
               "spell_id": 440057,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fabric_felrag.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132888.jpg",
               "desc": "Curse of Weakness is empowered and transforms into Curse of the Satyr.\r\n\r\n Curse of the Satyr\r\nIncreases the time between an enemy's attacks by 20% and the casting time of all spells by 30% for 2 min.\r\n\r\nCurses: A warlock can only have one Curse active per target."
             },
             {
@@ -2430,7 +2431,7 @@
               "spell_id": 440059,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_curse_weakness_aura.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615102.jpg",
               "desc": "While Unending Resolve is active, enemies within 30 yds are affected by Curse of Tongues and Curse of Weakness at 100% effectiveness."
             }
           ]
@@ -2454,8 +2455,8 @@
               "spell_id": 440055,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_moltencoregreen.jpg",
-              "desc": "After Wither reaches 8 stacks or when its host reaches 20% health, Wither deals 378 Shadowflame damage to its host every 1 sec until 1 stack remains.\r\n\r\nWhen Blackened Soul deals damage, you have a chance to gain Shard Instability."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/840197.jpg",
+              "desc": "After Wither reaches 8 stacks or when its host reaches 20% health, Wither deals 548 Shadowflame damage to its host every 1 sec until 1 stack remains.\r\n\r\nWhen Blackened Soul deals damage, you have a chance to gain Shard Instability."
             }
           ]
         },
@@ -2478,7 +2479,7 @@
               "spell_id": 440046,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_curse_shadow_aura.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615100.jpg",
               "desc": "Wither damage increased by 25%.\r\n\r\nBlackened Soul deals 2% increased damage per stack of Wither."
             }
           ]
@@ -2502,8 +2503,8 @@
               "spell_id": 440065,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_intensifyrage.jpg",
-              "desc": "Dark Pact heals you for 625 every 1 sec while active."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236310.jpg",
+              "desc": "Dark Pact heals you for 781 every 1 sec while active."
             },
             {
               "entry_id": "123308",
@@ -2511,7 +2512,7 @@
               "spell_id": 440070,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_spell_fire_felfireward_nightmare.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1357809.jpg",
               "desc": "Sacrifice 10% of your maximum health. Soul Leech now absorbs an additional 15% of your maximum health."
             }
           ]
@@ -2535,8 +2536,8 @@
               "spell_id": 440043,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg",
-              "desc": "Spending Soul Shards on damaging spells will further corrupt enemies affected by your Wither, increasing its stack count by 1.\r\n\r\nEach time Wither gains a stack it has a chance to collapse, consuming a stack every 1 sec to deal 378 Shadowflame damage to its host until 1 stack remains."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3163618.jpg",
+              "desc": "If the target is afflicted with your Wither, casting Chaos Bolt and Shadowburn increase its stack count by 1.\r\n\r\nEach time Wither gains a stack it has a chance to collapse, consuming a stack every 1 sec to deal 548 Shadowflame damage to its host until 1 stack remains."
             }
           ]
         },
@@ -2557,8 +2558,8 @@
               "spell_id": 445468,
               "max_ranks": 1,
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_hellcallerwarlock_wither.jpg",
-              "desc": "Bestows a vile malediction upon the target, burning the sinew and muscle of its host, dealing 76 Shadowflame damage immediately and an additional 1,285 Shadowflame damage over 18 sec.\r\n\r\nReplaces Corruption."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927632.jpg",
+              "desc": "Bestows a vile malediction upon the target, burning the sinew and muscle of its host, dealing 94 Shadowflame damage immediately and an additional 1,603 Shadowflame damage over 18 sec.\r\n\r\nReplaces Corruption."
             }
           ]
         },
@@ -2572,9 +2573,9 @@
           "serial_order": 85,
           "req_points": 0,
           "prereq_node_ids": [
-            94844,
             94829,
             94834,
+            94844,
             109834
           ],
           "entries": [
@@ -2584,7 +2585,7 @@
               "spell_id": 442726,
               "max_ranks": 1,
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_hellcallerwarlock_malevolence.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927631.jpg",
               "desc": "Dark magic erupts from you and corrupts your soul for 20 sec, causing enemies suffering from your Wither to take 4,808 Shadowflame damage and increase its stack count by 6.\r\n\r\nWhile corrupted your Haste is increased by 8% and spending Soul Shards on damaging spells grants 1 additional stack of Wither."
             }
           ]
@@ -2608,8 +2609,8 @@
               "spell_id": 440045,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/70_inscription_vantus_rune_tomb.jpg",
-              "desc": "Critical strike damage dealt by Wither is increased by 10%. \r\n\r\nWither has a chance to gain a stack when it critically strikes. Stacks gained this way do not activate Blackened Soul."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1589502.jpg",
+              "desc": "Damaging critical strikes dealt by Wither deal 215% damage instead of the usual 200%.\r\n\r\nDamaging critical strikes dealt by Blackened Soul deal 225% damage instead of the usual 200%."
             }
           ]
         },
@@ -2632,7 +2633,7 @@
               "spell_id": 440040,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicempathy.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237561.jpg",
               "desc": "Shadow damage dealt by your spells and abilities is increased by 6% and your Shadow spells gain 10% more critical strike chance from all sources."
             }
           ]
@@ -2656,7 +2657,7 @@
               "spell_id": 440044,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felfire.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135794.jpg",
               "desc": "Fire damage dealt by your spells and abilities is increased by 6% and your Fire spells gain 10% more critical strike chance from all sources."
             }
           ]
@@ -2680,7 +2681,7 @@
               "spell_id": 440048,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/70_inscription_glyph_demonhunter_minor.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1392948.jpg",
               "desc": "Wither deals 30% increased periodic damage but its duration is 15% shorter."
             },
             {
@@ -2689,7 +2690,7 @@
               "spell_id": 440051,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindshear.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237565.jpg",
               "desc": "Wither damage increased 20%. When Wither gains a stack from Blackened Soul, it has a chance to gain an additional stack."
             }
           ]
@@ -2713,7 +2714,7 @@
               "spell_id": 1266803,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_improvedvampiricembrace.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136165.jpg",
               "desc": "Malevolence grants an additional 4% Haste and when cast increases the stack count of active Withers by an additional 2 stacks."
             }
           ]
@@ -2737,7 +2738,7 @@
               "spell_id": 1266805,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_blobofswirlingvoid_terra.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137507.jpg",
               "desc": "Periodic damage dealt by Wither has a chance to grant Malevolence for 8 sec."
             }
           ]
@@ -2761,7 +2762,7 @@
               "spell_id": 1266799,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_thorns_nightmare.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1357816.jpg",
               "desc": "Increases the damage of Chaos Bolt by 35% and Rain of Fire by 6%.\r\n\r\nThis effect is doubled while Malevolence is active."
             }
           ]

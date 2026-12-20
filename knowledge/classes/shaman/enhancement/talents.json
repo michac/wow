@@ -4,8 +4,9 @@
   "spec": "enhancement",
   "spec_id": 263,
   "tree_id": 786,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 214,
   "granted_serials": [
@@ -44,8 +45,8 @@
             "spell_id": 1064,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_shaman_chainheal.jpg",
-            "desc": "Heals the friendly target for 875, then jumps up to 20 yards to heal the 3 most injured nearby allies. Healing is reduced by 30% with each jump."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712961.jpg",
+            "desc": "Heals the friendly target for 883, then jumps up to 20 yards to heal the 3 most injured nearby allies. Healing is reduced by 30% with each jump."
           }
         ]
       },
@@ -66,8 +67,8 @@
             "spell_id": 60103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_lavalash.jpg",
-            "desc": "Charges your off-hand weapon with lava and burns your target, dealing 4 Fire damage.\r\n\r\nDamage is increased by 100% if your offhand weapon is imbued with Flametongue Weapon."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236289.jpg",
+            "desc": "Charges your off-hand weapon with lava and burns your target, dealing 6 Fire damage.\r\n\r\nDamage is increased by 100% if your offhand weapon is imbued with Flametongue Weapon."
           }
         ]
       },
@@ -88,8 +89,8 @@
             "spell_id": 188443,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_chainlightning.jpg",
-            "desc": "Hurls a lightning bolt at the enemy, dealing 279 Nature damage and then jumping to additional nearby enemies. Affects 3 total targets"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136015.jpg",
+            "desc": "Hurls a lightning bolt at the enemy, dealing 452 Nature damage and then jumping to additional nearby enemies. Affects 3 total targets"
           }
         ]
       },
@@ -112,8 +113,8 @@
             "spell_id": 974,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_skinofearth.jpg",
-            "desc": "Protects the target with an earthen shield, increasing your healing on them by 20% and healing them for 327 when they take damage. This heal can only occur once every 3 sec. Maximum 9 charges.\r\n\r\nEarth Shield can only be placed on one target at a time. Only one Elemental Shield can be active on the Shaman."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136089.jpg",
+            "desc": "Protects the target with an earthen shield, increasing your healing on them by 20% and healing them for 333 when they take damage. This heal can only occur once every 3 sec. Maximum 9 charges.\r\n\r\nEarth Shield can only be placed on one target at a time. Only one Elemental Shield can be active on the Shaman."
           }
         ]
       },
@@ -137,7 +138,7 @@
             "spell_id": 382197,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_beastmaster_wolf.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1027879.jpg",
             "desc": "Cleanse Spirit, Wind Shear, Purge, and totem casts no longer cancel Ghost Wolf."
           }
         ]
@@ -161,7 +162,7 @@
             "spell_id": 382886,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_firefrostorb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/430840.jpg",
             "desc": "Increases all Fire and Frost damage you deal by 3%."
           }
         ]
@@ -186,7 +187,7 @@
             "spell_id": 260878,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_lonewolf.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033494.jpg",
             "desc": "While transformed into a Ghost Wolf, you gain 5% increased movement speed and 5% damage reduction every 1 sec, stacking up to 4 times."
           },
           {
@@ -195,7 +196,7 @@
             "spell_id": 378075,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_longevity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236186.jpg",
             "desc": "Ghost Wolf removes snares and increases your movement speed by an additional 25% for the first 3 sec. May only occur once every 20 sec."
           }
         ]
@@ -219,8 +220,8 @@
             "spell_id": 196840,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostshock.jpg",
-            "desc": "Chills the target with frost, causing 275 Frost damage and reducing the target's movement speed by 50% for 6 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135849.jpg",
+            "desc": "Chills the target with frost, causing 273 Frost damage and reducing the target's movement speed by 50% for 6 sec."
           }
         ]
       },
@@ -243,7 +244,7 @@
             "spell_id": 383010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_shattershield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236224.jpg",
             "desc": "Increases the number of Elemental Shields you can have active on yourself by 1.\r\n\r\nYou can have Earth Shield on yourself and one ally at the same time."
           }
         ]
@@ -268,7 +269,7 @@
             "spell_id": 58875,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_tracking.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132328.jpg",
             "desc": "Removes all movement impairing effects and increases your movement speed by 60% for 8 sec."
           },
           {
@@ -277,7 +278,7 @@
             "spell_id": 192063,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatileair.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463565.jpg",
             "desc": "A gust of wind hurls you forward."
           }
         ]
@@ -293,8 +294,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           103581,
-          103610,
-          103605
+          103605,
+          103610
         ],
         "entries": [
           {
@@ -303,7 +304,7 @@
             "spell_id": 108271,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_astralshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538565.jpg",
             "desc": "Shift partially into the elemental planes, taking 40% less damage for 12 sec."
           }
         ]
@@ -318,8 +319,8 @@
         "serial_order": 153,
         "req_points": 0,
         "prereq_node_ids": [
-          109492,
-          103581
+          103581,
+          109492
         ],
         "entries": [
           {
@@ -328,7 +329,7 @@
             "spell_id": 30884,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_natureguardian.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136060.jpg",
             "desc": "When your health is brought below 35%, you instantly heal for 40% of your maximum health. Cannot occur more than once every 45 sec."
           }
         ]
@@ -352,7 +353,7 @@
             "spell_id": 462762,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_coldasice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236209.jpg",
             "desc": "Increases the cooldown of Frost Shock by 15 sec, but Frost Shock now freezes targets in place for 4 sec."
           },
           {
@@ -361,7 +362,7 @@
             "spell_id": 462764,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_glacier.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135852.jpg",
             "desc": "Enemies within 10 yds of your Frost Shock are snared by 30%."
           }
         ]
@@ -386,7 +387,7 @@
             "spell_id": 5394,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
             "desc": "Summons a totem at your feet for 15 sec that heals an injured party or raid member within 40 yards for 253 every 1.8 sec.\r\n\r\nIf you already know Healing Stream Totem, instead gain 1 additional charge of Healing Stream Totem."
           }
         ]
@@ -411,7 +412,7 @@
             "spell_id": 382215,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_galewinds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236154.jpg",
             "desc": "Increases your movement speed by 5% and the movement speed bonus of Ghost Wolf by an additional 5%."
           }
         ]
@@ -435,7 +436,7 @@
             "spell_id": 381647,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_astralshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237572.jpg",
             "desc": "Reduces the cooldown of Astral Shift by 30 sec."
           },
           {
@@ -444,7 +445,7 @@
             "spell_id": 377933,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_ancestralawakening.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237571.jpg",
             "desc": "Astral Shift reduces damage taken by an additional 20%."
           }
         ]
@@ -469,7 +470,7 @@
             "spell_id": 381689,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelry_talisman_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133439.jpg",
             "desc": "Stamina increased by 8%.\r\n\r\nWhile you are at full health, Reincarnation cools down 50% faster."
           }
         ]
@@ -484,8 +485,8 @@
         "serial_order": 155,
         "req_points": 0,
         "prereq_node_ids": [
-          109493,
-          103613
+          103613,
+          109493
         ],
         "entries": [
           {
@@ -494,7 +495,7 @@
             "spell_id": 57994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_cyclone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136018.jpg",
             "desc": "Disrupts the target's concentration with a burst of wind, interrupting spellcasting and preventing any spell in that school from being cast for 4 sec."
           }
         ]
@@ -518,7 +519,7 @@
             "spell_id": 462368,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135832.jpg",
             "desc": "Healing from Healing Stream Totem reduces Fire, Frost, and Nature damage taken by 6% for 3 sec."
           }
         ]
@@ -533,8 +534,8 @@
         "serial_order": 160,
         "req_points": 8,
         "prereq_node_ids": [
-          103614,
-          103590
+          103590,
+          103614
         ],
         "entries": [
           {
@@ -543,7 +544,7 @@
             "spell_id": 51485,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stranglevines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136100.jpg",
             "desc": "Summons a totem at the target location for 20 sec. The totem pulses every 2 sec, rooting all enemies within 8 yards for 8 sec. Enemies previously rooted by the totem instead suffer 50% movement speed reduction."
           }
         ]
@@ -558,8 +559,8 @@
         "serial_order": 127,
         "req_points": 8,
         "prereq_node_ids": [
-          103614,
-          103611
+          103611,
+          103614
         ],
         "entries": [
           {
@@ -568,7 +569,7 @@
             "spell_id": 192058,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
             "desc": "Summons a totem at the target location that gathers electrical energy from the surrounding air and explodes after 2 sec, stunning all enemies within 8 yards for 3 sec."
           }
         ]
@@ -593,7 +594,7 @@
             "spell_id": 1270375,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
             "desc": "Mastery increased by 3%."
           }
         ]
@@ -608,8 +609,8 @@
         "serial_order": 147,
         "req_points": 8,
         "prereq_node_ids": [
-          103615,
-          103582
+          103582,
+          103615
         ],
         "entries": [
           {
@@ -618,7 +619,7 @@
             "spell_id": 462796,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_rockbiter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136086.jpg",
             "desc": "The effects of your weapon and shield imbues are increased by 30%."
           }
         ]
@@ -642,7 +643,7 @@
             "spell_id": 355630,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_air.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132845.jpg",
             "desc": "Interrupting a spell with Wind Shear reduces all spell damage taken by 15% for 12 sec."
           }
         ]
@@ -667,7 +668,7 @@
             "spell_id": 378211,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_fortifyingwaters.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538567.jpg",
             "desc": "Your Healing Surge is 25% more effective on yourself."
           }
         ]
@@ -692,7 +693,7 @@
             "spell_id": 51886,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_cleansespirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236288.jpg",
             "desc": "Removes all Curse effects from a friendly target."
           }
         ]
@@ -716,7 +717,7 @@
             "spell_id": 265046,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
             "desc": "Reduces the cooldown of Capacitor Totem by 15 sec."
           }
         ]
@@ -731,8 +732,8 @@
         "serial_order": 165,
         "req_points": 8,
         "prereq_node_ids": [
-          110085,
-          103579
+          103579,
+          110085
         ],
         "entries": [
           {
@@ -741,7 +742,7 @@
             "spell_id": 192077,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_windwalktotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538576.jpg",
             "desc": "Summons a totem at the target location for 15 sec, continually granting all allies who pass within 10 yards 40% increased movement speed for 5 sec."
           }
         ]
@@ -766,7 +767,7 @@
             "spell_id": 198103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_earthelemental_totem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136024.jpg",
             "desc": "Calls forth a Greater Earth Elemental to protect you and your allies, generating high threat and taunting enemies periodically for 30 sec."
           }
         ]
@@ -781,8 +782,8 @@
         "serial_order": 162,
         "req_points": 8,
         "prereq_node_ids": [
-          103608,
-          103594
+          103594,
+          103608
         ],
         "entries": [
           {
@@ -791,7 +792,7 @@
             "spell_id": 370,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_purge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136075.jpg",
             "desc": "Purges the enemy target, removing 1 beneficial Magic effect."
           },
           {
@@ -800,7 +801,7 @@
             "spell_id": 378773,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_focusedstrikes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451166.jpg",
             "desc": "Purges the enemy target, removing 2 beneficial Magic effects."
           }
         ]
@@ -815,9 +816,9 @@
         "serial_order": 157,
         "req_points": 8,
         "prereq_node_ids": [
-          103627,
+          103608,
           103618,
-          103608
+          103627
         ],
         "entries": [
           {
@@ -826,7 +827,7 @@
             "spell_id": 381655,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_spiritarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136094.jpg",
             "desc": "Increases the critical strike chance of your Nature spells and abilities by 2%."
           }
         ]
@@ -850,7 +851,7 @@
             "spell_id": 462791,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_raidprimalist_windelemental.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4630367.jpg",
             "desc": "Wind Rush Totem's cooldown is reduced by 30 sec and its movement speed effect lasts an additional 2 sec."
           },
           {
@@ -859,7 +860,7 @@
             "spell_id": 462817,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_air.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132845.jpg",
             "desc": "Wind Rush Totem's movement speed bonus is increased by 10% and now removes snares."
           }
         ]
@@ -883,7 +884,7 @@
             "spell_id": 1279819,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_earth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132846.jpg",
             "desc": "Your Earth Elemental no longer taunts nearby enemies or generates threat and instead increases your maximum health by 15% while active."
           }
         ]
@@ -898,8 +899,8 @@
         "serial_order": 161,
         "req_points": 8,
         "prereq_node_ids": [
-          103628,
-          103585
+          103585,
+          103628
         ],
         "entries": [
           {
@@ -908,7 +909,7 @@
             "spell_id": 51514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_hex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237579.jpg",
             "desc": "Transforms the enemy into a frog for 1 min. While hexed, the victim is incapacitated, and cannot attack or cast spells. Damage may cancel the effect. Limit 1. Only works on Humanoids and Beasts."
           }
         ]
@@ -933,7 +934,7 @@
             "spell_id": 79206,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritwalkersgrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451170.jpg",
             "desc": "Calls upon the guidance of the spirits for 15 sec, permitting movement while casting Shaman spells. Castable while casting."
           }
         ]
@@ -958,7 +959,7 @@
             "spell_id": 108287,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_totemrelocation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538574.jpg",
             "desc": "Relocates your active totems to the specified location."
           }
         ]
@@ -973,8 +974,8 @@
         "serial_order": 133,
         "req_points": 23,
         "prereq_node_ids": [
-          103617,
-          103607
+          103607,
+          103617
         ],
         "entries": [
           {
@@ -983,7 +984,7 @@
             "spell_id": 381650,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_primordial.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4554441.jpg",
             "desc": "Reduces all magic damage taken by 8%."
           }
         ]
@@ -998,9 +999,9 @@
         "serial_order": 163,
         "req_points": 23,
         "prereq_node_ids": [
-          103623,
           103607,
-          103612
+          103612,
+          103623
         ],
         "entries": [
           {
@@ -1009,7 +1010,7 @@
             "spell_id": 382201,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_totemofrebirth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134920.jpg",
             "desc": "Increases the radius of your totem effects by 15%.\r\n\r\nIncreases the duration of your Earthbind and Earthgrab Totems by 10 sec.\r\n\r\nIncreases the duration of your Healing Stream, Tremor, Poison Cleansing, and Wind Rush Totems by 3.0 sec."
           }
         ]
@@ -1033,7 +1034,7 @@
             "spell_id": 192088,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spectraltransformation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237585.jpg",
             "desc": "Reduces the cooldown of Spiritwalker's Grace by 30 sec and increases your movement speed by 20% while it is active."
           },
           {
@@ -1042,7 +1043,7 @@
             "spell_id": 378077,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
             "desc": "When you cast Spiritwalker's Grace, you become immune to Silence and Interrupt effects for 5 sec."
           }
         ]
@@ -1067,7 +1068,7 @@
             "spell_id": 381930,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_manaregentotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136053.jpg",
             "desc": "Your Lava Burst casts restore 22 mana to you and 4 allies nearest to you within 40 yards.\r\n\r\nAllies can only benefit from one Shaman's Mana Spring effect at a time, prioritizing healers."
           }
         ]
@@ -1091,7 +1092,7 @@
             "spell_id": 8143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_tremortotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136108.jpg",
             "desc": "Summons a totem at your feet that shakes the ground around it for 10 sec, removing Fear, Charm and Sleep effects from party and raid members within 30 yards."
           },
           {
@@ -1100,7 +1101,7 @@
             "spell_id": 383013,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_poisoncleansingtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136070.jpg",
             "desc": "Summons a totem at your feet that removes all Poison effects from a nearby party or raid member within 30 yards every 1.5 sec for 6 sec."
           }
         ]
@@ -1115,8 +1116,8 @@
         "serial_order": 138,
         "req_points": 23,
         "prereq_node_ids": [
-          103625,
-          103586
+          103586,
+          103625
         ],
         "entries": [
           {
@@ -1125,7 +1126,7 @@
             "spell_id": 1217622,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_pvp_rockshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1385913.jpg",
             "desc": "Earth Shield no longer loses charges and is 115% effective."
           },
           {
@@ -1134,8 +1135,8 @@
             "spell_id": 462454,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_water.jpg",
-            "desc": "When refreshing Earth Shield, your target is healed for 830 for each stack of Earth Shield they are missing.\r\n\r\nAdditionally, Earth Shield can consume charges 1.0 sec faster."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4554443.jpg",
+            "desc": "When refreshing Earth Shield, your target is healed for 1,038 for each stack of Earth Shield they are missing.\r\n\r\nAdditionally, Earth Shield can consume charges 1.0 sec faster."
           }
         ]
       },
@@ -1158,7 +1159,7 @@
             "spell_id": 204268,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_hex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237579.jpg",
             "desc": "Your Hex target is slowed by 70% during Hex and for 6 sec after it ends.\r\n\r\nReduces the cooldown of Hex by 15 sec."
           }
         ]
@@ -1183,7 +1184,7 @@
             "spell_id": 378081,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ravenform.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136076.jpg",
             "desc": "Your next healing or damaging Nature spell is instant cast and costs no mana."
           }
         ]
@@ -1198,9 +1199,9 @@
         "serial_order": 191,
         "req_points": 23,
         "prereq_node_ids": [
-          103599,
           103587,
-          103593
+          103593,
+          103599
         ],
         "entries": [
           {
@@ -1209,7 +1210,7 @@
             "spell_id": 381867,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_agitatingtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136008.jpg",
             "desc": "Reduces the cooldown of most totems by 5 sec."
           }
         ]
@@ -1225,8 +1226,8 @@
         "req_points": 23,
         "prereq_node_ids": [
           103593,
-          103625,
-          103600
+          103600,
+          103625
         ],
         "entries": [
           {
@@ -1235,7 +1236,7 @@
             "spell_id": 1270350,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_ascendance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/643246.jpg",
             "desc": "Lightning Shield increases your Intellect by 3%.\r\n\r\nCasting Lightning Shield now applies your weapon imbuements. Earth Shield is also applied if you have the Elemental Orbit talent."
           }
         ]
@@ -1259,7 +1260,7 @@
             "spell_id": 187880,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_maelstromweapon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237584.jpg",
             "desc": "When you deal damage with a melee weapon, you have a chance to generate Maelstrom Weapon, stacking up to 5 times. \r\n\r\nEach stack of Maelstrom Weapon reduces the cast time of your next Lightning Bolt or Chain Lightning by 20% and increases its damage by 20%."
           }
         ]
@@ -1283,7 +1284,7 @@
             "spell_id": 33757,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/462329.jpg",
             "desc": "Imbue your main-hand weapon with the element of Wind for 1 hour. Each main-hand attack has a 15% chance to trigger two extra attacks, dealing 9 Physical damage each."
           }
         ]
@@ -1307,7 +1308,7 @@
             "spell_id": 318038,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_flametounge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135814.jpg",
             "desc": "Imbue your weapon with the element of Fire for 1 hour, increasing the damage of your Fire spells by 5.0%."
           }
         ]
@@ -1331,7 +1332,7 @@
             "spell_id": 262647,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/462329.jpg",
             "desc": "Windfury has a 10% additional chance to trigger and its damage is increased by 50%."
           }
         ]
@@ -1356,8 +1357,8 @@
             "spell_id": 187874,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_crashlightning.jpg",
-            "desc": "Electrocutes all enemies in front of you, dealing 64 Nature damage. \r\n\r\nEnhances your weapons for 12 sec, causing Stormstrike and Lava Lash to discharge 34 Nature damage split between up to 5 enemies in front of you."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1370984.jpg",
+            "desc": "Electrocutes all enemies in front of you, dealing 63 Nature damage. \r\n\r\nEnhances your weapons for 12 sec, causing Stormstrike and Lava Lash to discharge 34 Nature damage split between up to 5 enemies in front of you."
           }
         ]
       },
@@ -1380,7 +1381,7 @@
             "spell_id": 334033,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_ragnaros_lavabolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/525023.jpg",
             "desc": "Lava Lash cooldown reduced by 6.0 sec, and if Lava Lash is used against a target affected by your Flame Shock, Flame Shock will be spread to up to 5 nearby enemies."
           }
         ]
@@ -1404,7 +1405,7 @@
             "spell_id": 390288,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind_wall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029596.jpg",
             "desc": "Windfury Weapon has a 100% chance to trigger a third attack."
           }
         ]
@@ -1428,7 +1429,7 @@
             "spell_id": 384143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_magic_swirl_color3.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5929586.jpg",
             "desc": "Maelstrom Weapon can now stack 5 additional times.\r\n\r\nEach Maelstrom Weapon stacks consumed grants Overflowing Maelstrom, reducing the cast time of your next Healing Surge or Chain Heal by 10%, and increasing their healing by 10% up to 10 times. This effect can be accumulated up to 20 times."
           }
         ]
@@ -1452,7 +1453,7 @@
             "spell_id": 390370,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_stormearthfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237588.jpg",
             "desc": "When Lava Lash strikes a target affected by your Flame Shock, its cooldown is reduced by 2.0 sec."
           }
         ]
@@ -1476,7 +1477,7 @@
             "spell_id": 319930,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_focusedstrikes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451166.jpg",
             "desc": "Stormstrike has an additional charge.\r\n\r\nStormsurge now also causes your next Stormstrike to deal 25% additional damage as Nature damage, stacking up to 2 times."
           }
         ]
@@ -1501,7 +1502,7 @@
             "spell_id": 1251026,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_unrelentingstorm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136111.jpg",
             "desc": "The critical strike damage of your Nature abilities are increased by 40% of your critical strike chance."
           }
         ]
@@ -1525,7 +1526,7 @@
             "spell_id": 384149,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalabsorption.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136027.jpg",
             "desc": "Lightning Bolt and Chain Lightning can consume up to 10 Maelstrom Weapon stacks."
           }
         ]
@@ -1540,8 +1541,8 @@
         "serial_order": 179,
         "req_points": 8,
         "prereq_node_ids": [
-          80947,
-          80939
+          80939,
+          80947
         ],
         "entries": [
           {
@@ -1550,7 +1551,7 @@
             "spell_id": 382888,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ghoulfrenzy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132152.jpg",
             "desc": "Increases your attack speed by 15% for your next 3 melee swings after dealing a critical strike with a spell or ability."
           }
         ]
@@ -1574,7 +1575,7 @@
             "spell_id": 201900,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_playingwithfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135823.jpg",
             "desc": "Melee auto-attacks with Flametongue Weapon active have a 5% chance to reduce the cooldown of Lava Lash by 25% and increase the damage of Lava Lash by 20% for 8 sec.\r\n\r\nMay not occur during an active Hot Hand."
           }
         ]
@@ -1589,9 +1590,9 @@
         "serial_order": 21,
         "req_points": 8,
         "prereq_node_ids": [
-          80968,
+          80944,
           80960,
-          80944
+          80968
         ],
         "entries": [
           {
@@ -1600,7 +1601,7 @@
             "spell_id": 392352,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stormreach.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136099.jpg",
             "desc": "Increase the chance for Mastery: Enhanced Elements to trigger Windfury and Stormsurge by 150%."
           }
         ]
@@ -1615,8 +1616,8 @@
         "serial_order": 17,
         "req_points": 8,
         "prereq_node_ids": [
-          80944,
           80938,
+          80944,
           103642
         ],
         "entries": [
@@ -1626,7 +1627,7 @@
             "spell_id": 1250364,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalprecision_1.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136028.jpg",
             "desc": "Elemental damage increased by 10%. \r\n\r\nEach stack of Maelstrom Weapon consumed reduces the cooldown of Stormstrike by 0.3 sec and Lava Lash by 0.3 sec."
           }
         ]
@@ -1641,8 +1642,8 @@
         "serial_order": 13,
         "req_points": 8,
         "prereq_node_ids": [
-          80947,
           80945,
+          80947,
           103642
         ],
         "entries": [
@@ -1652,8 +1653,8 @@
             "spell_id": 470057,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_primalist_trinket_1ragingelement_fire.jpg",
-            "desc": "Instantly shocks the target and 5 enemies within 10 yds with blazing thunder, applying Flame Shock and dealing 1,520 Nature damage. Always critically strikes.\r\n\r\nGenerates 1 stack of Maelstrom Weapon."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4638593.jpg",
+            "desc": "Instantly shocks the target and 5 enemies within 10 yds with blazing thunder, applying Flame Shock and dealing 1,549 Nature damage. Always critically strikes.\r\n\r\nGenerates 1 stack of Maelstrom Weapon."
           }
         ]
       },
@@ -1677,7 +1678,7 @@
             "spell_id": 334308,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_chainlightning.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136015.jpg",
             "desc": "Chain Lightning now jumps to 2 additional targets and deals 10% increased damage."
           }
         ]
@@ -1701,7 +1702,7 @@
             "spell_id": 384363,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_talent_icon_stormbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613535.jpg",
             "desc": "Each target hit by Crash Lightning increases the damage of your next Stormstrike by 25%, up to a maximum of 6 stacks."
           }
         ]
@@ -1726,7 +1727,7 @@
             "spell_id": 344357,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_stormstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132314.jpg",
             "desc": "Stormstrike has a 20% chance to strike the target an additional time for 40% of normal damage. This effect can chain off of itself."
           }
         ]
@@ -1750,7 +1751,7 @@
             "spell_id": 1251069,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_siege_engineer_magnetic_lasso.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/896468.jpg",
             "desc": "Critical strikes of your Nature abilities reduce the target's movement speed by 60% for 5 sec."
           }
         ]
@@ -1775,7 +1776,7 @@
             "spell_id": 384355,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mace_2h_draenorraid_d_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1006574.jpg",
             "desc": "Each active weapon imbue increases all Fire, Frost, and Nature damage dealt by 5.0%."
           }
         ]
@@ -1799,8 +1800,8 @@
             "spell_id": 1260666,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_lavaflow.jpg",
-            "desc": "Voltaic Blaze generates 2 additional Maelstrom Weapon and has a 30% chance to cause a Fire Nova.\r\n\r\nFire Nova\r\nErupt a burst of fiery damage from all targets affected by your Flame Shock, dealing 34 Volcanic damage to up to 6 targets within 8 yds of your Flame Shock targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237583.jpg",
+            "desc": "Voltaic Blaze generates 2 additional Maelstrom Weapon and has a 30% chance to cause a Fire Nova.\r\n\r\nFire Nova\r\nErupt a burst of fiery damage from all targets affected by your Flame Shock, dealing 35 Volcanic damage to up to 6 targets within 8 yds of your Flame Shock targets."
           }
         ]
       },
@@ -1814,8 +1815,8 @@
         "serial_order": 8,
         "req_points": 8,
         "prereq_node_ids": [
-          80954,
-          80945
+          80945,
+          80954
         ],
         "entries": [
           {
@@ -1824,7 +1825,7 @@
             "spell_id": 334046,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_shockinglava.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1020305.jpg",
             "desc": "Lava Lash and Sundering increases the damage of Flame Shock on its target by 100% for 20 sec."
           }
         ]
@@ -1839,9 +1840,9 @@
         "serial_order": 18,
         "req_points": 20,
         "prereq_node_ids": [
+          80973,
           103871,
-          109192,
-          80973
+          109192
         ],
         "entries": [
           {
@@ -1850,7 +1851,7 @@
             "spell_id": 289874,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_balllightning.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839974.jpg",
             "desc": "Stormstrike and Lava Lash unleash a Chain Lightning at 100% effectiveness that deals 20% reduced damage with each jump."
           }
         ]
@@ -1865,8 +1866,8 @@
         "serial_order": 15,
         "req_points": 20,
         "prereq_node_ids": [
-          103871,
           80953,
+          103871,
           109191
         ],
         "entries": [
@@ -1876,8 +1877,8 @@
             "spell_id": 384352,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_swirlingvortex.jpg",
-            "desc": "Unleash a devastating storm around yourself, dealing 42 Stormstrike damage every 1 sec to nearby enemies for 8 sec.\r\n\r\nIncreases your chance to activate Windfury Weapon by 100%, and the damage of Windfury Weapon by 20%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1035054.jpg",
+            "desc": "Unleash a devastating storm around yourself, dealing 42 Stormstrike damage every 1 sec to nearby enemies for 8 sec.\r\n\r\nIncreases your chance to activate Windfury Weapon by 50%, and the damage of Windfury Weapon by 20%."
           }
         ]
       },
@@ -1902,7 +1903,7 @@
             "spell_id": 197214,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rhyolith_lavapool.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/524794.jpg",
             "desc": "Shatters a line of earth in front of you with your main hand weapon, causing 89 Flamestrike damage to any enemy hit."
           }
         ]
@@ -1926,7 +1927,7 @@
             "spell_id": 384450,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderclap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132326.jpg",
             "desc": "Consuming 10 stacks of Maelstrom Weapon increases the damage of your next Stormstrike or Lava Lash by 25% and causes them to generate a stack of Maelstrom Weapon."
           }
         ]
@@ -1951,7 +1952,7 @@
             "spell_id": 210853,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_improvedstormstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237581.jpg",
             "desc": "Stormstrike damage is increased by 20%, and Stormstrike and Lava Lash have a 100% chance to generate 1 stack of Maelstrom Weapon."
           }
         ]
@@ -1975,7 +1976,7 @@
             "spell_id": 384411,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_callstorm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136014.jpg",
             "desc": "During Doom Winds or Ascendance, you generate 1 Maelstrom Weapon stack every 1 sec."
           }
         ]
@@ -1990,8 +1991,8 @@
         "serial_order": 187,
         "req_points": 20,
         "prereq_node_ids": [
-          80975,
-          80959
+          80959,
+          80975
         ],
         "entries": [
           {
@@ -2000,7 +2001,7 @@
             "spell_id": 469314,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_feralspirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237577.jpg",
             "desc": "Casting Sundering summons 1 Fire Feral Spirit and Doom Winds summons 1 Nature Feral Spirit by your side for 8 sec.\r\n\r\nFeral Spirit\r\nAn Elemental Spirit Wolf infused with Fire or Nature magic, granting the summoner with 5% increased Fire or Nature damage and 5% Physical damage for 8 sec."
           }
         ]
@@ -2024,7 +2025,7 @@
             "spell_id": 382042,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/item_sparkofragnoros.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348560.jpg",
             "desc": "Casting Sundering grants you 15% Haste for 12 sec, and generates 5 stacks of Maelstrom Weapon."
           }
         ]
@@ -2048,7 +2049,7 @@
             "spell_id": 1262635,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_thunderstruck.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839983.jpg",
             "desc": "Lightning Bolt and Chain Lightning deal 20% increased damage and have a 20% chance to refund the Maelstrom Weapon spent."
           }
         ]
@@ -2072,7 +2073,7 @@
             "spell_id": 378270,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_liferoot_stem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/960689.jpg",
             "desc": "Each stack of Maelstrom Weapon consumed has a 0.6% chance to activate Ascendance for 6.0 sec.\r\n\r\n Ascendance\r\nTransform into an Air Ascendant for 15 sec and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by 60%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a 30 yd range."
           },
           {
@@ -2081,7 +2082,7 @@
             "spell_id": 114051,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/8026696.jpg",
             "desc": "Transform into an Air Ascendant for 15 sec and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by 60%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a 30 yd range.\r\n\r\nMaelstrom Weapon spenders have a 0.5% chance to unleash Doom Winds per Maelstrom Weapon spent while Ascendance is not active."
           }
         ]
@@ -2105,7 +2106,7 @@
             "spell_id": 384444,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_ancestralawakening.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237571.jpg",
             "desc": "Doom Winds and Deeply Rooted Elements last 2 sec longer, and the cooldown of Ascendance is reduced by 60 sec.\r\n\r\nDuring Doom Winds or Ascendance, Stormstrike and Crash Lightning consume up to 10 Maelstrom Weapon to discharge a Lightning Bolt or Chain Lightning at 100% effectiveness at your enemy, whichever you most recently used."
           }
         ]
@@ -2129,8 +2130,8 @@
             "spell_id": 1218047,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_ascendance.jpg",
-            "desc": "Sundering transforms into a single use Primordial Storm for 15 sec after it is cast.\r\n\r\nPrimordial Storm\r\nDevastate nearby enemies with a Primordial Storm dealing 41 Flamestrike, 41 Froststrike, 41 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at 150% effectiveness. Deals reduced damage beyond 5 targets.\r\n\r\nConsumes Maelstrom Weapon for increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/643246.jpg",
+            "desc": "Sundering transforms into a single use Primordial Storm for 15 sec after it is cast.\r\n\r\nPrimordial Storm\r\nDevastate nearby enemies with a Primordial Storm dealing 42 Flamestrike, 41 Froststrike, 41 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at 150% effectiveness. Deals reduced damage beyond 5 targets.\r\n\r\nConsumes Maelstrom Weapon for increased damage."
           }
         ]
       },
@@ -2151,7 +2152,7 @@
             "spell_id": 1262713,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_shaman_stormunleashed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636566.jpg",
             "desc": "Each Maelstrom Weapon spent has a 2% chance to cause your next Crash Lightning to ignore its cooldown. The weapon enhancement effect of Crash Lightning may now overlap."
           }
         ]
@@ -2178,7 +2179,7 @@
               "spell_id": 445026,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_totemrelocation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538574.jpg",
               "desc": "Increases the size and radius of your totems by 15%, and the health of your totems by 30%."
             },
             {
@@ -2187,7 +2188,7 @@
               "spell_id": 445027,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
               "desc": "Successfully removing a harmful effect with Tremor Totem or Poison Cleansing Totem, or controlling an enemy with Capacitor Totem or Earthgrab Totem reduces the cooldown of the totem used by 5 sec.\r\n\r\nCannot occur more than once every 20 sec per totem."
             }
           ]
@@ -2211,8 +2212,8 @@
               "spell_id": 445032,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalprecision_1.jpg",
-              "desc": "Increases the healing done by Surging Totem by 25%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136028.jpg",
+              "desc": "Increases the healing done by Surging Totem by 10%."
             },
             {
               "entry_id": "125824",
@@ -2220,7 +2221,7 @@
               "spell_id": 445033,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_fortifyingwaters.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538567.jpg",
               "desc": "Learn a new weapon imbue, Tidecaller's Guard.\r\n\r\n Tidecaller's Guard\r\nImbue your shield with the element of Water for 1 hour. Your healing done is increased by 2.0% and the duration of your Healing Stream Totem is increased by 3.0 sec."
             }
           ]
@@ -2244,7 +2245,7 @@
               "spell_id": 445028,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_wind.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/462329.jpg",
               "desc": "Increases the duration of your Earthliving effect by 3 sec."
             }
           ]
@@ -2268,7 +2269,7 @@
               "spell_id": 445035,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
               "desc": "Your Healing Stream Totems heals an additional ally at 30% effectiveness.\r\n\r\nHealing Tide Totem healing increased by 25%."
             }
           ]
@@ -2292,7 +2293,7 @@
               "spell_id": 445029,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_essenceburststacks.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4630443.jpg",
               "desc": "While Surging Totem is active, your damage and healing done is increased by 3%."
             },
             {
@@ -2301,7 +2302,7 @@
               "spell_id": 445030,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135791.jpg",
               "desc": "Surging Totem deals 50% more damage while Ascendance or Healing Tide Totem is active."
             }
           ]
@@ -2323,7 +2324,7 @@
               "spell_id": 444995,
               "max_ranks": 1,
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_totemicshaman_surgingtotem.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927655.jpg",
               "desc": "Summons a totem at the target location that creates a Tremor immediately and every 5.4 sec for 42 Flamestrike damage. Damage reduced beyond 5 targets. Lasts 25 sec."
             }
           ]
@@ -2338,9 +2339,9 @@
           "serial_order": 100,
           "req_points": 0,
           "prereq_node_ids": [
-            94881,
             94866,
             94871,
+            94881,
             109724
           ],
           "entries": [
@@ -2350,7 +2351,7 @@
               "spell_id": 445024,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_enchanting2_elementalswirl_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4631364.jpg",
               "desc": "Elemental motes orbit around your Surging Totem. Your abilities consume the motes for enhanced effects. \r\n\r\nWater: Your next Healing Wave also heals an ally inside of your Healing Rain at 50% effectiveness.\r\n\r\nAir: The cast time of your next healing spell is reduced by 40%.\r\n\r\nEarth: Your next Chain Heal applies Earthliving at 150% effectiveness to all targets hit."
             }
           ]
@@ -2374,7 +2375,7 @@
               "spell_id": 445036,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_echooftheelements.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538566.jpg",
               "desc": "Chain Heals from Lively Totem and Totemic Rebound are 25% more effective."
             },
             {
@@ -2383,7 +2384,7 @@
               "spell_id": 455590,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elementalearth2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2101174.jpg",
               "desc": "Allies affected by your Earthliving effect receive 15% increased healing from you."
             }
           ]
@@ -2407,7 +2408,7 @@
               "spell_id": 445034,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_shaman_chainheal.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6712961.jpg",
               "desc": "When you summon a Healing Tide Totem, Healing Stream Totem, or Spirit Link Totem you cast a free instant Chain Heal at 100% effectiveness."
             }
           ]
@@ -2431,8 +2432,8 @@
               "spell_id": 445025,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_electrocharge.jpg",
-              "desc": "Chain Heal now jumps to a nearby totem within 20 yards once it reaches its last target, causing the totem to cast Chain Heal on an injured ally within 30 yards for 849. Jumps to 2 nearby targets within 20 yards."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/252174.jpg",
+              "desc": "Chain Heal now jumps to a nearby totem within 20 yards once it reaches its last target, causing the totem to cast Chain Heal on an injured ally within 30 yards for 823. Jumps to 2 nearby targets within 20 yards."
             }
           ]
         },
@@ -2455,7 +2456,7 @@
               "spell_id": 445031,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_eyeofthestorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136032.jpg",
               "desc": "If you have a totem active, your totem grants you a shield absorbing 1,833 damage for 30 sec every 30 sec."
             }
           ]
@@ -2479,7 +2480,7 @@
               "spell_id": 1260874,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_giftearthmother.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237578.jpg",
               "desc": "Healing Stream Totem and Healing Tide Totem healing has a 8% chance to apply Earthliving to allies it heals."
             }
           ]
@@ -2503,7 +2504,7 @@
               "spell_id": 1263288,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_primordial.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4554441.jpg",
               "desc": "Mastery increased by 2%."
             }
           ]
@@ -2527,7 +2528,7 @@
               "spell_id": 1260644,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_manatidetotem.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4667424.jpg",
               "desc": "Reduces the cooldown of Healing Stream Totem by 3 sec."
             }
           ]
@@ -2553,7 +2554,7 @@
               "spell_id": 467778,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_staticshock.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237587.jpg",
               "desc": "You have a chance to get struck by lightning, increasing your movement speed by 50% for 5 sec. The effectiveness is increased to 100% in outdoor areas.\r\n\r\nYou call down a Thunderstorm when you Reincarnate."
             },
             {
@@ -2562,7 +2563,7 @@
               "spell_id": 454022,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_overcharge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839979.jpg",
               "desc": "Tempest increases your movement speed by 20% for 5 sec."
             }
           ]
@@ -2577,9 +2578,9 @@
           "serial_order": 90,
           "req_points": 0,
           "prereq_node_ids": [
-            94880,
             94868,
             94870,
+            94880,
             109727
           ],
           "entries": [
@@ -2589,7 +2590,7 @@
               "spell_id": 455129,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stormreach.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136099.jpg",
               "desc": "Stormstrike has a small chance to upgrade your next Lightning Bolt to Tempest."
             }
           ]
@@ -2613,7 +2614,7 @@
               "spell_id": 455123,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_rod_enchantedcobalt.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237443.jpg",
               "desc": "Gain the effects of the Lightning Rod talent:\r\n\r\n Lightning Rod\r\nLightning Bolt and Chain Lightning make your target a Lightning Rod for 8 sec.\r\n \r\nLightning Rods take 10% of all damage you deal with Lightning Bolt and Chain Lightning."
             }
           ]
@@ -2637,7 +2638,7 @@
               "spell_id": 454919,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_callstorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136014.jpg",
               "desc": "Crash Lightning and Chain Lightning damage increased by 15%."
             }
           ]
@@ -2661,7 +2662,7 @@
               "spell_id": 455088,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_unrelentingstorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136111.jpg",
               "desc": "Tempest grants 7% Mastery for 6 sec."
             },
             {
@@ -2670,7 +2671,7 @@
               "spell_id": 455110,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_stormlordsfavor.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463562.jpg",
               "desc": "Lightning Bolt, Tempest, and Chain Lightning have a 35% chance to refund 2 Maelstrom Weapon stacks."
             }
           ]
@@ -2694,7 +2695,7 @@
               "spell_id": 454027,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_lightningshield.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136051.jpg",
               "desc": "Lightning Shield reduces the damage you take by 3%."
             },
             {
@@ -2703,7 +2704,7 @@
               "spell_id": 454372,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_thunderstruck.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839983.jpg",
               "desc": "Casting Tempest grants Surging Currents, increasing the effectiveness of your next Chain Heal or Healing Surge by 16%, up to 80%."
             }
           ]
@@ -2727,7 +2728,7 @@
               "spell_id": 455096,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_thunderking_balllightning.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839974.jpg",
               "desc": "Tempest causes your next Chain Lightning to be instant cast, deal 40% increased damage, and cast an additional time.\r\n\r\nCan accumulate up to 2 charges."
             }
           ]
@@ -2751,7 +2752,7 @@
               "spell_id": 454391,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_purge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136075.jpg",
               "desc": "Spending Maelstrom Weapon stacks grants you 1% haste for 15 sec.\r\n\r\nMultiple applications may overlap."
             }
           ]
@@ -2775,7 +2776,7 @@
               "spell_id": 454026,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lightning_lightningbolt01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135990.jpg",
               "desc": "Doom Winds summons a Nature Feral Spirit for 12 sec.\r\n\r\nFeral Spirit\r\nAn Elemental Spirit infused with Nature magic, granting the summoner with 5% increased Nature damage and 5% Physical damage for 12 sec."
             }
           ]
@@ -2797,7 +2798,7 @@
               "spell_id": 454009,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_stormcallershaman_tempest.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927653.jpg",
               "desc": "Each Maelstrom Weapon spent has a 2.00% chance to upgrade your next Lightning Bolt to Tempest."
             }
           ]
@@ -2821,7 +2822,7 @@
               "spell_id": 454021,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_electrocharge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/252174.jpg",
               "desc": "Increases the critical strike chance of your Nature damage spells by 5% and the critical strike damage of your Nature spells by 5%."
             }
           ]
@@ -2845,7 +2846,7 @@
               "spell_id": 1264688,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_wispheal.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136115.jpg",
               "desc": "Casting Ascendance upgrades your next Lightning Bolt to Tempest."
             }
           ]
@@ -2869,7 +2870,7 @@
               "spell_id": 1264691,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_maelstromweapon.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237584.jpg",
               "desc": "Nature damage is increased by 2%"
             }
           ]
@@ -2893,7 +2894,7 @@
               "spell_id": 1264762,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_etherealenergystoragesphere_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137526.jpg",
               "desc": "Storm Elemental lasts 2 sec longer, and Stormkeeper generates 10 Maelstrom."
             }
           ]

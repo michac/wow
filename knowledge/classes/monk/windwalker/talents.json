@@ -4,8 +4,9 @@
   "spec": "windwalker",
   "spec_id": 269,
   "tree_id": 1000,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 253,
   "granted_serials": [
@@ -45,7 +46,7 @@
             "spell_id": 115175,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Heals the target for 6,386 over 7.1 sec. While channeling, Enveloping Mist and Vivify may be cast instantly on the target."
           }
         ]
@@ -67,7 +68,7 @@
             "spell_id": 115078,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_paralysis.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629534.jpg",
             "desc": "Incapacitates the target for 1 min. Limit 1. Damage may cancel the effect."
           }
         ]
@@ -89,7 +90,7 @@
             "spell_id": 107428,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_risingsunkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642415.jpg",
             "desc": "Kick upwards, dealing 50 Physical damage."
           }
         ]
@@ -113,7 +114,7 @@
             "spell_id": 388681,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Reduces all damage taken by you and your target while channeling Soothing Mists by 6%."
           }
         ]
@@ -138,7 +139,7 @@
             "spell_id": 116841,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerslust.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/651727.jpg",
             "desc": "Increases a friendly target's movement speed by 70% for 6 sec and removes all roots and snares."
           }
         ]
@@ -163,7 +164,7 @@
             "spell_id": 450335,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574568.jpg",
             "desc": "Targets you Roll through are snared by 40% for 5 sec."
           },
           {
@@ -172,7 +173,7 @@
             "spell_id": 116095,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shockwave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132316.jpg",
             "desc": "Reduces the target's movement speed by 50% for 15 sec, duration refreshed by your melee attacks."
           }
         ]
@@ -196,7 +197,7 @@
             "spell_id": 388809,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_risingsunkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642415.jpg",
             "desc": "Rising Sun Kick deals 70% increased damage. Spinning Crane Kick deals 10% additional damage."
           }
         ]
@@ -211,8 +212,8 @@
         "serial_order": 106,
         "req_points": 0,
         "prereq_node_ids": [
-          101147,
-          101144
+          101144,
+          101147
         ],
         "entries": [
           {
@@ -221,7 +222,7 @@
             "spell_id": 388811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_cherrymanatea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608949.jpg",
             "desc": "Increases all healing taken by 6%."
           }
         ]
@@ -245,7 +246,7 @@
             "spell_id": 450520,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roll.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574574.jpg",
             "desc": "Roll and Chi Torpedo travel a small distance further."
           }
         ]
@@ -260,8 +261,8 @@
         "serial_order": 113,
         "req_points": 0,
         "prereq_node_ids": [
-          101149,
-          101147
+          101147,
+          101149
         ],
         "entries": [
           {
@@ -270,7 +271,7 @@
             "spell_id": 388664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_orb_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134333.jpg",
             "desc": "Reduces all damage taken by 3%."
           }
         ]
@@ -294,7 +295,7 @@
             "spell_id": 450514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/660248.jpg",
             "desc": "The range of Disable is increased by 5 yds.\r\n \r\nThe duration of Crashing Momentum is increased by 3 sec and its snare now reduces movement speed by an additional 20%."
           }
         ]
@@ -309,8 +310,8 @@
         "serial_order": 110,
         "req_points": 0,
         "prereq_node_ids": [
-          101185,
-          101149
+          101149,
+          101185
         ],
         "entries": [
           {
@@ -319,7 +320,7 @@
             "spell_id": 218164,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460692.jpg",
             "desc": "Removes all Poison and Disease effects from the target."
           }
         ]
@@ -344,7 +345,7 @@
             "spell_id": 388812,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_vivify.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360980.jpg",
             "desc": "After casting Rising Sun Kick, your next Vivify becomes instant cast.\r\n\r\nThis effect also reduces the energy cost of Vivify by 75%."
           }
         ]
@@ -368,8 +369,8 @@
             "spell_id": 1266719,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_zenpilgrimage.jpg",
-            "desc": "While no enemies are within 15 yds, you heal for 1,140 every 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775462.jpg",
+            "desc": "While no enemies are within 15 yds, you heal for 1,425 every 3 sec."
           }
         ]
       },
@@ -384,8 +385,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           101146,
-          101161,
-          101153
+          101153,
+          101161
         ],
         "entries": [
           {
@@ -394,7 +395,7 @@
             "spell_id": 450553,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lifegivingspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348567.jpg",
             "desc": "While out of combat, your movement speed is increased by 15%."
           }
         ]
@@ -418,7 +419,7 @@
             "spell_id": 450432,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_deadlyreach.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629533.jpg",
             "desc": "Paralysis now removes all Enrage effects from its target."
           }
         ]
@@ -433,9 +434,9 @@
         "serial_order": 246,
         "req_points": 0,
         "prereq_node_ids": [
-          101153,
           101148,
-          101150
+          101150,
+          101153
         ],
         "entries": [
           {
@@ -444,7 +445,7 @@
             "spell_id": 116705,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_spearhand.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608940.jpg",
             "desc": "Jabs the target in the throat, interrupting spellcasting and preventing any spell from that school of magic from being cast for 5 sec."
           }
         ]
@@ -468,7 +469,7 @@
             "spell_id": 1266740,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "After Detox successfully removes an effect from an ally, their movement speed is increased by 30% for 5 sec."
           }
         ]
@@ -483,8 +484,8 @@
         "serial_order": 144,
         "req_points": 0,
         "prereq_node_ids": [
-          101185,
-          101150
+          101150,
+          101185
         ],
         "entries": [
           {
@@ -493,7 +494,7 @@
             "spell_id": 344359,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
             "desc": "Reduces the cooldown of Paralysis by 15 sec and the cooldown of Leg Sweep by 10 sec."
           }
         ]
@@ -509,8 +510,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           101160,
-          110024,
-          110023
+          110023,
+          110024
         ],
         "entries": [
           {
@@ -519,7 +520,7 @@
             "spell_id": 1272781,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_siberiantigermount.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642579.jpg",
             "desc": "Your auto attack critical strike chance is increased by 15%."
           }
         ]
@@ -534,8 +535,8 @@
         "serial_order": 127,
         "req_points": 8,
         "prereq_node_ids": [
-          101160,
           101141,
+          101160,
           110098
         ],
         "entries": [
@@ -545,7 +546,7 @@
             "spell_id": 101643,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Split your body and spirit, leaving your spirit behind for 15 min. Use Transcendence: Transfer to swap locations with your spirit."
           }
         ]
@@ -569,7 +570,7 @@
             "spell_id": 450631,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_avertharm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627605.jpg",
             "desc": "Successfully interrupting an enemy reduces the cooldown of Paralysis and Roll by 5 sec."
           }
         ]
@@ -585,8 +586,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           101184,
-          110098,
-          110027
+          110027,
+          110098
         ],
         "entries": [
           {
@@ -595,7 +596,7 @@
             "spell_id": 115173,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "Reduces the cooldown of Roll by 5 sec and increases its maximum number of charges by 1."
           },
           {
@@ -604,7 +605,7 @@
             "spell_id": 115008,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quitornado.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607849.jpg",
             "desc": "Torpedoes you forward a long distance and increases your movement speed by 30% for 10 sec, stacking up to 2 times."
           }
         ]
@@ -628,7 +629,7 @@
             "spell_id": 1266733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_leather_raidmonkprogenitormythic_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3744471.jpg",
             "desc": "Leg Sweep applies Disable for 5.0 sec when it ends."
           }
         ]
@@ -653,7 +654,7 @@
             "spell_id": 450503,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_hurricanestrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988194.jpg",
             "desc": "The duration of snare effects on you is reduced by 20%."
           },
           {
@@ -662,7 +663,7 @@
             "spell_id": 328670,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
             "desc": "Provoked targets move towards you at 50% increased speed."
           }
         ]
@@ -686,7 +687,7 @@
             "spell_id": 388674,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_pinktiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132252.jpg",
             "desc": "Increases all damage dealt by 2%."
           }
         ]
@@ -710,7 +711,7 @@
             "spell_id": 116844,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_ringofpeace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839107.jpg",
             "desc": "Form a Ring of Peace at the target location for 5 sec. Enemies that enter will be ejected from the Ring."
           },
           {
@@ -719,7 +720,7 @@
             "spell_id": 198898,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chaos_orb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/332402.jpg",
             "desc": "Conjures a cloud of hypnotic mist that slowly travels forward. Enemies touched by the mist fall asleep, Disoriented for 20 sec."
           }
         ]
@@ -743,7 +744,7 @@
             "spell_id": 450595,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spectraltransformation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237585.jpg",
             "desc": "Transcendence: Transfer snares targets within 10 yds by 70% for 4 sec when cast."
           }
         ]
@@ -768,7 +769,7 @@
             "spell_id": 264348,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_legsweep.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642414.jpg",
             "desc": "Increases the range of Leg Sweep by 4 yds."
           }
         ]
@@ -783,8 +784,8 @@
         "serial_order": 100,
         "req_points": 8,
         "prereq_node_ids": [
-          110025,
-          101183
+          101183,
+          110025
         ],
         "entries": [
           {
@@ -793,7 +794,7 @@
             "spell_id": 322113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death can now be used on targets with less than 15% health remaining, dealing 35% of your maximum health in damage."
           }
         ]
@@ -808,9 +809,9 @@
         "serial_order": 235,
         "req_points": 8,
         "prereq_node_ids": [
+          101158,
           101159,
-          101166,
-          101158
+          101166
         ],
         "entries": [
           {
@@ -819,8 +820,8 @@
             "spell_id": 392900,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_expelharm.jpg",
-            "desc": "Expel Harm's healing increased by 5% and critical strike chance increased by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627486.jpg",
+            "desc": "Expel Harm's healing increased by 6% and critical strike chance increased by 15%."
           }
         ]
       },
@@ -844,7 +845,7 @@
             "spell_id": 414131,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
             "desc": "Find resilience in the flow of chi in battle, gaining a magic absorb shield for 1.0% of your max health every 3 sec in combat, stacking up to 10%."
           }
         ]
@@ -868,7 +869,7 @@
             "spell_id": 450448,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_deck_redcrane.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636338.jpg",
             "desc": "Reduces the cooldown of Ring of Peace by 5 sec and Song of Chi-Ji's cast time is reduced by 0.5 sec."
           }
         ]
@@ -893,7 +894,7 @@
             "spell_id": 115203,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Turns your skin to stone for 15 sec."
           }
         ]
@@ -908,9 +909,9 @@
         "serial_order": 97,
         "req_points": 8,
         "prereq_node_ids": [
-          101182,
+          101138,
           101140,
-          101138
+          101182
         ],
         "entries": [
           {
@@ -919,8 +920,8 @@
             "spell_id": 432181,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dematerialize.jpg",
-            "desc": "Your physical damage taken is reduced by 10% and an additional 10% every 4 sec until you receive a physical attack."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4067369.jpg",
+            "desc": "Your physical damage taken is reduced by 10% and an additional 10% every 4 sec until you receive a physical attack, stacking up to 4."
           }
         ]
       },
@@ -944,7 +945,7 @@
             "spell_id": 389579,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_hand_22.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237500.jpg",
             "desc": "Your healing is increased by up to 10%, based on the current health of your target. Lower health targets are healed for more."
           }
         ]
@@ -969,7 +970,7 @@
             "spell_id": 450622,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574577.jpg",
             "desc": "Roll removes a snare effect once every 30 sec."
           }
         ]
@@ -993,7 +994,7 @@
             "spell_id": 387276,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "Expel Harm's healing is increased by up to 100%, based on your missing health."
           },
           {
@@ -1002,7 +1003,7 @@
             "spell_id": 392910,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_expelharm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627486.jpg",
             "desc": "Expel Harm's critical healing is increased by 50%."
           }
         ]
@@ -1017,9 +1018,9 @@
         "serial_order": 122,
         "req_points": 23,
         "prereq_node_ids": [
-          101173,
           101163,
-          101165
+          101165,
+          101173
         ],
         "entries": [
           {
@@ -1028,8 +1029,8 @@
             "spell_id": 1272694,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_monk_jadefirestomp.jpg",
-            "desc": "Activating Zenith causes you to release a powerful stomp, dealing 350 Nature damage to nearby enemies, reduced beyond 5 targets.\r\n\r\nGenerates 2 Chi."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035313.jpg",
+            "desc": "Activating Zenith causes you to release a powerful stomp, dealing 245 Nature damage to nearby enemies, reduced beyond 5 targets.\r\n\r\nGenerates 2 Chi."
           }
         ]
       },
@@ -1052,7 +1053,7 @@
             "spell_id": 388814,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Increases your maximum health by an additional 10% and your damage taken is reduced by an additional 10% while Fortifying Brew is active."
           },
           {
@@ -1061,7 +1062,7 @@
             "spell_id": 388813,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Fortifying Brew cooldown reduced by 30 sec."
           }
         ]
@@ -1085,7 +1086,7 @@
             "spell_id": 1243287,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_diffusemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775460.jpg",
             "desc": "Activating Fortifying Brew transfers all currently active harmful magical effects on you back to their original caster if possible."
           }
         ]
@@ -1100,8 +1101,8 @@
         "serial_order": 140,
         "req_points": 23,
         "prereq_node_ids": [
-          101140,
-          101137
+          101137,
+          101140
         ],
         "entries": [
           {
@@ -1110,7 +1111,7 @@
             "spell_id": 450638,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_essencefont.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360978.jpg",
             "desc": "While your Celestial is active, you cannot be slowed below 90% normal movement speed."
           }
         ]
@@ -1125,8 +1126,8 @@
         "serial_order": 129,
         "req_points": 23,
         "prereq_node_ids": [
-          101157,
           101155,
+          101157,
           110022
         ],
         "entries": [
@@ -1136,7 +1137,7 @@
             "spell_id": 450426,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Magical damage done increased by 5% and healing done increased by 5%."
           }
         ]
@@ -1160,7 +1161,7 @@
             "spell_id": 450560,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
             "desc": "Transcendence: Transfer immediately heals you for 10% of your maximum health."
           }
         ]
@@ -1175,8 +1176,8 @@
         "serial_order": 135,
         "req_points": 23,
         "prereq_node_ids": [
-          101174,
           101162,
+          101174,
           110022
         ],
         "entries": [
@@ -1186,7 +1187,7 @@
             "spell_id": 157411,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
             "desc": "You and your allies within 10 yards have 10% increased movement speed. Stacks with other similar effects."
           }
         ]
@@ -1210,8 +1211,8 @@
             "spell_id": 1272452,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenmeditation.jpg",
-            "desc": "Touch of Death now heals you for 50% of its damage done."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642417.jpg",
+            "desc": "Touch of Death now heals you for 60% of its damage done."
           }
         ]
       },
@@ -1235,7 +1236,7 @@
             "spell_id": 450427,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_palmstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574573.jpg",
             "desc": "Increases your Physical damage done by 5% and Avoidance increased by 2%."
           }
         ]
@@ -1259,7 +1260,7 @@
             "spell_id": 449582,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ridethewind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381298.jpg",
             "desc": "Roll causes you to become lighter than air, allowing you to double jump to dash forward a short distance once within 5 sec, but the cooldown of Roll is increased by 2 sec."
           }
         ]
@@ -1284,7 +1285,7 @@
             "spell_id": 450569,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "You gain a bonus effect based on your current health.\r\n\r\nAbove 90% health: Movement speed increased by 5%. This bonus stacks with similar effects.\r\n\r\nBetween 90% and 35% health: Damage taken reduced by 5%.\r\n\r\nBelow 35% health: Healing received increased by 10%."
           }
         ]
@@ -1299,9 +1300,9 @@
         "serial_order": 136,
         "req_points": 23,
         "prereq_node_ids": [
-          101177,
+          101171,
           101175,
-          101171
+          101177
         ],
         "entries": [
           {
@@ -1310,7 +1311,7 @@
             "spell_id": 394110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "After you use Transcendence: Transfer, you can use Transcendence: Transfer again within 10 sec, ignoring its cooldown."
           },
           {
@@ -1319,7 +1320,7 @@
             "spell_id": 434774,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Transcendence now tethers your spirit onto an ally for 1 hour. Use Transcendence: Transfer to teleport to your ally's location."
           }
         ]
@@ -1334,8 +1335,8 @@
         "serial_order": 138,
         "req_points": 23,
         "prereq_node_ids": [
-          101179,
-          101177
+          101177,
+          101179
         ],
         "entries": [
           {
@@ -1344,7 +1345,7 @@
             "spell_id": 394123,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death's cooldown is reduced by 90 sec."
           }
         ]
@@ -1368,7 +1369,7 @@
             "spell_id": 450154,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_yulonsgift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381301.jpg",
             "desc": "Your heightened reflexes allow you to react swiftly to the presence of enemies, causing you to quickly lunge to the nearest enemy in front of you within 10 yards after you Roll."
           }
         ]
@@ -1392,7 +1393,7 @@
             "spell_id": 113656,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_fistoffury.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627606.jpg",
             "desc": "Pummels all targets in front of you, dealing 456 Physical damage to your primary target and 274 damage to all other enemies over 3.6 sec. Deals reduced damage beyond 5 targets. Can be channeled while moving."
           }
         ]
@@ -1416,7 +1417,7 @@
             "spell_id": 451294,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_leather_raidmonk_n_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/903032.jpg",
             "desc": "Fists of Fury's damage is increased by 100% of your haste and Fists of Fury does 10% more damage each time it deals damage, resetting when Fists of Fury ends.\r\n\r\nYour auto attack speed is increased by 60% for 8 sec after Fists of Fury ends."
           }
         ]
@@ -1440,8 +1441,8 @@
             "spell_id": 121817,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_expelharm.jpg",
-            "desc": "While out of combat, your Chi balances to 2 instead of depleting to empty.\r\n\r\nEvery 15 sec, your next Tiger Palm also casts Expel Harm.\r\n\r\n Expel Harm\r\nExpel negative chi from your body, healing for 454 and dealing 10% of the amount healed as Nature damage to an enemy within 20 yards."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627486.jpg",
+            "desc": "While out of combat, your Chi balances to 2 instead of depleting to empty.\r\n\r\nYour stamina is increased by 5% and every 15 sec, your next Tiger Palm also casts Expel Harm.\r\n\r\n Expel Harm\r\nExpel negative chi from your body, healing for 447 and dealing 10% of the amount healed as Nature damage to an enemy within 20 yards."
           }
         ]
       },
@@ -1464,7 +1465,7 @@
             "spell_id": 261917,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roundhousekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574575.jpg",
             "desc": "Blackout Kick reduces the cooldown of Rising Sun Kick and Fists of Fury by 1.0 sec."
           }
         ]
@@ -1488,7 +1489,7 @@
             "spell_id": 388856,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerpalm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606551.jpg",
             "desc": "Tiger Palm damage increased by 50%."
           }
         ]
@@ -1512,7 +1513,7 @@
             "spell_id": 458623,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132267.jpg",
             "desc": "Critical Strike chance increased by 2%. This effect is increased by 100% while Xuen, the White Tiger is active."
           }
         ]
@@ -1536,7 +1537,7 @@
             "spell_id": 391383,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roundhousekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574575.jpg",
             "desc": "Blackout Kick critical strike chance increased by 10% and critical damage increased by 18%."
           }
         ]
@@ -1560,7 +1561,7 @@
             "spell_id": 115396,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ascension.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629482.jpg",
             "desc": "Increases your maximum Chi by 1, maximum Energy by 20, and your Energy regeneration by 10%."
           }
         ]
@@ -1575,8 +1576,8 @@
         "serial_order": 19,
         "req_points": 0,
         "prereq_node_ids": [
-          101049,
-          101035
+          101035,
+          101049
         ],
         "entries": [
           {
@@ -1585,8 +1586,8 @@
             "spell_id": 451823,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg",
-            "desc": "Your auto attacks have a 30% chance to instead kick your target dealing 130 Physical damage. Damage increased while using a two-handed weapon."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574577.jpg",
+            "desc": "Your auto attacks have a 30% chance to instead kick your target dealing 203 Physical damage. Damage increased while using a two-handed weapon."
           }
         ]
       },
@@ -1609,8 +1610,8 @@
             "spell_id": 116645,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/passive_monk_teachingsofmonastery.jpg",
-            "desc": "Tiger Palm causes your next Blackout Kick to strike an additional time dealing 29 Physical damage, stacking up to 4.\r\n\r\nBlackout Kick has a 12% chance to reset the remaining cooldown on Rising Sun Kick."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611422.jpg",
+            "desc": "Tiger Palm causes your next Blackout Kick to strike an additional time dealing 30 Physical damage, stacking up to 4.\r\n\r\nBlackout Kick has a 12% chance to reset the remaining cooldown on Rising Sun Kick."
           }
         ]
       },
@@ -1634,7 +1635,7 @@
             "spell_id": 392958,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
             "desc": "Rising Sun Kick has a chance equal to 100% of your haste to trigger a second time, dealing 17 Physical damage and restoring 1 Chi."
           }
         ]
@@ -1658,7 +1659,7 @@
             "spell_id": 388848,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_cranekick_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606543.jpg",
             "desc": "Spinning Crane Kick damage increased by 15% and its radius is increased by 15%."
           }
         ]
@@ -1682,7 +1683,7 @@
             "spell_id": 391330,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "The cooldown of Touch of Death is reduced by 45 sec.\r\n\r\nTouch of Death deals an additional 15% damage."
           }
         ]
@@ -1697,8 +1698,8 @@
         "serial_order": 161,
         "req_points": 8,
         "prereq_node_ids": [
-          101055,
-          101054
+          101054,
+          101055
         ],
         "entries": [
           {
@@ -1707,7 +1708,7 @@
             "spell_id": 388849,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_risingsunkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642415.jpg",
             "desc": "Rising Sun Kick damage increased by 15% and critical strike damage increased by 10%."
           }
         ]
@@ -1731,7 +1732,7 @@
             "spell_id": 1249625,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_monk_weaponsoforder.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035314.jpg",
             "desc": "Chi costs are reduced by 1 and Blackout Kick reduces the cooldown of affected abilities by an additional 1 sec for 15 sec.\r\n\r\nActivating Zenith resets the remaining cooldown on Rising Sun Kick."
           }
         ]
@@ -1756,7 +1757,7 @@
             "spell_id": 196740,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_palmstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574573.jpg",
             "desc": "Each successive attack that triggers Combo Strikes in a row grants 1% increased damage, stacking up to 5 times."
           }
         ]
@@ -1780,7 +1781,7 @@
             "spell_id": 451485,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_artifactmonkeyking_d_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1267399.jpg",
             "desc": "The cooldown of Rising Sun Kick is reduced by 1.0 sec and the damage of Blackout Kick is increased by 12%."
           }
         ]
@@ -1804,8 +1805,8 @@
             "spell_id": 392979,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
-            "desc": "Spinning Crane Kick detonates into a Chi Explosion, dealing 63 Nature damage to all enemies within 8 yards, reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
+            "desc": "Spinning Crane Kick detonates into a Chi Explosion, dealing 122 Nature damage to all enemies within 8 yards, reduced beyond 5 targets."
           }
         ]
       },
@@ -1820,8 +1821,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           101061,
-          101211,
-          101205
+          101205,
+          101211
         ],
         "entries": [
           {
@@ -1830,7 +1831,7 @@
             "spell_id": 1248749,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029595.jpg",
             "desc": "You gain 10% more Haste from all sources of Haste."
           },
           {
@@ -1839,7 +1840,7 @@
             "spell_id": 1248747,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fistofthewhitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2065583.jpg",
             "desc": "The damage of Fists of Fury is increased by 20%."
           }
         ]
@@ -1864,7 +1865,7 @@
             "spell_id": 391370,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_unrelentingassault.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236317.jpg",
             "desc": "The duration of Zenith is extended by 5 sec."
           },
           {
@@ -1873,7 +1874,7 @@
             "spell_id": 280197,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_giftofthewild.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136038.jpg",
             "desc": "The cooldown of Zenith is reduced by 20 sec."
           }
         ]
@@ -1898,7 +1899,7 @@
             "spell_id": 1249832,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_spherediscord.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5094558.jpg",
             "desc": "During Zenith, Blackout Kick generates 1 Chi."
           }
         ]
@@ -1913,9 +1914,9 @@
         "serial_order": 171,
         "req_points": 8,
         "prereq_node_ids": [
-          101216,
           101038,
-          101039
+          101039,
+          101216
         ],
         "entries": [
           {
@@ -1924,7 +1925,7 @@
             "spell_id": 137384,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/pandarenracial_bouncy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/572033.jpg",
             "desc": "You have a 8% chance when you Tiger Palm to cause your next Blackout Kick to cost no Chi within 15 sec."
           }
         ]
@@ -1939,8 +1940,8 @@
         "serial_order": 23,
         "req_points": 8,
         "prereq_node_ids": [
-          101057,
-          101050
+          101050,
+          101057
         ],
         "entries": [
           {
@@ -1949,7 +1950,7 @@
             "spell_id": 325201,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_cranekick_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606543.jpg",
             "desc": "Spending Chi has a chance to make your next Spinning Crane Kick cost no Chi."
           }
         ]
@@ -1964,9 +1965,9 @@
         "serial_order": 25,
         "req_points": 8,
         "prereq_node_ids": [
-          101057,
           101052,
-          101052
+          101052,
+          101057
         ],
         "entries": [
           {
@@ -1975,7 +1976,7 @@
             "spell_id": 392982,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roundhousekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574575.jpg",
             "desc": "Blackout Kick damage increased by 5% and strikes an additional 2 targets at 80% effectiveness."
           }
         ]
@@ -1999,7 +2000,7 @@
             "spell_id": 392983,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_hand_1h_artifactskywall_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1282595.jpg",
             "desc": "Strike with both fists at all enemies in front of you, dealing 529 Physical damage and reducing movement speed by 50% for 6 sec. Deals reduced damage to secondary targets."
           },
           {
@@ -2008,8 +2009,8 @@
             "spell_id": 152175,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_hurricanestrike.jpg",
-            "desc": "Performs a devastating whirling upward strike, dealing 256 damage to all nearby enemies and an additional 157 damage to the first target struck. Damage reduced beyond 5 targets.\r\n\r\nOnly usable while both Fists of Fury and Rising Sun Kick are on cooldown."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988194.jpg",
+            "desc": "Performs a devastating whirling upward strike, dealing 336 damage to all nearby enemies and an additional 157 damage to the first target struck. Damage reduced beyond 5 targets.\r\n\r\nOnly usable while both Fists of Fury and Rising Sun Kick are on cooldown."
           }
         ]
       },
@@ -2032,7 +2033,7 @@
             "spell_id": 451498,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1500803.jpg",
             "desc": "When you consume Blackout Kick!, you have a 100% chance to generate 1 Chi."
           }
         ]
@@ -2056,7 +2057,7 @@
             "spell_id": 397768,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jasmineforcetea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608939.jpg",
             "desc": "Increases maximum Energy by 30. Tiger Palm's Energy cost reduced by 5."
           }
         ]
@@ -2080,7 +2081,7 @@
             "spell_id": 451515,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_sparring.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615342.jpg",
             "desc": "You have a 100% chance to gain Blackout Kick! after consuming Dance of Chi-Ji."
           }
         ]
@@ -2095,8 +2096,8 @@
         "serial_order": 169,
         "req_points": 20,
         "prereq_node_ids": [
-          101062,
-          101060
+          101060,
+          101062
         ],
         "entries": [
           {
@@ -2105,7 +2106,7 @@
             "spell_id": 1272415,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_suncrown_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/840662.jpg",
             "desc": "Rising Sun Kick gains 40% additional effectiveness from Mastery: Combo Strikes."
           }
         ]
@@ -2129,7 +2130,7 @@
             "spell_id": 451576,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_four_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029585.jpg",
             "desc": "Strike of the Windlord and Whirling Dragon Punch have their cooldowns reduced by 5 sec and their damage is increased by 20%."
           }
         ]
@@ -2153,7 +2154,7 @@
             "spell_id": 451524,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Strike of the Windlord and Whirling Dragon Punch have a 100% chance to activate Dance of Chi-Ji."
           },
           {
@@ -2162,7 +2163,7 @@
             "spell_id": 1250042,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_cranekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574569.jpg",
             "desc": "Casting Strike of the Windlord or Whirling Dragon Punch grants Blackout Kick!."
           }
         ]
@@ -2187,7 +2188,7 @@
             "spell_id": 1272175,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Your magical damage is increased by 8%."
           }
         ]
@@ -2202,8 +2203,8 @@
         "serial_order": 165,
         "req_points": 20,
         "prereq_node_ids": [
-          101214,
           101056,
+          101214,
           101215
         ],
         "entries": [
@@ -2213,7 +2214,7 @@
             "spell_id": 454969,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_goatmountwhite.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/656322.jpg",
             "desc": "Tiger Palm's chance to activate Blackout Kick! is increased by 75% and Tiger Palm's damage is increased by 30%."
           }
         ]
@@ -2237,7 +2238,7 @@
             "spell_id": 1250566,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_monk_rushingwindkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439207.jpg",
             "desc": "After consuming Blackout Kick!, Rising Sun Kick has a 60% chance to become Rushing Wind Kick.\r\n\r\nRushing Wind Kick:\r\nKick up a powerful gust of wind, dealing 62 Nature damage in a 25 yd cone to enemies in front of you, split evenly among them. Damage is increased by 6% for each target hit, up to 30%."
           }
         ]
@@ -2252,9 +2253,9 @@
         "serial_order": 166,
         "req_points": 20,
         "prereq_node_ids": [
-          101213,
           101041,
-          101059
+          101059,
+          101213
         ],
         "entries": [
           {
@@ -2263,7 +2264,7 @@
             "spell_id": 392993,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
             "desc": "Rising Sun Kick critical strikes reduce the cooldown of Fists of Fury by 4 sec.\r\n\r\nSpinning Crane Kick reduces the cooldown of Fists of Fury by 0.5 sec for each unique target struck, up to 2.5 sec.\r\n\r\nThe critical strike chance of Rising Sun Kick is increased by 20%."
           }
         ]
@@ -2287,7 +2288,7 @@
             "spell_id": 392985,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_hand_1h_artifactskywall_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1282595.jpg",
             "desc": "Strike of the Windlord and Whirling Dragon Punch grant you 4 stacks of Thunderfist and an additional stack for each additional enemy struck. \r\n\r\nThunderfist discharges upon melee strikes, dealing 56 Nature damage."
           }
         ]
@@ -2311,8 +2312,8 @@
             "spell_id": 1272678,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_tradeskillitem_sorcererswind_tong.jpg",
-            "desc": "Your damage during Zenith is increased by 10%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1020384.jpg",
+            "desc": "Your damage during Zenith is increased by 5%."
           }
         ]
       },
@@ -2326,8 +2327,8 @@
         "serial_order": 168,
         "req_points": 20,
         "prereq_node_ids": [
-          101203,
-          101046
+          101046,
+          101203
         ],
         "entries": [
           {
@@ -2336,7 +2337,7 @@
             "spell_id": 451529,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glove_leather_pvpmonk_f_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/659159.jpg",
             "desc": "Strike of the Windlord and Whirling Dragon Punch grant 4 stacks of Teachings of the Monastery.\r\n\r\nTeachings of the Monastery can now stack up to 8 times."
           }
         ]
@@ -2351,8 +2352,8 @@
         "serial_order": 213,
         "req_points": 20,
         "prereq_node_ids": [
-          101209,
-          101046
+          101046,
+          101209
         ],
         "entries": [
           {
@@ -2361,7 +2362,7 @@
             "spell_id": 1217413,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind_wall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029596.jpg",
             "desc": "Envelop yourself in razor-sharp winds, then lunge forward dealing 156 Nature damage to enemies in your path. Damage reduced beyond 5 enemies.\r\n\r\nHold to increase lunge distance."
           }
         ]
@@ -2376,8 +2377,8 @@
         "serial_order": 9,
         "req_points": 20,
         "prereq_node_ids": [
-          101214,
-          101209
+          101209,
+          101214
         ],
         "entries": [
           {
@@ -2386,7 +2387,7 @@
             "spell_id": 457974,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_monk_jadefirestomp.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035313.jpg",
             "desc": "At the end of your Fists of Fury channel, you release a Jadefire Stomp, dealing 35 damage to 5 enemies in front of you and increasing your movement speed by 20% for 3 sec."
           }
         ]
@@ -2410,7 +2411,7 @@
             "spell_id": 1248704,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_kick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712971.jpg",
             "desc": "Rising Sun Kick's critical strike chance is increased by 4% for each nearby enemy, up to 5 enemies.\r\n\r\n10% of Rising Sun Kick's damage splashes onto nearby enemies. Damage is reduced beyond 5 targets."
           }
         ]
@@ -2434,7 +2435,7 @@
             "spell_id": 1250041,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_serenity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988197.jpg",
             "desc": "Fists of Fury's Chi cost is reduced by 1, but its damage is reduced by 10%."
           }
         ]
@@ -2460,7 +2461,7 @@
             "spell_id": 452137,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
             "desc": "Your spells and abilities have a chance to activate Flurry of Xuen, unleashing a barrage of deadly swipes to deal 192 Physical damage in a 10 yd cone, damage reduced beyond 5 targets.\r\n\r\nInvoking Xuen, the White Tiger activates Flurry of Xuen."
           }
         ]
@@ -2475,8 +2476,8 @@
         "serial_order": 164,
         "req_points": 20,
         "prereq_node_ids": [
-          101212,
-          101206
+          101206,
+          101212
         ],
         "entries": [
           {
@@ -2485,7 +2486,7 @@
             "spell_id": 1272685,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
             "desc": "Your melee attack speed is increased by 30%. This bonus is increased to 60% during Zenith."
           }
         ]
@@ -2509,7 +2510,7 @@
             "spell_id": 1248833,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_tradeskillitem_sorcererswind_tong.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1020384.jpg",
             "desc": "Slicing Winds now generates 1 Chi when cast."
           },
           {
@@ -2518,7 +2519,7 @@
             "spell_id": 1248837,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_galewinds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236154.jpg",
             "desc": "Slicing Winds now costs 2 Chi to cast, but its damage is increased by 40%."
           }
         ]
@@ -2542,7 +2543,7 @@
             "spell_id": 392994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_jadeforest.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/617824.jpg",
             "desc": "Increases the damage of Jadefire Stomp by 10% per target hit by that damage, up to a maximum of 50% additional damage."
           },
           {
@@ -2551,7 +2552,7 @@
             "spell_id": 451573,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortuneturned.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381296.jpg",
             "desc": "Jadefire Stomp now strikes 1 target, but deals 300% increased damage and healing."
           }
         ]
@@ -2573,7 +2574,7 @@
             "spell_id": 1261703,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_monk_tigereyebrew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514187.jpg",
             "desc": "Every 3 Chi spent generates Tigereye Brew. Zenith consumes up to 20 Tigereye Brew stacks to increase your critical strike chance for its duration by 1% per stack.\r\n\r\nGenerates quickly up to 10 stacks while out of combat and may generate up to a maximum of 30 stacks."
           }
         ]
@@ -2600,7 +2601,7 @@
               "spell_id": 442719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
               "desc": ""
             },
             {
@@ -2609,7 +2610,7 @@
               "spell_id": 443625,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelcrafting_jadeserpent.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237237.jpg",
               "desc": "Rising Sun Kick damage increased by 15%."
             }
           ]
@@ -2634,7 +2635,7 @@
               "spell_id": 1273154,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
               "desc": "Celestial Conduit's healing and damage is increased by 100% when striking a single target.\r\n\r\nEach addtional target reduces this bonus by 20%."
             }
           ]
@@ -2659,7 +2660,7 @@
               "spell_id": 443571,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_explorer_trinket_1compass_color2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4635197.jpg",
               "desc": "You switch between alignments every 8 sec, increasing a corresponding secondary stat by 2%.\r\n\r\nCrane Stance:\r\nHaste\r\n\r\nTiger Stance:\r\nCritical Strike\r\n\r\nOx Stance:\r\nVersatility\r\n\r\nSerpent Stance: \r\nMastery"
             }
           ]
@@ -2674,8 +2675,8 @@
           "serial_order": 192,
           "req_points": 0,
           "prereq_node_ids": [
-            110067,
             101243,
+            110067,
             110067
           ],
           "entries": [
@@ -2685,7 +2686,7 @@
               "spell_id": 442743,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
               "desc": ""
             },
             {
@@ -2694,7 +2695,7 @@
               "spell_id": 442687,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
               "desc": "Teachings of the Monastery has a 15% chance to refund a charge when consumed. \r\n\r\nThe damage of Tiger Palm is increased by 10%."
             }
           ]
@@ -2720,7 +2721,7 @@
               "spell_id": 443566,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_leather_raidmonkemerald_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5210383.jpg",
               "desc": "Your movement speed is increased by 75% during Celestial Conduit and by 15% for 3 sec after being assisted by any Celestial."
             }
           ]
@@ -2745,7 +2746,7 @@
               "spell_id": 442747,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": "Fortifying Brew grants you an absorb shield for 25% of your maximum health."
             },
             {
@@ -2754,7 +2755,7 @@
               "spell_id": 443059,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jadeserpentbreath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988195.jpg",
               "desc": "You heal for 10% of your maximum health instantly when you activate Celestial Conduit and receive 15% less damage for its duration. \r\n\r\nThis effect lingers for an additional 8 sec after Celestial Conduit ends."
             }
           ]
@@ -2769,15 +2770,15 @@
           "serial_order": 195,
           "req_points": 0,
           "prereq_node_ids": [
-            109700,
             101235,
+            101235,
+            101238,
+            101238,
+            101238,
             101240,
-            101238,
-            101238,
             109700,
-            101238,
-            110220,
-            101235
+            109700,
+            110220
           ],
           "entries": [
             {
@@ -2786,7 +2787,7 @@
               "spell_id": 443589,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_prideofthetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/606548.jpg",
               "desc": "Celestial Conduit can be recast once during its duration to call upon all of the August Celestials to assist you at 200% effectiveness.\r\n\r\nUnity Within is automatically cast when Celestial Conduit ends if not used before expiration."
             }
           ]
@@ -2810,7 +2811,7 @@
               "spell_id": 1262756,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_summonoxstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/627607.jpg",
               "desc": "Strength of the Black Ox's effect is 400% more effective on your primary target."
             }
           ]
@@ -2825,9 +2826,9 @@
           "serial_order": 197,
           "req_points": 0,
           "prereq_node_ids": [
+            101243,
             110067,
-            110067,
-            101243
+            110067
           ],
           "entries": [
             {
@@ -2836,7 +2837,7 @@
               "spell_id": 443087,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summontigerstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620832.jpg",
               "desc": "Xuen claws your target for 118 Physical damage, healing a nearby ally for 100% of the damage done.\r\n\r\nInvoking a celestial guarantees your next cast activates this effect."
             }
           ]
@@ -2858,7 +2859,7 @@
               "spell_id": 123904,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summontigerstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620832.jpg",
               "desc": "Summons an effigy of Xuen, the White Tiger for 20 sec. Xuen attacks your primary target, and strikes 3 enemies within 10 yards every 0.9 sec with Tiger Lightning for 9 Nature damage."
             }
           ]
@@ -2883,7 +2884,7 @@
               "spell_id": 1262672,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_flyingdragonkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/606545.jpg",
               "desc": "Heart of the Jade Serpent increases your haste by 10% while active."
             }
           ]
@@ -2898,8 +2899,8 @@
           "serial_order": 228,
           "req_points": 0,
           "prereq_node_ids": [
-            110067,
-            101243
+            101243,
+            110067
           ],
           "entries": [
             {
@@ -2908,7 +2909,7 @@
               "spell_id": 443294,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
               "desc": "upon Yu'lon to increase the cooldown recovery rate of  by 75% for ."
             }
           ]
@@ -2930,8 +2931,8 @@
               "spell_id": 443028,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg",
-              "desc": "The August Celestials empower you, causing you to radiate 384 Nature damage onto enemies and 20,692 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927619.jpg",
+              "desc": "The August Celestials empower you, causing you to radiate 288 Nature damage onto enemies and 20,872 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
             }
           ]
         },
@@ -2956,7 +2957,7 @@
               "spell_id": 443110,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": ""
             }
           ]
@@ -2981,7 +2982,7 @@
               "spell_id": 1262667,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_celestialserpentmount_jade.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6795069.jpg",
               "desc": "Vivify and Sheilun's Gift have a chance to trigger Heart of the Jade Serpent for 4 sec at 100% effectiveness."
             }
           ]
@@ -3005,8 +3006,8 @@
               "spell_id": 1248989,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg",
-              "desc": "After Invoking Xuen, the White Tiger you may cast Celestial Conduit within 1 min.\r\n\r\n Celestial Conduit:\r\nThe August Celestials empower you, causing you to radiate 380 Nature damage onto enemies and 20,386 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927619.jpg",
+              "desc": "After Invoking Xuen, the White Tiger you may cast Celestial Conduit within 1 min.\r\n\r\n Celestial Conduit:\r\nThe August Celestials empower you, causing you to radiate 291 Nature damage onto enemies and 20,911 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
             }
           ]
         },
@@ -3029,7 +3030,7 @@
               "spell_id": 442719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
               "desc": ""
             },
             {
@@ -3038,7 +3039,7 @@
               "spell_id": 392986,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_netherbond.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1450144.jpg",
               "desc": "Invoke Xuen, the White Tiger's damage is increased by 30% and its cooldown is reduced by 30 sec."
             }
           ]
@@ -3064,7 +3065,7 @@
               "spell_id": 450993,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_masterofsubtlety.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132299.jpg",
               "desc": "Blackout Kick deals an additional 30% critical damage."
             }
           ]
@@ -3088,7 +3089,7 @@
               "spell_id": 450991,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_whirlwind.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132369.jpg",
               "desc": "When your health drops below 50%, summon Whirling Steel, increasing your parry chance and avoidance by 15% for 6 sec.\r\n\r\nThis effect can not occur more than once every 180 sec."
             },
             {
@@ -3097,7 +3098,7 @@
               "spell_id": 450992,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_domeofmist.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381295.jpg",
               "desc": "When you dodge or parry an attack, reduce all damage taken by 10% for the next 6 sec."
             }
           ]
@@ -3121,7 +3122,7 @@
               "spell_id": 450990,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jab.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574572.jpg",
               "desc": "Your attacks penetrate 12% armor."
             }
           ]
@@ -3145,7 +3146,7 @@
               "spell_id": 450979,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_pandarenmonk_c_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839611.jpg",
               "desc": "Flurry Strikes have 15% additional chance to critically strike."
             },
             {
@@ -3154,7 +3155,7 @@
               "spell_id": 450982,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_powerstrikes.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/629484.jpg",
               "desc": "Enemies who die within 10 sec of being damaged by a Flurry Strike explode, dealing 35 physical damage to uncontrolled enemies within 8 yds."
             }
           ]
@@ -3176,7 +3177,7 @@
               "spell_id": 450615,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_shadopanmonk_flurrystrikes.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927648.jpg",
               "desc": "Your auto attacks have a chance to generate 1-2 Flurry Charges. When you cast Keg Smash, unleash all Flurry Charges, dealing 21 Physical damage per charge."
             }
           ]
@@ -3200,7 +3201,7 @@
               "spell_id": 450987,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
               "desc": "Haste increased by 5%."
             }
           ]
@@ -3224,7 +3225,7 @@
               "spell_id": 450988,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": "Auto attack critical strikes generate double the amount of Flurry Charges.\r\n\r\n\r\nKeg Smash damage increased by 35%."
             }
           ]
@@ -3248,7 +3249,7 @@
               "spell_id": 450989,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fistofthewhitetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2065583.jpg",
               "desc": "Energy spenders deal an additional 20% damage.\r\nThe cooldown of Invoke Niuzao, the Black Ox is reduced by 25 sec."
             }
           ]
@@ -3263,10 +3264,10 @@
           "serial_order": 207,
           "req_points": 0,
           "prereq_node_ids": [
-            109699,
             101244,
+            101251,
             101253,
-            101251
+            109699
           ],
           "entries": [
             {
@@ -3275,7 +3276,7 @@
               "spell_id": 1272821,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_legendary_sigilofwisdom.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/656542.jpg",
               "desc": "Invoke Niuzao, the Black Ox causes Breath of Fire to launch 3 Flurry Strikes."
             }
           ]
@@ -3299,7 +3300,7 @@
               "spell_id": 450986,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_legionpvp6tier1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1713482.jpg",
               "desc": "Your agility is increased by 4%."
             }
           ]
@@ -3323,7 +3324,7 @@
               "spell_id": 1272844,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roll.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574574.jpg",
               "desc": "The cooldown of Roll is decreased by 10%."
             },
             {
@@ -3332,7 +3333,7 @@
               "spell_id": 1272849,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/crest_monk.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1362366.jpg",
               "desc": "Movement speed is increased by 50% for the first 8 sec of combat."
             }
           ]
@@ -3356,7 +3357,7 @@
               "spell_id": 1262612,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132851.jpg",
               "desc": "Flurry Strikes deal 18 Nature damage to all enemies within 6 yds, reduced beyond 8 targets."
             }
           ]
@@ -3380,7 +3381,7 @@
               "spell_id": 1262603,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_sparring.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615342.jpg",
               "desc": "Activating Invoke Niuzao, the Black Ox instantly grants 10 stacks of Flurry Strikes that trigger on your next attack at 70% effectiveness."
             }
           ]
@@ -3404,7 +3405,7 @@
               "spell_id": 1262610,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/misc_legionfall_monk.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1603009.jpg",
               "desc": "Invoke Niuzao, the Black Ox's stomp damage increased by 20%."
             }
           ]

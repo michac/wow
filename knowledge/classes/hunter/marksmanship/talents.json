@@ -4,8 +4,9 @@
   "spec": "marksmanship",
   "spec_id": 254,
   "tree_id": 774,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 210,
   "granted_serials": [
@@ -45,7 +46,7 @@
             "spell_id": 385539,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_galewinds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236154.jpg",
             "desc": "Exhilaration now also heals you for an additional 12.0% of your maximum health over 8 sec."
           }
         ]
@@ -67,7 +68,7 @@
             "spell_id": 264735,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_spiritarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136094.jpg",
             "desc": "Reduces all damage you and your pet take by 30% for 6 sec."
           }
         ]
@@ -89,7 +90,7 @@
             "spell_id": 109215,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_posthaste.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461119.jpg",
             "desc": "Disengage also frees you from all movement impairing effects and increases your movement speed by 50% for 4 sec."
           }
         ]
@@ -113,7 +114,7 @@
             "spell_id": 270581,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_onewithnature.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461117.jpg",
             "desc": "Exhilaration's cooldown is reduced by 30 sec."
           }
         ]
@@ -137,7 +138,7 @@
             "spell_id": 459450,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_plunderarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1398087.jpg",
             "desc": "Survival of the Fittest gains an additional charge."
           }
         ]
@@ -161,7 +162,7 @@
             "spell_id": 384799,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_burstofspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538536.jpg",
             "desc": "Damage taken from area of effect attacks reduced by 5%."
           }
         ]
@@ -185,7 +186,7 @@
             "spell_id": 343242,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_mendpet.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132179.jpg",
             "desc": "Mend Pet heals for an additional 25% of your pet's health over its duration, and has a 25% chance to dispel a magic effect each time it heals your pet."
           }
         ]
@@ -200,8 +201,8 @@
         "serial_order": 192,
         "req_points": 0,
         "prereq_node_ids": [
-          102406,
-          102401
+          102401,
+          102406
         ],
         "entries": [
           {
@@ -210,7 +211,7 @@
             "spell_id": 1268871,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_combatexperience.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132168.jpg",
             "desc": "Your Agility is increased by 3%."
           }
         ]
@@ -225,8 +226,8 @@
         "serial_order": 170,
         "req_points": 0,
         "prereq_node_ids": [
-          102423,
-          102406
+          102406,
+          102423
         ],
         "entries": [
           {
@@ -235,7 +236,7 @@
             "spell_id": 1258407,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_jungletiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132242.jpg",
             "desc": "The cooldown of Aspect of the Cheetah is reduced by 30 sec."
           }
         ]
@@ -259,7 +260,7 @@
             "spell_id": 5116,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_stun.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135860.jpg",
             "desc": "Dazes the target, slowing movement speed by 50% for 6 sec."
           }
         ]
@@ -274,8 +275,8 @@
         "serial_order": 88,
         "req_points": 0,
         "prereq_node_ids": [
-          110157,
-          102383
+          102383,
+          110157
         ],
         "entries": [
           {
@@ -284,7 +285,7 @@
             "spell_id": 1267003,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_hunter_rupturingblow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439200.jpg",
             "desc": "Your auto shot damage is increased by 25%."
           }
         ]
@@ -309,7 +310,7 @@
             "spell_id": 147362,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ammo_arrow_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/249170.jpg",
             "desc": "Interrupts spellcasting, preventing any spell in that school from being cast for 5 sec."
           }
         ]
@@ -324,8 +325,8 @@
         "serial_order": 91,
         "req_points": 0,
         "prereq_node_ids": [
-          109485,
-          102407
+          102407,
+          109485
         ],
         "entries": [
           {
@@ -334,7 +335,7 @@
             "spell_id": 459502,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135124.jpg",
             "desc": "You gain 2% more critical strike from critical strike sources."
           }
         ]
@@ -358,7 +359,7 @@
             "spell_id": 19801,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_drowsy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136020.jpg",
             "desc": "Removes 1 Enrage and 1 Magic effect from an enemy target."
           }
         ]
@@ -373,8 +374,8 @@
         "serial_order": 103,
         "req_points": 8,
         "prereq_node_ids": [
-          102402,
-          102380
+          102380,
+          102402
         ],
         "entries": [
           {
@@ -383,7 +384,7 @@
             "spell_id": 378002,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_displacement.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132171.jpg",
             "desc": "Movement speed increased by 4%."
           }
         ]
@@ -407,7 +408,7 @@
             "spell_id": 343244,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/hunter_pvp_vipersting.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1412208.jpg",
             "desc": "When Counter Shot interrupts a cast, gain 30 Focus."
           }
         ]
@@ -422,8 +423,8 @@
         "serial_order": 169,
         "req_points": 8,
         "prereq_node_ids": [
-          102402,
-          102384
+          102384,
+          102402
         ],
         "entries": [
           {
@@ -432,7 +433,7 @@
             "spell_id": 1258486,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_feigndeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132293.jpg",
             "desc": "The cooldown of Feign Death is reduced by 5 sec."
           }
         ]
@@ -456,7 +457,7 @@
             "spell_id": 34477,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_misdirection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132180.jpg",
             "desc": "Misdirects all threat you cause to the targeted party or raid member, beginning with your next attack within 30 sec and lasting for 8 sec."
           }
         ]
@@ -480,7 +481,7 @@
             "spell_id": 459983,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_kodo_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132245.jpg",
             "desc": "Tranquilizing Shot removes 1 additional Magic effect from up to 2 nearby targets."
           },
           {
@@ -489,7 +490,7 @@
             "spell_id": 459991,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_pet_devilsaur.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236192.jpg",
             "desc": "If Tranquilizing Shot removes only an Enrage effect, its cooldown is reduced by 5 sec."
           }
         ]
@@ -514,7 +515,7 @@
             "spell_id": 459506,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievment_raid_houroftwilight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574795.jpg",
             "desc": "Flare's radius is increased by 50%."
           }
         ]
@@ -529,8 +530,8 @@
         "serial_order": 99,
         "req_points": 8,
         "prereq_node_ids": [
-          102404,
-          102395
+          102395,
+          102404
         ],
         "entries": [
           {
@@ -539,7 +540,7 @@
             "spell_id": 459534,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_engineering2_pvpflaregun_color1.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4624647.jpg",
             "desc": "Haste increased by 2%."
           }
         ]
@@ -563,7 +564,7 @@
             "spell_id": 187698,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_yorsahj_bloodboil_black.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/576309.jpg",
             "desc": "Hurls a tar trap to the target location that creates a 8 yd radius pool of tar around itself for 30 sec when the first enemy approaches. All enemies have 50% reduced movement speed while in the area of effect. Limit 1. Trap will exist for 1 min."
           },
           {
@@ -572,7 +573,7 @@
             "spell_id": 1513,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_cower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132118.jpg",
             "desc": "Scares a beast, causing it to run in fear for up to 20 sec.  Damage caused may interrupt the effect.  Only one beast can be feared at a time."
           }
         ]
@@ -597,7 +598,7 @@
             "spell_id": 1258402,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_druid_lifetreading.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439195.jpg",
             "desc": "Your maximum health is increased by 5%."
           }
         ]
@@ -622,7 +623,7 @@
             "spell_id": 199483,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_camouflage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461113.jpg",
             "desc": "You and your pet blend into the surroundings and gain stealth for 1 min. While camouflaged, you will heal for 2% of maximum health every 1 sec."
           }
         ]
@@ -646,7 +647,7 @@
             "spell_id": 459546,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_seal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132311.jpg",
             "desc": "When Misdirection targets your pet, it reduces the damage they take by 50% for 5 sec.\r\n\r\nThe cooldown of Misdirection is reduced by 5 sec."
           }
         ]
@@ -662,8 +663,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           102396,
-          102425,
-          102415
+          102415,
+          102425
         ],
         "entries": [
           {
@@ -672,7 +673,7 @@
             "spell_id": 1258485,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_pet_turtle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132199.jpg",
             "desc": "The cooldown of Aspect of the Turtle is reduced by 30 sec."
           }
         ]
@@ -687,9 +688,9 @@
         "serial_order": 94,
         "req_points": 8,
         "prereq_node_ids": [
-          109487,
+          102393,
           102396,
-          102393
+          109487
         ],
         "entries": [
           {
@@ -698,7 +699,7 @@
             "spell_id": 459542,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_quiver_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134403.jpg",
             "desc": "Kill Command deals 10% increased damage."
           }
         ]
@@ -713,9 +714,9 @@
         "serial_order": 168,
         "req_points": 8,
         "prereq_node_ids": [
-          110156,
+          102412,
           109487,
-          102412
+          110156
         ],
         "entries": [
           {
@@ -724,7 +725,7 @@
             "spell_id": 459455,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sprint.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132307.jpg",
             "desc": "You cannot be slowed below 80% of your normal movement speed while Aspect of the Cheetah is active."
           }
         ]
@@ -748,7 +749,7 @@
             "spell_id": 1267218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cape_special_turtleshell_c_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6361205.jpg",
             "desc": "Damage taken during Aspect of the Turtle is reduced by an additional 20%."
           }
         ]
@@ -772,7 +773,7 @@
             "spell_id": 474421,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_survivalhunter_eaglesbite.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392564.jpg",
             "desc": "Your Spotting Eagle descends from the skies, stunning your target for 5 sec.\r\n\r\nThis ability does not require line of sight when used against players."
           }
         ]
@@ -797,7 +798,7 @@
             "spell_id": 1268868,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fishing_nethooks01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2159815.jpg",
             "desc": "Wing Clip slows an additional 25%.\r\n\r\nConcussive Shot slows an additional 10%."
           }
         ]
@@ -821,7 +822,7 @@
             "spell_id": 388039,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_huntervswild.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236180.jpg",
             "desc": "The duration of Survival of the Fittest is increased by 2.0 sec."
           }
         ]
@@ -846,7 +847,7 @@
             "spell_id": 1258404,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_catlikereflexes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132167.jpg",
             "desc": "Aspect of the Cheetah's initial burst of speed is increased by 2.0 sec."
           }
         ]
@@ -870,7 +871,7 @@
             "spell_id": 109248,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_bindelemental.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/462650.jpg",
             "desc": "Fires a magical projectile, tethering the enemy and any other enemies within 5 yds for 10 sec, stunning them for 3 sec if they move more than 5 yds from the arrow."
           }
         ]
@@ -894,7 +895,7 @@
             "spell_id": 199921,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_aspectmastery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236172.jpg",
             "desc": "Your movement speed is increased by 30% anytime you have not attacked for 3 sec."
           },
           {
@@ -903,7 +904,7 @@
             "spell_id": 459488,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_karoz_leap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878213.jpg",
             "desc": "When a trap triggers, gain 30% increased movement speed for 3 sec."
           }
         ]
@@ -918,8 +919,8 @@
         "serial_order": 188,
         "req_points": 23,
         "prereq_node_ids": [
-          110154,
-          103990
+          103990,
+          110154
         ],
         "entries": [
           {
@@ -928,7 +929,7 @@
             "spell_id": 1268671,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_icyfeet.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5152258.jpg",
             "desc": "When your Freezing Trap breaks, the victim's movement speed is reduced by 70% for 4 sec."
           }
         ]
@@ -952,7 +953,7 @@
             "spell_id": 459507,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_shamanrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136088.jpg",
             "desc": "The cooldown of Intimidation is reduced by 20 sec."
           },
           {
@@ -961,7 +962,7 @@
             "spell_id": 1258509,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_challangingroar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132117.jpg",
             "desc": "Intimidation now also stuns nearby enemies for 1.0 sec."
           }
         ]
@@ -976,9 +977,9 @@
         "serial_order": 111,
         "req_points": 23,
         "prereq_node_ids": [
-          103990,
+          102391,
           102414,
-          102391
+          103990
         ],
         "entries": [
           {
@@ -987,7 +988,7 @@
             "spell_id": 266921,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_aspectoftheviper.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132160.jpg",
             "desc": "The cooldown of Aspect of the Cheetah, and Aspect of the Turtle are reduced by 15 sec."
           }
         ]
@@ -1002,9 +1003,9 @@
         "serial_order": 106,
         "req_points": 23,
         "prereq_node_ids": [
-          109488,
+          102391,
           109486,
-          102391
+          109488
         ],
         "entries": [
           {
@@ -1013,7 +1014,7 @@
             "spell_id": 378004,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_silenthunter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132210.jpg",
             "desc": "Critical strike chance increased by 2%."
           }
         ]
@@ -1037,7 +1038,7 @@
             "spell_id": 459460,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_food_legion_goooil_pool.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1500933.jpg",
             "desc": "Binding Shot's stun duration is increased by 1 sec."
           },
           {
@@ -1046,7 +1047,7 @@
             "spell_id": 472729,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_rope_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1119937.jpg",
             "desc": "When an enemy is stunned by Binding Shot, it is dragged to Binding Shot's center."
           }
         ]
@@ -1061,8 +1062,8 @@
         "serial_order": 112,
         "req_points": 23,
         "prereq_node_ids": [
-          110155,
-          109488
+          109488,
+          110155
         ],
         "entries": [
           {
@@ -1071,7 +1072,7 @@
             "spell_id": 343247,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_traplauncher.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461122.jpg",
             "desc": "The cooldown of Tar Trap and Freezing Trap is reduced by 5.0 sec."
           }
         ]
@@ -1086,8 +1087,8 @@
         "serial_order": 93,
         "req_points": 23,
         "prereq_node_ids": [
-          110153,
-          102416
+          102416,
+          110153
         ],
         "entries": [
           {
@@ -1096,7 +1097,7 @@
             "spell_id": 459517,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_potion_29.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134809.jpg",
             "desc": "Feign Death and Aspect of the Turtle removes poison and disease effects from you."
           }
         ]
@@ -1121,7 +1122,7 @@
             "spell_id": 53480,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_fervor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464604.jpg",
             "desc": "Instructs your pet to protect a friendly target, reducing their damage taken by 15%, but 50% of all damage taken by that target is transferred to your pet. \r\n\r\nLasts 10 sec or until your pet's health drops below 25%."
           },
           {
@@ -1130,7 +1131,7 @@
             "spell_id": 1272094,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_bristlingfur.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033476.jpg",
             "desc": "Your pet protects you at all times, reducing the damage you take by 3%. Your pet receives 100% of the damage it mitigates."
           }
         ]
@@ -1155,7 +1156,7 @@
             "spell_id": 459527,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_potentvenom.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236200.jpg",
             "desc": "Your damage over time effects deal 10% increased damage.\r\n\r\nThis effect is increased by 50% on targets below 20% health."
           }
         ]
@@ -1179,8 +1180,8 @@
             "spell_id": 19434,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_07.jpg",
-            "desc": "A powerful aimed shot that deals 284 Physical damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/8026692.jpg",
+            "desc": "A powerful aimed shot that deals 345 Physical damage."
           }
         ]
       },
@@ -1203,8 +1204,8 @@
             "spell_id": 257044,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_efficiency.jpg",
-            "desc": "Shoot a stream of 7 shots at your target over 1.8 sec, dealing a total of 178 Physical damage. Usable while moving.\r\n\r\nEach shot generates 3 Focus."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461115.jpg",
+            "desc": "Shoot a stream of 7 shots at your target over 1.8 sec, dealing a total of 261 Physical damage. Usable while moving.\r\n\r\nEach shot generates 3 Focus."
           }
         ]
       },
@@ -1227,7 +1228,7 @@
             "spell_id": 260240,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_snipertraining.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236203.jpg",
             "desc": "Aimed Shot causes your next Arcane Shot or Multi-Shot to deal 50% more damage and cost 60% less Focus.\r\n\r\nPrecise Shots benefits Kill Shot's damage at 100% effectiveness."
           }
         ]
@@ -1251,7 +1252,7 @@
             "spell_id": 459794,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_pistolshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373908.jpg",
             "desc": "Rapid Fire shoots 3 additional shots.\r\n\r\nAimed Shot grants 50% increased movement speed for 2 sec, decaying rapidly over its duration."
           }
         ]
@@ -1266,8 +1267,8 @@
         "serial_order": 144,
         "req_points": 0,
         "prereq_node_ids": [
-          103977,
-          103961
+          103961,
+          103977
         ],
         "entries": [
           {
@@ -1276,7 +1277,7 @@
             "spell_id": 466867,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_111_hunter_ability_eyesinthesky.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6352453.jpg",
             "desc": "The damage bonus of Spotter's Mark is increased by 20%.\r\n\r\nAdditionally, your Eagle learns how to Fetch.\r\n\r\n Spotter's Mark\r\nDamaging an enemy with abilities empowered by Precise Shots has a 30% chance to apply Spotter's Mark to the primary target, causing your next Aimed Shot to deal 20% increased damage to the target."
           },
           {
@@ -1285,7 +1286,7 @@
             "spell_id": 1223323,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_separationanxiety.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236202.jpg",
             "desc": "Regain access to Call Pet.\r\n\r\nWhile outdoors, your pet deals 15% increased damage and takes 15% reduced damage."
           }
         ]
@@ -1309,7 +1310,7 @@
             "spell_id": 194595,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_lockandload.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236185.jpg",
             "desc": "Your ranged auto attacks have a 10% chance to trigger Lock and Load, causing your next Aimed Shot to cost no Focus and be instant."
           }
         ]
@@ -1333,7 +1334,7 @@
             "spell_id": 391559,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_resistanceisfutile.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461120.jpg",
             "desc": "Rapid Fire deals 35% additional damage, and Aimed Shot has a 15% chance to reset the cooldown of Rapid Fire."
           }
         ]
@@ -1357,7 +1358,7 @@
             "spell_id": 474456,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_demoralizingroar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132121.jpg",
             "desc": "Your Spotting Eagle gains the Tenacity specialization, granting you Endurance Training and Air Superiority.\r\n\r\n Endurance Training\r\nYou gain 5% increased maximum health.\r\n\r\n Air Superiority\r\nYour Spotting Eagle alerts you to oncoming danger, reducing all damage you take by 3%"
           },
           {
@@ -1366,7 +1367,7 @@
             "spell_id": 474440,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_eyeoftheowl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132150.jpg",
             "desc": "Your Spotting Eagle gains the Cunning specialization, granting you Master's Call and Pathfinding.\r\n\r\n Master's Call\r\nYour pet removes all root and movement impairing effects from itself and a friendly target, and grants immunity to all such effects for 4 sec.\r\n\r\n Pathfinding\r\nYour movement speed is increased by 8%."
           }
         ]
@@ -1391,7 +1392,7 @@
             "spell_id": 459783,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_guildperk_reinforce_rank2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/413593.jpg",
             "desc": "Gain critical strike damage equal to 25% of your critical strike chance."
           }
         ]
@@ -1415,8 +1416,8 @@
             "spell_id": 257621,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_trickshot.jpg",
-            "desc": "When Multi-Shot hits 3 or more targets, your next Aimed Shot or Rapid Fire will ricochet and hit up to 5 additional targets for 60% of normal damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2065591.jpg",
+            "desc": "When Multi-Shot hits 3 or more targets, your next Aimed Shot or Rapid Fire will ricochet and hit up to 5 additional targets for 85% of normal damage."
           },
           {
             "entry_id": "128377",
@@ -1424,8 +1425,8 @@
             "spell_id": 470945,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_111_hunter_ability_doubleknock.jpg",
-            "desc": "Aimed Shot, Rapid Fire, and Arcane Shot now hit 1 additional target for 35% of their damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6352451.jpg",
+            "desc": "Aimed Shot and Rapid Fire now hit 1 additional target for 35% of their damage."
           }
         ]
       },
@@ -1448,7 +1449,7 @@
             "spell_id": 471350,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_theblackarrow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132323.jpg",
             "desc": "The damage of your auto shot is increased by 25% and its critical strike chance is increased by 15%."
           },
           {
@@ -1457,7 +1458,7 @@
             "spell_id": 471348,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_blindingshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/643415.jpg",
             "desc": "Your Haste is increased by 2%."
           }
         ]
@@ -1483,7 +1484,7 @@
             "spell_id": 473385,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_eng_crowsnestscope.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2115310.jpg",
             "desc": "Rapid Fire grants Precise Shots."
           }
         ]
@@ -1508,8 +1509,8 @@
             "spell_id": 212431,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_explosiveshot.jpg",
-            "desc": "Fires an explosive shot at your target. After 3 sec, the shot will explode, dealing 203 Fire damage to all enemies within 8 yds. Deals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236178.jpg",
+            "desc": "Fires an explosive shot at your target that lasts for 3 sec. Every 1 sec the target burns for 120 Fire damage and explode, dealing 50% of the damage to all enemies within 8 yds. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1532,7 +1533,7 @@
             "spell_id": 378913,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ships_ability_armorpiercingammo.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1141390.jpg",
             "desc": "Trick Shots now causes Aimed Shot and Rapid Fire to ricochet to 2 additional targets.\r\n\r\nAspect of the Hydra's damage bonus is increased by 15%."
           }
         ]
@@ -1557,8 +1558,8 @@
             "spell_id": 53351,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_assassinate2.jpg",
-            "desc": "You attempt to finish off a wounded target, dealing 250 Physical damage. Only usable on enemies with less than 20% health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236174.jpg",
+            "desc": "You attempt to finish off a wounded target, dealing 365 Physical damage. Only usable on enemies with less than 20% health."
           }
         ]
       },
@@ -1572,9 +1573,9 @@
         "serial_order": 118,
         "req_points": 8,
         "prereq_node_ids": [
-          110575,
           103964,
-          110572
+          110572,
+          110575
         ],
         "entries": [
           {
@@ -1583,7 +1584,7 @@
             "spell_id": 288613,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_trueshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132329.jpg",
             "desc": "Increases your critical strike chance by 10% and critical strike damage by 20% for 15 sec.\r\n\r\n Aimed Shot\r\nCooldown recovers 40% faster.\r\n\r\n Rapid Fire\r\nCooldown recovers 60% faster."
           }
         ]
@@ -1617,8 +1618,8 @@
             "spell_id": 473520,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_sandexplosion.jpg",
-            "desc": "Casting Explosive Shot has a 100% chance to grant Lock and Load."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/796637.jpg",
+            "desc": "Explosive Shot can now be used a second time if cast within 3.0 sec. Explosive Shot will incorporate any remaining damage from previous Explosive Shots on your target."
           }
         ]
       },
@@ -1641,8 +1642,8 @@
             "spell_id": 471369,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_explosiveshot.jpg",
-            "desc": "When Aimed Shot damages a target affected by your Explosive Shot, Explosive Shot instantly explodes, dealing 20% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236178.jpg",
+            "desc": "Explosive Shot lasts 1.0 sec longer."
           }
         ]
       },
@@ -1665,7 +1666,7 @@
             "spell_id": 1277572,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_impalingbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132218.jpg",
             "desc": "Precise Shots now increases the critical strike chance of Arcane Shot and Multi-Shot by 10%"
           }
         ]
@@ -1689,8 +1690,8 @@
             "spell_id": 343248,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_runningshot.jpg",
-            "desc": "Kill Command has a 0% chance to grant Deathblow.\r\n\r\n Deathblow\r\nThe cooldown of Kill Shot is reset. Your next Kill Shot can be used on any target, regardless of their current health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132208.jpg",
+            "desc": "Kill Command has a 0% chance to cause your next Aimed Shot to grant Deathblow.\r\n\r\n Deathblow\r\nThe cooldown of Kill Shot is reset. Your next Kill Shot can be used on any target, regardless of their current health."
           }
         ]
       },
@@ -1713,7 +1714,7 @@
             "spell_id": 321460,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_focusingshot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033497.jpg",
             "desc": "Kill Shot now has 2 charges and has its cooldown reduced by 2.0 sec."
           }
         ]
@@ -1728,9 +1729,9 @@
         "serial_order": 138,
         "req_points": 8,
         "prereq_node_ids": [
+          103947,
           109490,
-          110572,
-          103947
+          110572
         ],
         "entries": [
           {
@@ -1739,7 +1740,7 @@
             "spell_id": 204089,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_focusedaim.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236179.jpg",
             "desc": "When your abilities damage a target below 20% health, you gain 1% increased critical strike chance for 6 sec, stacking up to 30 times."
           }
         ]
@@ -1763,7 +1764,7 @@
             "spell_id": 470943,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_111_hunter_ability_featheredfrenzy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6352454.jpg",
             "desc": "Trueshot sends your Spotting Eagle into a frenzy, instantly applying Spotter's Mark to your target. \r\n\r\nDuring Trueshot, your chance to apply Spotter's Mark is increased by 100%."
           }
         ]
@@ -1778,8 +1779,8 @@
         "serial_order": 131,
         "req_points": 8,
         "prereq_node_ids": [
-          110573,
           103947,
+          110573,
           110574
         ],
         "entries": [
@@ -1789,7 +1790,7 @@
             "spell_id": 260309,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_mastermarksman.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132177.jpg",
             "desc": "Your ranged ability critical strikes cause the target to bleed for an additional 10% of the damage dealt over 6 sec."
           }
         ]
@@ -1814,7 +1815,7 @@
             "spell_id": 473369,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_silenthunter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132210.jpg",
             "desc": "Aimed Shot deals 5% increased damage.\r\n\r\nRapid Fire deals 10% increased damage."
           }
         ]
@@ -1840,7 +1841,7 @@
             "spell_id": 1232955,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/hunter_pvp_snipershot.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1412205.jpg",
             "desc": "The damage bonus of Precise Shots is increased by an additional 10%."
           }
         ]
@@ -1864,7 +1865,7 @@
             "spell_id": 260404,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_assassinate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236173.jpg",
             "desc": "Trueshot's cooldown is reduced by 30 sec."
           },
           {
@@ -1873,7 +1874,7 @@
             "spell_id": 474738,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_exoticmunitions_frozen.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033903.jpg",
             "desc": "Trueshot now increases your critical strike chance by an additional 10% and increases your critical strike damage by an additional 20%."
           }
         ]
@@ -1899,8 +1900,8 @@
             "spell_id": 459802,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_rabbit2_darkmoon.jpg",
-            "desc": "Explosive Shot deals 15% increased damage and Volley deals 25% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2399276.jpg",
+            "desc": "Explosive Shot deals 8% increased damage and Volley deals 12% increased damage."
           }
         ]
       },
@@ -1923,8 +1924,8 @@
             "spell_id": 378767,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_engineering_snipingscope.jpg",
-            "desc": "Consuming Precise Shots reduces the cooldown of Aimed Shot by 2.00 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1405818.jpg",
+            "desc": "Consuming Precise Shots reduces the cooldown of Aimed Shot by 1.00 sec."
           }
         ]
       },
@@ -1948,8 +1949,8 @@
             "spell_id": 389019,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_markedshot.jpg",
-            "desc": "Damage from Rapid Fire increases the damage of Aimed Shot by 1% for 15 sec, stacking up to 15 times.\r\n\r\nNew stacks do not refresh duration and are removed upon casting Rapid Fire."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1376043.jpg",
+            "desc": "Rapid Fire increases the damage of your next Aimed Shot by 20%."
           }
         ]
       },
@@ -1972,7 +1973,7 @@
             "spell_id": 471366,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_archaeology_70_tauren_stonewoodbow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1379247.jpg",
             "desc": "Trueshot now also reduces the cast time of Aimed Shot by 40% and reduces the Focus cost of Aimed Shot by 60%."
           }
         ]
@@ -1987,8 +1988,8 @@
         "serial_order": 122,
         "req_points": 20,
         "prereq_node_ids": [
-          103978,
-          103958
+          103958,
+          103978
         ],
         "entries": [
           {
@@ -1997,8 +1998,8 @@
             "spell_id": 260243,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_rapidkilling.jpg",
-            "desc": "Rain a volley of arrows down over 6 sec, dealing up to 587 Physical damage to any enemy in the area, and gain the effects of Trick Shots for as long as Volley is active."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132205.jpg",
+            "desc": "Rain a volley of arrows down over 6 sec, dealing up to 854 Physical damage to any enemy in the area, and gain the effects of Trick Shots for as long as Volley is active."
           }
         ]
       },
@@ -2021,7 +2022,7 @@
             "spell_id": 1277546,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_focusfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/461846.jpg",
             "desc": "When Surging Shots resets the cooldown of Rapid Fire, the damage of your next Rapid Fire is increased by 20%."
           }
         ]
@@ -2045,8 +2046,8 @@
             "spell_id": 473523,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_quiver_1h_hunter_c_01_green.jpg",
-            "desc": "Consuming Precise Shots has a 30% to grant Precise Shots.\r\n\r\nThe damage bonus of Precise Shots is increased by an additional 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4276475.jpg",
+            "desc": "Rapid Fire damage increased by 10%.\r\n\r\nRapid Fire has a 30% chance to grant the Lock and Load effect."
           }
         ]
       },
@@ -2069,8 +2070,8 @@
             "spell_id": 471428,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_hunter_fierymunitions.jpg",
-            "desc": "Bulletstorm now increases your critical strike damage by 2%. Additionally, Bulletstorm now stacks 5 more times."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439199.jpg",
+            "desc": "Bulletstorm now affects 1 additional Aimed Shot."
           }
         ]
       },
@@ -2093,8 +2094,8 @@
             "spell_id": 400456,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_exoticmunitions_incendiary.jpg",
-            "desc": "Volley now also applies Explosive Shot to up to 2 targets hit.\r\n\r\n Explosive Shot\r\nFires an explosive shot at your target. After 3 sec, the shot will explode, dealing 204 Fire damage to all enemies within 8 yds. Deals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033904.jpg",
+            "desc": "Volley now also applies Explosive Shot to up to 2 targets hit.\r\n\r\n Explosive Shot\r\nFires an explosive shot at your target that lasts for 3 sec. Every 1 sec the target burns for 118 Fire damage and explode, dealing 50% of the damage to all enemies within 8 yds. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -2113,12 +2114,12 @@
         "entries": [
           {
             "entry_id": "128609",
-            "talent": "Unload",
-            "spell_id": 1277548,
+            "talent": "Blood Fletching",
+            "spell_id": 1319011,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_efficiency_brown.jpg",
-            "desc": "When Rapid Fire begins and finishes channeling, it releases an Arcane Shot at 100% effectiveness.\r\n\r\nIf your target is below 20% health, Rapid Fire instead releases Kill Shots."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3565719.jpg",
+            "desc": "Aimed Shot critical strikes now cause the Master Marksman bleed effect at 20% of damage dealt. For 4 sec after a critical Aimed Shot, the target will take an additional 15 Bleed damage any time your abilities damage that target."
           }
         ]
       },
@@ -2139,7 +2140,7 @@
             "spell_id": 1273132,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_hunter_deadlyinsight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636531.jpg",
             "desc": "Rapid Fire damage increased by 25%.\r\n\r\nEach shot fired from Rapid Fire reduces the cooldown of Aimed Shot by 0.50 sec."
           }
         ]
@@ -2166,7 +2167,7 @@
               "spell_id": 1253751,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/icon_7fx_nightborn_astromancer_blue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1391535.jpg",
               "desc": "Consuming Tip of the Spear grants 2% increased critical strike damage for 10 sec. Multiple applications may overlap."
             },
             {
@@ -2175,8 +2176,8 @@
               "spell_id": 1253807,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_flare.jpg",
-              "desc": "Flamefang Pitch damage increased by 15%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135815.jpg",
+              "desc": "Fire damage dealt increased by 5%."
             }
           ]
         },
@@ -2199,7 +2200,7 @@
               "spell_id": 1253852,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_sentinelowl.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067367.jpg",
               "desc": "Takedown summons your Sentinel Owl and your chance to summon your Sentinel Owl is increased by an additional 10% during Takedown."
             }
           ]
@@ -2223,7 +2224,7 @@
               "spell_id": 1253846,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_specialreagentfoozles_tuskclawice.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4643993.jpg",
               "desc": "Sentinel's Mark further increases the damage of Wildfire Bomb by 50%"
             }
           ]
@@ -2247,7 +2248,7 @@
               "spell_id": 450379,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_netherwindpresence.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236222.jpg",
               "desc": "Kill Command grants an additional 5 Focus and its damage is increased by 20%. \r\n\r\nMaximum Focus increased by 25."
             }
           ]
@@ -2271,8 +2272,8 @@
               "spell_id": 1253825,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_lunarinspiration.jpg",
-              "desc": "Consuming Tip of the Spear has a 10% increased chance to summon your Sentinel Owl.\r\n\r\nWhen your Sentinel Owl applies Sentinel's Mark, reduce the cooldown of Wildfire Bomb by 4.0 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033491.jpg",
+              "desc": "Consuming Tip of the Spear has a 10% increased chance to summon your Sentinel Owl.\r\n\r\nWhen your Sentinel Owl applies Sentinel's Mark, reduce the cooldown of Wildfire Bomb by 6.0 sec."
             }
           ]
         },
@@ -2293,7 +2294,7 @@
               "spell_id": 1253599,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_sentinelhunter_lunarstorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927647.jpg",
               "desc": "Your Eagle is replaced with a Sentinel Owl that applies an enhanced Sentinel's Mark.\r\n\r\nSentinel's Mark\r\nYour next Wildfire Bomb deals 40% increased direct damage to the marked target."
             }
           ]
@@ -2308,9 +2309,9 @@
           "serial_order": 18,
           "req_points": 0,
           "prereq_node_ids": [
-            94980,
             94965,
             94970,
+            94980,
             109805
           ],
           "entries": [
@@ -2320,7 +2321,7 @@
               "spell_id": 1253732,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_moonandstars.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1392544.jpg",
               "desc": "When Sentinel's Mark is consumed, it summons a barrage of 4 lunar missiles, each dealing 70 Arcane damage to enemies within 10 yds."
             }
           ]
@@ -2344,7 +2345,7 @@
               "spell_id": 1253887,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_runningwild.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/514641.jpg",
               "desc": "Your movement speed is increased by 8%.\r\n\r\nAspect of the Cheetah's cooldown is reduced by 30 sec."
             },
             {
@@ -2353,8 +2354,8 @@
               "spell_id": 1253892,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_ability_rogue_bloodyeye.jpg",
-              "desc": "Enemy detection radius reduced by 10 yds.\r\n\r\nWhile in Camouflage, your stealth detection radius is increased by 25 yds."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/895885.jpg",
+              "desc": "Enemy detection radius reduced by 10 yds."
             }
           ]
         },
@@ -2377,7 +2378,7 @@
               "spell_id": 1253831,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_arakkoa_c_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/916656.jpg",
               "desc": "An additional 15% of Raptor Strike's damage is dealt as Arcane damage over 6 sec."
             }
           ]
@@ -2401,7 +2402,7 @@
               "spell_id": 450373,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
               "desc": "Consuming Sentinel's Mark grants you an absorb shield equal to 10.0% of your maximum health."
             }
           ]
@@ -2425,7 +2426,7 @@
               "spell_id": 1253830,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_aimedshot.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132157.jpg",
               "desc": "Tip of the Spear damage bonus increased by 4%.\r\n\r\nTakedown duration increased by 2 sec."
             }
           ]
@@ -2449,7 +2450,7 @@
               "spell_id": 1264903,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_nightelfglaive.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5545561.jpg",
               "desc": "Your Moonlight Chakram deals 25% increased damage each time it bounces."
             }
           ]
@@ -2473,8 +2474,8 @@
               "spell_id": 1264902,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_hunter_deathchakram.jpg",
-              "desc": "For 15 sec after casting Takedown, Takedown is replaced with Moonlight Chakram.\r\n\r\n Moonlight Chakram\r\nThrow a chakram blessed with moonlight at your current target that will rapidly deal 101 Physical damage 7 times, bouncing to other targets if they are nearby."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6035310.jpg",
+              "desc": "For 15 sec after casting Takedown, Takedown is replaced with Moonlight Chakram.\r\n\r\n Moonlight Chakram\r\nThrow a chakram blessed with moonlight at your current target that will rapidly deal 99 Physical damage 7 times, bouncing to other targets if they are nearby."
             }
           ]
         },
@@ -2497,8 +2498,8 @@
               "spell_id": 1264904,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_moonglow.jpg",
-              "desc": "When your Moonlight Chakram expires, it summons an explosion of moonlight, dealing 71 Arcane damage to nearby enemies. Damage reduced beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136057.jpg",
+              "desc": "When your Moonlight Chakram expires, it summons an explosion of moonlight, dealing 70 Arcane damage to nearby enemies. Damage reduced beyond 8 targets."
             },
             {
               "entry_id": "136521",
@@ -2506,7 +2507,7 @@
               "spell_id": 1266069,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ambush.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132089.jpg",
               "desc": "Throwing your Moonlight Chakram reduces the cooldown of Wildfire Bomb by 10 sec."
             }
           ]
@@ -2532,7 +2533,7 @@
               "spell_id": 467902,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_leader_sylvanas.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236560.jpg",
               "desc": "Black Arrow and Bleak Powder critical strike damage increased by 10%."
             },
             {
@@ -2541,7 +2542,7 @@
               "spell_id": 467644,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_animatedead.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136119.jpg",
               "desc": "All pet damage increased by 6%.\r\n\r\nDire Beast damage increased by 10%."
             }
           ]
@@ -2565,7 +2566,7 @@
               "spell_id": 430709,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonsoul.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463284.jpg",
               "desc": "Exhilaration grants you 3 sec of Survival of the Fittest.\r\n\r\nSurvival of the Fittest activates Exhilaration at 50% effectiveness."
             }
           ]
@@ -2589,7 +2590,7 @@
               "spell_id": 430712,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_44c.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236925.jpg",
               "desc": "While in combat, Disengage will chain the closest target to the ground, causing them to move 40% slower until they move 8 yards away."
             },
             {
@@ -2598,7 +2599,7 @@
               "spell_id": 467741,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_throw.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132324.jpg",
               "desc": "While in combat, Disengage releases a fan of shadow daggers, dealing 0 Shadow damage per second and reducing affected target's movement speed by 30% for 6 sec."
             }
           ]
@@ -2623,7 +2624,7 @@
               "spell_id": 467749,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_quiver_1h_mawraid_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4093739.jpg",
               "desc": "Your auto shot now deals Shadow damage, allowing it to bypass armor.\r\n\r\nAuto shot damage increased by 100%."
             }
           ]
@@ -2648,7 +2649,7 @@
               "spell_id": 469638,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460700.jpg",
               "desc": "Kill Command has a 20% chance and Barbed Shot has a 50% chance to grant Deathblow.\r\n\r\n Deathblow\r\nThe cooldown of Kill Shot is reset. Your next Kill Shot can be used on any target, regardless of their current health."
             }
           ]
@@ -2673,8 +2674,8 @@
               "spell_id": 467911,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_powder_tin.jpg",
-              "desc": "Black Arrow now explodes in a cloud of shadow and sulfur on impact, dealing 87 Shadow damage to all enemies within an 8 yd cone behind the target. Damage reduced beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134389.jpg",
+              "desc": "Black Arrow now explodes in a cloud of shadow and sulfur on impact, dealing 88 Shadow damage to all enemies within an 8 yd cone behind the target. Damage reduced beyond 8 targets."
             }
           ]
         },
@@ -2697,7 +2698,7 @@
               "spell_id": 1235397,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_strangulate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237532.jpg",
               "desc": "Bleak Powder now applies Black Arrow's periodic effect to all enemies it damages.\r\n\r\nIf Bleak Powder damages 2 or more enemies, gain Beast Cleave if talented."
             }
           ]
@@ -2721,7 +2722,7 @@
               "spell_id": 1264291,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_quiver_1h_sylvanas_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5544373.jpg",
               "desc": "You fire 2 additional Black Arrows during Withering Fire's barrage.\r\n\r\nBeast Cleave and Kill Cleave damage increased by 5%."
             }
           ]
@@ -2745,7 +2746,7 @@
               "spell_id": 467897,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_tailoring_craftingoptionalreagent_enhancedspellthread_color4.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4549252.jpg",
               "desc": "Casting Black Arrow has a 15% chance to grant Deathblow.\r\n\r\n Deathblow\r\nThe cooldown of Kill Shot is reset. Your next Kill Shot can be used on any target, regardless of their current health."
             },
             {
@@ -2754,8 +2755,8 @@
               "spell_id": 1277565,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_cheapshot.jpg",
-              "desc": "Black Arrow deals 20% increased damage to enemies affected by Black Arrow's periodic damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132092.jpg",
+              "desc": "Black Arrow damage increased by 10%."
             }
           ]
         },
@@ -2776,7 +2777,7 @@
               "spell_id": 466932,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_darkrangerhunter_blackarrow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927620.jpg",
               "desc": "Your Kill Shot is replaced with Black Arrow.\r\n\r\n Black Arrow\r\nYou attempt to finish off a wounded target, dealing 121 Shadow damage and 140 Shadow damage over 8 sec. Only usable on enemies above 80% health or below 20% health."
             }
           ]
@@ -2791,8 +2792,8 @@
           "serial_order": 33,
           "req_points": 0,
           "prereq_node_ids": [
-            94982,
             94957,
+            94982,
             94983,
             109799
           ],
@@ -2803,8 +2804,8 @@
               "spell_id": 466990,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_painspike.jpg",
-              "desc": "Bestial Wrath causes you to surrender to darkness, granting you Withering Fire for 10 sec and Deathblow.\r\n\r\n Withering Fire\r\nCasting Black Arrow fires a barrage of 2 additional Black Arrows at nearby targets at 50% effectiveness, prioritizing enemies that aren't affected by Black Arrow's damage over time effect."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136181.jpg",
+              "desc": "Bestial Wrath causes you to surrender to darkness, granting you Withering Fire for 10 sec and Deathblow.\r\n\r\n Withering Fire\r\nCasting Black Arrow fires a barrage of 2 additional Black Arrows at nearby targets at 30% effectiveness, prioritizing enemies that aren't affected by Black Arrow's damage over time effect."
             }
           ]
         },
@@ -2827,7 +2828,7 @@
               "spell_id": 1264690,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_03.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132095.jpg",
               "desc": "Kill Command causes your Dark Hound to Shadow Thrash, dealing 73 Shadow damage to up to 8 nearby enemies."
             }
           ]
@@ -2851,8 +2852,8 @@
               "spell_id": 1264290,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_summongargoyle.jpg",
-              "desc": "Bestial Wrath summons a Dark Hound.\r\n\r\nFor 15 sec after casting Bestial Wrath, Bestial Wrath is replaced with Wailing Arrow.\r\n\r\n Wailing Arrow\r\nFire an enchanted arrow, dealing 494 Shadow damage to your target and an additional 245 Shadow damage to all enemies within 8 yds of your target. Non-Player targets struck by a Wailing Arrow have their spellcasting interrupted and are silenced for 1 sec.\r\n\r\nGrants Deathblow."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458967.jpg",
+              "desc": "Bestial Wrath summons a Dark Hound.\r\n\r\nFor 15 sec after casting Bestial Wrath, Bestial Wrath is replaced with Wailing Arrow.\r\n\r\n Wailing Arrow\r\nFire an enchanted arrow, dealing 487 Shadow damage to your target and an additional 245 Shadow damage to all enemies within 8 yds of your target. Non-Player targets struck by a Wailing Arrow have their spellcasting interrupted and are silenced for 1 sec.\r\n\r\nGrants Deathblow."
             }
           ]
         },
@@ -2866,8 +2867,8 @@
           "serial_order": 179,
           "req_points": 0,
           "prereq_node_ids": [
-            109961,
-            94987
+            94987,
+            109961
           ],
           "entries": [
             {
@@ -2876,7 +2877,7 @@
               "spell_id": 1264289,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_fiegndead.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132151.jpg",
               "desc": "When summoning a Dire Beast, you have a 10% chance to instead summon a Dark Hound that deals significantly increased damage."
             }
           ]
@@ -2898,7 +2899,7 @@
               "spell_id": 466930,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_darkrangerhunter_blackarrow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927620.jpg",
               "desc": "You attempt to finish off a wounded target, dealing 121 Shadow damage and 140 Shadow damage over 8 sec. Only usable on enemies above 80% health or below 20% health."
             }
           ]

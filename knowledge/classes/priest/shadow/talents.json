@@ -4,8 +4,9 @@
   "spec": "shadow",
   "spec_id": 258,
   "tree_id": 795,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 227,
   "granted_serials": [
@@ -46,8 +47,8 @@
             "spell_id": 393870,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_heal.jpg",
-            "desc": "Increases healing done by Flash Heal by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135915.jpg",
+            "desc": "Increases healing done by Flash Heal and Shadow Mend by 15%."
           }
         ]
       },
@@ -68,7 +69,7 @@
             "spell_id": 121536,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicfeather.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642580.jpg",
             "desc": "Places a feather at the target location, granting the first ally to walk through it 40% increased movement speed for 5 sec. Only 3 feathers can be placed at one time."
           }
         ]
@@ -90,8 +91,8 @@
             "spell_id": 8092,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholyfrenzy.jpg",
-            "desc": "Blast the target's mind for 299 Shadow damage. Costs a high amount of mana."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136224.jpg",
+            "desc": "Blast the target's mind for 294 Shadow damage. Costs a high amount of mana."
           }
         ]
       },
@@ -114,8 +115,8 @@
             "spell_id": 132157,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holynova.jpg",
-            "desc": "An explosion of holy light around you deals up to 152 Holy damage to enemies and up to 122 healing to allies within 12 yds, reduced if there are more than 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135922.jpg",
+            "desc": "An explosion of holy light around you deals up to 157 Holy damage to enemies and up to 122 healing to allies within 12 yds, reduced if there are more than 5 targets."
           }
         ]
       },
@@ -129,8 +130,8 @@
         "serial_order": 198,
         "req_points": 0,
         "prereq_node_ids": [
-          82717,
-          82703
+          82703,
+          82717
         ],
         "entries": [
           {
@@ -139,7 +140,7 @@
             "spell_id": 528,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136066.jpg",
             "desc": "Dispels Magic on the enemy target, removing 1 beneficial Magic effect."
           }
         ]
@@ -164,7 +165,7 @@
             "spell_id": 1250818,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_spiritualguidence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135977.jpg",
             "desc": "Increases your Intellect by 3%."
           }
         ]
@@ -188,7 +189,7 @@
             "spell_id": 8122,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychicscream.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136184.jpg",
             "desc": "Lets out a psychic scream, causing all enemies within 8 yards to flee, disorienting them for 8 sec. Damage may interrupt the effect."
           }
         ]
@@ -212,7 +213,7 @@
             "spell_id": 1246549,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_holyfire_nova.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5764907.jpg",
             "desc": "Increases the damage of Holy Nova by 400%, its healing by 500%, and its cooldown by 30 sec."
           }
         ]
@@ -227,8 +228,8 @@
         "serial_order": 136,
         "req_points": 0,
         "prereq_node_ids": [
-          109009,
-          82718
+          82718,
+          109009
         ],
         "entries": [
           {
@@ -237,7 +238,7 @@
             "spell_id": 73325,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/priest_spell_leapoffaith_a.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463835.jpg",
             "desc": "Pulls the spirit of a party or raid member, instantly moving them directly in front of you."
           }
         ]
@@ -261,7 +262,7 @@
             "spell_id": 213634,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135935.jpg",
             "desc": "Removes all Disease effects from a friendly target."
           }
         ]
@@ -276,8 +277,8 @@
         "serial_order": 4,
         "req_points": 0,
         "prereq_node_ids": [
-          109009,
-          82672
+          82672,
+          109009
         ],
         "entries": [
           {
@@ -286,7 +287,7 @@
             "spell_id": 10060,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_powerinfusion.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135939.jpg",
             "desc": "Infuses the target with power for 15 sec, increasing haste by 20%.\r\n\r\nCan only be cast on players."
           }
         ]
@@ -311,7 +312,7 @@
             "spell_id": 1251030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindsooth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135933.jpg",
             "desc": "Increases the damage of Shadow Word: Pain by 10%."
           }
         ]
@@ -335,7 +336,7 @@
             "spell_id": 390919,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_fearofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163624.jpg",
             "desc": "Increases the amount of damage required to break your Psychic Scream by 25%."
           },
           {
@@ -344,7 +345,7 @@
             "spell_id": 55676,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychichorrors.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237568.jpg",
             "desc": "Psychic Scream causes enemies to tremble in place instead of fleeing in fear."
           }
         ]
@@ -369,8 +370,8 @@
             "spell_id": 109186,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight.jpg",
-            "desc": "Your healing spells and Smite have a 8% chance to make your next Flash Heal instant and cost 50% less mana. Stacks to 2."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135981.jpg",
+            "desc": "Your healing spells and Smite have a 8% chance to make your next Flash Heal or Shadow Mend instant and cost 50% less mana. Stacks to 2."
           }
         ]
       },
@@ -393,7 +394,7 @@
             "spell_id": 64129,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_symbolofhope.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135982.jpg",
             "desc": "Power Word: Shield and Leap of Faith increase your target's movement speed by 40% for 3 sec."
           }
         ]
@@ -409,8 +410,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           82556,
-          82715,
-          82704
+          82704,
+          82715
         ],
         "entries": [
           {
@@ -419,7 +420,7 @@
             "spell_id": 32375,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135739.jpg",
             "desc": "Dispels magic in a 15 yard radius, removing all harmful Magic from 5 friendly targets and 1 beneficial Magic effect from 5 enemy targets. Potent enough to remove Magic that is normally undispellable."
           }
         ]
@@ -443,7 +444,7 @@
             "spell_id": 373466,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamering_red.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2175503.jpg",
             "desc": "Power Infusion also grants you its effect at 100% value when used on an ally. \r\n\r\nIf no ally is targeted, it will grant its effect at 100% value to a nearby ally, preferring damage dealers."
           }
         ]
@@ -458,8 +459,8 @@
         "serial_order": 119,
         "req_points": 0,
         "prereq_node_ids": [
-          109006,
-          82556
+          82556,
+          109006
         ],
         "entries": [
           {
@@ -468,7 +469,7 @@
             "spell_id": 1250820,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_ashestoashes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135871.jpg",
             "desc": "Increases your Stamina by 6%."
           }
         ]
@@ -483,8 +484,8 @@
         "serial_order": 132,
         "req_points": 0,
         "prereq_node_ids": [
-          109006,
-          82701
+          82701,
+          109006
         ],
         "entries": [
           {
@@ -493,7 +494,7 @@
             "spell_id": 605,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowworddominate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136206.jpg",
             "desc": "Controls a mind up to 1 level above yours for 30 sec. Does not work versus Demonic, Undead, or Mechanical beings. Shares diminishing returns with other disorienting effects."
           },
           {
@@ -502,7 +503,7 @@
             "spell_id": 205364,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidflay.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386549.jpg",
             "desc": "Controls a mind up to 1 level above yours for 30 sec while still controlling your own mind. Does not work versus Demonic, Mechanical, or Undead beings or players. This spell shares diminishing returns with other disorienting effects."
           }
         ]
@@ -526,7 +527,7 @@
             "spell_id": 196704,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_commandingshout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132339.jpg",
             "desc": "Reduces the cooldown of Psychic Scream by 10 sec."
           },
           {
@@ -535,7 +536,7 @@
             "spell_id": 1250691,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidtendrils.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537022.jpg",
             "desc": "Call shadowy tendrils to constrict enemies when Psychic Scream ends, rooting them in place for 4 sec."
           }
         ]
@@ -559,7 +560,7 @@
             "spell_id": 1249233,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_greaterheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135913.jpg",
             "desc": "Surge of Light occurs up to 50% more often based on your missing mana."
           }
         ]
@@ -583,7 +584,7 @@
             "spell_id": 390620,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_savinggrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1022949.jpg",
             "desc": "Reduces the cooldown of Leap of Faith by 30 sec."
           }
         ]
@@ -607,7 +608,7 @@
             "spell_id": 341167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_dispelmagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135894.jpg",
             "desc": "Reduces the mana cost of Purify and Mass Dispel by 50% and Dispel Magic by 10%."
           }
         ]
@@ -622,9 +623,9 @@
         "serial_order": 120,
         "req_points": 8,
         "prereq_node_ids": [
-          109890,
+          82687,
           108731,
-          82687
+          109890
         ],
         "entries": [
           {
@@ -633,7 +634,7 @@
             "spell_id": 1251077,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_innerlightandshadow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4226157.jpg",
             "desc": "Increases the damage and healing of your Holy and Shadow spells by 2%."
           }
         ]
@@ -658,7 +659,7 @@
             "spell_id": 1250835,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_darkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458226.jpg",
             "desc": "Increases your haste by 3%."
           }
         ]
@@ -682,7 +683,7 @@
             "spell_id": 1250806,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_mindmastery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135740.jpg",
             "desc": "Increases the duration of Mind Control and Dominate Mind against enemy creatures by 15 sec."
           }
         ]
@@ -707,7 +708,7 @@
             "spell_id": 9484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_slow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136091.jpg",
             "desc": "Shackles an aberration or undead enemy for 50 sec, preventing all actions and movement. Damage will cancel the effect. Limit 1."
           }
         ]
@@ -732,8 +733,8 @@
             "spell_id": 390676,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_layonhands.jpg",
-            "desc": "Reduces your target's physical damage taken by 5% for 15 sec after a critical heal with Flash Heal or Penance."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135928.jpg",
+            "desc": "Reduces your target's physical damage taken by 5% for 15 sec after a critical heal with Flash Heal, Shadow Mend, or Penance."
           }
         ]
       },
@@ -747,9 +748,9 @@
         "serial_order": 112,
         "req_points": 8,
         "prereq_node_ids": [
+          82690,
           82699,
-          109019,
-          82690
+          109019
         ],
         "entries": [
           {
@@ -758,8 +759,8 @@
             "spell_id": 368275,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blindingheal.jpg",
-            "desc": "20% of Flash Heal healing on other targets also heals you."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135883.jpg",
+            "desc": "20% of Flash Heal or Shadow Mend healing on other targets also heals you."
           }
         ]
       },
@@ -773,8 +774,8 @@
         "serial_order": 134,
         "req_points": 8,
         "prereq_node_ids": [
-          109020,
-          82690
+          82690,
+          109020
         ],
         "entries": [
           {
@@ -783,8 +784,8 @@
             "spell_id": 32379,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg",
-            "desc": "A word of dark binding that inflicts 320 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to 5% of your maximum health.\r\n\r\nDamage increased by 150% to targets below 20% health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136149.jpg",
+            "desc": "A word of dark binding that inflicts 322 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to 5% of your maximum health.\r\n\r\nDamage increased by 150% to targets below 20% health."
           }
         ]
       },
@@ -798,9 +799,9 @@
         "serial_order": 208,
         "req_points": 8,
         "prereq_node_ids": [
-          109020,
+          82693,
           109005,
-          82693
+          109020
         ],
         "entries": [
           {
@@ -809,7 +810,7 @@
             "spell_id": 373218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_archaeology_80_zandalari_sanguinetotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2101983.jpg",
             "desc": "Increases your Leech by 2%."
           }
         ]
@@ -824,8 +825,8 @@
         "serial_order": 201,
         "req_points": 8,
         "prereq_node_ids": [
-          82696,
-          82678
+          82678,
+          82696
         ],
         "entries": [
           {
@@ -834,7 +835,7 @@
             "spell_id": 19236,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237550.jpg",
             "desc": "Increases maximum health by 25% for 10 sec, and instantly heals you for that amount."
           }
         ]
@@ -849,8 +850,8 @@
         "serial_order": 116,
         "req_points": 8,
         "prereq_node_ids": [
-          82712,
-          82678
+          82678,
+          82712
         ],
         "entries": [
           {
@@ -859,7 +860,7 @@
             "spell_id": 390972,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindtwisting.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237566.jpg",
             "desc": "After damaging or healing a target below 35% health, gain 5% increased damage and healing for 8 sec."
           }
         ]
@@ -883,7 +884,7 @@
             "spell_id": 373223,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_bloodthirst.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163621.jpg",
             "desc": "Shadow Word: Death deals 50% less damage to you."
           }
         ]
@@ -908,7 +909,7 @@
             "spell_id": 586,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
             "desc": "Fade out, removing all your threat and reducing enemies' detection range against you for 10 sec."
           }
         ]
@@ -932,7 +933,7 @@
             "spell_id": 238100,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237550.jpg",
             "desc": "Reduces the cooldown of Desperate Prayer by 20 sec."
           }
         ]
@@ -957,8 +958,8 @@
             "spell_id": 193063,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holyprotection.jpg",
-            "desc": "Casting Flash Heal on yourself reduces all damage you take by 10% for 10 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135923.jpg",
+            "desc": "Casting Flash Heal or Shadow Mend on yourself reduces all damage you take by 10% for 10 sec."
           }
         ]
       },
@@ -972,8 +973,8 @@
         "serial_order": 200,
         "req_points": 23,
         "prereq_node_ids": [
-          82711,
           82684,
+          82711,
           109015
         ],
         "entries": [
@@ -983,7 +984,7 @@
             "spell_id": 1251029,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindshear.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237565.jpg",
             "desc": "Increases the damage of Smite by 15%."
           }
         ]
@@ -1007,7 +1008,7 @@
             "spell_id": 1250378,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_spectralguise.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775463.jpg",
             "desc": "Fade creates an illusion of you for 4 sec, tricking enemies to attack it instead."
           }
         ]
@@ -1031,7 +1032,7 @@
             "spell_id": 390670,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
             "desc": "Reduces the cooldown of Fade by 5 sec."
           }
         ]
@@ -1055,7 +1056,7 @@
             "spell_id": 373450,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_restoration.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135954.jpg",
             "desc": "Increases the maximum health gained from Desperate Prayer by 10%."
           }
         ]
@@ -1070,8 +1071,8 @@
         "serial_order": 124,
         "req_points": 23,
         "prereq_node_ids": [
-          82680,
-          82677
+          82677,
+          82680
         ],
         "entries": [
           {
@@ -1080,8 +1081,8 @@
             "spell_id": 373456,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_unrelentingassault.jpg",
-            "desc": "While above 75% health, the cast time of your Flash Heal, Prayer of Healing, and Smite are reduced by 5%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236317.jpg",
+            "desc": "While above 75% health, the cast time of your Flash Heal, Shadow Mend, and Smite are reduced by 5%."
           }
         ]
       },
@@ -1105,7 +1106,7 @@
             "spell_id": 390667,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_spellwarding.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135976.jpg",
             "desc": "Reduces all magic damage taken by 3%."
           }
         ]
@@ -1130,7 +1131,7 @@
             "spell_id": 108942,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_phantasm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/614257.jpg",
             "desc": "Activating Fade removes all snare effects."
           }
         ]
@@ -1155,7 +1156,7 @@
             "spell_id": 108945,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicbulwark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/633042.jpg",
             "desc": "When an attack brings you below 30% health, you gain an absorption shield equal to 25% of your maximum health for 20 sec. Cannot occur more than once every 90 sec."
           }
         ]
@@ -1170,8 +1171,8 @@
         "serial_order": 110,
         "req_points": 23,
         "prereq_node_ids": [
-          109010,
-          82697
+          82697,
+          109010
         ],
         "entries": [
           {
@@ -1180,7 +1181,7 @@
             "spell_id": 415416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_spiritoftheredeemer.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1445240.jpg",
             "desc": "Increases the healing of your spells by 3%."
           },
           {
@@ -1189,7 +1190,7 @@
             "spell_id": 1249230,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_focusedwill.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458227.jpg",
             "desc": "Increases the damage of your spells by 3%."
           }
         ]
@@ -1204,8 +1205,8 @@
         "serial_order": 107,
         "req_points": 23,
         "prereq_node_ids": [
-          109010,
-          82674
+          82674,
+          109010
         ],
         "entries": [
           {
@@ -1214,7 +1215,7 @@
             "spell_id": 459559,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_chilltouch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136130.jpg",
             "desc": "Increases the range of most spells by 15%."
           }
         ]
@@ -1239,7 +1240,7 @@
             "spell_id": 373446,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_twistedfaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237570.jpg",
             "desc": "Fade reduces damage you take by 10%."
           }
         ]
@@ -1263,8 +1264,8 @@
             "spell_id": 335467,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_powerwordmadness_eye.jpg",
-            "desc": "A word of madness haunts the target's mind, dealing 864 Shadow damage instantly plus an additional 2,905 Shadow damage over 6 sec. Heals you for 30% of damage dealt.\r\n\r\nWhen reapplied to a target, all remaining damage is added to the new effect."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7569529.jpg",
+            "desc": "A word of madness haunts the target's mind, dealing 994 Shadow damage instantly plus an additional 3,341 Shadow damage over 6 sec. Heals you for 30% of damage dealt.\r\n\r\nWhen reapplied to a target, all remaining damage is added to the new effect."
           }
         ]
       },
@@ -1287,8 +1288,8 @@
             "spell_id": 199484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_psychiclink.jpg",
-            "desc": "Your direct damage spells inflict 25% of their damage on all other targets afflicted by your Vampiric Touch within 40 yards.\r\n\r\nDoes not apply to damage from Shadowy Apparitions, Shadow Word: Pain, and Vampiric Touch."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1445238.jpg",
+            "desc": "Your direct damage spells inflict 20% of their damage on all other targets afflicted by your Vampiric Touch within 40 yards.\r\n\r\nDoes not apply to damage from Shadowy Apparitions, Shadow Word: Pain, and Vampiric Touch."
           }
         ]
       },
@@ -1311,7 +1312,7 @@
             "spell_id": 238558,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_envelopingshadows.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132291.jpg",
             "desc": "Vampiric Touch also applies Shadow Word: Pain to the target. Shadow Word: Pain lasts an additional 5 sec."
           },
           {
@@ -1320,7 +1321,7 @@
             "spell_id": 1279350,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_madness_scream.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7569526.jpg",
             "desc": "Shadow Word: Pain deals 150% increased damage."
           }
         ]
@@ -1344,7 +1345,7 @@
             "spell_id": 288733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_dispersion.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237563.jpg",
             "desc": "Dispersion heals you for an additional 25% of your maximum health over its duration and its cooldown is reduced by 30 sec."
           },
           {
@@ -1353,7 +1354,7 @@
             "spell_id": 377065,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_clarityofpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1022945.jpg",
             "desc": "Healing from Vampiric Touch and Shadow Word: Madness when you are at maximum health will shield you for the same amount. The shield cannot exceed 10% of your maximum health."
           }
         ]
@@ -1377,7 +1378,7 @@
             "spell_id": 406788,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unholyfrenzy.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136224.jpg",
             "desc": "Mind Blast gains an additional charge."
           }
         ]
@@ -1401,7 +1402,7 @@
             "spell_id": 1227280,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_tentacleslam.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439212.jpg",
             "desc": "Summons a massive shadowy appendage to slam the ground, dealing 262 Shadow damage in front of you and 8 yds around your target.\r\n\r\nApplies Vampiric Touch to up to 6 enemies, prioritizing ones without Vampiric Touch.\r\n\r\nGenerates 6 Insanity."
           }
         ]
@@ -1425,8 +1426,8 @@
             "spell_id": 341491,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_shadowyapparition.jpg",
-            "desc": "Shadow Word: Madness conjures Shadowy Apparitions that float towards all targets afflicted by your Vampiric Touch for 324 Shadow damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458229.jpg",
+            "desc": "Shadow Word: Madness conjures Shadowy Apparitions that float towards all targets afflicted by your Vampiric Touch for 322 Shadow damage."
           }
         ]
       },
@@ -1440,8 +1441,8 @@
         "serial_order": 95,
         "req_points": 0,
         "prereq_node_ids": [
-          93171,
-          82653
+          82653,
+          93171
         ],
         "entries": [
           {
@@ -1450,7 +1451,7 @@
             "spell_id": 1250492,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_painandsuffering.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237567.jpg",
             "desc": "Increases Shadow Word: Madness damage by 15%."
           }
         ]
@@ -1474,7 +1475,7 @@
             "spell_id": 1242666,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_circleofrenewal_shadow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5852174.jpg",
             "desc": "Increases Tentacle Slam damage by 300%."
           }
         ]
@@ -1498,7 +1499,7 @@
             "spell_id": 391399,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightflamebreath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425954.jpg",
             "desc": "Mind Flay damage increased by 15% and Insanity generation increased by 30%."
           }
         ]
@@ -1522,7 +1523,7 @@
             "spell_id": 375888,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_possession.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136183.jpg",
             "desc": "Shadow Word: Pain periodic damage has a chance to cause your next Mind Blast to be instant and ignore its cooldown."
           }
         ]
@@ -1546,7 +1547,7 @@
             "spell_id": 407430,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchant_voidsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132886.jpg",
             "desc": "Increases your Shadow Word: Madness damage by 6% and increases your maximum Insanity by 50."
           }
         ]
@@ -1561,9 +1562,9 @@
         "serial_order": 93,
         "req_points": 8,
         "prereq_node_ids": [
+          82659,
           82668,
-          82670,
-          82659
+          82670
         ],
         "entries": [
           {
@@ -1572,8 +1573,8 @@
             "spell_id": 228260,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidblast.jpg",
-            "desc": "Bombards your target with a Void Volley and twists your Shadowform with void magic, increasing your spell damage by 20% for 20 sec. \r\n\r\nThis spell is replaced with Void Volley while Voidform is active.\r\n\r\n Void Volley\r\nReleases a volley of pure void energy, firing 10 bolts at your target and 1 bolt at all enemies within 10 yards of your target for 402 Shadow damage.\r\n\r\nGenerates 10 Insanity."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386548.jpg",
+            "desc": "Bombards your target with a Void Volley and twists your Shadowform with void magic, increasing your spell damage by 20% for 20 sec. \r\n\r\nDuring Voidform, Void Volley replaces this spell and can be used up to 3 times.\r\n\r\n Void Volley\r\nReleases a volley of pure void energy, firing 10 bolts at your target and 1 bolt at all enemies within 10 yards of your target for 362 Shadow damage.\r\n\r\nGenerates 10 Insanity."
           }
         ]
       },
@@ -1596,7 +1597,7 @@
             "spell_id": 1279355,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_madness_wisp.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7569528.jpg",
             "desc": "Shadowy Apparition damage increased by 10%.\r\n\r\nWhen Shadowy Apparitions deal damage, they extend the duration of your Shadow Word: Pain and Vampiric Touch on the target by 1.0 sec."
           }
         ]
@@ -1620,7 +1621,7 @@
             "spell_id": 375994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_kaztik_dominatemind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878214.jpg",
             "desc": "Increases the damage of Mind Flay by 25%."
           }
         ]
@@ -1644,7 +1645,7 @@
             "spell_id": 34433,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowfiend.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136199.jpg",
             "desc": "Shadow Word: Death has a 40% chance to summon a Shadowfiend for 5 sec when damaging targets below 20% health.\r\n\r\n Shadowfiend\r\nSummons a Shadowfiend to attack your target for 5 sec.\r\n\r\nGenerates 0.5% mana each time the Shadowfiend attacks."
           }
         ]
@@ -1668,7 +1669,7 @@
             "spell_id": 1240388,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_darkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458226.jpg",
             "desc": "Increases the chance for Shadowy Insight to occur by 25%. When consuming Shadowy Insight, Mind Blast generates 1 additional Insanity."
           }
         ]
@@ -1694,7 +1695,7 @@
             "spell_id": 391228,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_stoicism.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135978.jpg",
             "desc": "Vampiric Touch deals 20% additional damage and has a chance to generate 1 Insanity each time it deals damage."
           }
         ]
@@ -1718,8 +1719,8 @@
             "spell_id": 341240,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidblast.jpg",
-            "desc": "Voidform generates 60 Insanity and increases your spell damage by an additonal 5%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386548.jpg",
+            "desc": "Voidform increases your spell damage by an additonal 5% and grants 2 additional uses of Void Volley."
           },
           {
             "entry_id": "134052",
@@ -1727,8 +1728,8 @@
             "spell_id": 1231346,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidflay.jpg",
-            "desc": "Casting Shadow Word: Madness increases the duration of Voidform by 3.0 sec.\r\n\r\nEach time this occurs during Voidform, its effectiveness is reduced by 25%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386549.jpg",
+            "desc": "Shadow Word: Madness increases your haste during Voidform by 2% and increases its duration by 1.5 sec, stacking up to 5 times. \r\n\r\nWhen Voidform ends, the haste lingers and decays over 10 sec."
           }
         ]
       },
@@ -1754,7 +1755,7 @@
             "max_ranks": "1",
             "choice_index": 0,
             "icon": "https://render.worldofwarcraft.com/us/icons/56/4067372.jpg",
-            "desc": "Shadowy Apparitions that float towards your primary target explode, dealing 532 Shadow damage to all enemies within 8 yds.\r\n\r\nDamage reduced beyond 5 targets."
+            "desc": "Shadowy Apparitions that float towards your primary target explode, dealing 505 Shadow damage to all enemies within 8 yds.\r\n\r\nDamage reduced beyond 5 targets."
           }
         ]
       },
@@ -1777,7 +1778,7 @@
             "spell_id": 391099,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_presenceofmind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/610679.jpg",
             "desc": "Increases your periodic spell damage by 6%."
           }
         ]
@@ -1801,7 +1802,7 @@
             "spell_id": 391090,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_priest_mindgames.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035316.jpg",
             "desc": "Mind Flay damage increases the critical strike chance of Mind Blast by 8%, stacking up to 12 times.\r\n\r\nLasts 10 sec."
           }
         ]
@@ -1825,7 +1826,7 @@
             "spell_id": 1228516,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_hivemind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2266815.jpg",
             "desc": "Summoned minions last 20% longer and deal an additional 15% damage."
           }
         ]
@@ -1840,9 +1841,9 @@
         "serial_order": 83,
         "req_points": 8,
         "prereq_node_ids": [
+          82660,
           82662,
-          109018,
-          82660
+          109018
         ],
         "entries": [
           {
@@ -1851,7 +1852,7 @@
             "spell_id": 391151,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163618.jpg",
             "desc": "Increases the critical strike chance of Mind Blast, Mind Flay, and Shadow Word: Death by 4% and increases their critical strike damage by 20%."
           }
         ]
@@ -1876,7 +1877,7 @@
             "spell_id": 407470,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_powerwordmadness_eye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7569529.jpg",
             "desc": "Reduces the Insanity cost of Shadow Word: Madness by 5."
           },
           {
@@ -1885,7 +1886,7 @@
             "spell_id": 409044,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_gathershadows.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136160.jpg",
             "desc": "Increases the damage of Shadow Word: Madness by 20% and causes it to deal its damage over 12 sec, but increases its Insanity cost by 5."
           }
         ]
@@ -1910,7 +1911,7 @@
             "spell_id": 407469,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_phantasm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/614257.jpg",
             "desc": "Shadow Apparitions deal 30% increased damage to targets affected by your Shadow Word: Madness."
           }
         ]
@@ -1925,9 +1926,9 @@
         "serial_order": 191,
         "req_points": 8,
         "prereq_node_ids": [
-          108031,
           82646,
-          108029
+          108029,
+          108031
         ],
         "entries": [
           {
@@ -1936,7 +1937,7 @@
             "spell_id": 1242862,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowwordpain.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136207.jpg",
             "desc": "Increases the critical strike chance of Vampiric Touch and Shadow Word: Pain by 8% and their critical strike damage by 20%."
           }
         ]
@@ -1961,7 +1962,7 @@
             "spell_id": 1230339,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech_3.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136214.jpg",
             "desc": "Casting Voidform summons a Mindbender for 10 sec.\r\n\r\n Mindbender\r\nSummons a shadowy fiend to attack your target.\r\n\r\nGenerates 1 Insanity each time the Mindbender attacks."
           }
         ]
@@ -1986,7 +1987,7 @@
             "spell_id": 392507,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136149.jpg",
             "desc": "Shadow Word: Death damage increased by 25%.\r\n\r\nShadow Word: Death gains its damage and talent bonuses against targets below 35% health instead of 20%."
           },
           {
@@ -1995,7 +1996,7 @@
             "spell_id": 321291,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_thoughtsteal01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3718862.jpg",
             "desc": "If a target dies within 7 sec after being struck by Shadow Word: Death, generate 8 Insanity.\r\n\r\nWhen Shadow Word: Death fails to kill a target below 20% health, its cooldown is reset. Cannot occur more than once every 10 sec."
           }
         ]
@@ -2019,7 +2020,7 @@
             "spell_id": 373202,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_mindmastery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135740.jpg",
             "desc": "Mind Blast has a 8% chance to make your next Shadow Word: Madness cost no Insanity and deal 20% additional damage."
           }
         ]
@@ -2034,9 +2035,9 @@
         "serial_order": 101,
         "req_points": 20,
         "prereq_node_ids": [
-          108152,
           82563,
-          82647
+          82647,
+          108152
         ],
         "entries": [
           {
@@ -2045,7 +2046,7 @@
             "spell_id": 155271,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_auspiciousspirits.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1022944.jpg",
             "desc": "Your Shadowy Apparitions deal 15% increased damage and have a chance to generate 1 Insanity."
           }
         ]
@@ -2070,7 +2071,7 @@
             "spell_id": 1279353,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_tentacleslam.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439212.jpg",
             "desc": "Tentacle Slam afflicts your target with Shadow Word: Madness at 25% effectiveness."
           }
         ]
@@ -2094,7 +2095,7 @@
             "spell_id": 373427,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_chilltouch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136130.jpg",
             "desc": "Mind Blast and Shadow Word: Death cause your Shadowfiend, Mindbender, and Voidwraith to teleport behind your target, slashing up to 5 nearby enemies for 319 Shadow damage and extending their durations by 0.7 sec."
           }
         ]
@@ -2119,7 +2120,7 @@
             "spell_id": 1240394,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_spectralsight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136215.jpg",
             "desc": "The damage bonus from your Mastery: Shadow Weaving gains 50% additional benefit from Shadow Word: Madness."
           }
         ]
@@ -2143,7 +2144,7 @@
             "spell_id": 1240364,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathsembrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237557.jpg",
             "desc": "Shadow Word: Death deals damage 2 additional times at 15% effectiveness."
           }
         ]
@@ -2158,8 +2159,8 @@
         "serial_order": 87,
         "req_points": 20,
         "prereq_node_ids": [
-          82667,
           82558,
+          82667,
           108153
         ],
         "entries": [
@@ -2169,7 +2170,7 @@
             "spell_id": 375767,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_lifedrain02_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3154546.jpg",
             "desc": "Shadow Word: Madness causes your Shadow Word: Pain and Vampiric Touch to deal damage 40% faster on all targets for 3 sec."
           }
         ]
@@ -2193,7 +2194,7 @@
             "spell_id": 391284,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_painandsuffering.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237567.jpg",
             "desc": "Your Shadow Word: Pain damage has a chance to create Shadowy Apparitions that float towards all targets afflicted by your Vampiric Touch. \r\n\r\nCritical strikes increase the chance by 100%."
           }
         ]
@@ -2218,7 +2219,7 @@
             "spell_id": 373212,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightcano.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425950.jpg",
             "desc": "While you have Shadow Word: Pain, Shadow Word: Madness, and Vampiric Touch active on the same target, your Mind Blast, Void Torrent, Mind Flay, and Void Volley deal 20% more damage."
           }
         ]
@@ -2242,7 +2243,7 @@
             "spell_id": 1279354,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_voidvolley.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439213.jpg",
             "desc": "Tentacle Slam deals 50% increased damage and Void Volley deals 15% increased damage.\r\n\r\nWhen Voidform ends, you can cast Void Volley 1 additional time within 30 sec."
           }
         ]
@@ -2267,7 +2268,7 @@
             "spell_id": 373310,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_raid_terraceofendlessspring04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627685.jpg",
             "desc": "While Shadowfiend, Mindbender, or Voidwraith are active, your haste is increased by 10%."
           }
         ]
@@ -2282,8 +2283,8 @@
         "serial_order": 0,
         "req_points": 20,
         "prereq_node_ids": [
-          82671,
           82649,
+          82671,
           108006
         ],
         "entries": [
@@ -2293,8 +2294,8 @@
             "spell_id": 373280,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_eyeofnzothpet.jpg",
-            "desc": "You create Horrific Visions when casting harmful spells on enemies.\r\n\r\nAt 50 stacks of Horrific Visions, your target sees a nightmare, dealing 691 Shadow damage and granting you 4 Insanity over 3 sec.\r\n\r\nAt 100 stacks, your target witnesses a vision of N'Zoth, dealing 2,618 Shadow damage and granting you 12 Insanity over 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3004126.jpg",
+            "desc": "You create Horrific Visions when casting harmful spells on enemies.\r\n\r\nAt 50 stacks of Horrific Visions, your target sees a nightmare, dealing 691 Shadow damage and granting you 2 Insanity over 3 sec.\r\n\r\nAt 100 stacks, your target witnesses a vision of N'Zoth, dealing 2,618 Shadow damage and granting you 6 Insanity over 3 sec."
           }
         ]
       },
@@ -2308,9 +2309,9 @@
         "serial_order": 3,
         "req_points": 20,
         "prereq_node_ids": [
-          93170,
+          82560,
           82649,
-          82560
+          93170
         ],
         "entries": [
           {
@@ -2319,8 +2320,8 @@
             "spell_id": 373273,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_heraldvolazj.jpg",
-            "desc": "After conjuring Shadowy Apparitions, gain a stack of Idol of Yogg-Saron. At 20 stacks, you summon a Thing from Beyond that casts Void Spike at nearby enemies for 20 sec.\r\n\r\n Void Spike\r\nHurls a bolt of dark magic, dealing 356 Shadow damage and 187 Shadow damage to all enemies within 10 yards of the target. Damage reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/298654.jpg",
+            "desc": "After conjuring Shadowy Apparitions, gain a stack of Idol of Yogg-Saron. At 20 stacks, you summon a Thing from Beyond that casts Void Spike at nearby enemies for 20 sec.\r\n\r\n Void Spike\r\nHurls a bolt of dark magic, dealing 351 Shadow damage and 187 Shadow damage to all enemies within 10 yards of the target. Damage reduced beyond 5 targets."
           }
         ]
       },
@@ -2344,8 +2345,8 @@
             "spell_id": 377349,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_cthun.jpg",
-            "desc": "Mind Flay has a chance to spawn a Void Tendril that channels Mind Flay or Void Lasher that channels Mind Sear at your target.\r\n\r\n Mind Flay\r\nAssaults the target's mind with Shadow energy, causing 1,224 Shadow damage over 10 sec and slowing their movement speed by 30%.\r\n\r\nGenerates 5 Insanity over the duration.\r\n\r\n Mind Sear\r\nCorrosive shadow energy radiates from the target, dealing 815 Shadow damage over 10 sec to all enemies within 10 yards of the target. Damage reduced beyond 5 targets.\r\n\r\nGenerates 5 Insanity over the duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236407.jpg",
+            "desc": "Mind Flay has a chance to spawn a Void Tendril that channels Mind Flay or Void Lasher that channels Mind Sear at your target.\r\n\r\n Mind Flay\r\nAssaults the target's mind with Shadow energy, causing 1,219 Shadow damage over 10 sec and slowing their movement speed by 30%.\r\n\r\nGenerates 5 Insanity over the duration.\r\n\r\n Mind Sear\r\nCorrosive shadow energy radiates from the target, dealing 820 Shadow damage over 10 sec to all enemies within 10 yards of the target. Damage reduced beyond 5 targets.\r\n\r\nGenerates 5 Insanity over the duration."
           }
         ]
       },
@@ -2366,7 +2367,7 @@
             "spell_id": 1264096,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_priest_voidapparitions.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636560.jpg",
             "desc": "When an effect from an Idol is activated, conjure Shadowy Apparitions."
           }
         ]
@@ -2393,8 +2394,8 @@
               "spell_id": 451840,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_consumemagic.jpg",
-              "desc": "Shadow Word: Death consumes absorb shields from your target, dealing 977 extra damage to them and granting you 1% mana if a shield was present."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135888.jpg",
+              "desc": "Shadow Word: Death consumes absorb shields from your target, dealing 967 extra damage to them and granting you 1% mana if a shield was present."
             }
           ]
         },
@@ -2417,8 +2418,8 @@
               "spell_id": 450612,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatileshadow.jpg",
-              "desc": "While Entropic Rift is active, Atonement healing with Void Blast and Penance is 50% more effective."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463569.jpg",
+              "desc": "While Entropic Rift is active, Atonement healing with Void Blast and Penance is 75% more effective."
             }
           ]
         },
@@ -2442,7 +2443,7 @@
               "spell_id": 448278,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_buff.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4913234.jpg",
               "desc": "Power Word: Shield absorbs 20% additional damage."
             }
           ]
@@ -2464,8 +2465,8 @@
               "spell_id": 263165,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidsear.jpg",
-              "desc": "Channel a torrent of void energy into the target, dealing 3,886 Shadow damage over 3 sec and tearing open an Entropic Rift.\r\n\r\n Entropic Rift\r\nMind Blast tears open an Entropic Rift that follows the enemy for 8 sec. Enemies caught in its path suffer 231 Shadow damage every 0.9 sec while within its reach.\r\n\r\nGenerates 24 Insanity over the duration."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1386551.jpg",
+              "desc": "Channel a torrent of void energy into the target, dealing 3,922 Shadow damage over 3 sec and tearing open an Entropic Rift.\r\n\r\n Entropic Rift\r\nMind Blast tears open an Entropic Rift that follows the enemy for 8 sec. Enemies caught in its path suffer 230 Shadow damage every 0.9 sec while within its reach.\r\n\r\nGenerates 24 Insanity over the duration."
             }
           ]
         },
@@ -2488,7 +2489,7 @@
               "spell_id": 1266845,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sanguinaryvein.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/457636.jpg",
               "desc": "Shadow Word: Pain and Entropic Rift deal damage 25% more often."
             }
           ]
@@ -2513,7 +2514,7 @@
               "spell_id": 451204,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilighthellfire.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/425956.jpg",
               "desc": "Entropic Rift slows enemies by up to 70%, increased the closer they are to its center."
             },
             {
@@ -2522,7 +2523,7 @@
               "spell_id": 451018,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_triumvirate_darknaaru.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1711336.jpg",
               "desc": "While Entropic Rift is active, you move 20% faster."
             }
           ]
@@ -2549,7 +2550,7 @@
               "spell_id": 448403,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_groundsate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914667.jpg",
               "desc": "Each time Penance damages or heals, Entropic Rift is empowered, increasing its damage and size by 10%.\r\n\r\nAfter Entropic Rift ends it collapses, dealing 1,672 Shadow damage split amongst enemy targets within 15 yds."
             }
           ]
@@ -2573,7 +2574,7 @@
               "spell_id": 450138,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_nova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914669.jpg",
               "desc": "Summoning an Entropic Rift extends the duration of your 5 shortest Atonements by 1 sec."
             },
             {
@@ -2582,7 +2583,7 @@
               "spell_id": 449912,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_83_voidfocus.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3072251.jpg",
               "desc": "Void Blast increases the duration of Entropic Rift by 1.0 sec, up to a maximum of 3 sec."
             }
           ]
@@ -2606,7 +2607,7 @@
               "spell_id": 451311,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech_2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136213.jpg",
               "desc": "Every 3 sec siphon an amount equal to 4% of your health from an ally within 40 yds if they are higher health than you."
             },
             {
@@ -2615,7 +2616,7 @@
               "spell_id": 451569,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadesofdarkness.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136194.jpg",
               "desc": "You absorb 3% of all magic damage taken. Absorbing Shadow damage heals you for 100% of the amount absorbed."
             }
           ]
@@ -2640,8 +2641,8 @@
               "spell_id": 450405,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_missile.jpg",
-              "desc": "Entropic Rift upgrades Smite into Void Blast while it is active.\r\n\r\nVoid Blast:\r\nSends a blast of cosmic void energy at the enemy, causing 574 Shadow damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914668.jpg",
+              "desc": "Entropic Rift upgrades Smite into Void Blast while it is active.\r\n\r\nVoid Blast:\r\nSends a blast of cosmic void energy at the enemy, causing 565 Shadow damage."
             }
           ]
         },
@@ -2664,7 +2665,7 @@
               "spell_id": 451234,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_curse_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615099.jpg",
               "desc": "When Entropic Rift ends, a Voidwraith is summoned from the collapsed rift for 5 sec.\r\n\r\nVoidwraith\r\nSummon a Voidwraith that casts Void Flay from afar. Void Flay deals bonus damage to high health enemies, up to a maximum of 50% if they are full health.\r\n\r\nGenerates 0.5% Mana each time the Voidwraith attacks."
             }
           ]
@@ -2688,7 +2689,7 @@
               "spell_id": 1266883,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowelementalmount.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5767152.jpg",
               "desc": "Mind Blast deals 100% increased damage."
             }
           ]
@@ -2712,7 +2713,7 @@
               "spell_id": 1266856,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_blobofswirlingvoid_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137506.jpg",
               "desc": "Voidheart now persists for 8 sec after Entropic Rift ends."
             }
           ]
@@ -2737,7 +2738,7 @@
               "spell_id": 449880,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_orb.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914670.jpg",
               "desc": "While Entropic Rift is active, your Atonement healing is increased by 20%."
             }
           ]
@@ -2759,8 +2760,8 @@
               "spell_id": 447444,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_voidweaverpriest_entropicrift.jpg",
-              "desc": "Mind Blast tears open an Entropic Rift that follows the enemy for 8 sec. Enemies caught in its path suffer 229 Shadow damage every 0.9 sec while within its reach."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927657.jpg",
+              "desc": "Mind Blast tears open an Entropic Rift that follows the enemy for 8 sec. Enemies caught in its path suffer 223 Shadow damage every 0.9 sec while within its reach."
             }
           ]
         }
@@ -2785,8 +2786,8 @@
               "spell_id": 453845,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo_shadow.jpg",
-              "desc": "Allies healed by your Halo receive 2% increased healing from you for 8 sec, stacking up to 5 times."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7658138.jpg",
+              "desc": "Creating a Halo increases your healing done by 2% for 10 sec, stacking up to 4 times."
             }
           ]
         },
@@ -2810,7 +2811,7 @@
               "spell_id": 453917,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidblast.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1386548.jpg",
               "desc": "Your damage dealt is increased by 5% while Voidform is active."
             }
           ]
@@ -2834,7 +2835,7 @@
               "spell_id": 449874,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_circleofrenewal_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852174.jpg",
               "desc": "Halo damage and healing is increased by 30%."
             },
             {
@@ -2843,7 +2844,7 @@
               "spell_id": 454001,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_ascendance_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852177.jpg",
               "desc": "Creating a Halo extends the duration of Voidform by 1 sec. If Voidform is not active, up to 6 seconds is stored.\r\n\r\nWhile out of combat or affected by a loss of control effect, the duration of Voidform is paused for up to 20 sec."
             }
           ]
@@ -2867,7 +2868,7 @@
               "spell_id": 1272308,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3163618.jpg",
               "desc": "Power Surge lasts an additional 5 sec."
             }
           ]
@@ -2892,7 +2893,7 @@
               "spell_id": 453109,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_blobofswirlingvoid_gold.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137505.jpg",
               "desc": "Casting Halo also causes you to create a Halo around you at 100% effectiveness every 5 sec for 10 sec."
             }
           ]
@@ -2916,7 +2917,7 @@
               "spell_id": 453828,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_burningwill_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852178.jpg",
               "desc": "Casting Mind Flay: Insanity has a 100% chance to conjure Shadowy Apparitions."
             }
           ]
@@ -2940,7 +2941,7 @@
               "spell_id": 453852,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_divinestar_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/608955.jpg",
               "desc": "Halo damage reduces enemy movement speed by 5% for 5 sec, stacking up to 5 times."
             },
             {
@@ -2949,7 +2950,7 @@
               "spell_id": 453918,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychicscream.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136184.jpg",
               "desc": "Psychic Scream creates an image of you at your location. After 4 sec, the image will let out a Psychic Scream."
             }
           ]
@@ -2973,7 +2974,7 @@
               "spell_id": 453799,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightflamebreath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/425954.jpg",
               "desc": "Your spells affected by Surge of Light heal for 5% more while Surge of Light is active."
             }
           ]
@@ -2995,8 +2996,8 @@
               "spell_id": 120644,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo_shadow.jpg",
-              "desc": "Creates a ring of Shadow energy around you that quickly expands to a 40 yd radius, healing allies for 600 and dealing 546 Shadow damage to enemies. Healing reduced beyond 6 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/632353.jpg",
+              "desc": "Creates a ring of Shadow energy around you that quickly expands to a 40 yd radius, healing allies for 622 and dealing 555 Shadow damage to enemies. Healing reduced beyond 6 targets."
             }
           ]
         },
@@ -3020,8 +3021,8 @@
               "spell_id": 453783,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight_shadow.jpg",
-              "desc": "Creating a Halo grants Surge of Light.\r\n\r\n Surge of Light\r\nYour healing spells and Smite have a 8% chance to make your next Flash Heal instant and cost 50% less mana. Stacks to 2."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852176.jpg",
+              "desc": "Creating a Halo grants Surge of Light.\r\n\r\n Surge of Light\r\nYour healing spells and Smite have a 8% chance to make your next Flash Heal or Shadow Mend instant and cost 50% less mana. Stacks to 2."
             }
           ]
         },
@@ -3035,9 +3036,9 @@
           "serial_order": 175,
           "req_points": 0,
           "prereq_node_ids": [
+            94676,
             94678,
             94685,
-            94676,
             109775
           ],
           "entries": [
@@ -3047,7 +3048,7 @@
               "spell_id": 449806,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_bastion_priest_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852173.jpg",
               "desc": "Halo now centers around you and returns to you after it reaches its maximum distance, healing allies and damaging enemies each time it passes through them."
             }
           ]
@@ -3069,8 +3070,8 @@
               "spell_id": 120517,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo.jpg",
-              "desc": "Creates a ring of Holy energy around you that quickly expands to a 40 yd radius, healing allies for 598 and dealing 558 Holy damage to enemies.\r\n\r\nHealing reduced beyond 6 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/632352.jpg",
+              "desc": "Creates a ring of Holy energy around you that quickly expands to a 40 yd radius, healing allies for 608 and dealing 553 Holy damage to enemies.\r\n\r\nHealing reduced beyond 6 targets."
             }
           ]
         },
@@ -3093,7 +3094,7 @@
               "spell_id": 1272326,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136149.jpg",
               "desc": "Shadow Word: Death damage increased by 25% and its cooldown is reduced by 3 sec."
             },
             {
@@ -3102,7 +3103,7 @@
               "spell_id": 1247178,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_shadowyapparition.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458229.jpg",
               "desc": "Increases Shadowy Apparition damage by 10%."
             }
           ]
@@ -3126,7 +3127,7 @@
               "spell_id": 453726,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_wordfortitude.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135987.jpg",
               "desc": "Power Word: Fortitude grants you an additional 5% stamina."
             },
             {
@@ -3135,7 +3136,7 @@
               "spell_id": 453729,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_dispersion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237563.jpg",
               "desc": "Increases the duration of Dispersion by 2 sec."
             }
           ]
@@ -3150,8 +3151,8 @@
           "serial_order": 211,
           "req_points": 0,
           "prereq_node_ids": [
-            108724,
-            94697
+            94697,
+            108724
           ],
           "entries": [
             {
@@ -3160,8 +3161,8 @@
               "spell_id": 1272320,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_voidvolley.jpg",
-              "desc": "Void Volley damage increased by 15% and its cooldown is reduced by 4 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7439213.jpg",
+              "desc": "Void Volley deals 5% increased damage and Shadow Word: Madness casts during Voidform unleash a Void Volley at your target at 25% effectiveness."
             }
           ]
         }

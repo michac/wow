@@ -39,6 +39,18 @@ current patch, regenerated each patch day by `tools/wowkb/talents.py`.
 Both are pinned to the **same build** (the API's static build, e.g.
 `12.0.7.67808`), so the DB2 join is exact.
 
+**Exception: wago never exported the API's build.** At 12.1.7 the API's
+`static-` namespace reported `12.1.7.71067`, a build wago.tools has no export
+for. Then `fetch --wago-build <build> --pin-note "<why the join holds>"` pins DB2
+at another build; the note is required and goes into every `talents.md` as a
+**Build provenance** paragraph. Before using it, show the class-tree `Trait*` rows
+are identical across the builds you are joining (for 12.1.7: 71087, 71138 and
+71586 differ only in trait tree 1261, which is not a class tree).
+
+**Patch day: run `talents enrich --refresh`.** The enrichment cache is keyed by
+spell id, so without `--refresh` a reworded tooltip keeps its old text (12.1.7:
+305 of 3,179 descriptions had changed).
+
 ### API quirks handled in the build
 
 - The tree endpoint duplicates each usable hero tree's ~14 nodes into

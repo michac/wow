@@ -384,7 +384,7 @@ def _api_node(node: dict, db2: Db2Index, tree_id: int, kind: str, restriction_li
         "req_points": 0 if kind == "hero" else _req_points(
             node.get("display_row", 0), kind == "class", restriction_lines
         ),
-        "prereq_node_ids": node.get("locked_by", []),
+        "prereq_node_ids": sorted(node.get("locked_by", [])),  # API order varies run to run
         "entries": _entries_from_api_node(node, db2),
     }
 

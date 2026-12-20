@@ -1,22 +1,17 @@
 ---
-title: Druid Restoration — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Druid Restoration — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Druid Restoration — talents (12.1.7)
 
-# Druid Restoration — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -29,32 +24,32 @@ confidence: high
 | Rejuvenation | 774 | 1 | ACTIVE | 2,7 | — | — |
 | Starfire | 197628 | 1 | ACTIVE | 2,9 | — | — |
 | Grievous Wounds | 474526 | 1 | PASSIVE | 3,2 | — | 82199 |
-| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82220,82199 |
+| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82199,82220 |
 | Ursoc's Spirit | 449182 | 1 | PASSIVE | 3,6 | — | 82217,82220 |
 | Wild Growth | 48438 | 1 | ACTIVE | 3,8 | — | 82217 |
 | Starsurge | 197626 | 1 | ACTIVE | 3,10 | — | 91044 |
 | Rip | 1079 | 1 | ACTIVE | 4,3 | — | 82199 |
-| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82223,82220 |
-| Improved Nature's Cure | 392378 | 1 | PASSIVE | 4,7 | — | 82219,82217 |
+| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82220,82223 |
+| Improved Nature's Cure | 392378 | 1 | PASSIVE | 4,7 | — | 82217,82219 |
 | Moonkin Form | 24858 | 1 | ACTIVE | 4,9 | — | 91044 |
 | Maim | 22570 | 1 | ACTIVE | 5,2 | — | 82222 |
-| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82222,82223,82218 |
+| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82218,82222,82223 |
 | Ironfur | 192081 | 1 | ACTIVE | 5,5 | — | 82218 |
-| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82219,82218,104084 |
+| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82218,82219,104084 |
 | Hibernate | 2637 | 1 | ACTIVE | 5,7 | — | 104084 |
 | Nurturing Instinct | 33873 | 2 | PASSIVE | 5,8 | — | 82205,82208,104084 |
 | Sunfire | 93402 | 1 | ACTIVE | 5,10 | — | 82208 |
 | Primal Fury | 159286 | 1 | PASSIVE | 6,3 | 8 | 82225 |
 | Thick Hide | 16931 | 1 | PASSIVE | 6,5 | 8 | 82225,104085 |
-| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82214,104085,82211 |
+| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82211,82214,104085 |
 | Astral Influence | 197524 | 1 | PASSIVE | 6,9 | 8 | 82214 |
 | Wild Charge / Tiger Dash | 102401 / 252216 | 1/1 | CHOICE | 7,4 | 8 | 82225,82228 |
 | Soothe / Cyclone | 2908 / 33786 | 1/1 | CHOICE | 7,6 | 8 | 82206,82228 |
-| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82214,82206 |
+| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82206,82214 |
 | Starlight Conduit | 451211 | 1 | PASSIVE | 7,10 | 8 | 82210,93714 |
 | Feline Swiftness | 131768 | 1 | PASSIVE | 8,3 | 8 | 82198 |
 | Well-Honed Instincts | 377847 | 1 | PASSIVE | 8,4 | 8 | 82198 |
-| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82228,82198 |
+| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82198,82228 |
 | Stampeding Roar | 106898 | 1 | ACTIVE | 8,6 | 8 | 82229 |
 | Lingering Healing | 231040 | 1 | PASSIVE | 8,7 | 8 | 82206,82232 |
 | Typhoon | 132469 | 1 | ACTIVE | 8,8 | 8 | 82232 |
@@ -88,9 +83,9 @@ confidence: high
 | Verdant Infusion / Prosperity | 392410 / 200383 | 1/1 | CHOICE | 4,18 | — | 82047 |
 | Overgrowth / Passing Seasons | 203651 / 382550 | 1/1 | CHOICE | 4,20 | — | 82050 |
 | Improved Regrowth | 231032 | 1 | PASSIVE | 4,22 | — | 104125 |
-| Soul of the Forest | 158478 | 1 | PASSIVE | 5,19 | — | 82079,82051 |
-| Tranquil Mind | 403521 | 1 | PASSIVE | 5,21 | — | 82083,82051 |
-| Efflorescence | 145205 | 1 | ACTIVE | 6,18 | 8 | 82079,82055 |
+| Soul of the Forest | 158478 | 1 | PASSIVE | 5,19 | — | 82051,82079 |
+| Tranquil Mind | 403521 | 1 | PASSIVE | 5,21 | — | 82051,82083 |
+| Efflorescence | 145205 | 1 | ACTIVE | 6,18 | 8 | 82055,82079 |
 | Tranquility | 740 | 1 | ACTIVE | 6,20 | 8 | 82055,92674 |
 | Ironbark | 102342 | 1 | ACTIVE | 6,22 | 8 | 82083,92674 |
 | Germination | 155675 | 1 | PASSIVE | 7,17 | 8 | 82057 |
@@ -104,16 +99,16 @@ confidence: high
 | Rampant Growth | 404521 | 1 | PASSIVE | 8,17 | 8 | 82059 |
 | Regenesis | 383191 | 2 | PASSIVE | 8,18 | 8 | 82043,82059,103874 |
 | Wild Synthesis | 400533 | 1 | PASSIVE | 8,19 | 8 | 82043 |
-| Power of the Archdruid | 392302 | 1 | PASSIVE | 8,20 | 8 | 82053,82056,82043 |
+| Power of the Archdruid | 392302 | 1 | PASSIVE | 8,20 | 8 | 82043,82053,82056 |
 | Cultivation | 200390 | 2 | PASSIVE | 8,21 | 8 | 82056 |
-| Unstoppable Growth | 382559 | 2 | PASSIVE | 8,22 | 8 | 82045,82056,82045 |
-| Improved Swiftmend | 470549 | 1 | PASSIVE | 8,23 | 8 | 82081,82045 |
+| Unstoppable Growth | 382559 | 2 | PASSIVE | 8,22 | 8 | 82045,82045,82056 |
+| Improved Swiftmend | 470549 | 1 | PASSIVE | 8,23 | 8 | 82045,82081 |
 | Regenerative Heartwood | 392116 | 1 | PASSIVE | 8,24 | 8 | 82081 |
-| Ysera's Gift | 145108 | 1 | PASSIVE | 9,17 | 20 | 82062,82060,82058 |
-| Incarnation: Tree of Life / Convoke the Spirits | 33891 / 391528 | 1/1 | CHOICE | 9,19 | 20 | 82065,82062,94535 |
-| Call of the Elder Druid | 426784 | 1 | PASSIVE | 9,21 | 20 | 110694,82080,82065 |
-| Intensity | 1264649 | 1 | PASSIVE | 9,23 | 20 | 103873,82075,82080 |
-| Liveliness / Master Shapeshifter | 426702 / 289237 | 1/1 | CHOICE | 10,16 | 20 | 82060,82048 |
+| Ysera's Gift | 145108 | 1 | PASSIVE | 9,17 | 20 | 82058,82060,82062 |
+| Incarnation: Tree of Life / Convoke the Spirits | 33891 / 391528 | 1/1 | CHOICE | 9,19 | 20 | 82062,82065,94535 |
+| Call of the Elder Druid | 426784 | 1 | PASSIVE | 9,21 | 20 | 82065,82080,110694 |
+| Intensity | 1264649 | 1 | PASSIVE | 9,23 | 20 | 82075,82080,103873 |
+| Liveliness / Master Shapeshifter | 426702 / 289237 | 1/1 | CHOICE | 10,16 | 20 | 82048,82060 |
 | Waking Dream | 392221 | 1 | PASSIVE | 10,17 | 20 | 82048 |
 | Embrace of the Dream | 392124 | 1 | PASSIVE | 10,18 | 20 | 82048,82064 |
 | Cenarius' Guidance | 393371 | 1 | PASSIVE | 10,19 | 20 | 82064 |
@@ -122,10 +117,10 @@ confidence: high
 | Thriving Vegetation | 447131 | 2 | PASSIVE | 10,22 | 20 | 82052,82067 |
 | Abundance | 207383 | 1 | PASSIVE | 10,23 | 20 | 82052 |
 | Nurturing Dormancy | 392099 | 1 | PASSIVE | 10,24 | 20 | 82052,82075 |
-| Photosynthesis | 274902 | 1 | PASSIVE | 11,17 | 20 | 82046,82074,82070 |
-| Harmonious Blooming | 392256 | 1 | PASSIVE | 11,19 | 20 | 82063,82072,82070 |
-| Reforestation | 392356 | 1 | PASSIVE | 11,21 | 20 | 82068,82072,82066 |
-| Verdancy | 392325 | 1 | PASSIVE | 11,23 | 20 | 103876,82076,82068 |
+| Photosynthesis | 274902 | 1 | PASSIVE | 11,17 | 20 | 82046,82070,82074 |
+| Harmonious Blooming | 392256 | 1 | PASSIVE | 11,19 | 20 | 82063,82070,82072 |
+| Reforestation | 392356 | 1 | PASSIVE | 11,21 | 20 | 82066,82068,82072 |
+| Verdancy | 392325 | 1 | PASSIVE | 11,23 | 20 | 82068,82076,103876 |
 | Everbloom | 392167 | 1 | ACTIVE | 12,20 | 20 | — |
 
 ## Hero: Wildstalker
@@ -145,7 +140,7 @@ confidence: high
 | Patient Custodian | 1270592 | 1 | PASSIVE | 5,25 | — | 94622 |
 | Twin Sprouts / Implant | 440117 / 440118 | 1/1 | CHOICE | 5,26 | — | 94625 |
 | Rampancy | 1270586 | 1 | PASSIVE | 5,27 | — | 109716 |
-| Vigorous Creepers | 440119 | 1 | PASSIVE | 6,26 | — | 94630,94628,94631,109715 |
+| Vigorous Creepers | 440119 | 1 | PASSIVE | 6,26 | — | 94628,94630,94631,109715 |
 
 ## Hero: Keeper of the Grove
 
@@ -164,4 +159,4 @@ confidence: high
 | Power of the Dream / Control of the Dream | 434220 / 434249 | 1/1 | CHOICE | 10,13 | — | 94604 |
 | Blooming Infusion | 429433 | 1 | PASSIVE | 10,14 | — | 94595 |
 | Spirit of the Thicket | 1264899 | 1 | PASSIVE | 10,15 | — | 109713 |
-| Harmony of the Grove | 428731 | 1 | PASSIVE | 11,13 | — | 94601,94592,94591,109712 |
+| Harmony of the Grove | 428731 | 1 | PASSIVE | 11,13 | — | 94591,94592,94601,109712 |

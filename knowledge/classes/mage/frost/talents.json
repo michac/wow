@@ -4,8 +4,9 @@
   "spec": "frost",
   "spec_id": 64,
   "tree_id": 658,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 208,
   "granted_serials": [
@@ -45,8 +46,8 @@
             "spell_id": 11426,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_lament.jpg",
-            "desc": "Shields you with ice, absorbing 9,165 damage for 1 min.\r\n\r\nMelee attacks against you reduce the attacker's movement speed by 50%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135988.jpg",
+            "desc": "Shields you with ice, absorbing 10,692 damage for 1 min.\r\n\r\nMelee attacks against you reduce the attacker's movement speed by 50%."
           }
         ]
       },
@@ -69,7 +70,7 @@
             "spell_id": 342245,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_altertime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/609811.jpg",
             "desc": "Alters the fabric of time, returning you to your current location and health when cast a second time, or after 10 sec. Effect negated by long distance or death."
           }
         ]
@@ -93,7 +94,7 @@
             "spell_id": 45438,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135841.jpg",
             "desc": "Encases you in a block of ice, protecting you from all attacks and damage for 10 sec, but during that time you cannot attack, move, or cast spells.\r\n\r\nCauses Hypothermia, preventing you from recasting Ice Block for 30 sec."
           }
         ]
@@ -117,7 +118,7 @@
             "spell_id": 1244087,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_doubletime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589546.jpg",
             "desc": "Alter Time resets the cooldown of Blink and Shimmer when you return to your original location."
           },
           {
@@ -126,8 +127,8 @@
             "spell_id": 1244090,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_timedilation.jpg",
-            "desc": "Upon dropping below 25% health, your past self corrects your timeline, casting Alter Time and instantly returning 50% of your maximum health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4622478.jpg",
+            "desc": "When your health is brought below 25%, your past self corrects your timeline if Alter Time is not on cooldown, instantly restoring 20% of your maximum health and healing you for an additional 30% over 6 sec.\r\n\r\nThis effect places Alter Time on cooldown as if it had been cast."
           }
         ]
       },
@@ -150,8 +151,8 @@
             "spell_id": 342249,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_armor_waistoftime_d_01.jpg",
-            "desc": "Reduces the cooldown of Alter Time by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2026009.jpg",
+            "desc": "Alter Time's cooldown is reduced by 5 sec."
           }
         ]
       },
@@ -174,8 +175,8 @@
             "spell_id": 382424,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_rune.jpg",
-            "desc": "The cooldown of Ice Block is reduced by 30 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252270.jpg",
+            "desc": "Ice Block's cooldown is reduced by 30 sec."
           }
         ]
       },
@@ -198,7 +199,7 @@
             "spell_id": 1250315,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_icefloes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135854.jpg",
             "desc": "Hypothermia's duration is reduced by 10 sec."
           }
         ]
@@ -223,8 +224,8 @@
             "spell_id": 383092,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcaneresilience.jpg",
-            "desc": "Reduces magic damage taken by 4%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135733.jpg",
+            "desc": "Magic damage taken reduced by 4%."
           }
         ]
       },
@@ -248,7 +249,7 @@
             "spell_id": 458437,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_arcaneintellect.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135869.jpg",
             "desc": "Arcane Intellect grants you an additional 2% Intellect."
           }
         ]
@@ -273,8 +274,8 @@
             "spell_id": 55342,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
-            "desc": "Creates 3 copies of you nearby for 15 sec, which cast spells and attack your enemies. While active, you generate significantly reduced threat.\r\n\r\nTaking direct damage will cause one of your images to dissipate"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
+            "desc": "Creates 3 copies of you nearby for 15 sec, which cast spells and attack your enemies. While active, you generate significantly reduced threat.\r\n\r\nTaking direct damage will cause one of your images to dissipate."
           }
         ]
       },
@@ -297,7 +298,7 @@
             "spell_id": 30449,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135729.jpg",
             "desc": "Steals a beneficial magic effect from the target. This effect lasts a maximum of 2 min."
           }
         ]
@@ -312,8 +313,8 @@
         "serial_order": 12,
         "req_points": 8,
         "prereq_node_ids": [
-          108660,
-          62114
+          62114,
+          108660
         ],
         "entries": [
           {
@@ -322,7 +323,7 @@
             "spell_id": 382297,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_surgeofdarkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/633004.jpg",
             "desc": "Counterspell's cooldown is reduced by 5 sec."
           }
         ]
@@ -346,8 +347,8 @@
             "spell_id": 31661,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_head_dragon_01.jpg",
-            "desc": "Enemies in a 12 yd cone in front of you take 264 Fire damage and are disoriented for 4 sec. Damage will cancel the effect."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134153.jpg",
+            "desc": "Enemies in a 12 yd cone in front of you take 281 Fire damage and are disoriented for 4 sec. Damage will cancel the effect."
           },
           {
             "entry_id": "125818",
@@ -355,8 +356,8 @@
             "spell_id": 157980,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_supernova.jpg",
-            "desc": "Pulses arcane energy around the target enemy or ally, dealing 169 Arcane damage to all enemies within 8 yds, and knocking them upward. A primary enemy target will take 100% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033912.jpg",
+            "desc": "Pulses arcane energy around the target enemy or ally, dealing 176 Arcane damage to all enemies within 8 yds, and knocking them upward. A primary enemy target will take 100% increased damage."
           }
         ]
       },
@@ -380,7 +381,7 @@
             "spell_id": 475,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Removes all Curses from a friendly target."
           }
         ]
@@ -404,7 +405,7 @@
             "spell_id": 1244025,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_focusedpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135737.jpg",
             "desc": "Mirror Image's cooldown is reduced by 30 sec."
           }
         ]
@@ -428,7 +429,7 @@
             "spell_id": 1270827,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135729.jpg",
             "desc": "Spellsteal repeats its effect after 4 sec, but it now has a cooldown of 4.0 sec."
           }
         ]
@@ -443,8 +444,8 @@
         "serial_order": 13,
         "req_points": 8,
         "prereq_node_ids": [
-          62104,
-          62084
+          62084,
+          62104
         ],
         "entries": [
           {
@@ -453,7 +454,7 @@
             "spell_id": 212653,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135739.jpg",
             "desc": "Teleports you 20 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting."
           },
           {
@@ -462,7 +463,7 @@
             "spell_id": 1244340,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_blink.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135736.jpg",
             "desc": "Blink's cooldown is reduced by 2 sec."
           }
         ]
@@ -486,7 +487,7 @@
             "spell_id": 1270865,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_mage_counterspell.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712959.jpg",
             "desc": "Counterspell prevents casting for an additional 1.0 sec."
           }
         ]
@@ -501,8 +502,8 @@
         "serial_order": 140,
         "req_points": 8,
         "prereq_node_ids": [
-          62116,
           62104,
+          62116,
           101883
         ],
         "entries": [
@@ -512,7 +513,7 @@
             "spell_id": 390218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_manatap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135738.jpg",
             "desc": "Each time your Arcane Barrage fails to critically strike, it gains 10% increased critical strike chance.\r\n\r\nCritical strike bonus is removed when the affected spell critically strikes."
           }
         ]
@@ -536,7 +537,7 @@
             "spell_id": 1270847,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Casting Remove Curse on a friendly target also casts it on yourself, but its cooldown is increased by 20 sec."
           }
         ]
@@ -551,8 +552,8 @@
         "serial_order": 48,
         "req_points": 8,
         "prereq_node_ids": [
-          108662,
-          62116
+          62116,
+          108662
         ],
         "entries": [
           {
@@ -561,7 +562,7 @@
             "spell_id": 110959,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_greaterinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/575584.jpg",
             "desc": "Makes you invisible and untargetable for 20 sec, removing all threat. Any action taken cancels this effect."
           }
         ]
@@ -586,7 +587,7 @@
             "spell_id": 343183,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostnova.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135848.jpg",
             "desc": "Frost Nova duration is increased by 2 sec."
           },
           {
@@ -595,8 +596,8 @@
             "spell_id": 205036,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostward.jpg",
-            "desc": "Frost Nova now has 2 charges."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135850.jpg",
+            "desc": "Frost Nova gains an additional charge."
           }
         ]
       },
@@ -619,7 +620,7 @@
             "spell_id": 1270872,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalabsorption.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136027.jpg",
             "desc": "The duration of Clearcasting is increased by 10 sec."
           }
         ]
@@ -645,8 +646,8 @@
             "spell_id": 382493,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_04.jpg",
-            "desc": "Increases critical strike chance by 2%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133736.jpg",
+            "desc": "Critical strike chance by 2%."
           }
         ]
       },
@@ -684,8 +685,8 @@
         "serial_order": 9,
         "req_points": 8,
         "prereq_node_ids": [
-          108661,
           93524,
+          108661,
           110078
         ],
         "entries": [
@@ -695,8 +696,8 @@
             "spell_id": 382490,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_18.jpg",
-            "desc": "Increases Haste by 2%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/355498.jpg",
+            "desc": "Haste increased by 2%."
           }
         ]
       },
@@ -719,7 +720,7 @@
             "spell_id": 382293,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_burstofspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538536.jpg",
             "desc": "Invisibility increases your movement speed by 20% for 6 sec."
           }
         ]
@@ -743,8 +744,8 @@
             "spell_id": 210476,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_invisibility.jpg",
-            "desc": "Reduces the cooldown of Invisibility by 60 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132220.jpg",
+            "desc": "Invisibility's cooldown is reduced by 60 sec."
           }
         ]
       },
@@ -759,8 +760,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           62110,
-          62127,
-          62125
+          62125,
+          62127
         ],
         "entries": [
           {
@@ -769,7 +770,7 @@
             "spell_id": 1244105,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nerubian_necklace_02_color5.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5948164.jpg",
             "desc": "The critical strike damage of your spells is increased by 5%."
           }
         ]
@@ -793,7 +794,7 @@
             "spell_id": 461261,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_kaztik_dominatemind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878214.jpg",
             "desc": "Gaining Clearcasting increases your Intellect by 1% for 8 sec. Multiple instances may overlap."
           }
         ]
@@ -808,9 +809,9 @@
         "serial_order": 8,
         "req_points": 20,
         "prereq_node_ids": [
-          110597,
           62098,
-          62127
+          62127,
+          110597
         ],
         "entries": [
           {
@@ -819,8 +820,8 @@
             "spell_id": 382268,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_blink.jpg",
-            "desc": "The cooldowns of Blink and Shimmer are reduced by 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135736.jpg",
+            "desc": "Blink's cooldown is reduced by 3 sec."
           }
         ]
       },
@@ -843,7 +844,7 @@
             "spell_id": 1270845,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
             "desc": "Your mana costs are reduced by 5%."
           }
         ]
@@ -858,9 +859,9 @@
         "serial_order": 136,
         "req_points": 20,
         "prereq_node_ids": [
-          108659,
           62098,
-          62112
+          62112,
+          108659
         ],
         "entries": [
           {
@@ -869,8 +870,8 @@
             "spell_id": 1244107,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nerubian_necklace_02_color1.jpg",
-            "desc": "Your Mastery is increased by 3%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5948160.jpg",
+            "desc": "Mastery increased by 3%."
           }
         ]
       },
@@ -893,8 +894,8 @@
             "spell_id": 1265517,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_primalist_necklace_2_frost.jpg",
-            "desc": "The cooldown of Ice Block and Ice Cold are reduced by 30 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4638564.jpg",
+            "desc": "Ice Block's cooldown is reduced by 30 sec."
           }
         ]
       },
@@ -917,7 +918,7 @@
             "spell_id": 386763,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_glacier.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135852.jpg",
             "desc": "Enemies hit by Cone of Cold are frozen in place for 5 sec instead of snared.\r\n\r\nWhen your roots expire or are dispelled, your target is snared by 80%, decaying over 3 sec."
           },
           {
@@ -926,8 +927,8 @@
             "spell_id": 157997,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_icenova.jpg",
-            "desc": "Causes a whirl of icy wind around the enemy, dealing 547 Frost damage to the target and all other enemies within 8 yds, freezing them in place for 2 sec. Damage reduced beyond 8 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033909.jpg",
+            "desc": "Causes a whirl of icy wind around the enemy, dealing 580 Frost damage to the target and all other enemies within 8 yds, freezing them in place for 2 sec. Damage reduced beyond 8 targets."
           }
         ]
       },
@@ -952,8 +953,8 @@
             "spell_id": 387807,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_timestop.jpg",
-            "desc": "The cooldown of your loss of control spells are reduced by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136106.jpg",
+            "desc": "The cooldowns of your loss of control spells are reduced by 5 sec."
           }
         ]
       },
@@ -976,7 +977,7 @@
             "spell_id": 113724,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_ringoffrost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464484.jpg",
             "desc": "Summons a Ring of Frost for 10 sec at the target location. Enemies entering the ring are incapacitated for 10 sec. Limit 10 targets.\r\n\r\nWhen the incapacitate expires, enemies are slowed by 65% for 4 sec."
           },
           {
@@ -985,8 +986,8 @@
             "spell_id": 383121,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_doublepolymorph1.jpg",
-            "desc": "Transforms all enemies within 10 yards into sheep, wandering around incapacitated for 15 sec. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.\r\n\r\nOnly works on Beasts, Humanoids and Critters."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/575585.jpg",
+            "desc": "Transforms all enemies within 10 yds into sheep, wandering around incapacitated for 15 sec. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.\r\n\r\nOnly works on Beasts, Humanoids and Critters."
           }
         ]
       },
@@ -1000,8 +1001,8 @@
         "serial_order": 10,
         "req_points": 20,
         "prereq_node_ids": [
-          108657,
           62096,
+          108657,
           110080
         ],
         "entries": [
@@ -1011,8 +1012,8 @@
             "spell_id": 386828,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_temporalshield.jpg",
-            "desc": "Casting your barrier removes all snare effects."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/610472.jpg",
+            "desc": "Casting Prismatic Barrier removes all snare effects."
           }
         ]
       },
@@ -1035,7 +1036,7 @@
             "spell_id": 414664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_massinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387356.jpg",
             "desc": "You and your allies within 40 yards instantly become invisible for 12 sec. Taking any action will cancel the effect.\r\n\r\nDoes not affect allies in combat."
           }
         ]
@@ -1059,8 +1060,8 @@
             "spell_id": 455428,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_evanesce.jpg",
-            "desc": "When your Barrier is removed, reduce its cooldown by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1045852.jpg",
+            "desc": "When Prismatic Barrier is removed, its remaining cooldown is reduced by 5 sec."
           }
         ]
       },
@@ -1074,19 +1075,19 @@
         "serial_order": 1,
         "req_points": 20,
         "prereq_node_ids": [
-          62087,
           62086,
+          62087,
           62129
         ],
         "entries": [
           {
             "entry_id": "80141",
             "talent": "Ice Cold",
-            "spell_id": 414659,
+            "spell_id": 414658,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluefire.jpg",
-            "desc": "Ice Block now reduces all damage taken by 70% for 6 sec but no longer grants Immunity, prevents movement, attacks, or casting spells. Does not incur the Global Cooldown."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135777.jpg",
+            "desc": "Your blood runs cold, reducing all damage you take by 70% for 6 sec.\r\n\r\nDoes not incur the Global Cooldown.\r\n\r\nCauses Hypothermia, preventing you from recasting Ice Cold for 30 sec."
           }
         ]
       },
@@ -1101,8 +1102,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           62088,
-          62129,
-          62100
+          62100,
+          62129
         ],
         "entries": [
           {
@@ -1111,7 +1112,7 @@
             "spell_id": 1244031,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
             "desc": "Blink gains an additional charge."
           },
           {
@@ -1120,7 +1121,7 @@
             "spell_id": 1270829,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_displacement.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132171.jpg",
             "desc": "After casting Blink, it is replaced with Reflection for 8 sec.\r\n\r\n Reflection\r\nTeleports you back to where you last Blinked. Castable while casting and unaffected by the global cooldown."
           }
         ]
@@ -1135,9 +1136,9 @@
         "serial_order": 134,
         "req_points": 20,
         "prereq_node_ids": [
-          62100,
+          62091,
           62092,
-          62091
+          62100
         ],
         "entries": [
           {
@@ -1146,8 +1147,8 @@
             "spell_id": 1244069,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_lament.jpg",
-            "desc": "Ice Barrier reduces your physical damage taken by 10% and absorbs an additional 5% of your maximum health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135988.jpg",
+            "desc": "Ice Barrier gains an additional charge and reduces your physical damage taken by 10%."
           }
         ]
       }
@@ -1170,8 +1171,8 @@
             "spell_id": 30455,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostblast.jpg",
-            "desc": "Quickly fling a shard of ice at the target, dealing 739 Frost damage.\r\n\r\nShatters 4 stacks of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135844.jpg",
+            "desc": "Quickly fling a shard of ice at the target, dealing 778 Frost damage.\r\n\r\nShatters 4 stacks of Freezing."
           }
         ]
       },
@@ -1194,8 +1195,8 @@
             "spell_id": 190356,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_icestorm.jpg",
-            "desc": "Ice shards pelt the target area, dealing 1,382 Frost damage over 10.7 sec and reducing movement speed by 50% for 3 sec.\r\n\r\nThis spell is cast at a selected location"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135857.jpg",
+            "desc": "Ice shards pelt the target area, dealing 1,657 Frost damage over 10.7 sec and reducing movement speed by 50% for 3 sec.\r\n\r\nThis spell is cast at a selected location"
           },
           {
             "entry_id": "134538",
@@ -1203,8 +1204,8 @@
             "spell_id": 1248829,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_icestorm.jpg",
-            "desc": "Ice shards pelt the target area, dealing 1,410 Frost damage over 10.7 sec and reducing movement speed by 50% for 3 sec.\r\n\r\nThis spell is cast at your target."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135857.jpg",
+            "desc": "Ice shards pelt the target area, dealing 1,654 Frost damage over 10.7 sec and reducing movement speed by 50% for 3 sec.\r\n\r\nThis spell is cast at your target."
           }
         ]
       },
@@ -1227,7 +1228,7 @@
             "spell_id": 112965,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_wintersgrasp.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236227.jpg",
             "desc": "Frostbolt has a 15% chance to grant a charge of Fingers of Frost.\r\n\r\nFingers of Frost causes your next Ice Lance to deal Shatter damage equal to 4 stacks of Freezing and does not consume Freezing stacks.\r\n\r\nMaximum 2 charges."
           }
         ]
@@ -1251,8 +1252,8 @@
             "spell_id": 1248825,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostarmor.jpg",
-            "desc": "When Frostbolt critically strikes, it applies 1 additional stack of Freezing.\r\n\r\nEach stack of Freezing that you Shatter deals 89 damage to nearby enemies. Damage reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135842.jpg",
+            "desc": "When Frostbolt critically strikes, it applies 1 additional stack of Freezing.\r\n\r\nEach stack of Freezing that you Shatter deals 115 damage to nearby enemies. Damage reduced beyond 5 targets."
           }
         ]
       },
@@ -1275,8 +1276,8 @@
             "spell_id": 1246832,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_glacialspike.jpg",
-            "desc": "While in combat, Frost crystallizes around you, generating an Icicle every 5.4 sec. Upon generating 5 Icicles, Frostbolt upgrades to Glacial Spike for its next cast.\r\n\r\n Glacial Spike\r\nConjures a massive spike of ice that impales your target, dealing 5,181 damage and slowing the target's movement speed by 50% for 8 sec.\r\n\r\nApplies 3 stacks of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1698699.jpg",
+            "desc": "While in combat, Frost crystallizes around you, generating an Icicle every 5.4 sec. Upon generating 5 Icicles, Frostbolt upgrades to Glacial Spike for its next cast.\r\n\r\n Glacial Spike\r\nConjures a massive spike of ice that impales your target, dealing 5,469 damage and slowing the target's movement speed by 50% for 8 sec.\r\n\r\nApplies 3 stacks of Freezing."
           }
         ]
       },
@@ -1299,8 +1300,8 @@
             "spell_id": 44614,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_chillstreak.jpg",
-            "desc": "Unleash a flurry of ice, striking the target 3 times for a total of 1,535 Frost damage.\r\n\r\nApplies 3 stacks of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1390940.jpg",
+            "desc": "Unleash a flurry of ice, striking the target 3 times for a total of 1,624 Frost damage.\r\n\r\nApplies 3 stacks of Freezing."
           }
         ]
       },
@@ -1314,8 +1315,8 @@
         "serial_order": 132,
         "req_points": 0,
         "prereq_node_ids": [
-          109915,
-          62157
+          62157,
+          109915
         ],
         "entries": [
           {
@@ -1324,7 +1325,7 @@
             "spell_id": 235219,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_wizardmark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135865.jpg",
             "desc": "Resets the cooldown of your Ice Barrier, Frost Nova, Cone of Cold, Ice Cold, and Ice Block."
           },
           {
@@ -1333,8 +1334,8 @@
             "spell_id": 1244110,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chillingarmor.jpg",
-            "desc": "Ice Block and Ice Barrier now have an additional charge."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135835.jpg",
+            "desc": "Ice Block gains an additional charge and its cooldown is reduced by 30 sec."
           }
         ]
       },
@@ -1357,8 +1358,8 @@
             "spell_id": 84714,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frozenorb.jpg",
-            "desc": "Launches an orb of swirling ice in front of you, dealing up to 5,485 Frost damage to all enemies it passes through over 15 sec. After a short delay, Frozen Orb will pursue its target. Deals reduced damage beyond 8 targets.\r\n\r\nEnemies damaged by the Frozen Orb are slowed by 50% for 8 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629077.jpg",
+            "desc": "Launches an orb of swirling ice in front of you, dealing up to 6,443 Frost damage to all enemies it passes through over 15 sec. After a short delay, Frozen Orb will pursue its target. Deals reduced damage beyond 8 targets.\r\n\r\nEnemies damaged by the Frozen Orb are slowed by 50% for 8 sec."
           }
         ]
       },
@@ -1381,7 +1382,7 @@
             "spell_id": 190447,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_brainfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236206.jpg",
             "desc": "Frostbolt has a 25% chance to reset the remaining cooldown on Flurry and cause your next Flurry to deal 50% increased damage."
           }
         ]
@@ -1405,7 +1406,7 @@
             "spell_id": 378919,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135845.jpg",
             "desc": "Frostbolt and Flurry critical strike damage increased by 20%."
           }
         ]
@@ -1429,8 +1430,8 @@
             "spell_id": 205021,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_rayoffrost.jpg",
-            "desc": "Channel an icy beam at the enemy for 3.6 sec, dealing 1,795 Frost damage every 0.45 sec.\r\n\r\nApplies 8 stacks of Freezing over its duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1698700.jpg",
+            "desc": "Channel an icy beam at the enemy for 3.6 sec, dealing 1,898 Frost damage every 0.45 sec.\r\n\r\nApplies 8 stacks of Freezing over its duration."
           }
         ]
       },
@@ -1453,7 +1454,7 @@
             "spell_id": 385167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chillingbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135837.jpg",
             "desc": "Casting Frozen Orb grants 1 stack of Fingers of Frost.\r\n\r\nDamaging one or more enemies with Frozen Orb has a 3% chance to grant Fingers of Frost."
           }
         ]
@@ -1477,7 +1478,7 @@
             "spell_id": 460590,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluerainoffire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135787.jpg",
             "desc": "Frozen Orb increases Shatter's damage by 10% for its duration."
           }
         ]
@@ -1501,7 +1502,7 @@
             "spell_id": 205030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_burstofcold.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387352.jpg",
             "desc": "Frostbolt grants you Fingers of Frost 25% more often and Brain Freeze 20% more often."
           }
         ]
@@ -1516,8 +1517,8 @@
         "serial_order": 33,
         "req_points": 8,
         "prereq_node_ids": [
-          62181,
-          62179
+          62179,
+          62181
         ],
         "entries": [
           {
@@ -1526,8 +1527,8 @@
             "spell_id": 56377,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshards.jpg",
-            "desc": "Your Flurry and Frostbolt spells strike 1 additional target at 80% effectiveness."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/429385.jpg",
+            "desc": "Your Flurry and Frostbolt spells strike 1 additional target at 50% effectiveness."
           }
         ]
       },
@@ -1541,8 +1542,8 @@
         "serial_order": 146,
         "req_points": 8,
         "prereq_node_ids": [
-          62181,
-          62153
+          62153,
+          62181
         ],
         "entries": [
           {
@@ -1551,7 +1552,7 @@
             "spell_id": 379993,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_icetrap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/612394.jpg",
             "desc": "Casting Glacial Spike has a 100% chance to grant you Fingers of Frost."
           }
         ]
@@ -1575,7 +1576,7 @@
             "spell_id": 418733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_blueflamestrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135783.jpg",
             "desc": "Ray of Frost deals 30% of its damage to 5 nearby enemies."
           },
           {
@@ -1584,7 +1585,7 @@
             "spell_id": 1247055,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_shroudofwinter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4226149.jpg",
             "desc": "Ray of Frost damage increased by 30%."
           }
         ]
@@ -1609,7 +1610,7 @@
             "spell_id": 417489,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_wisp.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135864.jpg",
             "desc": "Your Haste is increased by 3%.\r\n\r\nYou gain 5% more Haste from all sources of Haste."
           }
         ]
@@ -1634,7 +1635,7 @@
             "spell_id": 270233,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frozenorb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629077.jpg",
             "desc": "Frozen Orb makes Blizzard instant cast.\r\n\r\nBlizzard damage increased by 20%."
           }
         ]
@@ -1658,7 +1659,7 @@
             "spell_id": 1247090,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_chilledtothebone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236208.jpg",
             "desc": "Cone of Cold now applies 3 stacks of Freezing to up to 5 enemies."
           }
         ]
@@ -1673,9 +1674,9 @@
         "serial_order": 30,
         "req_points": 8,
         "prereq_node_ids": [
-          108851,
+          62163,
           62180,
-          62163
+          108851
         ],
         "entries": [
           {
@@ -1684,8 +1685,8 @@
             "spell_id": 378448,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_frostresistancetotem.jpg",
-            "desc": "Ice Lance strikes 1 additional target at 100% effectiveness, preferring enemies with more stacks of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135816.jpg",
+            "desc": "Ice Lance strikes 1 additional target at 50% effectiveness, preferring enemies with more stacks of Freezing."
           }
         ]
       },
@@ -1699,8 +1700,8 @@
         "serial_order": 152,
         "req_points": 8,
         "prereq_node_ids": [
-          108851,
-          103771
+          103771,
+          108851
         ],
         "entries": [
           {
@@ -1709,7 +1710,7 @@
             "spell_id": 1246811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostshock.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135849.jpg",
             "desc": "Shatter damage has a 50% increased chance to critically strike."
           }
         ]
@@ -1734,7 +1735,7 @@
             "spell_id": 1247025,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_frostemblem_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/334365.jpg",
             "desc": "Shatter's critical strike damage is increased by 50% of your critical strike chance."
           }
         ]
@@ -1749,9 +1750,9 @@
         "serial_order": 36,
         "req_points": 8,
         "prereq_node_ids": [
+          62150,
           62174,
-          108860,
-          62150
+          108860
         ],
         "entries": [
           {
@@ -1760,7 +1761,7 @@
             "spell_id": 378406,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_frozencenter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1390943.jpg",
             "desc": "Frozen Orb has a 100% chance to grant Brain Freeze."
           },
           {
@@ -1769,7 +1770,7 @@
             "spell_id": 1281638,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostblast.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135844.jpg",
             "desc": "Ice Lance reduces the cooldown of Frozen Orb by 0.5 sec, increased by 0.1 sec for each stack of Freezing Shattered."
           }
         ]
@@ -1784,8 +1785,8 @@
         "serial_order": 151,
         "req_points": 20,
         "prereq_node_ids": [
-          108859,
-          62151
+          62151,
+          108859
         ],
         "entries": [
           {
@@ -1794,7 +1795,7 @@
             "spell_id": 1247759,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_glacialtrap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537514.jpg",
             "desc": "Flurry and Blizzard damage increased by 10%."
           }
         ]
@@ -1819,7 +1820,7 @@
             "spell_id": 1247799,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_primalist_necklace_1_frost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4638559.jpg",
             "desc": "Ice Lance Shatters 1 additional stack of Freezing."
           }
         ]
@@ -1844,7 +1845,7 @@
             "spell_id": 1247743,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_manarecharge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135859.jpg",
             "desc": "Frostbolt and Glacial Spike damage increased by 10%."
           }
         ]
@@ -1868,7 +1869,7 @@
             "spell_id": 1216953,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_blueflamering.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135782.jpg",
             "desc": "Shattering enemies inside your Blizzard increases Shatter's area damage by 15%."
           }
         ]
@@ -1892,7 +1893,7 @@
             "spell_id": 1247769,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_burningembersblue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1506795.jpg",
             "desc": "Flurry fires 1 additional missile."
           }
         ]
@@ -1917,8 +1918,8 @@
             "spell_id": 378947,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_15.jpg",
-            "desc": "Flurry has a 12% chance each hit to call down an icy comet, crashing into your target and nearby enemies for 598 Frost damage.\r\n\r\nApplies 1 stack of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135152.jpg",
+            "desc": "Flurry has a 12% chance each hit to call down an icy comet, crashing into your target and nearby enemies for 949 Frost damage.\r\n\r\nApplies 1 stack of Freezing."
           }
         ]
       },
@@ -1941,7 +1942,7 @@
             "spell_id": 1247544,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_enchanting_crystal_color3.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4549100.jpg",
             "desc": "Ray of Frost generates 2 stacks of Fingers of Frost over its duration."
           }
         ]
@@ -1966,7 +1967,7 @@
             "spell_id": 31687,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_summonwaterelemental_2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135862.jpg",
             "desc": "Summons a Water Elemental to follow and fight for you."
           },
           {
@@ -1975,7 +1976,7 @@
             "spell_id": 205024,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_frozenthrone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/342402.jpg",
             "desc": "Spell damage increased by 3%."
           }
         ]
@@ -1999,7 +2000,7 @@
             "spell_id": 1280779,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshard.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135855.jpg",
             "desc": "Glacial Spike deals 5% increased damage and applies 2 additional stacks of Freezing."
           },
           {
@@ -2008,7 +2009,7 @@
             "spell_id": 1280780,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_frostmage_ebonbolt.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392551.jpg",
             "desc": "Glacial Spike no longer applies Freezing, and instead Shatters 5 stacks of Freezing."
           }
         ]
@@ -2032,7 +2033,7 @@
             "spell_id": 1247742,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_frostmage_blackicicles.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392550.jpg",
             "desc": "The time it takes to generate an Icicle is reduced by 1.0 sec."
           }
         ]
@@ -2047,8 +2048,8 @@
         "serial_order": 44,
         "req_points": 20,
         "prereq_node_ids": [
-          108855,
-          108853
+          108853,
+          108855
         ],
         "entries": [
           {
@@ -2057,7 +2058,7 @@
             "spell_id": 1247729,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_thermalvoid.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1036179.jpg",
             "desc": "Consuming Brain Freeze has a 100% chance to cause your next Ice Lance to Shatter 4 additional stacks of Freezing."
           }
         ]
@@ -2083,7 +2084,7 @@
             "spell_id": 1247798,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frozencore.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135851.jpg",
             "desc": "When Ice Lance Shatters a stack of Freezing, the cooldown of Ray of Frost is reduced by 0.10 sec."
           }
         ]
@@ -2108,8 +2109,8 @@
             "spell_id": 1247777,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_cometstorm2.jpg",
-            "desc": "Casting Ray of Frost replaces your Ray of Frost with Comet Storm, calling down a series of 7 icy comets on and around the target, that deals up to 2,429 Frost damage to all enemies within 8 yds of its impacts.\r\n\r\nEach Comet Shatters 1 stack of Freezing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2126034.jpg",
+            "desc": "Casting Ray of Frost replaces your Ray of Frost with Comet Storm, calling down a series of 7 icy comets on and around the target, that deals up to 3,776 Frost damage to all enemies within 8 yds of its impacts.\r\n\r\nEach Comet Shatters 1 stack of Freezing."
           }
         ]
       },
@@ -2130,8 +2131,8 @@
             "spell_id": 1262935,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_mage_handoffrost.jpg",
-            "desc": "Shattering an enemy has a 10% chance to summon a Hand of Frost to pursue your target, dealing 2,304 Frost damage and applying 1 stack of Freezing on contact."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636557.jpg",
+            "desc": "Shattering an enemy has a 10% chance to summon a Hand of Frost to pursue your target, dealing 1,669 Frost damage and applying 1 stack of Freezing on contact."
           }
         ]
       }
@@ -2148,10 +2149,10 @@
           "serial_order": 71,
           "req_points": 0,
           "prereq_node_ids": [
-            109667,
-            94658,
+            94655,
             94657,
-            94655
+            94658,
+            109667
           ],
           "entries": [
             {
@@ -2160,8 +2161,8 @@
               "spell_id": 443783,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_burstofcold.jpg",
-              "desc": "Casting Arcane Surge generates 8 Arcane Splinters.\r\n\r\nDuring Arcane Surge, your chance to conjure an additional Arcane Splinter is increased to 100%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1387352.jpg",
+              "desc": "Casting Arcane Surge conjures 8 Arcane Splinters.\r\n\r\nDuring Arcane Surge, your chance to conjure an additional Arcane Splinter is increased to 100%."
             }
           ]
         },
@@ -2184,8 +2185,8 @@
               "spell_id": 444986,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/70_inscription_vantus_rune_azure.jpg",
-              "desc": "Direct damage from Arcane Splinters reduces the cooldown of Arcane Orb by 0.25 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1589500.jpg",
+              "desc": "Direct damage from Arcane Splinters reduces the cooldown of Arcane Orb by 0.30 sec."
             }
           ]
         },
@@ -2208,7 +2209,7 @@
               "spell_id": 444483,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshards.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/429385.jpg",
               "desc": "40% of the direct damage dealt by an Arcane Splinter is also dealt to nearby enemies. Damage reduced beyond 5 targets."
             }
           ]
@@ -2232,7 +2233,7 @@
               "spell_id": 470021,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchanting_815_drustwand.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2439451.jpg",
               "desc": "Arcane Blast and Arcane Pulse damage increased by 15%.\r\n\r\nCasting Touch of the Magi conjures 4 Arcane Splinters."
             }
           ]
@@ -2256,7 +2257,7 @@
               "spell_id": 444968,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane03.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135730.jpg",
               "desc": "Arcane Surge damage increased by 30%.\r\n\r\nYour chance to gain Clearcasting is increased by 3%."
             }
           ]
@@ -2280,7 +2281,7 @@
               "spell_id": 444752,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_icyfeet.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5152258.jpg",
               "desc": "You have 40% increased movement speed during Alter Time."
             },
             {
@@ -2289,7 +2290,7 @@
               "spell_id": 444756,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_bg_tophealer_av.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236376.jpg",
               "desc": "While in combat, Blink summons a Mirror Image at your previous location."
             }
           ]
@@ -2313,8 +2314,8 @@
               "spell_id": 444827,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
-              "desc": "Your Prismatic Barrier can absorb up to 25% more damage based on your missing Health.\r\n\r\nMax effectiveness when under 25% health."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
+              "desc": "Your Prismatic Barrier can absorb up to 25% more damage based on your missing health.\r\n\r\nMax effectiveness when under 25% health."
             },
             {
               "entry_id": "123417",
@@ -2322,8 +2323,8 @@
               "spell_id": 444784,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_prismaticcloak.jpg",
-              "desc": "Your Mirror Image summons 1 extra clone."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135752.jpg",
+              "desc": "Casting Mirror Image summons 1 extra copy of you."
             }
           ]
         },
@@ -2346,8 +2347,8 @@
               "spell_id": 444256,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/item_azereansphere.jpg",
-              "desc": "Enemies damaged by your Arcane Orb conjure 2 Arcane Splinters, up to 4.\r\n\r\nArcane Orb damage is increased by 10%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/348536.jpg",
+              "desc": "Enemies damaged by your Arcane Orb conjure 2 Arcane Splinters, up to 4.\r\n\r\nArcane Orb damage is increased by 50%."
             }
           ]
         },
@@ -2370,7 +2371,7 @@
               "spell_id": 1280165,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanepotency.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135732.jpg",
               "desc": "Conjuring one or more Arcane Splinters has a 10% chance to conjure a burst of 8 Arcane Splinters."
             }
           ]
@@ -2394,7 +2395,7 @@
               "spell_id": 444719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
               "desc": "Casting Arcane Barrage conjures an Arcane Splinter for every 5 Arcane Salvo stacks consumed."
             }
           ]
@@ -2416,8 +2417,8 @@
               "spell_id": 443739,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_arcanevaults.jpg",
-              "desc": "Casting Arcane Blast or Arcane Pulse conjures an Arcane Splinter.\r\n\r\nArcane Splinter:\r\nConjure raw Arcane magic into a sharp projectile that deals 213 Arcane damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4578411.jpg",
+              "desc": "Casting Arcane Blast or Arcane Pulse conjures an Arcane Splinter.\r\n\r\nArcane Splinter:\r\nConjure raw Arcane magic into a sharp projectile that deals 225 Arcane damage."
             }
           ]
         },
@@ -2440,8 +2441,8 @@
               "spell_id": 1261082,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_orb_blue.jpg",
-              "desc": "Casting Arcane Barrage while at 20 or more Arcane Salvo stacks refunds 5 Arcane Salvo stacks.\r\n\r\nArcane Barrage damage increased by 15%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1769010.jpg",
+              "desc": "Casting Arcane Barrage while at 20 or more Arcane Salvo stacks refunds 3 Arcane Salvo stacks.\r\n\r\nArcane Barrage damage increased by 15%."
             }
           ]
         },
@@ -2464,8 +2465,8 @@
               "spell_id": 1261080,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_focusingcrystal.jpg",
-              "desc": "Direct damage from Arcane Splinters have a 25% chance to grant 1 stack Arcane Salvo.\r\n\r\n Arcane Salvo\r\nIncreases the damage of your next Arcane Barrage by 3%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033908.jpg",
+              "desc": "Direct damage from Arcane Splinters has a 25% chance to grant 1 stack Arcane Salvo.\r\n\r\n Arcane Salvo\r\nIncreases the damage of your next Arcane Barrage by 3%."
             }
           ]
         },
@@ -2488,7 +2489,7 @@
               "spell_id": 1261106,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_summonwaterelemental_2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135862.jpg",
               "desc": "Your Arcane Familiar has a 50% chance to conjure a Splinter alongside its Arcane Assault."
             },
             {
@@ -2497,7 +2498,7 @@
               "spell_id": 444675,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_freeze.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1698698.jpg",
               "desc": "Gaining Clearcasting conjures 2 Arcane Splinters."
             }
           ]
@@ -2523,7 +2524,7 @@
               "spell_id": 431178,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135791.jpg",
               "desc": "Meteor's damage is increased by 25%.\r\n\r\nMeteor now grants Frostfire Empowerment."
             }
           ]
@@ -2548,7 +2549,7 @@
               "spell_id": 431067,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_dragon_trinket_5_red.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4638551.jpg",
               "desc": ""
             },
             {
@@ -2557,7 +2558,7 @@
               "spell_id": 431112,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_firefrostorb.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/430840.jpg",
               "desc": "Ice Block and Ice Cold reset the cooldowns of your Fire spells.\r\n\r\nCauterize resets the cooldown of your Frost spells with a base cooldown shorter than 4 minutes when it activates."
             }
           ]
@@ -2581,7 +2582,7 @@
               "spell_id": 1248014,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_dualwieldspecialization.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132148.jpg",
               "desc": "Your Frost and Fire spells deal 20% increased critical strike damage.\r\n\r\nIce Lance and Pyroblast  have their damage increased by 40%."
             }
           ]
@@ -2596,10 +2597,10 @@
           "serial_order": 52,
           "req_points": 0,
           "prereq_node_ids": [
-            109670,
             94632,
+            94637,
             94639,
-            94637
+            109670
           ],
           "entries": [
             {
@@ -2608,8 +2609,8 @@
               "spell_id": 431095,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_mage_isothermiccore.jpg",
-              "desc": "Meteor now also calls down a Comet Storm, dealing 2,557 Frost damage to nearby enemies.\r\n\r\nComet Storm now also calls down a Meteor, dealing 3,571 Fire damage to nearby enemies."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7439205.jpg",
+              "desc": "Meteor now also calls down a Comet Storm, dealing 2,753 Frost damage to nearby enemies.\r\n\r\nComet Storm now also calls down a Meteor, dealing 2,637 Fire damage to nearby enemies."
             }
           ]
         },
@@ -2630,8 +2631,8 @@
               "spell_id": 431044,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_frostfiremage_frostfirebolt.jpg",
-              "desc": "Launches a bolt of frostfire at the enemy, causing 1,037 Frostfire damage, slowing movement speed by 50%, and causing an additional 96 Frostfire damage over 8 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927630.jpg",
+              "desc": "Launches a bolt of frostfire at the enemy, causing 1,102 Frostfire damage, slowing movement speed by 50%, and causing an additional 102 Frostfire damage over 8 sec."
             }
           ]
         },
@@ -2654,7 +2655,7 @@
               "spell_id": 1248016,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frostresistancetotem_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135866.jpg",
               "desc": "The damage of Meteor and Comet Storm is increased."
             }
           ]
@@ -2678,7 +2679,7 @@
               "spell_id": 1248002,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_masterofelements.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135820.jpg",
               "desc": "Flurry and Fire Blast now deal Frostfire damage and their damage is increased by 15%."
             }
           ]
@@ -2702,8 +2703,8 @@
               "spell_id": 431166,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_blacksmithing_craftedbar_frostfirealloy.jpg",
-              "desc": "Frostfire Bolt has and additional 5% chance to grant Brain Freeze and its critical strike chance is increased by 15%.\r\n\r\nThe damage of your Frost spells and Fire spells are increased by 4%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4622287.jpg",
+              "desc": "Frostfire Bolt grants Brain Freeze 5% more often and its critical strike chance is increased by 15%.\r\n\r\nThe damage of your Frost spells and Fire spells are increased by 4%."
             }
           ]
         },
@@ -2726,7 +2727,7 @@
               "spell_id": 431117,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135832.jpg",
               "desc": "Frostfire Bolt's cast time is reduced by 10%."
             },
             {
@@ -2735,7 +2736,7 @@
               "spell_id": 431189,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_magemount_fire.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1517838.jpg",
               "desc": "Frostfire Empowerment stacks 1 additional time and it causes Frostfire Bolt to explode for an additional 20% of its damage."
             }
           ]
@@ -2760,8 +2761,8 @@
               "spell_id": 431176,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frostfireorb.jpg",
-              "desc": "Casting Frostfire spells has a 10% chance to activate Frostfire Empowerment, causing your next Frostfire Bolt to be instant cast, deal 60% increased damage, explode for 60% of its damage to nearby enemies. Damage reduced beyond 5 targets.\r\n\r\nDamage from Frostfire Empowerment applies 1 stack of Freezing."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/429384.jpg",
+              "desc": "Casting Frostfire spells has a 10% chance to activate Frostfire Empowerment, causing your next Frostfire Bolt to be instant cast, deal 60% increased damage, and explode for 60% of its damage to nearby enemies. Damage reduced beyond 5 targets.\r\n\r\nDamage from Frostfire Empowerment applies 1 stack of Freezing."
             }
           ]
         },
@@ -2775,8 +2776,8 @@
           "serial_order": 59,
           "req_points": 0,
           "prereq_node_ids": [
-            109956,
-            94636
+            94636,
+            109956
           ],
           "entries": [
             {
@@ -2785,7 +2786,7 @@
               "spell_id": 431066,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_jewelcrafting_gem3primal_fire_cut_blue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4555632.jpg",
               "desc": ""
             },
             {
@@ -2794,7 +2795,7 @@
               "spell_id": 431131,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_arcticwinds.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135833.jpg",
               "desc": "You melt slightly out of your Ice Block and Ice Cold, allowing you to move slowly during Ice Block and increasing your movement speed over time.\r\n\r\nIce Block and Ice Cold trigger a Blazing Barrier when they end."
             }
           ]
@@ -2818,8 +2819,8 @@
               "spell_id": 1262845,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_shaman_primordialwave.jpg",
-              "desc": "Meteor and Pyroblast now apply Ignite.\r\n\r\nYour Haste is increased by 2%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6035320.jpg",
+              "desc": "Meteor and Pyroblast now apply Ignite.\r\n\r\nHaste increased by 2%."
             }
           ]
         },
@@ -2842,7 +2843,7 @@
               "spell_id": 1262844,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_incinerate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135818.jpg",
               "desc": "Your Frostfire spells apply Ignite at 10% increased effectiveness."
             }
           ]
@@ -2867,8 +2868,8 @@
               "spell_id": 1262843,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_frostfirebolt.jpg",
-              "desc": "Casting Glacial Spike also casts a Pyroblast, dealing 3,495 Fire damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236217.jpg",
+              "desc": "Casting Glacial Spike also casts a Pyroblast, dealing 3,707 Fire damage."
             }
           ]
         },
@@ -2889,8 +2890,8 @@
               "spell_id": 431044,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_frostfiremage_frostfirebolt.jpg",
-              "desc": "Launches a bolt of frostfire at the enemy, causing 1,037 Frostfire damage, slowing movement speed by 50%, and causing an additional 96 Frostfire damage over 8 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927630.jpg",
+              "desc": "Launches a bolt of frostfire at the enemy, causing 1,102 Frostfire damage, slowing movement speed by 50%, and causing an additional 102 Frostfire damage over 8 sec."
             }
           ]
         }

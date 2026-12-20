@@ -4,8 +4,9 @@
   "spec": "brewmaster",
   "spec_id": 268,
   "tree_id": 1000,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 253,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 115175,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Heals the target for 6,386 over 7.1 sec. While channeling, Enveloping Mist and Vivify may be cast instantly on the target."
           }
         ]
@@ -66,7 +67,7 @@
             "spell_id": 115078,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_paralysis.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629534.jpg",
             "desc": "Incapacitates the target for 1 min. Limit 1. Damage may cancel the effect."
           }
         ]
@@ -88,7 +89,7 @@
             "spell_id": 115069,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_drunkenox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611419.jpg",
             "desc": "You shrug off attacks, delaying a portion of Physical damage based on your Agility, instead taking it over 10 sec. Affects magical attacks at 58% effectiveness."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 388681,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Reduces all damage taken by you and your target while channeling Soothing Mists by 6%."
           }
         ]
@@ -137,7 +138,7 @@
             "spell_id": 116841,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerslust.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/651727.jpg",
             "desc": "Increases a friendly target's movement speed by 70% for 6 sec and removes all roots and snares."
           }
         ]
@@ -162,7 +163,7 @@
             "spell_id": 450335,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574568.jpg",
             "desc": "Targets you Roll through are snared by 40% for 5 sec."
           },
           {
@@ -171,7 +172,7 @@
             "spell_id": 116095,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shockwave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132316.jpg",
             "desc": "Reduces the target's movement speed by 50% for 15 sec, duration refreshed by your melee attacks."
           }
         ]
@@ -195,7 +196,7 @@
             "spell_id": 1261543,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
             "desc": "Blackout Kick deals 20% increased damage. Spinning Crane Kick deals 10% additional damage."
           }
         ]
@@ -210,8 +211,8 @@
         "serial_order": 106,
         "req_points": 0,
         "prereq_node_ids": [
-          101147,
-          101144
+          101144,
+          101147
         ],
         "entries": [
           {
@@ -220,7 +221,7 @@
             "spell_id": 388811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_cherrymanatea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608949.jpg",
             "desc": "Increases all healing taken by 6%."
           }
         ]
@@ -244,7 +245,7 @@
             "spell_id": 450520,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roll.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574574.jpg",
             "desc": "Roll and Chi Torpedo travel a small distance further."
           }
         ]
@@ -259,8 +260,8 @@
         "serial_order": 113,
         "req_points": 0,
         "prereq_node_ids": [
-          101149,
-          101147
+          101147,
+          101149
         ],
         "entries": [
           {
@@ -269,7 +270,7 @@
             "spell_id": 388664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_orb_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134333.jpg",
             "desc": "Reduces all damage taken by 3%."
           }
         ]
@@ -293,7 +294,7 @@
             "spell_id": 450514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/660248.jpg",
             "desc": "The range of Disable is increased by 5 yds.\r\n \r\nThe duration of Crashing Momentum is increased by 3 sec and its snare now reduces movement speed by an additional 20%."
           }
         ]
@@ -318,7 +319,7 @@
             "spell_id": 218164,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460692.jpg",
             "desc": "Removes all Poison and Disease effects from the target."
           }
         ]
@@ -343,7 +344,7 @@
             "spell_id": 388812,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_vivify.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360980.jpg",
             "desc": "After casting Rising Sun Kick, your next Vivify becomes instant cast.\r\n\r\nThis effect also reduces the energy cost of Vivify by 75%."
           }
         ]
@@ -367,8 +368,8 @@
             "spell_id": 1266719,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_zenpilgrimage.jpg",
-            "desc": "While no enemies are within 15 yds, you heal for 1,140 every 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775462.jpg",
+            "desc": "While no enemies are within 15 yds, you heal for 1,425 every 3 sec."
           }
         ]
       },
@@ -383,8 +384,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           101146,
-          101161,
-          101153
+          101153,
+          101161
         ],
         "entries": [
           {
@@ -393,7 +394,7 @@
             "spell_id": 450553,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lifegivingspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348567.jpg",
             "desc": "While out of combat, your movement speed is increased by 15%."
           }
         ]
@@ -417,7 +418,7 @@
             "spell_id": 450432,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_deadlyreach.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629533.jpg",
             "desc": "Paralysis now removes all Enrage effects from its target."
           }
         ]
@@ -432,9 +433,9 @@
         "serial_order": 112,
         "req_points": 0,
         "prereq_node_ids": [
+          101090,
           101148,
-          101153,
-          101090
+          101153
         ],
         "entries": [
           {
@@ -443,7 +444,7 @@
             "spell_id": 116705,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_spearhand.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608940.jpg",
             "desc": "Jabs the target in the throat, interrupting spellcasting and preventing any spell from that school of magic from being cast for 5 sec."
           }
         ]
@@ -467,7 +468,7 @@
             "spell_id": 1266740,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "After Detox successfully removes an effect from an ally, their movement speed is increased by 30% for 5 sec."
           }
         ]
@@ -482,8 +483,8 @@
         "serial_order": 144,
         "req_points": 0,
         "prereq_node_ids": [
-          109826,
-          101090
+          101090,
+          109826
         ],
         "entries": [
           {
@@ -492,7 +493,7 @@
             "spell_id": 344359,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
             "desc": "Reduces the cooldown of Paralysis by 15 sec and the cooldown of Leg Sweep by 10 sec."
           }
         ]
@@ -507,9 +508,9 @@
         "serial_order": 215,
         "req_points": 8,
         "prereq_node_ids": [
-          110024,
+          101145,
           101160,
-          101145
+          110024
         ],
         "entries": [
           {
@@ -518,8 +519,8 @@
             "spell_id": 450391,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiwave.jpg",
-            "desc": "Every 15 sec, your next Rising Sun Kick or Vivify releases a wave of Chi energy that flows through friends and foes, dealing 7 Nature damage or 21 healing. Bounces up to 7 times to targets within 25 yards."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606541.jpg",
+            "desc": "Every 15 sec, your next Rising Sun Kick or Vivify releases a wave of Chi energy that flows through friends and foes, dealing 7 Nature damage or 20 healing. Bounces up to 7 times to targets within 25 yards."
           },
           {
             "entry_id": "126501",
@@ -527,8 +528,8 @@
             "spell_id": 123986,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanetorrent.jpg",
-            "desc": "Hurls a torrent of Chi energy up to 40 yds forward, dealing 96 Nature damage to all enemies, and 78 healing to the Monk and all allies in its path. Healing and damage reduced beyond 5 targets.\r\n\r\n\r\nCasting Chi Burst does not prevent avoiding attacks."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135734.jpg",
+            "desc": "Hurls a torrent of Chi energy up to 40 yds forward, dealing 97 Nature damage to all enemies, and 75 healing to the Monk and all allies in its path. Healing and damage reduced beyond 5 targets.\r\n\r\n\r\nCasting Chi Burst does not prevent avoiding attacks."
           }
         ]
       },
@@ -542,9 +543,9 @@
         "serial_order": 127,
         "req_points": 8,
         "prereq_node_ids": [
+          101141,
           101152,
-          101160,
-          101141
+          101160
         ],
         "entries": [
           {
@@ -553,7 +554,7 @@
             "spell_id": 101643,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Split your body and spirit, leaving your spirit behind for 15 min. Use Transcendence: Transfer to swap locations with your spirit."
           }
         ]
@@ -577,7 +578,7 @@
             "spell_id": 450631,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_avertharm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627605.jpg",
             "desc": "Successfully interrupting an enemy reduces the cooldown of Paralysis and Roll by 5 sec."
           }
         ]
@@ -592,8 +593,8 @@
         "serial_order": 143,
         "req_points": 8,
         "prereq_node_ids": [
-          101184,
           101152,
+          101184,
           110027
         ],
         "entries": [
@@ -603,7 +604,7 @@
             "spell_id": 115173,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "Reduces the cooldown of Roll by 5 sec and increases its maximum number of charges by 1."
           },
           {
@@ -612,7 +613,7 @@
             "spell_id": 115008,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quitornado.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607849.jpg",
             "desc": "Torpedoes you forward a long distance and increases your movement speed by 30% for 10 sec, stacking up to 2 times."
           }
         ]
@@ -636,7 +637,7 @@
             "spell_id": 1266733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_leather_raidmonkprogenitormythic_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3744471.jpg",
             "desc": "Leg Sweep applies Disable for 5.0 sec when it ends."
           }
         ]
@@ -651,8 +652,8 @@
         "serial_order": 118,
         "req_points": 8,
         "prereq_node_ids": [
-          102433,
-          101145
+          101145,
+          102433
         ],
         "entries": [
           {
@@ -661,7 +662,7 @@
             "spell_id": 450503,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_hurricanestrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988194.jpg",
             "desc": "The duration of snare effects on you is reduced by 20%."
           },
           {
@@ -670,7 +671,7 @@
             "spell_id": 328670,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
             "desc": "Provoked targets move towards you at 50% increased speed."
           }
         ]
@@ -694,7 +695,7 @@
             "spell_id": 388674,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_pinktiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132252.jpg",
             "desc": "Increases all damage dealt by 2%."
           }
         ]
@@ -718,7 +719,7 @@
             "spell_id": 116844,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_ringofpeace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839107.jpg",
             "desc": "Form a Ring of Peace at the target location for 5 sec. Enemies that enter will be ejected from the Ring."
           },
           {
@@ -727,7 +728,7 @@
             "spell_id": 198898,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chaos_orb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/332402.jpg",
             "desc": "Conjures a cloud of hypnotic mist that slowly travels forward. Enemies touched by the mist fall asleep, Disoriented for 20 sec."
           }
         ]
@@ -751,7 +752,7 @@
             "spell_id": 450595,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spectraltransformation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237585.jpg",
             "desc": "Transcendence: Transfer snares targets within 10 yds by 70% for 4 sec when cast."
           }
         ]
@@ -766,8 +767,8 @@
         "serial_order": 142,
         "req_points": 8,
         "prereq_node_ids": [
-          101183,
-          101151
+          101151,
+          101183
         ],
         "entries": [
           {
@@ -776,7 +777,7 @@
             "spell_id": 264348,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_legsweep.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642414.jpg",
             "desc": "Increases the range of Leg Sweep by 4 yds."
           }
         ]
@@ -791,8 +792,8 @@
         "serial_order": 100,
         "req_points": 8,
         "prereq_node_ids": [
-          110025,
-          101183
+          101183,
+          110025
         ],
         "entries": [
           {
@@ -801,7 +802,7 @@
             "spell_id": 322113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death can now be used on targets with less than 15% health remaining, dealing 35% of your maximum health in damage."
           }
         ]
@@ -827,8 +828,8 @@
             "spell_id": 392900,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_expelharm.jpg",
-            "desc": "Expel Harm's healing increased by 5% and critical strike chance increased by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627486.jpg",
+            "desc": "Expel Harm's healing increased by 6% and critical strike chance increased by 15%."
           }
         ]
       },
@@ -852,7 +853,7 @@
             "spell_id": 414131,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
             "desc": "Find resilience in the flow of chi in battle, gaining a magic absorb shield for 1.0% of your max health every 3 sec in combat, stacking up to 10%."
           }
         ]
@@ -876,7 +877,7 @@
             "spell_id": 450448,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_deck_redcrane.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636338.jpg",
             "desc": "Reduces the cooldown of Ring of Peace by 5 sec and Song of Chi-Ji's cast time is reduced by 0.5 sec."
           }
         ]
@@ -901,7 +902,7 @@
             "spell_id": 115203,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Turns your skin to stone for 15 sec."
           }
         ]
@@ -916,9 +917,9 @@
         "serial_order": 141,
         "req_points": 8,
         "prereq_node_ids": [
-          101182,
+          101138,
           101140,
-          101138
+          101182
         ],
         "entries": [
           {
@@ -927,7 +928,7 @@
             "spell_id": 414132,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dematerialize.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4067369.jpg",
             "desc": "Your dodge chance is increased by 5%."
           }
         ]
@@ -942,8 +943,8 @@
         "serial_order": 117,
         "req_points": 23,
         "prereq_node_ids": [
-          101158,
-          101156
+          101156,
+          101158
         ],
         "entries": [
           {
@@ -952,7 +953,7 @@
             "spell_id": 389579,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_hand_22.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237500.jpg",
             "desc": "Your healing is increased by up to 10%, based on the current health of your target. Lower health targets are healed for more."
           }
         ]
@@ -967,8 +968,8 @@
         "serial_order": 115,
         "req_points": 23,
         "prereq_node_ids": [
-          101165,
-          101156
+          101156,
+          101165
         ],
         "entries": [
           {
@@ -977,7 +978,7 @@
             "spell_id": 450622,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574577.jpg",
             "desc": "Roll removes a snare effect once every 30 sec."
           }
         ]
@@ -1001,7 +1002,7 @@
             "spell_id": 387276,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "Expel Harm's healing is increased by up to 100%, based on your missing health."
           },
           {
@@ -1010,7 +1011,7 @@
             "spell_id": 392910,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_expelharm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627486.jpg",
             "desc": "Expel Harm's critical healing is increased by 50%."
           }
         ]
@@ -1026,8 +1027,8 @@
         "req_points": 23,
         "prereq_node_ids": [
           101163,
-          101173,
-          101165
+          101165,
+          101173
         ],
         "entries": [
           {
@@ -1036,7 +1037,7 @@
             "spell_id": 115315,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_summonoxstatue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627607.jpg",
             "desc": "Summons a Black Ox Statue at the target location for 15 min, pulsing threat to all enemies within 20 yards.\r\n\r\nYou may cast Provoke on the statue to taunt all enemies near the statue."
           }
         ]
@@ -1060,7 +1061,7 @@
             "spell_id": 388814,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Increases your maximum health by an additional 10% and your damage taken is reduced by an additional 10% while Fortifying Brew is active."
           },
           {
@@ -1069,7 +1070,7 @@
             "spell_id": 388813,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Fortifying Brew cooldown reduced by 30 sec."
           }
         ]
@@ -1093,7 +1094,7 @@
             "spell_id": 1243287,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_diffusemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775460.jpg",
             "desc": "Activating Fortifying Brew transfers all currently active harmful magical effects on you back to their original caster if possible."
           }
         ]
@@ -1118,7 +1119,7 @@
             "spell_id": 450638,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_essencefont.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360978.jpg",
             "desc": "While your Celestial is active, you cannot be slowed below 90% normal movement speed."
           }
         ]
@@ -1134,8 +1135,8 @@
         "req_points": 23,
         "prereq_node_ids": [
           101135,
-          101157,
-          101155
+          101155,
+          101157
         ],
         "entries": [
           {
@@ -1144,7 +1145,7 @@
             "spell_id": 450426,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Magical damage done increased by 5% and healing done increased by 5%."
           }
         ]
@@ -1168,7 +1169,7 @@
             "spell_id": 450560,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
             "desc": "Transcendence: Transfer immediately heals you for 10% of your maximum health."
           }
         ]
@@ -1184,8 +1185,8 @@
         "req_points": 23,
         "prereq_node_ids": [
           101135,
-          101174,
-          101172
+          101172,
+          101174
         ],
         "entries": [
           {
@@ -1194,7 +1195,7 @@
             "spell_id": 157411,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
             "desc": "You and your allies within 10 yards have 10% increased movement speed. Stacks with other similar effects."
           }
         ]
@@ -1218,8 +1219,8 @@
             "spell_id": 1272452,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenmeditation.jpg",
-            "desc": "Touch of Death now heals you for 50% of its damage done."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642417.jpg",
+            "desc": "Touch of Death now heals you for 60% of its damage done."
           }
         ]
       },
@@ -1243,7 +1244,7 @@
             "spell_id": 450427,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_palmstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574573.jpg",
             "desc": "Increases your Physical damage done by 5% and Avoidance increased by 2%."
           }
         ]
@@ -1267,7 +1268,7 @@
             "spell_id": 449582,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ridethewind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381298.jpg",
             "desc": "Roll causes you to become lighter than air, allowing you to double jump to dash forward a short distance once within 5 sec, but the cooldown of Roll is increased by 2 sec."
           }
         ]
@@ -1292,7 +1293,7 @@
             "spell_id": 450569,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "You gain a bonus effect based on your current health.\r\n\r\nAbove 90% health: Movement speed increased by 5%. This bonus stacks with similar effects.\r\n\r\nBetween 90% and 35% health: Damage taken reduced by 5%.\r\n\r\nBelow 35% health: Healing received increased by 10%."
           }
         ]
@@ -1307,9 +1308,9 @@
         "serial_order": 136,
         "req_points": 23,
         "prereq_node_ids": [
-          101177,
+          101171,
           101175,
-          101171
+          101177
         ],
         "entries": [
           {
@@ -1318,7 +1319,7 @@
             "spell_id": 394110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "After you use Transcendence: Transfer, you can use Transcendence: Transfer again within 10 sec, ignoring its cooldown."
           },
           {
@@ -1327,7 +1328,7 @@
             "spell_id": 434774,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Transcendence now tethers your spirit onto an ally for 1 hour. Use Transcendence: Transfer to teleport to your ally's location."
           }
         ]
@@ -1342,8 +1343,8 @@
         "serial_order": 138,
         "req_points": 23,
         "prereq_node_ids": [
-          101179,
-          101177
+          101177,
+          101179
         ],
         "entries": [
           {
@@ -1352,7 +1353,7 @@
             "spell_id": 394123,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death's cooldown is reduced by 90 sec."
           }
         ]
@@ -1376,7 +1377,7 @@
             "spell_id": 450154,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_yulonsgift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381301.jpg",
             "desc": "Your heightened reflexes allow you to react swiftly to the presence of enemies, causing you to quickly lunge to the nearest enemy in front of you within 10 yards after you Roll."
           }
         ]
@@ -1400,8 +1401,8 @@
             "spell_id": 121253,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_brewery_2.jpg",
-            "desc": "Smash a keg of brew, dealing 98 Physical damage to your primary target and 67 Physical damage to all other enemies within 8 yds, and reducing their movement speed by 20% for 15 sec. Deals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/594274.jpg",
+            "desc": "Smash a keg of brew, dealing 100 Physical damage to your primary target and 66 Physical damage to all other enemies within 8 yds, and reducing their movement speed by 20% for 15 sec. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1424,7 +1425,7 @@
             "spell_id": 119582,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_beer_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133701.jpg",
             "desc": "Clears 50% of your Staggered damage, or a minimum of 8% of your maximum health."
           }
         ]
@@ -1448,7 +1449,7 @@
             "spell_id": 322120,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_shuffle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642416.jpg",
             "desc": "Niuzao's teachings allow you to shuffle during combat, increasing the effectiveness of your Stagger by 100%.\r\n\r\nShuffle is granted by attacking enemies with your Keg Smash, Blackout Kick, and Spinning Crane Kick.\r\n\r\n Stagger: You shrug off attacks, delaying a portion of Physical damage based on your Agility, instead taking it over 10 sec. Affects magical attacks at 58% effectiveness."
           }
         ]
@@ -1472,7 +1473,7 @@
             "spell_id": 454483,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_celestialserpentmount.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/656166.jpg",
             "desc": "When you would be healed above maximum health, you instead convert an amount equal to 40% of your critical strike chance to a heal over time effect."
           }
         ]
@@ -1496,8 +1497,8 @@
             "spell_id": 387625,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutstrike.jpg",
-            "desc": "When you Blackout Kick, your Stagger is reduced by 210, increased by up to 200% based on your missing health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1500803.jpg",
+            "desc": "When you Blackout Kick, your Stagger is reduced by 263, increased by up to 200% based on your missing health."
           },
           {
             "entry_id": "136148",
@@ -1505,8 +1506,8 @@
             "spell_id": 388505,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_faction_brewmaster.jpg",
-            "desc": "Purify 5% of your Staggered damage each time you gain 3 sec of Shuffle duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/645193.jpg",
+            "desc": "Purify 8% of your Staggered damage each time you gain 3 sec of Shuffle duration."
           }
         ]
       },
@@ -1520,8 +1521,8 @@
         "serial_order": 47,
         "req_points": 0,
         "prereq_node_ids": [
-          101087,
-          101064
+          101064,
+          101087
         ],
         "entries": [
           {
@@ -1530,7 +1531,7 @@
             "spell_id": 455139,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_cherrymanatea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608949.jpg",
             "desc": "When you fall below 40% health, you gain an absorb for 30% of your recently Purified damage, or a minimum of 8% of your maximum health. Cannot occur more than once every 15 sec."
           }
         ]
@@ -1554,7 +1555,7 @@
             "spell_id": 383695,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roundhousekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574575.jpg",
             "desc": "Blackout Kick deals 20% increased damage."
           }
         ]
@@ -1578,7 +1579,7 @@
             "spell_id": 1263346,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_sprint_blue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/965900.jpg",
             "desc": "Drinking from a Brew increases your movement speed by 15% and your auto-attack speed by 10% for 15 sec."
           }
         ]
@@ -1593,8 +1594,8 @@
         "serial_order": 33,
         "req_points": 0,
         "prereq_node_ids": [
-          109883,
-          101065
+          101065,
+          109883
         ],
         "entries": [
           {
@@ -1603,8 +1604,8 @@
             "spell_id": 124502,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_giftoftheearthmother.jpg",
-            "desc": "When you take damage, you have a chance to summon a Healing Sphere.\r\n\r\nHealing Sphere:\r\nSummon a Healing Sphere visible only to you. Moving through this Healing Sphere heals you for 117."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236155.jpg",
+            "desc": "When you take damage, you have a chance to summon a Healing Sphere.\r\n\r\nHealing Sphere:\r\nSummon a Healing Sphere visible only to you. Moving through this Healing Sphere heals you for 114."
           }
         ]
       },
@@ -1618,9 +1619,9 @@
         "serial_order": 158,
         "req_points": 0,
         "prereq_node_ids": [
-          101085,
+          101065,
           101072,
-          101065
+          101085
         ],
         "entries": [
           {
@@ -1629,8 +1630,8 @@
             "spell_id": 196730,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_brewery_2.jpg",
-            "desc": "Drinking from your Brews has a 100% chance to toss a keg high into the air that lands nearby after 3 sec, dealing 35 Physical damage to all enemies within 8 yards and reducing their movement speed by 50% for 15 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/594274.jpg",
+            "desc": "Drinking from your Brews has a 100% chance to toss a keg high into the air that lands nearby after 3 sec, dealing 34 Physical damage to all enemies within 8 yards and reducing their movement speed by 50% for 15 sec."
           },
           {
             "entry_id": "125007",
@@ -1638,8 +1639,8 @@
             "spell_id": 116847,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_rushingjadewind.jpg",
-            "desc": "Summons a whirling tornado around you, causing 43 Physical damage over 5.4 sec to all enemies within 8 yards. Deals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606549.jpg",
+            "desc": "Summons a whirling tornado around you, causing 42 Physical damage over 5.4 sec to all enemies within 8 yards. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1663,7 +1664,7 @@
             "spell_id": 400629,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_titankeeper_cleansingorb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/897131.jpg",
             "desc": "Blackout Kick has a chance to summon a Healing Sphere.\r\n\r\nHealing Sphere:\r\nSummon a Healing Sphere visible only to you. Moving through this Healing Sphere heals you for 116."
           }
         ]
@@ -1687,7 +1688,7 @@
             "spell_id": 1262334,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_pvp_staticcling.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1385915.jpg",
             "desc": "Crackling Jade Lightning deals its damage in 75% less time, costs 75% less Energy, and strikes 4 additional targets, but has a 60 sec cooldown."
           }
         ]
@@ -1711,8 +1712,8 @@
             "spell_id": 322507,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ironskinbrew.jpg",
-            "desc": "A swig of strong brew that coalesces purified chi escaping your body into a celestial guard, absorbing 793 damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360979.jpg",
+            "desc": "A swig of strong brew that coalesces purified chi escaping your body into a celestial guard, absorbing 2,381 damage."
           },
           {
             "entry_id": "136146",
@@ -1720,8 +1721,8 @@
             "spell_id": 1241059,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigereyebrandy.jpg",
-            "desc": "A strong herbal brew that coalesces purified chi escaping your body into a celestial guard, absorbing 30% of incoming damage, up to 794 total."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613399.jpg",
+            "desc": "A strong herbal brew that coalesces purified chi escaping your body into a celestial guard, absorbing 30% of incoming damage, up to 2,381 total."
           }
         ]
       },
@@ -1745,7 +1746,7 @@
             "spell_id": 1241097,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_monk_renewingmists_active.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5901829.jpg",
             "desc": "Healing Spheres now heal over 10 sec, and their healing is increased by up to 80% based on your missing health."
           }
         ]
@@ -1769,8 +1770,8 @@
             "spell_id": 1263353,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatilefire.jpg",
-            "desc": "Drinking from Brews has a 30% chance to coat you with Celestial Flames for 6 sec. While Celestial Flames is active:\r\n\r\n Special Delivery:\r\nKegs thrown by Special Delivery are ignited and splash upon landing, dealing 34 Fire damage to up to 5 nearby enemies.\r\n\r\n Rushing Jade Wind:\r\nRushing Jade Wind becomes a firestorm, increasing its radius by 30% and causing it to deal Fire damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463567.jpg",
+            "desc": "Drinking from Brews has a 30% chance to coat you with Celestial Flames for 6 sec. While Celestial Flames is active:\r\n\r\n Special Delivery:\r\nKegs thrown by Special Delivery are ignited and splash upon landing, dealing 35 Fire damage to up to 5 nearby enemies.\r\n\r\n Rushing Jade Wind:\r\nRushing Jade Wind becomes a firestorm, increasing its radius by 30% and causing it to deal Fire damage."
           }
         ]
       },
@@ -1784,8 +1785,8 @@
         "serial_order": 40,
         "req_points": 8,
         "prereq_node_ids": [
-          101202,
-          101086
+          101086,
+          101202
         ],
         "entries": [
           {
@@ -1794,7 +1795,7 @@
             "spell_id": 387638,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roundhousekick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574575.jpg",
             "desc": "Blackout Kick's damage increased by 20% and it strikes an additional 2 targets."
           },
           {
@@ -1803,7 +1804,7 @@
             "spell_id": 387230,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574577.jpg",
             "desc": "Blackout Kick's cooldown is reduced by 1 sec."
           }
         ]
@@ -1827,7 +1828,7 @@
             "spell_id": 387046,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_shuffle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642416.jpg",
             "desc": "Blackout Kick deals an additional 5% damage. Blackout Kick critical hits grant an additional 1 stack of Elusive Brawler."
           }
         ]
@@ -1851,7 +1852,7 @@
             "spell_id": 454484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029595.jpg",
             "desc": "You have a 10% chance to not reset your Elusive Brawler stacks after a successful dodge."
           }
         ]
@@ -1876,7 +1877,7 @@
             "spell_id": 115181,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_breathoffire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615339.jpg",
             "desc": "Breathe fire on targets in front of you, causing 35 Fire damage. Deals reduced damage to secondary targets.\r\n\r\nTargets affected by Keg Smash will also burn, taking 23 Fire damage and dealing 5% reduced damage to you for 12 sec."
           }
         ]
@@ -1891,9 +1892,9 @@
         "serial_order": 212,
         "req_points": 8,
         "prereq_node_ids": [
-          101084,
           101067,
-          101076
+          101076,
+          101084
         ],
         "entries": [
           {
@@ -1902,7 +1903,7 @@
             "spell_id": 383700,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_beer_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133700.jpg",
             "desc": "Purifying Brew instantly heals you for 25% of the Staggered damage it clears."
           }
         ]
@@ -1917,9 +1918,9 @@
         "serial_order": 44,
         "req_points": 8,
         "prereq_node_ids": [
-          109882,
           101076,
-          101078
+          101078,
+          109882
         ],
         "entries": [
           {
@@ -1928,7 +1929,7 @@
             "spell_id": 325093,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_brew_wheat.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/623777.jpg",
             "desc": "Reduces the cooldown of Purifying Brew, Celestial Brew, and Celestial Infusion by 20%."
           },
           {
@@ -1937,7 +1938,7 @@
             "spell_id": 383714,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_drunkenox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611419.jpg",
             "desc": "Gain up to 15% Mastery based on your current level of Stagger."
           }
         ]
@@ -1952,8 +1953,8 @@
         "serial_order": 157,
         "req_points": 8,
         "prereq_node_ids": [
-          109882,
-          101710
+          101710,
+          109882
         ],
         "entries": [
           {
@@ -1962,8 +1963,8 @@
             "spell_id": 393516,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_archaeology_vrykuldrinkinghorn.jpg",
-            "desc": "Drinking a Brew grants you 10% dodge for 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/516667.jpg",
+            "desc": "Drinking a Brew grants you 10% dodge for 8 sec."
           }
         ]
       },
@@ -1986,7 +1987,7 @@
             "spell_id": 383698,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_brew_bolt_dark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/623960.jpg",
             "desc": "Keg Smash deals an additional 20% damage to targets affected by Breath of Fire."
           },
           {
@@ -1995,7 +1996,7 @@
             "spell_id": 383697,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_unrelentingassault.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236317.jpg",
             "desc": "When you use Keg Smash, the remaining cooldown on Breath of Fire is reset."
           }
         ]
@@ -2010,8 +2011,8 @@
         "serial_order": 30,
         "req_points": 8,
         "prereq_node_ids": [
-          101069,
           101067,
+          101069,
           102004
         ],
         "entries": [
@@ -2021,7 +2022,7 @@
             "spell_id": 322960,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Fortifying Brew increases Stagger effectiveness by 15% while active.\r\n\r\nCombines with other Fortifying Brew effects."
           }
         ]
@@ -2045,7 +2046,7 @@
             "spell_id": 280515,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132096.jpg",
             "desc": "Increases the duration of Stagger by 5.0 sec, causing Staggered damage to be dealt to you more gradually."
           },
           {
@@ -2054,7 +2055,7 @@
             "spell_id": 115399,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chibrew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629483.jpg",
             "desc": "Chug some Black Ox Brew, which instantly refills your Energy, Purifying Brew charges, and grants one charge of Celestial Brew or Celestial Infusion."
           }
         ]
@@ -2069,9 +2070,9 @@
         "serial_order": 36,
         "req_points": 8,
         "prereq_node_ids": [
+          101076,
           101082,
-          102004,
-          101076
+          102004
         ],
         "entries": [
           {
@@ -2080,8 +2081,8 @@
             "spell_id": 387219,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
-            "desc": "Your damaging abilities have a chance to invoke Niuzao, causing him to charge to your target's location and Stomp, dealing 141 Physical damage to your target and reduced damage to secondary targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
+            "desc": "Your damaging abilities have a chance to invoke Niuzao, causing him to charge to your target's location and Stomp, dealing 139 Physical damage to your target and reduced damage to secondary targets."
           }
         ]
       },
@@ -2104,7 +2105,7 @@
             "spell_id": 1241136,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_zenpilgrimage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775462.jpg",
             "desc": "The effectiveness of your Stagger is increased by up to 15%, based on your missing health."
           }
         ]
@@ -2119,9 +2120,9 @@
         "serial_order": 45,
         "req_points": 8,
         "prereq_node_ids": [
-          109882,
+          101082,
           101201,
-          101082
+          109882
         ],
         "entries": [
           {
@@ -2130,7 +2131,7 @@
             "spell_id": 393357,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "When you consume a Healing Sphere, you clear 5% of your currently Staggered damage."
           }
         ]
@@ -2154,7 +2155,7 @@
             "spell_id": 389942,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerpalm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606551.jpg",
             "desc": "Tiger Palm's damage is increased by 100% and reduces the remaining cooldown of your Brews by 0.5 additional sec."
           }
         ]
@@ -2178,7 +2179,7 @@
             "spell_id": 383994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_burnout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135789.jpg",
             "desc": "Breath of Fire deals 100% increased damage, and after using Breath of Fire, you breathe fire 2 additional times, each dealing 7 Fire damage."
           },
           {
@@ -2187,7 +2188,7 @@
             "spell_id": 386965,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
             "desc": "Your Breath of Fire ignites your right leg in flame for 8 sec, causing your Blackout Kick and Spinning Crane Kick to deal 50% additional damage as Fire damage and refresh the duration of your Breath of Fire on the target."
           }
         ]
@@ -2202,9 +2203,9 @@
         "serial_order": 149,
         "req_points": 20,
         "prereq_node_ids": [
-          101190,
           101068,
-          101188
+          101188,
+          101190
         ],
         "entries": [
           {
@@ -2213,7 +2214,7 @@
             "spell_id": 196737,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_avertharm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627605.jpg",
             "desc": "Stagger is 5% more effective at delaying damage.\r\n\r\nPurifying Brew refunds 4.0 sec of its cooldown if cast at Elevated Stagger."
           }
         ]
@@ -2228,9 +2229,9 @@
         "serial_order": 151,
         "req_points": 20,
         "prereq_node_ids": [
+          101074,
           101077,
-          101190,
-          101074
+          101190
         ],
         "entries": [
           {
@@ -2239,7 +2240,7 @@
             "spell_id": 418359,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv__fistofthewhitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2032605.jpg",
             "desc": "Your main hand auto attacks reduce the cooldown on your Brews by 0.50 sec and block your target's chi, dealing 10 additional Nature damage.\r\n\r\nAfter 10 attacks, the next casts Tiger Palm at 100% effectiveness."
           },
           {
@@ -2248,7 +2249,7 @@
             "spell_id": 196736,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574568.jpg",
             "desc": "Blackout Kick also empowers your next ability:\r\n\r\n Tiger Palm: Damage increased by 100%.\r\n\r\n Keg Smash: Reduces the remaining cooldown on your Brews by 2 additional sec."
           }
         ]
@@ -2263,9 +2264,9 @@
         "serial_order": 43,
         "req_points": 20,
         "prereq_node_ids": [
-          101083,
           101077,
-          101080
+          101080,
+          101083
         ],
         "entries": [
           {
@@ -2274,7 +2275,7 @@
             "spell_id": 386937,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_elusiveale.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613396.jpg",
             "desc": "Each time you dodge or an enemy misses you, the remaining cooldown on your Brews is reduced by 0.5 sec. Effect reduced by 50% for each additional recent attacker, up to 5."
           }
         ]
@@ -2298,7 +2299,7 @@
             "spell_id": 383785,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_palmstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574573.jpg",
             "desc": "Each time you dodge or an enemy misses you, your next Tiger Palm or Spinning Crane Kick deals 100% increased damage."
           }
         ]
@@ -2313,9 +2314,9 @@
         "serial_order": 154,
         "req_points": 20,
         "prereq_node_ids": [
-          101189,
           101187,
-          101188
+          101188,
+          101189
         ],
         "entries": [
           {
@@ -2324,7 +2325,7 @@
             "spell_id": 325153,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_monk_explodingkeg.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439206.jpg",
             "desc": "Hurls a flaming keg at the target location, dealing 133 Fire damage to nearby enemies, causing your attacks against them to deal 10 additional Fire damage, and causing their melee attacks to deal 100% reduced damage for the next 3 sec.\r\n\r\nResets the cooldown of Keg Smash."
           }
         ]
@@ -2350,7 +2351,7 @@
             "spell_id": 455068,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_leeroftheox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620829.jpg",
             "desc": "Casting Purifying Brew grants a charge of Ox Stance. When you take damage that is greater than 60% of your current health, a charge is consumed to increase the amount you Stagger."
           }
         ]
@@ -2376,7 +2377,7 @@
             "spell_id": 1262628,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_golden_lotus_council.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/897027.jpg",
             "desc": "Purifying Brew also surrounds you with protective energies for 15 sec. \r\n\r\nWhen Staggered damage would be dealt to you, you instead absorb up to 50%, until 210 has been prevented."
           },
           {
@@ -2385,8 +2386,8 @@
             "spell_id": 1262659,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_faction_shadopan.jpg",
-            "desc": "Heal for 40% of all Fire or Nature damage dealt by your spells and abilities."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/645204.jpg",
+            "desc": "Heal for 50% of all Fire or Nature damage dealt by your spells and abilities."
           }
         ]
       },
@@ -2400,9 +2401,9 @@
         "serial_order": 37,
         "req_points": 20,
         "prereq_node_ids": [
-          101081,
           101079,
-          101080
+          101080,
+          101081
         ],
         "entries": [
           {
@@ -2411,7 +2412,7 @@
             "spell_id": 132578,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_brewmaster_spec.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608951.jpg",
             "desc": "Summons an effigy of Niuzao, the Black Ox for 25 sec that attacks your primary target and Stomps when you cast Blackout Kick, damaging all nearby enemies.\r\n\r\nWhile active, 40% of damage delayed by Stagger is instead Staggered by Niuzao, and Niuzao is healed for 100% of your purified Stagger."
           }
         ]
@@ -2435,7 +2436,7 @@
             "spell_id": 1262017,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_stormearthfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237588.jpg",
             "desc": "Exploding Keg also causes your next 2 casts of Keg Smash to summon a whirl of flame which spirals outwards, dealing 70 additional Fire damage to each enemy struck."
           }
         ]
@@ -2459,7 +2460,7 @@
             "spell_id": 1262329,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_liquidpyrite.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252176.jpg",
             "desc": "Exploding Keg can be reactivated within 20 sec to throw 5 additional kegs at nearby targets, each dealing 70 Physical damage and reducing the cooldown of your Brews by 3.0 sec."
           }
         ]
@@ -2474,8 +2475,8 @@
         "serial_order": 152,
         "req_points": 20,
         "prereq_node_ids": [
-          101196,
           101193,
+          101196,
           101199
         ],
         "entries": [
@@ -2485,7 +2486,7 @@
             "spell_id": 383707,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_brewery_2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/594274.jpg",
             "desc": "Keg Smash deals 50% additional damage to its primary target, has 1 additional charge, and its range is increased by 10 yards."
           }
         ]
@@ -2509,7 +2510,7 @@
             "spell_id": 1263245,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_muskox_white.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4572410.jpg",
             "desc": "Mastery increased by 5%. Double this effect while Invoke Niuzao, the Black Ox is active."
           }
         ]
@@ -2533,7 +2534,7 @@
             "spell_id": 322740,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_trinket_ox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/634014.jpg",
             "desc": "While active, Invoke Niuzao, the Black Ox can be recast to cause Niuzao to stomp mightily and knock nearby enemies into the air."
           }
         ]
@@ -2555,7 +2556,7 @@
             "spell_id": 1265129,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_monk_bringmeanother.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636558.jpg",
             "desc": "Drinking a Brew has a 20% chance to leave you with an Empty Barrel, which is tossed along with your next Keg Smash to deal 105 Physical damage to your target. Ricochets up to 4 times at 80% effectiveness."
           }
         ]
@@ -2582,7 +2583,7 @@
               "spell_id": 450993,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_masterofsubtlety.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132299.jpg",
               "desc": "Blackout Kick deals an additional 30% critical damage."
             }
           ]
@@ -2606,7 +2607,7 @@
               "spell_id": 450991,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_whirlwind.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132369.jpg",
               "desc": "When your health drops below 50%, summon Whirling Steel, increasing your parry chance and avoidance by 15% for 6 sec.\r\n\r\nThis effect can not occur more than once every 180 sec."
             },
             {
@@ -2615,7 +2616,7 @@
               "spell_id": 450992,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_domeofmist.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381295.jpg",
               "desc": "When you dodge or parry an attack, reduce all damage taken by 10% for the next 6 sec."
             }
           ]
@@ -2639,7 +2640,7 @@
               "spell_id": 450990,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jab.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574572.jpg",
               "desc": "Your attacks penetrate 12% armor."
             }
           ]
@@ -2663,7 +2664,7 @@
               "spell_id": 450979,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_pandarenmonk_c_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/839611.jpg",
               "desc": "Flurry Strikes have 15% additional chance to critically strike."
             },
             {
@@ -2672,7 +2673,7 @@
               "spell_id": 450982,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_powerstrikes.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/629484.jpg",
               "desc": "Enemies who die within 10 sec of being damaged by a Flurry Strike explode, dealing 35 physical damage to uncontrolled enemies within 8 yds."
             }
           ]
@@ -2694,7 +2695,7 @@
               "spell_id": 450615,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_shadopanmonk_flurrystrikes.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927648.jpg",
               "desc": "Your auto attacks have a chance to generate 1-2 Flurry Charges. When you cast Keg Smash, unleash all Flurry Charges, dealing 21 Physical damage per charge."
             }
           ]
@@ -2718,7 +2719,7 @@
               "spell_id": 450987,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
               "desc": "Haste increased by 5%."
             }
           ]
@@ -2742,7 +2743,7 @@
               "spell_id": 450988,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": "Auto attack critical strikes generate double the amount of Flurry Charges.\r\n\r\n\r\nKeg Smash damage increased by 35%."
             }
           ]
@@ -2766,7 +2767,7 @@
               "spell_id": 450989,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fistofthewhitetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2065583.jpg",
               "desc": "Energy spenders deal an additional 20% damage.\r\nThe cooldown of Invoke Niuzao, the Black Ox is reduced by 25 sec."
             }
           ]
@@ -2781,10 +2782,10 @@
           "serial_order": 207,
           "req_points": 0,
           "prereq_node_ids": [
-            109699,
             101244,
+            101251,
             101253,
-            101251
+            109699
           ],
           "entries": [
             {
@@ -2793,7 +2794,7 @@
               "spell_id": 1272821,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_legendary_sigilofwisdom.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/656542.jpg",
               "desc": "Invoke Niuzao, the Black Ox causes Breath of Fire to launch 3 Flurry Strikes."
             }
           ]
@@ -2817,7 +2818,7 @@
               "spell_id": 450986,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_legionpvp6tier1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1713482.jpg",
               "desc": "Your agility is increased by 4%."
             }
           ]
@@ -2841,7 +2842,7 @@
               "spell_id": 1272844,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roll.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574574.jpg",
               "desc": "The cooldown of Roll is decreased by 10%."
             },
             {
@@ -2850,7 +2851,7 @@
               "spell_id": 1272849,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/crest_monk.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1362366.jpg",
               "desc": "Movement speed is increased by 50% for the first 8 sec of combat."
             }
           ]
@@ -2874,7 +2875,7 @@
               "spell_id": 1262612,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132851.jpg",
               "desc": "Flurry Strikes deal 18 Nature damage to all enemies within 6 yds, reduced beyond 8 targets."
             }
           ]
@@ -2898,7 +2899,7 @@
               "spell_id": 1262603,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_sparring.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615342.jpg",
               "desc": "Activating Invoke Niuzao, the Black Ox instantly grants 10 stacks of Flurry Strikes that trigger on your next attack at 70% effectiveness."
             }
           ]
@@ -2922,7 +2923,7 @@
               "spell_id": 1262610,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/misc_legionfall_monk.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1603009.jpg",
               "desc": "Invoke Niuzao, the Black Ox's stomp damage increased by 20%."
             }
           ]
@@ -2948,7 +2949,7 @@
               "spell_id": 451024,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_titankeeper_piercingcorruption.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/897137.jpg",
               "desc": "Rising Sun Kick, Blackout Kick and Tiger Palm deal 15% additional damage to enemies in a line in front of you. Damage reduced above 5 targets."
             }
           ]
@@ -2972,7 +2973,7 @@
               "spell_id": 451041,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
               "desc": "Casting Tiger's Lust reduces the remaining cooldown on Roll by 5 sec."
             },
             {
@@ -2981,7 +2982,7 @@
               "spell_id": 451043,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_celestialserpentmount.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/656166.jpg",
               "desc": "Tiger's Lust grants 20% movement speed to up to 2 allies near its target."
             }
           ]
@@ -3005,7 +3006,7 @@
               "spell_id": 450875,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_inv_leather_raidmonk_s_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1629909.jpg",
               "desc": "Chi Burst and Chi Wave deal 50% increased damage and healing."
             }
           ]
@@ -3027,7 +3028,7 @@
               "spell_id": 450508,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_masterofharmonymonk_aspectofharmony.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927638.jpg",
               "desc": "Store vitality from 10% of your damage dealt and 30% of your healing.\r\n\r\nFor 10 sec after casting Thunder Focus Tea your spells and abilities draw upon the stored vitality to deal 40% additional healing over 8 sec."
             }
           ]
@@ -3051,7 +3052,7 @@
               "spell_id": 450867,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_explodingjadeblossom.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620828.jpg",
               "desc": "When Aspect of Harmony ends, any remaining vitality is expelled as healing over 8 sec, split among nearby targets."
             },
             {
@@ -3060,7 +3061,7 @@
               "spell_id": 450870,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/passive_monk_teachingsofmonastery.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/611422.jpg",
               "desc": "During Aspect of Harmony, Rising Sun Kick, Blackout Kick, and Tiger Palm also withdraw vitality to damage enemies for an additional 20% over 8 sec."
             }
           ]
@@ -3084,7 +3085,7 @@
               "spell_id": 450892,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_drink_25_honeytea.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132812.jpg",
               "desc": "Thunder Focus Tea has 1 additional charge."
             }
           ]
@@ -3108,7 +3109,7 @@
               "spell_id": 450912,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
               "desc": "Chi Burst increases vitality stored by 25% for 10 sec."
             },
             {
@@ -3117,7 +3118,7 @@
               "spell_id": 450965,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
               "desc": "Rising Sun Kick, Blackout Kick and Tiger Palm contribute 30% additional vitality."
             }
           ]
@@ -3132,10 +3133,10 @@
           "serial_order": 183,
           "req_points": 0,
           "prereq_node_ids": [
-            109696,
-            101228,
             101220,
-            101226
+            101226,
+            101228,
+            109696
           ],
           "entries": [
             {
@@ -3144,7 +3145,7 @@
               "spell_id": 450529,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_effuse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1360977.jpg",
               "desc": "When Aspect of Harmony heals, it has a chance to spread to a nearby ally. When you directly heal an affected target, it has a chance to intensify, withdrawing additional vitality to increase its effect by up to 20%.\r\n\r\nVivify no longer contributes vitality. While Aspect of Harmony is not active, Vivify instead draws on available vitality to deal an additional 100% healing over 8 sec.\r\n\r\nVitality stored by other abilities is increased by 50%."
             }
           ]
@@ -3168,7 +3169,7 @@
               "spell_id": 451017,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_titankeeper_cleanse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/897130.jpg",
               "desc": "Casting Enveloping Mist stores 1,140 additional vitality."
             }
           ]
@@ -3192,7 +3193,7 @@
               "spell_id": 451036,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_domeofmist.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381295.jpg",
               "desc": "When cast on yourself, your single-target healing spells heal for 10% more and restore an additional 570 health over 6 sec."
             },
             {
@@ -3201,7 +3202,7 @@
               "spell_id": 451029,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_brewmastertraining.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/608950.jpg",
               "desc": "Fortifying Brew grants 20% Stagger."
             }
           ]
@@ -3225,7 +3226,7 @@
               "spell_id": 450889,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_sphereharmonydiscord.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5094560.jpg",
               "desc": "Casting a Physical spell or ability increases the damage and healing of your next Fire or Nature spell or ability by 3%, and vice versa. Stacks up to 5."
             }
           ]
@@ -3249,7 +3250,7 @@
               "spell_id": 1270958,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_forcenova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041235.jpg",
               "desc": "Casting Thunder Focus Tea grants 2 charges of Potential Energy. Your next cast of Tiger Palm or Vivify consumes all charges of Potential Energy to cause a Harmonic Surge.\r\n\r\nHarmonic Surge:\r\nFor each charge of Potential Energy, deal 836 Nature damage to your target and 836 Nature damage to other nearby enemies, and heal up to 5 allies for 190. Damage reduced above 5 targets."
             }
           ]
@@ -3273,7 +3274,7 @@
               "spell_id": 1271048,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_managain.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237551.jpg",
               "desc": "Casting Keg Smash grants a charge of Potential Energy."
             }
           ]
@@ -3297,7 +3298,7 @@
               "spell_id": 1271105,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_mountainsilversage.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134215.jpg",
               "desc": "Blackout Combo:\r\nIncreases Tiger Palm damage by an additional 50% and Keg Smash reduces the cooldown on your Brews by an additional 1.0 sec.\r\n\r\n  Press the Advantage:\r\nNature damage dealt by your main hand auto-attacks is increased by 100% and they now reduce the cooldown on your Brews by an additional 0.25 sec."
             }
           ]

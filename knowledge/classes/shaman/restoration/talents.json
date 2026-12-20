@@ -4,8 +4,9 @@
   "spec": "restoration",
   "spec_id": 264,
   "tree_id": 786,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 214,
   "granted_serials": [
@@ -44,8 +45,8 @@
             "spell_id": 1064,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_shaman_chainheal.jpg",
-            "desc": "Heals the friendly target for 875, then jumps up to 20 yards to heal the 3 most injured nearby allies. Healing is reduced by 30% with each jump."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712961.jpg",
+            "desc": "Heals the friendly target for 883, then jumps up to 20 yards to heal the 3 most injured nearby allies. Healing is reduced by 30% with each jump."
           }
         ]
       },
@@ -66,8 +67,8 @@
             "spell_id": 51505,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_lavaburst.jpg",
-            "desc": "Hurls molten lava at the target, dealing 523 Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock and its damage is increased by your critical strike chance."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237582.jpg",
+            "desc": "Hurls molten lava at the target, dealing 684 Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock and its damage is increased by your critical strike chance."
           }
         ]
       },
@@ -88,8 +89,8 @@
             "spell_id": 188443,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_chainlightning.jpg",
-            "desc": "Hurls a lightning bolt at the enemy, dealing 279 Nature damage and then jumping to additional nearby enemies. Affects 3 total targets"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136015.jpg",
+            "desc": "Hurls a lightning bolt at the enemy, dealing 452 Nature damage and then jumping to additional nearby enemies. Affects 3 total targets"
           }
         ]
       },
@@ -112,8 +113,8 @@
             "spell_id": 974,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_skinofearth.jpg",
-            "desc": "Protects the target with an earthen shield, increasing your healing on them by 20% and healing them for 327 when they take damage. This heal can only occur once every 3 sec. Maximum 9 charges.\r\n\r\nEarth Shield can only be placed on one target at a time. Only one Elemental Shield can be active on the Shaman."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136089.jpg",
+            "desc": "Protects the target with an earthen shield, increasing your healing on them by 20% and healing them for 333 when they take damage. This heal can only occur once every 3 sec. Maximum 9 charges.\r\n\r\nEarth Shield can only be placed on one target at a time. Only one Elemental Shield can be active on the Shaman."
           }
         ]
       },
@@ -127,8 +128,8 @@
         "serial_order": 150,
         "req_points": 0,
         "prereq_node_ids": [
-          103598,
-          103588
+          103588,
+          103598
         ],
         "entries": [
           {
@@ -137,7 +138,7 @@
             "spell_id": 382197,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_beastmaster_wolf.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1027879.jpg",
             "desc": "Cleanse Spirit, Wind Shear, Purge, and totem casts no longer cancel Ghost Wolf."
           }
         ]
@@ -161,7 +162,7 @@
             "spell_id": 382886,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_firefrostorb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/430840.jpg",
             "desc": "Increases all Fire and Frost damage you deal by 3%."
           }
         ]
@@ -186,7 +187,7 @@
             "spell_id": 260878,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_hunter_lonewolf.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033494.jpg",
             "desc": "While transformed into a Ghost Wolf, you gain 5% increased movement speed and 5% damage reduction every 1 sec, stacking up to 4 times."
           },
           {
@@ -195,7 +196,7 @@
             "spell_id": 378075,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_longevity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236186.jpg",
             "desc": "Ghost Wolf removes snares and increases your movement speed by an additional 25% for the first 3 sec. May only occur once every 20 sec."
           }
         ]
@@ -219,8 +220,8 @@
             "spell_id": 196840,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostshock.jpg",
-            "desc": "Chills the target with frost, causing 275 Frost damage and reducing the target's movement speed by 50% for 6 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135849.jpg",
+            "desc": "Chills the target with frost, causing 273 Frost damage and reducing the target's movement speed by 50% for 6 sec."
           }
         ]
       },
@@ -243,7 +244,7 @@
             "spell_id": 383010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_shattershield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236224.jpg",
             "desc": "Increases the number of Elemental Shields you can have active on yourself by 1.\r\n\r\nYou can have Earth Shield on yourself and one ally at the same time."
           }
         ]
@@ -268,7 +269,7 @@
             "spell_id": 58875,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_tracking.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132328.jpg",
             "desc": "Removes all movement impairing effects and increases your movement speed by 60% for 8 sec."
           },
           {
@@ -277,7 +278,7 @@
             "spell_id": 192063,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatileair.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463565.jpg",
             "desc": "A gust of wind hurls you forward."
           }
         ]
@@ -293,8 +294,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           103581,
-          103610,
-          103605
+          103605,
+          103610
         ],
         "entries": [
           {
@@ -303,7 +304,7 @@
             "spell_id": 108271,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_astralshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538565.jpg",
             "desc": "Shift partially into the elemental planes, taking 40% less damage for 12 sec."
           }
         ]
@@ -318,8 +319,8 @@
         "serial_order": 153,
         "req_points": 0,
         "prereq_node_ids": [
-          109492,
-          103581
+          103581,
+          109492
         ],
         "entries": [
           {
@@ -328,7 +329,7 @@
             "spell_id": 30884,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_natureguardian.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136060.jpg",
             "desc": "When your health is brought below 35%, you instantly heal for 40% of your maximum health. Cannot occur more than once every 45 sec."
           }
         ]
@@ -352,7 +353,7 @@
             "spell_id": 462762,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_coldasice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236209.jpg",
             "desc": "Increases the cooldown of Frost Shock by 15 sec, but Frost Shock now freezes targets in place for 4 sec."
           },
           {
@@ -361,7 +362,7 @@
             "spell_id": 462764,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_glacier.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135852.jpg",
             "desc": "Enemies within 10 yds of your Frost Shock are snared by 30%."
           }
         ]
@@ -386,7 +387,7 @@
             "spell_id": 5394,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
             "desc": "Summons a totem at your feet for 15 sec that heals an injured party or raid member within 40 yards for 253 every 1.8 sec.\r\n\r\nIf you already know Healing Stream Totem, instead gain 1 additional charge of Healing Stream Totem."
           }
         ]
@@ -411,7 +412,7 @@
             "spell_id": 382215,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_galewinds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236154.jpg",
             "desc": "Increases your movement speed by 5% and the movement speed bonus of Ghost Wolf by an additional 5%."
           }
         ]
@@ -435,7 +436,7 @@
             "spell_id": 381647,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_astralshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237572.jpg",
             "desc": "Reduces the cooldown of Astral Shift by 30 sec."
           },
           {
@@ -444,7 +445,7 @@
             "spell_id": 377933,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_ancestralawakening.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237571.jpg",
             "desc": "Astral Shift reduces damage taken by an additional 20%."
           }
         ]
@@ -469,7 +470,7 @@
             "spell_id": 381689,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelry_talisman_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133439.jpg",
             "desc": "Stamina increased by 8%.\r\n\r\nWhile you are at full health, Reincarnation cools down 50% faster."
           }
         ]
@@ -484,8 +485,8 @@
         "serial_order": 155,
         "req_points": 0,
         "prereq_node_ids": [
-          109493,
-          103613
+          103613,
+          109493
         ],
         "entries": [
           {
@@ -494,7 +495,7 @@
             "spell_id": 57994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_cyclone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136018.jpg",
             "desc": "Disrupts the target's concentration with a burst of wind, interrupting spellcasting and preventing any spell in that school from being cast for 4 sec."
           }
         ]
@@ -518,7 +519,7 @@
             "spell_id": 462368,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fireresistancetotem_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135832.jpg",
             "desc": "Healing from Healing Stream Totem reduces Fire, Frost, and Nature damage taken by 6% for 3 sec."
           }
         ]
@@ -533,8 +534,8 @@
         "serial_order": 160,
         "req_points": 8,
         "prereq_node_ids": [
-          103614,
-          103590
+          103590,
+          103614
         ],
         "entries": [
           {
@@ -543,7 +544,7 @@
             "spell_id": 51485,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stranglevines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136100.jpg",
             "desc": "Summons a totem at the target location for 20 sec. The totem pulses every 2 sec, rooting all enemies within 8 yards for 8 sec. Enemies previously rooted by the totem instead suffer 50% movement speed reduction."
           }
         ]
@@ -558,8 +559,8 @@
         "serial_order": 127,
         "req_points": 8,
         "prereq_node_ids": [
-          103614,
-          103611
+          103611,
+          103614
         ],
         "entries": [
           {
@@ -568,7 +569,7 @@
             "spell_id": 192058,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
             "desc": "Summons a totem at the target location that gathers electrical energy from the surrounding air and explodes after 2 sec, stunning all enemies within 8 yards for 3 sec."
           }
         ]
@@ -593,7 +594,7 @@
             "spell_id": 1270375,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
             "desc": "Mastery increased by 3%."
           }
         ]
@@ -608,8 +609,8 @@
         "serial_order": 147,
         "req_points": 8,
         "prereq_node_ids": [
-          103615,
-          103582
+          103582,
+          103615
         ],
         "entries": [
           {
@@ -618,7 +619,7 @@
             "spell_id": 462796,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_rockbiter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136086.jpg",
             "desc": "The effects of your weapon and shield imbues are increased by 30%."
           }
         ]
@@ -642,7 +643,7 @@
             "spell_id": 355630,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_air.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132845.jpg",
             "desc": "Interrupting a spell with Wind Shear reduces all spell damage taken by 15% for 12 sec."
           }
         ]
@@ -667,7 +668,7 @@
             "spell_id": 378211,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_fortifyingwaters.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538567.jpg",
             "desc": "Your Healing Surge is 25% more effective on yourself."
           }
         ]
@@ -682,8 +683,8 @@
         "serial_order": 79,
         "req_points": 8,
         "prereq_node_ids": [
-          103622,
-          103579
+          103579,
+          103622
         ],
         "entries": [
           {
@@ -692,7 +693,7 @@
             "spell_id": 383016,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_cleansespirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236288.jpg",
             "desc": "Purify Spirit additionally removes all Curse effects."
           }
         ]
@@ -716,7 +717,7 @@
             "spell_id": 265046,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
             "desc": "Reduces the cooldown of Capacitor Totem by 15 sec."
           }
         ]
@@ -731,8 +732,8 @@
         "serial_order": 165,
         "req_points": 8,
         "prereq_node_ids": [
-          110085,
-          103579
+          103579,
+          110085
         ],
         "entries": [
           {
@@ -741,7 +742,7 @@
             "spell_id": 192077,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_windwalktotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538576.jpg",
             "desc": "Summons a totem at the target location for 15 sec, continually granting all allies who pass within 10 yards 40% increased movement speed for 5 sec."
           }
         ]
@@ -766,7 +767,7 @@
             "spell_id": 198103,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_earthelemental_totem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136024.jpg",
             "desc": "Calls forth a Greater Earth Elemental to protect you and your allies, generating high threat and taunting enemies periodically for 30 sec."
           }
         ]
@@ -791,7 +792,7 @@
             "spell_id": 370,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_purge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136075.jpg",
             "desc": "Purges the enemy target, removing 1 beneficial Magic effect."
           },
           {
@@ -800,7 +801,7 @@
             "spell_id": 378773,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_focusedstrikes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451166.jpg",
             "desc": "Purges the enemy target, removing 2 beneficial Magic effects."
           }
         ]
@@ -816,8 +817,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           81073,
-          103627,
-          103618
+          103618,
+          103627
         ],
         "entries": [
           {
@@ -826,7 +827,7 @@
             "spell_id": 381655,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_spiritarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136094.jpg",
             "desc": "Increases the critical strike chance of your Nature spells and abilities by 2%."
           }
         ]
@@ -850,7 +851,7 @@
             "spell_id": 462791,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_raidprimalist_windelemental.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4630367.jpg",
             "desc": "Wind Rush Totem's cooldown is reduced by 30 sec and its movement speed effect lasts an additional 2 sec."
           },
           {
@@ -859,7 +860,7 @@
             "spell_id": 462817,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_air.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132845.jpg",
             "desc": "Wind Rush Totem's movement speed bonus is increased by 10% and now removes snares."
           }
         ]
@@ -883,7 +884,7 @@
             "spell_id": 1279819,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_earth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132846.jpg",
             "desc": "Your Earth Elemental no longer taunts nearby enemies or generates threat and instead increases your maximum health by 15% while active."
           }
         ]
@@ -898,8 +899,8 @@
         "serial_order": 161,
         "req_points": 8,
         "prereq_node_ids": [
-          103628,
-          103585
+          103585,
+          103628
         ],
         "entries": [
           {
@@ -908,7 +909,7 @@
             "spell_id": 51514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_hex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237579.jpg",
             "desc": "Transforms the enemy into a frog for 1 min. While hexed, the victim is incapacitated, and cannot attack or cast spells. Damage may cancel the effect. Limit 1. Only works on Humanoids and Beasts."
           }
         ]
@@ -933,7 +934,7 @@
             "spell_id": 79206,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritwalkersgrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451170.jpg",
             "desc": "Calls upon the guidance of the spirits for 15 sec, permitting movement while casting Shaman spells. Castable while casting."
           }
         ]
@@ -958,7 +959,7 @@
             "spell_id": 108287,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_totemrelocation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538574.jpg",
             "desc": "Relocates your active totems to the specified location."
           }
         ]
@@ -973,8 +974,8 @@
         "serial_order": 133,
         "req_points": 23,
         "prereq_node_ids": [
-          103617,
-          103607
+          103607,
+          103617
         ],
         "entries": [
           {
@@ -983,7 +984,7 @@
             "spell_id": 381650,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_primordial.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4554441.jpg",
             "desc": "Reduces all magic damage taken by 8%."
           }
         ]
@@ -998,9 +999,9 @@
         "serial_order": 163,
         "req_points": 23,
         "prereq_node_ids": [
-          103623,
           103607,
-          103612
+          103612,
+          103623
         ],
         "entries": [
           {
@@ -1009,7 +1010,7 @@
             "spell_id": 382201,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_totemofrebirth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134920.jpg",
             "desc": "Increases the radius of your totem effects by 15%.\r\n\r\nIncreases the duration of your Earthbind and Earthgrab Totems by 10 sec.\r\n\r\nIncreases the duration of your Healing Stream, Tremor, Poison Cleansing, and Wind Rush Totems by 3.0 sec."
           }
         ]
@@ -1033,7 +1034,7 @@
             "spell_id": 192088,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spectraltransformation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237585.jpg",
             "desc": "Reduces the cooldown of Spiritwalker's Grace by 30 sec and increases your movement speed by 20% while it is active."
           },
           {
@@ -1042,7 +1043,7 @@
             "spell_id": 378077,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
             "desc": "When you cast Spiritwalker's Grace, you become immune to Silence and Interrupt effects for 5 sec."
           }
         ]
@@ -1067,7 +1068,7 @@
             "spell_id": 381930,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_manaregentotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136053.jpg",
             "desc": "Your Lava Burst casts restore 22 mana to you and 4 allies nearest to you within 40 yards.\r\n\r\nAllies can only benefit from one Shaman's Mana Spring effect at a time, prioritizing healers."
           }
         ]
@@ -1091,7 +1092,7 @@
             "spell_id": 8143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_tremortotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136108.jpg",
             "desc": "Summons a totem at your feet that shakes the ground around it for 10 sec, removing Fear, Charm and Sleep effects from party and raid members within 30 yards."
           },
           {
@@ -1100,7 +1101,7 @@
             "spell_id": 383013,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_poisoncleansingtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136070.jpg",
             "desc": "Summons a totem at your feet that removes all Poison effects from a nearby party or raid member within 30 yards every 1.5 sec for 6 sec."
           }
         ]
@@ -1115,8 +1116,8 @@
         "serial_order": 138,
         "req_points": 23,
         "prereq_node_ids": [
-          103625,
-          103586
+          103586,
+          103625
         ],
         "entries": [
           {
@@ -1125,7 +1126,7 @@
             "spell_id": 1217622,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_pvp_rockshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1385913.jpg",
             "desc": "Earth Shield no longer loses charges and is 115% effective."
           },
           {
@@ -1134,8 +1135,8 @@
             "spell_id": 462454,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_water.jpg",
-            "desc": "When refreshing Earth Shield, your target is healed for 830 for each stack of Earth Shield they are missing.\r\n\r\nAdditionally, Earth Shield can consume charges 1.0 sec faster."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4554443.jpg",
+            "desc": "When refreshing Earth Shield, your target is healed for 1,038 for each stack of Earth Shield they are missing.\r\n\r\nAdditionally, Earth Shield can consume charges 1.0 sec faster."
           }
         ]
       },
@@ -1158,7 +1159,7 @@
             "spell_id": 204268,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_hex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237579.jpg",
             "desc": "Your Hex target is slowed by 70% during Hex and for 6 sec after it ends.\r\n\r\nReduces the cooldown of Hex by 15 sec."
           }
         ]
@@ -1183,7 +1184,7 @@
             "spell_id": 378081,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_ravenform.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136076.jpg",
             "desc": "Your next healing or damaging Nature spell is instant cast and costs no mana."
           }
         ]
@@ -1198,9 +1199,9 @@
         "serial_order": 191,
         "req_points": 23,
         "prereq_node_ids": [
-          103599,
           103587,
-          103593
+          103593,
+          103599
         ],
         "entries": [
           {
@@ -1209,7 +1210,7 @@
             "spell_id": 381867,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_agitatingtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136008.jpg",
             "desc": "Reduces the cooldown of most totems by 5 sec."
           }
         ]
@@ -1225,8 +1226,8 @@
         "req_points": 23,
         "prereq_node_ids": [
           103593,
-          103625,
-          103600
+          103600,
+          103625
         ],
         "entries": [
           {
@@ -1235,7 +1236,7 @@
             "spell_id": 1270350,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_ascendance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/643246.jpg",
             "desc": "Lightning Shield increases your Intellect by 3%.\r\n\r\nCasting Lightning Shield now applies your weapon imbuements. Earth Shield is also applied if you have the Elemental Orbit talent."
           }
         ]
@@ -1259,8 +1260,8 @@
             "spell_id": 61295,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_riptide.jpg",
-            "desc": "Restorative waters wash over a friendly target, healing them for 1,791 and an additional 1,018 over 18 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252995.jpg",
+            "desc": "Restorative waters wash over a friendly target, healing them for 2,331 and an additional 2,036 over 18 sec."
           }
         ]
       },
@@ -1283,8 +1284,8 @@
             "spell_id": 73920,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_giftofthewaterspirit.jpg",
-            "desc": "Blanket the target area in healing rains, restoring 2,248 health to up to 5 allies over 18 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136037.jpg",
+            "desc": "Blanket the target area in healing rains, restoring 1,048 health to up to 6 allies over 18 sec.\r\n\r\nYou can only have one Healing Rain active at a time."
           }
         ]
       },
@@ -1307,7 +1308,7 @@
             "spell_id": 5394,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
             "desc": "Summons a totem at your feet for 15 sec that heals an injured party or raid member within 40 yards for 253 every 1.8 sec.\r\n\r\nIf you already know Healing Stream Totem, instead gain 1 additional charge of Healing Stream Totem."
           }
         ]
@@ -1331,7 +1332,7 @@
             "spell_id": 1252874,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech_2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136213.jpg",
             "desc": "Increases the healing done by Healing Rain by 10% and reduces its cast time by 0.5 sec."
           }
         ]
@@ -1355,8 +1356,8 @@
             "spell_id": 378443,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_acid_01.jpg",
-            "desc": "Deal 257 Nature damage every 1 sec to up to 5 enemies inside of your Healing Rain."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136007.jpg",
+            "desc": "Deal 377 Nature damage every 1.8 sec to up to 5 enemies inside of your Healing Rain."
           }
         ]
       },
@@ -1380,8 +1381,8 @@
             "spell_id": 114052,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
-            "desc": "Immediately heals for 4,940 split between allies within 20 yds and transforms into a Water Ascendant for 15 sec.\r\n\r\nWhile ascended, Chain Heal jumps to 3 additional allies with 10% healing reduced for all jumps, Healing Wave always critical heals and heals 1 additional ally at 50% effectiveness, and the mana cost of Chain Heal and Healing Wave is reduced by 25%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/8026698.jpg",
+            "desc": "Immediately heals for 4,869 split between allies within 20 yds and transforms into a Water Ascendant for 15 sec.\r\n\r\nWhile ascended, Chain Heal jumps to 3 additional allies with 10% healing reduced for all jumps, Healing Wave always critical heals and heals 1 additional ally at 50% effectiveness, and the mana cost of Chain Heal and Healing Wave is reduced by 25%."
           },
           {
             "entry_id": "135486",
@@ -1389,8 +1390,8 @@
             "spell_id": 108280,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_healingtide.jpg",
-            "desc": "Summons a totem at your feet for 10 sec, which pulses every 1.8 sec, healing all party or raid members within 40 yards for 1,932.\r\n\r\nHealing reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538569.jpg",
+            "desc": "Summons a totem at your feet for 10 sec, which pulses every 1.8 sec, healing all party or raid members within 40 yards for 1,985.\r\n\r\nHealing reduced beyond 5 targets."
           }
         ]
       },
@@ -1413,7 +1414,7 @@
             "spell_id": 382030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_totemcooldownrefund.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538573.jpg",
             "desc": "Reduces the cooldown of Healing Stream Totem by 5 sec."
           }
         ]
@@ -1437,7 +1438,7 @@
             "spell_id": 383222,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_giftofthewaterspirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136037.jpg",
             "desc": "Healing Rain instantly restores 287 health to 5 allies within its area, and its radius is increased by 2 yards."
           }
         ]
@@ -1453,8 +1454,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           81032,
-          103428,
-          81039
+          81039,
+          103428
         ],
         "entries": [
           {
@@ -1463,7 +1464,7 @@
             "spell_id": 207401,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
             "desc": "Targets you heal with Healing Wave, Chain Heal, or Riptide's initial heal gain 5% increased health for 10 sec."
           }
         ]
@@ -1487,7 +1488,7 @@
             "spell_id": 462440,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_astralshift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237572.jpg",
             "desc": "The cooldown of Ascendance is reduced by 60 sec."
           },
           {
@@ -1496,7 +1497,7 @@
             "spell_id": 462443,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_improvedreincarnation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/451167.jpg",
             "desc": "Your haste is increased by 25% during Ascendance and its duration is increased by 3 sec."
           }
         ]
@@ -1511,8 +1512,8 @@
         "serial_order": 58,
         "req_points": 0,
         "prereq_node_ids": [
-          81032,
-          81021
+          81021,
+          81032
         ],
         "entries": [
           {
@@ -1521,7 +1522,7 @@
             "spell_id": 16196,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_watershield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132315.jpg",
             "desc": "Your direct heal criticals refund a percentage of your maximum mana: 0.80% from Healing Wave, 0.48% from Riptide, and 0.20% from Chain Heal."
           }
         ]
@@ -1545,7 +1546,7 @@
             "spell_id": 382482,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_natureresistancetotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136061.jpg",
             "desc": "Healing Stream Totem heals for 100% more, decaying over its duration."
           }
         ]
@@ -1560,8 +1561,8 @@
         "serial_order": 64,
         "req_points": 8,
         "prereq_node_ids": [
-          103429,
-          103428
+          103428,
+          103429
         ],
         "entries": [
           {
@@ -1570,8 +1571,8 @@
             "spell_id": 1253093,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatilewater.jpg",
-            "desc": "Reduces the mana cost of Healing Wave by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463570.jpg",
+            "desc": "Reduces the mana cost of Healing Wave by 15% and the mana cost of Chain Heal by 15%."
           }
         ]
       },
@@ -1585,9 +1586,9 @@
         "serial_order": 72,
         "req_points": 8,
         "prereq_node_ids": [
+          81024,
           81033,
-          103429,
-          81024
+          103429
         ],
         "entries": [
           {
@@ -1596,7 +1597,7 @@
             "spell_id": 462587,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shawaterelemental_swirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/893779.jpg",
             "desc": "Your critical heals have 215% effectiveness instead of the usual 200%."
           }
         ]
@@ -1621,7 +1622,7 @@
             "spell_id": 381946,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_alchemist_81_spiritedalchemiststone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2451604.jpg",
             "desc": "Increases Riptide's duration by 6.0 sec and its healing over time by 15%."
           }
         ]
@@ -1645,7 +1646,7 @@
             "spell_id": 1253099,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
             "desc": "Healing Stream Totem heals 15% more often."
           }
         ]
@@ -1670,7 +1671,7 @@
             "spell_id": 1254251,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_summonwaterelemental.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135861.jpg",
             "desc": "Reduces the cooldown of Riptide by 1.0 sec."
           }
         ]
@@ -1694,7 +1695,7 @@
             "spell_id": 1253090,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_healingwavelesser.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136043.jpg",
             "desc": "Healing Wave's critical strike chance is increased by 12%."
           }
         ]
@@ -1719,8 +1720,8 @@
             "spell_id": 73685,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_life.jpg",
-            "desc": "Unleash elemental forces of Life, healing a friendly target for 2,284.\r\n\r\nIncreases the healing of your next Riptide, Chain Heal, or Healing Wave by 25% and reduces its cast time by 30%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/462328.jpg",
+            "desc": "Unleash elemental forces of Life, healing a friendly target for 4,597.\r\n\r\nIncreases the healing of your next Riptide, Chain Heal, or Healing Wave by 25% and reduces its cast time by 30%."
           }
         ]
       },
@@ -1743,7 +1744,7 @@
             "spell_id": 200072,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_riptide.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252995.jpg",
             "desc": "Riptide's initial heal is increased 20% and has a 10% increased critical strike chance."
           }
         ]
@@ -1758,8 +1759,8 @@
         "serial_order": 74,
         "req_points": 8,
         "prereq_node_ids": [
-          103427,
-          81047
+          81047,
+          103427
         ],
         "entries": [
           {
@@ -1768,7 +1769,7 @@
             "spell_id": 382021,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_giftearthmother.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237578.jpg",
             "desc": "Imbue your weapon with the element of Earth for 1 hour. Your Riptide, Healing Wave, and Chain Heal healing has a 20% chance to trigger Earthliving on the target, healing for 591 over 6 sec."
           }
         ]
@@ -1783,8 +1784,8 @@
         "serial_order": 71,
         "req_points": 8,
         "prereq_node_ids": [
-          103427,
-          81048
+          81048,
+          103427
         ],
         "entries": [
           {
@@ -1793,7 +1794,7 @@
             "spell_id": 1254210,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_skinofearth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136089.jpg",
             "desc": "Increases Earth Shield healing by 40%."
           }
         ]
@@ -1809,8 +1810,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           92675,
-          110084,
-          109301
+          109301,
+          110084
         ],
         "entries": [
           {
@@ -1819,7 +1820,7 @@
             "spell_id": 200076,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shawaterelemental_reform.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/893777.jpg",
             "desc": "Healing Wave and Chain Heal heal for an additional 15% on targets affected by your Healing Rain or Riptide."
           }
         ]
@@ -1843,7 +1844,7 @@
             "spell_id": 1271104,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_earthensky.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5199628.jpg",
             "desc": "Unleash Life heals for 30% more and its bonus healing effect is increased by 20%."
           }
         ]
@@ -1858,9 +1859,9 @@
         "serial_order": 70,
         "req_points": 8,
         "prereq_node_ids": [
+          81049,
           92675,
-          103432,
-          81049
+          103432
         ],
         "entries": [
           {
@@ -1869,7 +1870,7 @@
             "spell_id": 51564,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_tidalwaves.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237590.jpg",
             "desc": "Casting Riptide grants 1 stack of Tidal Waves. Tidal Waves reduces the cast time of your next Healing Wave or Chain Heal by 20%.\r\n\r\nCan accumulate up to 2 stacks."
           }
         ]
@@ -1893,7 +1894,7 @@
             "spell_id": 382315,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_giftearthmother.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237578.jpg",
             "desc": "Earthliving receives 150% additional benefit from Mastery: Deep Healing.\r\n\r\nHealing Wave always triggers Earthliving on its target."
           }
         ]
@@ -1908,9 +1909,9 @@
         "serial_order": 60,
         "req_points": 8,
         "prereq_node_ids": [
-          103427,
           81046,
-          81049
+          81049,
+          103427
         ],
         "entries": [
           {
@@ -1919,7 +1920,7 @@
             "spell_id": 382732,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_shaman_chainheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712961.jpg",
             "desc": "Chain Heal bounces an additional time and its healing is increased by 8%."
           },
           {
@@ -1928,7 +1929,7 @@
             "spell_id": 382039,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_manarecharge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135859.jpg",
             "desc": "Chain Heal bounces an additional time and casting Chain Heal on a target affected by Riptide consumes Riptide, increasing the healing of your Chain Heal by 30%."
           }
         ]
@@ -1953,8 +1954,8 @@
             "spell_id": 462486,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_waterjet.jpg",
-            "desc": "Casting Healing Rain grants a use of Downpour for 16 sec.\r\n\r\n Downpour\r\nA burst of water at your Healing Rain's location heals up to 5 injured allies within 12 yards for 1,226."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1698701.jpg",
+            "desc": "Casting Healing Rain grants a use of Downpour for 16 sec.\r\n\r\n Downpour\r\nA burst of water at your Healing Rain's location heals up to 5 injured allies within 12 yards for 1,221."
           }
         ]
       },
@@ -1979,7 +1980,7 @@
             "spell_id": 333919,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_echooftheelements.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538566.jpg",
             "desc": "Lava Burst has an additional charge."
           }
         ]
@@ -1994,8 +1995,8 @@
         "serial_order": 67,
         "req_points": 20,
         "prereq_node_ids": [
-          81044,
           81031,
+          81044,
           81050
         ],
         "entries": [
@@ -2005,7 +2006,7 @@
             "spell_id": 98008,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritlink.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237586.jpg",
             "desc": "Summons a totem at the target location for 6 sec, which reduces damage taken by all party and raid members within 10 yards by 10%. Immediately and every 1 sec, the health of all affected players is redistributed evenly."
           }
         ]
@@ -2020,8 +2021,8 @@
         "serial_order": 122,
         "req_points": 20,
         "prereq_node_ids": [
-          81046,
-          81031
+          81031,
+          81046
         ],
         "entries": [
           {
@@ -2030,7 +2031,7 @@
             "spell_id": 382020,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_improvedearthshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237580.jpg",
             "desc": "Earth Shield reduces damage taken by 3% and its healing is increased by up to 150% as its target's health decreases. Maximum benefit is reached below 50% health."
           }
         ]
@@ -2054,7 +2055,7 @@
             "spell_id": 1253014,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elemental_primal_water.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132852.jpg",
             "desc": "Increases Downpour healing by 20%."
           }
         ]
@@ -2079,7 +2080,7 @@
             "spell_id": 382309,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_ancestralawakening.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237571.jpg",
             "desc": "When you heal with your Healing Wave or Riptide you have a 30% chance to summon an Ancestral spirit to aid you, instantly healing an injured friendly party or raid target within 40 yards for 15% of the amount healed. Critical strikes increase this chance to 60%."
           }
         ]
@@ -2103,7 +2104,7 @@
             "spell_id": 462424,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shawaterelemental_split.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/893778.jpg",
             "desc": "When you cast Healing Rain, each ally with your Riptide on them is healed for 1,005."
           }
         ]
@@ -2118,8 +2119,8 @@
         "serial_order": 77,
         "req_points": 20,
         "prereq_node_ids": [
-          81055,
-          81041
+          81041,
+          81055
         ],
         "entries": [
           {
@@ -2128,7 +2129,7 @@
             "spell_id": 382194,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluehellfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135784.jpg",
             "desc": "For each Riptide active on an ally, your heals are 0.5% more effective."
           }
         ]
@@ -2152,7 +2153,7 @@
             "spell_id": 462383,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritlink.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237586.jpg",
             "desc": "Spirit Link Totem reduces damage taken by an additional 5%, and it restores 4,357 health to all nearby allies 1 second after it is dropped. Healing reduced beyond 5 targets."
           }
         ]
@@ -2167,8 +2168,8 @@
         "serial_order": 213,
         "req_points": 20,
         "prereq_node_ids": [
-          103430,
-          81041
+          81041,
+          103430
         ],
         "entries": [
           {
@@ -2201,7 +2202,7 @@
             "spell_id": 1252882,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_waterjet.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1698701.jpg",
             "desc": "Healing Rain grants an additional use of Downpour."
           }
         ]
@@ -2216,9 +2217,9 @@
         "serial_order": 27,
         "req_points": 20,
         "prereq_node_ids": [
+          81043,
           81052,
-          103433,
-          81043
+          103433
         ],
         "entries": [
           {
@@ -2227,7 +2228,7 @@
             "spell_id": 382045,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_repulsiontotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538571.jpg",
             "desc": "Every 4 casts of Riptide also applies Riptide to another friendly target near your Riptide target."
           }
         ]
@@ -2253,7 +2254,7 @@
             "spell_id": 470076,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_mail_raidshamanmythic_s_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1568673.jpg",
             "desc": "Healing Wave and Chain Heal increase the initial healing of your next Riptide by 30%, stacking up to 2 times."
           }
         ]
@@ -2278,7 +2279,7 @@
             "spell_id": 378270,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_liferoot_stem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/960689.jpg",
             "desc": "Each stack of Maelstrom Weapon consumed has a 0.6% chance to activate Ascendance for 6.0 sec.\r\n\r\n Ascendance\r\nTransform into an Air Ascendant for 15 sec and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by 60%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a 30 yd range."
           }
         ]
@@ -2300,8 +2301,8 @@
             "spell_id": 1267016,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_shaman_stormstreamtotem.jpg",
-            "desc": "Riptide has a 6% chance to upgrade your next Healing Stream Totem to Stormstream Totem which heals for 10% more, heals 1 additional ally at 100% effectiveness, and heals 2 injured allies for 4,903 healing when used."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636565.jpg",
+            "desc": "Riptide has a 6% chance to upgrade your next Healing Stream Totem to Stormstream Totem which heals for 10% more, heals 1 additional ally at 100% effectiveness, and heals 2 injured allies for 4,993 healing when used."
           }
         ]
       }
@@ -2327,7 +2328,7 @@
               "spell_id": 445026,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_totemrelocation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538574.jpg",
               "desc": "Increases the size and radius of your totems by 15%, and the health of your totems by 30%."
             },
             {
@@ -2336,7 +2337,7 @@
               "spell_id": 445027,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_brilliance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136013.jpg",
               "desc": "Successfully removing a harmful effect with Tremor Totem or Poison Cleansing Totem, or controlling an enemy with Capacitor Totem or Earthgrab Totem reduces the cooldown of the totem used by 5 sec.\r\n\r\nCannot occur more than once every 20 sec per totem."
             }
           ]
@@ -2360,8 +2361,8 @@
               "spell_id": 445032,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalprecision_1.jpg",
-              "desc": "Increases the healing done by Surging Totem by 25%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136028.jpg",
+              "desc": "Increases the healing done by Surging Totem by 10%."
             },
             {
               "entry_id": "125824",
@@ -2369,7 +2370,7 @@
               "spell_id": 445033,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_fortifyingwaters.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538567.jpg",
               "desc": "Learn a new weapon imbue, Tidecaller's Guard.\r\n\r\n Tidecaller's Guard\r\nImbue your shield with the element of Water for 1 hour. Your healing done is increased by 2.0% and the duration of your Healing Stream Totem is increased by 3.0 sec."
             }
           ]
@@ -2393,7 +2394,7 @@
               "spell_id": 445028,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_unleashweapon_wind.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/462329.jpg",
               "desc": "Increases the duration of your Earthliving effect by 3 sec."
             }
           ]
@@ -2417,7 +2418,7 @@
               "spell_id": 445035,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_spear_04.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135127.jpg",
               "desc": "Your Healing Stream Totems heals an additional ally at 30% effectiveness.\r\n\r\nHealing Tide Totem healing increased by 25%."
             }
           ]
@@ -2441,7 +2442,7 @@
               "spell_id": 445029,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_essenceburststacks.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4630443.jpg",
               "desc": "While Surging Totem is active, your damage and healing done is increased by 3%."
             },
             {
@@ -2450,7 +2451,7 @@
               "spell_id": 445030,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135791.jpg",
               "desc": "Surging Totem deals 50% more damage while Ascendance or Healing Tide Totem is active."
             }
           ]
@@ -2472,7 +2473,7 @@
               "spell_id": 444995,
               "max_ranks": 1,
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_totemicshaman_surgingtotem.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927655.jpg",
               "desc": "Summons a totem at the target location that creates a Tremor immediately and every 5.4 sec for 42 Flamestrike damage. Damage reduced beyond 5 targets. Lasts 25 sec."
             }
           ]
@@ -2487,9 +2488,9 @@
           "serial_order": 100,
           "req_points": 0,
           "prereq_node_ids": [
-            94881,
             94866,
             94871,
+            94881,
             109724
           ],
           "entries": [
@@ -2499,7 +2500,7 @@
               "spell_id": 445024,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_enchanting2_elementalswirl_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4631364.jpg",
               "desc": "Elemental motes orbit around your Surging Totem. Your abilities consume the motes for enhanced effects. \r\n\r\nWater: Your next Healing Wave also heals an ally inside of your Healing Rain at 50% effectiveness.\r\n\r\nAir: The cast time of your next healing spell is reduced by 40%.\r\n\r\nEarth: Your next Chain Heal applies Earthliving at 150% effectiveness to all targets hit."
             }
           ]
@@ -2523,7 +2524,7 @@
               "spell_id": 445036,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_echooftheelements.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538566.jpg",
               "desc": "Chain Heals from Lively Totem and Totemic Rebound are 25% more effective."
             },
             {
@@ -2532,7 +2533,7 @@
               "spell_id": 455590,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_elementalearth2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2101174.jpg",
               "desc": "Allies affected by your Earthliving effect receive 15% increased healing from you."
             }
           ]
@@ -2556,7 +2557,7 @@
               "spell_id": 445034,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_shaman_chainheal.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6712961.jpg",
               "desc": "When you summon a Healing Tide Totem, Healing Stream Totem, or Spirit Link Totem you cast a free instant Chain Heal at 100% effectiveness."
             }
           ]
@@ -2580,8 +2581,8 @@
               "spell_id": 445025,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_electrocharge.jpg",
-              "desc": "Chain Heal now jumps to a nearby totem within 20 yards once it reaches its last target, causing the totem to cast Chain Heal on an injured ally within 30 yards for 849. Jumps to 2 nearby targets within 20 yards."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/252174.jpg",
+              "desc": "Chain Heal now jumps to a nearby totem within 20 yards once it reaches its last target, causing the totem to cast Chain Heal on an injured ally within 30 yards for 823. Jumps to 2 nearby targets within 20 yards."
             }
           ]
         },
@@ -2604,7 +2605,7 @@
               "spell_id": 445031,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_eyeofthestorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136032.jpg",
               "desc": "If you have a totem active, your totem grants you a shield absorbing 1,833 damage for 30 sec every 30 sec."
             }
           ]
@@ -2628,7 +2629,7 @@
               "spell_id": 1260874,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_giftearthmother.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237578.jpg",
               "desc": "Healing Stream Totem and Healing Tide Totem healing has a 8% chance to apply Earthliving to allies it heals."
             }
           ]
@@ -2652,7 +2653,7 @@
               "spell_id": 1263288,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_elementalcombinedfoozles_primordial.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4554441.jpg",
               "desc": "Mastery increased by 2%."
             }
           ]
@@ -2676,7 +2677,7 @@
               "spell_id": 1260644,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_manatidetotem.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4667424.jpg",
               "desc": "Reduces the cooldown of Healing Stream Totem by 3 sec."
             }
           ]
@@ -2702,7 +2703,7 @@
               "spell_id": 443442,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_natureguardian.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136060.jpg",
               "desc": "Reduces the cooldown of Nature's Guardian by 15 sec and causes it to heal for an additional 10% of your maximum health."
             },
             {
@@ -2711,7 +2712,7 @@
               "spell_id": 443441,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_skinofearth.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136089.jpg",
               "desc": "Earth Shield has an additional 3 charges and heals you for 25% more."
             }
           ]
@@ -2735,7 +2736,7 @@
               "spell_id": 443448,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
               "desc": "Increases your maximum mana by 10%.\r\n\r\nTidal Waves can now stack up to 3 times."
             }
           ]
@@ -2759,7 +2760,7 @@
               "spell_id": 443425,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spiritwalkersgrace.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/451170.jpg",
               "desc": "Using spells with a cast time increases the duration of Spiritwalker's Grace and Spiritwalker's Aegis by 1 sec, up to a maximum of 4 sec."
             }
           ]
@@ -2783,7 +2784,7 @@
               "spell_id": 443449,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_spiritualguidence.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135977.jpg",
               "desc": "Your Ancestors' spells are 25% more powerful."
             },
             {
@@ -2792,7 +2793,7 @@
               "spell_id": 443423,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_astralshift.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237572.jpg",
               "desc": "Ancestors have a 20% chance to call another Ancestor for 8 sec when they depart."
             }
           ]
@@ -2816,7 +2817,7 @@
               "spell_id": 443418,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shaman_echooftheelements.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538566.jpg",
               "desc": "Lava Burst gains an additional charge and deals 10% increased damage."
             }
           ]
@@ -2840,7 +2841,7 @@
               "spell_id": 443446,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_ancestralawakening.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237571.jpg",
               "desc": "When an Ancestor departs, they cast Hydrobubble on a nearby injured ally.\r\n\r\n Hydrobubble\r\nSurrounds your target in a protective water bubble for 15 sec.\r\n\r\nThe shield absorbs the next 1,795 incoming damage, but the absorb amount decays fully over its duration."
             }
           ]
@@ -2864,7 +2865,7 @@
               "spell_id": 443447,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech_2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136213.jpg",
               "desc": "Increases the healing done by Healing Wave, Downpour, and Chain Heal by 25%."
             }
           ]
@@ -2888,7 +2889,7 @@
               "spell_id": 443444,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_unused2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136234.jpg",
               "desc": "Ancestors last an additional 4 sec."
             },
             {
@@ -2897,7 +2898,7 @@
               "spell_id": 443445,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_undyingstrength.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136109.jpg",
               "desc": "Riptide has a 15% chance to call an Ancestor to your side for 8 sec."
             }
           ]
@@ -2921,7 +2922,7 @@
               "spell_id": 443451,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
               "desc": "When an Ancestor is called, they reduce the cooldown of Riptide by 2 sec."
             }
           ]
@@ -2943,7 +2944,7 @@
               "spell_id": 443450,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_ancestralcall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2021574.jpg",
               "desc": "Unleash Life calls an Ancestor to your side for 12 sec.\r\n\r\nWhenever you cast a healing or damaging spell, the Ancestor will cast a similar spell."
             }
           ]
@@ -2958,9 +2959,9 @@
           "serial_order": 115,
           "req_points": 0,
           "prereq_node_ids": [
+            94858,
             94875,
             94883,
-            94858,
             109730
           ],
           "entries": [
@@ -2970,7 +2971,7 @@
               "spell_id": 443454,
               "max_ranks": 1,
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_farseershaman_ancestralswiftness.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927625.jpg",
               "desc": "Your next healing or damaging spell is instant, costs no mana, and deals 10% increased damage and healing.\r\n\r\nIf you know Nature's Swiftness, it is replaced by Ancestral Swiftness and causes Ancestral Swiftness to call an Ancestor to your side for 8 sec."
             }
           ]
@@ -2994,7 +2995,7 @@
               "spell_id": 1270450,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_raidprimalist_council.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4630359.jpg",
               "desc": "Increases the chance for Lava Surge to occur by 20%."
             }
           ]
@@ -3018,7 +3019,7 @@
               "spell_id": 1270447,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_raidprimalist_windelemental.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4630367.jpg",
               "desc": "The cast times of Healing Surge, Chain Heal and Lava Burst are reduced by 10%."
             }
           ]
@@ -3042,7 +3043,7 @@
               "spell_id": 1270446,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_pvp_leaderclan.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1385910.jpg",
               "desc": "Your Intellect is increased by 1.0% for each Ancestor active."
             }
           ]

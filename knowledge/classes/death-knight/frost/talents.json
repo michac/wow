@@ -4,8 +4,9 @@
   "spec": "frost",
   "spec_id": 251,
   "tree_id": 750,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 206,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 48792,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_iceboundfortitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237525.jpg",
             "desc": "Your blood freezes, granting immunity to Stun effects and reducing all damage you take by 30% for 8 sec."
           }
         ]
@@ -66,8 +67,8 @@
             "spell_id": 49998,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_butcher2.jpg",
-            "desc": "Focuses dark power into a strike that deals 53 Physical damage and heals you for 20.00% of all damage taken in the last 5 sec, minimum 7.0% of maximum health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237517.jpg",
+            "desc": "Focuses dark power into a strike that deals 62 Physical damage and heals you for 20.00% of all damage taken in the last 5 sec, minimum 7.0% of maximum health."
           }
         ]
       },
@@ -88,7 +89,7 @@
             "spell_id": 46585,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_ghoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1100170.jpg",
             "desc": "Raises a ghoul to fight by your side.  You can have a maximum of one ghoul at a time. Lasts 1 min."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 207104,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/boss_odunrunes_blue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1323035.jpg",
             "desc": "Auto attacks have a chance to generate 3 Runic Power."
           }
         ]
@@ -136,7 +137,7 @@
             "spell_id": 374277,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_butcher2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237517.jpg",
             "desc": "Death Strike's cost is reduced by 10, and its healing is increased by 60%."
           }
         ]
@@ -160,7 +161,7 @@
             "spell_id": 316916,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fastermeleeattacks.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712967.jpg",
             "desc": ""
           }
         ]
@@ -184,7 +185,7 @@
             "spell_id": 47528,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_mindfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237527.jpg",
             "desc": "Smash the target's mind with cold, interrupting spellcasting and preventing any spell in that school from being cast for 5 sec."
           }
         ]
@@ -208,7 +209,7 @@
             "spell_id": 207167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chillingblast.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135836.jpg",
             "desc": "Targets in a cone in front of you are blinded, causing them to wander disoriented for 5 sec. Damage may cancel the effect.\r\n\r\nWhen Blinding Sleet ends, enemies are slowed by 50% for 6 sec."
           }
         ]
@@ -233,7 +234,7 @@
             "spell_id": 391571,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_envelopingshadows.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132291.jpg",
             "desc": "Absorbs are 15% more effective on you."
           }
         ]
@@ -257,7 +258,7 @@
             "spell_id": 391546,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_deathfog.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1778226.jpg",
             "desc": "Death's Advance grants an additional 25% movement speed over the first 3 sec."
           },
           {
@@ -266,7 +267,7 @@
             "spell_id": 212552,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_plate_raiddeathknight_p_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1100041.jpg",
             "desc": "Embrace the power of the Shadowlands, removing all root effects and increasing your movement speed by 70% for 4 sec. Taking any action cancels the effect.\r\n\r\nWhile active, your movement speed cannot be reduced below 170%."
           }
         ]
@@ -281,8 +282,8 @@
         "serial_order": 28,
         "req_points": 0,
         "prereq_node_ids": [
-          76073,
-          76067
+          76067,
+          76073
         ],
         "entries": [
           {
@@ -291,7 +292,7 @@
             "spell_id": 374265,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_deathrift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2576089.jpg",
             "desc": "Increases Haste by 2%."
           }
         ]
@@ -315,7 +316,7 @@
             "spell_id": 111673,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_bone_skull_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237273.jpg",
             "desc": "Dominates the target undead creature up to level 71, forcing it to do your bidding for 5 min."
           }
         ]
@@ -339,7 +340,7 @@
             "spell_id": 392566,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_poison_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132103.jpg",
             "desc": "Your ghoul's attacks have a chance to apply Enfeeble, reducing the enemies movement speed by 30% and the damage they deal to you by 12% for 6 sec."
           }
         ]
@@ -363,7 +364,7 @@
             "spell_id": 378848,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_mindfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237527.jpg",
             "desc": "Successfully interrupting an enemy with Mind Freeze grants 10 Runic Power and reduces its cooldown by 3 sec."
           }
         ]
@@ -378,9 +379,9 @@
         "serial_order": 164,
         "req_points": 0,
         "prereq_node_ids": [
+          76044,
           76052,
-          76084,
-          76044
+          76084
         ],
         "entries": [
           {
@@ -389,7 +390,7 @@
             "spell_id": 373930,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chainsofice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135834.jpg",
             "desc": "Chains of Ice affects 1 additional nearby enemy."
           }
         ]
@@ -413,8 +414,8 @@
             "spell_id": 207200,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_frostfire.jpg",
-            "desc": "Your auto attack damage grants you an absorb shield equal to 40% of the damage dealt."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1031536.jpg",
+            "desc": "Your auto attack damage grants you an absorb shield equal to 50% of the damage dealt."
           }
         ]
       },
@@ -428,8 +429,8 @@
         "serial_order": 27,
         "req_points": 0,
         "prereq_node_ids": [
-          76069,
           76052,
+          76069,
           76074
         ],
         "entries": [
@@ -439,7 +440,7 @@
             "spell_id": 48263,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_warsongfocus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136005.jpg",
             "desc": "Stamina increased by 20%."
           }
         ]
@@ -463,7 +464,7 @@
             "spell_id": 48743,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathpact.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136146.jpg",
             "desc": "Create a death pact that heals you for 50% of your maximum health, but absorbs incoming healing equal to 30% of your max health for 15 sec."
           }
         ]
@@ -478,9 +479,9 @@
         "serial_order": 22,
         "req_points": 0,
         "prereq_node_ids": [
-          110029,
+          76059,
           76069,
-          76059
+          110029
         ],
         "entries": [
           {
@@ -489,7 +490,7 @@
             "spell_id": 374504,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bosskilrogg_deaththroes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1117877.jpg",
             "desc": "Your diseases have a chance to weaken your enemy causing your attacks against them to deal 6% increased damage for 5 sec."
           }
         ]
@@ -513,7 +514,7 @@
             "spell_id": 1267028,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_roilingblood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538561.jpg",
             "desc": "While you are below 50% health, your Ghoul sacrifices 4% of its maximum health to heal you for 1% of your maximum health every sec."
           }
         ]
@@ -529,8 +530,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           76066,
-          101708,
-          76083
+          76083,
+          101708
         ],
         "entries": [
           {
@@ -539,7 +540,7 @@
             "spell_id": 194878,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_icytalons.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252994.jpg",
             "desc": "Your Runic Power spending abilities increase your melee attack speed by 6% for 10 sec, stacking up to 3 times."
           }
         ]
@@ -563,7 +564,7 @@
             "spell_id": 1266819,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133733.jpg",
             "desc": "Raise Ally costs 30 less Runic Power."
           }
         ]
@@ -578,9 +579,9 @@
         "serial_order": 24,
         "req_points": 8,
         "prereq_node_ids": [
+          76066,
           76068,
-          76075,
-          76066
+          76075
         ],
         "entries": [
           {
@@ -589,7 +590,7 @@
             "spell_id": 51052,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_antimagiczone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237510.jpg",
             "desc": "Places an Anti-Magic Zone for 6 sec, reducing the magic damage taken by party or raid members by 15%."
           }
         ]
@@ -613,7 +614,7 @@
             "spell_id": 1266818,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_shamanrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136088.jpg",
             "desc": "The cooldown of Death Pact is reduced by 30 sec, and you receive 50% increased healing while its healing absorb is active."
           }
         ]
@@ -629,8 +630,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           76060,
-          76075,
-          76061
+          76061,
+          76075
         ],
         "entries": [
           {
@@ -639,7 +640,7 @@
             "spell_id": 374261,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_1h_felfireraid_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1112519.jpg",
             "desc": "Increases the effectiveness of your Runeforge effects by 20%."
           }
         ]
@@ -663,7 +664,7 @@
             "spell_id": 454786,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_deepfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236214.jpg",
             "desc": "Chains of Ice now also roots enemies for 4 sec but its cooldown is increased to 12 sec."
           }
         ]
@@ -678,9 +679,9 @@
         "serial_order": 23,
         "req_points": 8,
         "prereq_node_ids": [
-          110030,
+          76065,
           76085,
-          76065
+          110030
         ],
         "entries": [
           {
@@ -689,7 +690,7 @@
             "spell_id": 221562,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_asphixiate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538558.jpg",
             "desc": "Lifts the enemy target off the ground, crushing their throat with dark energy and stunning them for 5 sec."
           },
           {
@@ -698,7 +699,7 @@
             "spell_id": 276079,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_strangulate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237532.jpg",
             "desc": "Increases the range of Death Grip by 10 yds.\r\n\r\nKilling an enemy that yields experience or honor resets the cooldown of Death Grip."
           }
         ]
@@ -722,7 +723,7 @@
             "spell_id": 374383,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_antimagiczone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237510.jpg",
             "desc": "The cooldown of Anti-Magic Zone is reduced by 60 sec and its duration is increased by 2 sec."
           }
         ]
@@ -737,9 +738,9 @@
         "serial_order": 9,
         "req_points": 8,
         "prereq_node_ids": [
-          110031,
+          76065,
           76076,
-          76065
+          110031
         ],
         "entries": [
           {
@@ -748,7 +749,7 @@
             "spell_id": 205727,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_antimagicshell.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136120.jpg",
             "desc": "Reduces the cooldown of Anti-Magic Shell by 20 sec and increases its duration and amount absorbed by 40%."
           }
         ]
@@ -772,7 +773,7 @@
             "spell_id": 273952,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_disease_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132102.jpg",
             "desc": "Death and Decay reduces the movement speed of enemies within its area by 90%, decaying by 10% every sec."
           }
         ]
@@ -787,8 +788,8 @@
         "serial_order": 43,
         "req_points": 8,
         "prereq_node_ids": [
-          76086,
-          76064
+          76064,
+          76086
         ],
         "entries": [
           {
@@ -797,7 +798,7 @@
             "spell_id": 374049,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
             "desc": "Damage taken from area of effect attacks reduced by 3%. When suffering a loss of control effect, this bonus is increased by an additional 6% for 6 sec."
           }
         ]
@@ -812,9 +813,9 @@
         "serial_order": 35,
         "req_points": 8,
         "prereq_node_ids": [
+          76046,
           76048,
-          76064,
-          76046
+          76064
         ],
         "entries": [
           {
@@ -823,7 +824,7 @@
             "spell_id": 374030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_bloodritual.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1035037.jpg",
             "desc": "Increases Leech by 3%."
           }
         ]
@@ -838,8 +839,8 @@
         "serial_order": 19,
         "req_points": 8,
         "prereq_node_ids": [
-          76057,
-          76046
+          76046,
+          76057
         ],
         "entries": [
           {
@@ -848,7 +849,7 @@
             "spell_id": 389682,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_subversion.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237533.jpg",
             "desc": "Increases Lichborne duration by 2 sec and reduces the cooldown by 30 sec."
           }
         ]
@@ -872,7 +873,7 @@
             "spell_id": 454835,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_rune.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252271.jpg",
             "desc": "Anti-Magic Shell increases healing received by 15%."
           }
         ]
@@ -897,7 +898,7 @@
             "spell_id": 391566,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_wardoftheloafrost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2446023.jpg",
             "desc": "Your auto-attacks reduce the target's auto-attack speed by 5% for 30 sec, stacking up to 4 times."
           }
         ]
@@ -922,7 +923,7 @@
             "spell_id": 454788,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_shattershield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236224.jpg",
             "desc": "Your chance to be critically struck is reduced by 3% and your Armor is increased by 6%."
           }
         ]
@@ -946,7 +947,7 @@
             "spell_id": 374598,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394887.jpg",
             "desc": "When you fall below 30% health you drain 42 health from nearby enemies, the damage you take is reduced by 10% and your Death Strike cost is reduced by 10 for 8 sec.\r\n\r\nCan only occur every 2 min."
           }
         ]
@@ -971,7 +972,7 @@
             "spell_id": 374574,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_hungeringruneblade.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1376744.jpg",
             "desc": "Consuming a Rune has a chance to increase your Strength by 3% for 8 sec."
           }
         ]
@@ -986,8 +987,8 @@
         "serial_order": 37,
         "req_points": 23,
         "prereq_node_ids": [
-          76055,
-          76051
+          76051,
+          76055
         ],
         "entries": [
           {
@@ -996,7 +997,7 @@
             "spell_id": 454822,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalshields.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136030.jpg",
             "desc": "When you would pull an enemy, the damage they deal to you is reduced by 6% for 6 sec."
           }
         ]
@@ -1021,7 +1022,7 @@
             "spell_id": 206967,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_kelthuzad_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/254094.jpg",
             "desc": "Damage taken below 30% Health is reduced by 20%."
           }
         ]
@@ -1045,7 +1046,7 @@
             "spell_id": 454842,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_detectinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136152.jpg",
             "desc": "Magic damage taken is reduced by 8% and the duration of harmful Magic effects against you are reduced by 35%."
           }
         ]
@@ -1060,8 +1061,8 @@
         "serial_order": 11,
         "req_points": 23,
         "prereq_node_ids": [
-          76080,
-          76079
+          76079,
+          76080
         ],
         "entries": [
           {
@@ -1070,7 +1071,7 @@
             "spell_id": 457574,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_nethercloak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136177.jpg",
             "desc": "Anti-Magic Shell now removes all harmful magical effects when activated, but its cooldown is increased by 20 sec."
           }
         ]
@@ -1085,8 +1086,8 @@
         "serial_order": 171,
         "req_points": 23,
         "prereq_node_ids": [
-          76080,
-          76054
+          76054,
+          76080
         ],
         "entries": [
           {
@@ -1095,7 +1096,7 @@
             "spell_id": 356367,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fabric_ebonweave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237022.jpg",
             "desc": "Death's Advance, Death and Decay, and Death Grip have 1 additional charge."
           }
         ]
@@ -1119,7 +1120,7 @@
             "spell_id": 454851,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_domination_rune12.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4005161.jpg",
             "desc": "Casting Anti-Magic Shell grants 2 nearby allies a Lesser Anti-Magic Shell that Absorbs up to 148 magic damage and reduces the duration of harmful Magic effects against them by 50%."
           }
         ]
@@ -1143,8 +1144,8 @@
             "spell_id": 49143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_empowerruneblade2.jpg",
-            "desc": "Chill your weapon with icy power and quickly strike the enemy, dealing 46 Frost damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237520.jpg",
+            "desc": "Chill your weapon with icy power and quickly strike the enemy, dealing 69 Frost damage."
           }
         ]
       },
@@ -1167,8 +1168,8 @@
             "spell_id": 49020,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_classicon.jpg",
-            "desc": "A brutal attack that deals 42 Physical and 41 Frost damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135771.jpg",
+            "desc": "A brutal attack that deals 41 Physical and 41 Frost damage."
           }
         ]
       },
@@ -1191,8 +1192,8 @@
             "spell_id": 49184,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_arcticwinds.jpg",
-            "desc": "Blast the target with a frigid wind, dealing 8 Frost damage to that foe, and reduced damage to all other enemies within 10 yards, infecting all targets with Frost Fever.\r\n\r\n Frost Fever\r\nA disease that deals 59 Frost damage over 24 sec and has a chance to grant the Death Knight 4 Runic Power each time it deals damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135833.jpg",
+            "desc": "Blast the target with a frigid wind, dealing 17 Frost damage to that foe, and reduced damage to all other enemies within 10 yards, infecting all targets with Frost Fever.\r\n\r\n Frost Fever\r\nA disease that deals 117 Frost damage over 24 sec and has a chance to grant the Death Knight 4 Runic Power each time it deals damage."
           }
         ]
       },
@@ -1215,7 +1216,7 @@
             "spell_id": 51128,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_122.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135305.jpg",
             "desc": "Your auto attack critical strikes have a chance to make your next Obliterate deal Frost damage and critically strike, or make your next Frostscythe critically strike for 4 times the normal damage."
           }
         ]
@@ -1230,8 +1231,8 @@
         "serial_order": 50,
         "req_points": 0,
         "prereq_node_ids": [
-          76116,
-          76114
+          76114,
+          76116
         ],
         "entries": [
           {
@@ -1240,8 +1241,8 @@
             "spell_id": 47568,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_62.jpg",
-            "desc": "Drain the will of your enemy to empower your rune weapon, dealing 70 Shadowfrost damage and reduced damage to enemies nearby, gaining 40 Runic Power, and grants you Killing Machine."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135372.jpg",
+            "desc": "Drain the will of your enemy to empower your rune weapon, dealing 91 Shadowfrost damage and reduced damage to enemies nearby, gaining 40 Runic Power, and grants you Killing Machine."
           }
         ]
       },
@@ -1264,8 +1265,8 @@
             "spell_id": 207230,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_deathknight_frostscythe.jpg",
-            "desc": "A sweeping attack that strikes all enemies in front of you for 14 Frost damage. Deals reduced damage beyond 5 targets. \r\n\r\nConsumes Killing Machine to have its critical strikes deal 4 times the normal damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439190.jpg",
+            "desc": "A sweeping attack that strikes all enemies in front of you for 16 Frost damage. Deals reduced damage beyond 5 targets. \r\n\r\nConsumes Killing Machine to have its critical strikes deal 4 times the normal damage."
           }
         ]
       },
@@ -1288,7 +1289,7 @@
             "spell_id": 456230,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_frostmage_blackicicles.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392550.jpg",
             "desc": "Consuming Killing Machine fires a Glacial Advance through your target at 60% effectiveness."
           }
         ]
@@ -1303,8 +1304,8 @@
         "serial_order": 56,
         "req_points": 0,
         "prereq_node_ids": [
-          76117,
-          76096
+          76096,
+          76117
         ],
         "entries": [
           {
@@ -1313,7 +1314,7 @@
             "spell_id": 316803,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_domination_rune01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4005145.jpg",
             "desc": "Increases Frost Strike and Glacial Advance damage by 10%."
           }
         ]
@@ -1337,7 +1338,7 @@
             "spell_id": 1238680,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_frostjaw.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538562.jpg",
             "desc": "Consuming Rime reduces the cooldown of Empower Rune Weapon by 6 sec."
           }
         ]
@@ -1352,8 +1353,8 @@
         "serial_order": 55,
         "req_points": 0,
         "prereq_node_ids": [
-          76113,
-          76096
+          76096,
+          76113
         ],
         "entries": [
           {
@@ -1362,7 +1363,7 @@
             "spell_id": 376251,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_domination_rune07.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4005156.jpg",
             "desc": "Increases your maximum Runic Power by 5.\r\n\r\nIncreases Rune regeneration rate by 10%."
           }
         ]
@@ -1386,7 +1387,7 @@
             "spell_id": 377056,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_remorselesswinters2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538770.jpg",
             "desc": "Remorseless Winter damage is increased by 35%. The first time Remorseless Winter deals damage to 3 different enemies, you gain Rime."
           }
         ]
@@ -1410,7 +1411,7 @@
             "spell_id": 253593,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_icecrown_frostmourne.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/343637.jpg",
             "desc": "Gain Inexorable Assault every 4 sec, stacking up to 5 times.\r\n\r\nObliterate consumes up to 3 stacks, dealing an additional 9 Frost damage for each stack consumed."
           }
         ]
@@ -1436,8 +1437,8 @@
             "spell_id": 1230301,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_axe_1h_pvpdraenors2_d_02.jpg",
-            "desc": "Obliterate deals 10% increased damage and has a chance to tether the souls of its target and a nearby enemy to yours.\r\n\r\nFrost Strike severs the tethers, dealing 72 Shadowfrost damage to both foes."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1061270.jpg",
+            "desc": "Obliterate deals 10% increased damage and has a chance to tether the souls of its target and a nearby enemy to yours.\r\n\r\nFrost Strike severs the tethers, dealing 144 Shadowfrost damage to both foes."
           }
         ]
       },
@@ -1460,8 +1461,8 @@
             "spell_id": 51271,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_pillaroffrost.jpg",
-            "desc": "The power of frost increases your Strength by 30% for 12 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458718.jpg",
+            "desc": "The power of frost increases your Strength by 20% for 12 sec."
           }
         ]
       },
@@ -1475,9 +1476,9 @@
         "serial_order": 179,
         "req_points": 8,
         "prereq_node_ids": [
-          109258,
+          76102,
           76112,
-          76102
+          109258
         ],
         "entries": [
           {
@@ -1486,7 +1487,7 @@
             "spell_id": 1230272,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_chillstreak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1390940.jpg",
             "desc": "Frost Strike and Glacial Advance now cause your next Frost Strike and Glacial Advance to deal 15% increased damage and cost 5 more Runic Power. \r\n\r\nThis effect stacks until the next Runic Empowerment."
           }
         ]
@@ -1510,7 +1511,7 @@
             "spell_id": 194912,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshards.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/429385.jpg",
             "desc": "Each Rune spent during Remorseless Winter increases its damage by 10%, and extends its duration by 0.5 sec."
           }
         ]
@@ -1525,9 +1526,9 @@
         "serial_order": 69,
         "req_points": 8,
         "prereq_node_ids": [
-          76118,
           76098,
-          76100
+          76100,
+          76118
         ],
         "entries": [
           {
@@ -1536,7 +1537,7 @@
             "spell_id": 207061,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135842.jpg",
             "desc": "Consuming the Killing Machine effect has a 20% chance to grant you 1 Rune."
           }
         ]
@@ -1560,7 +1561,7 @@
             "spell_id": 377076,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_frostbomb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/609814.jpg",
             "desc": "Frost Strike and Glacial Advance have a 15% increased chance to trigger Rime and Howling Blast generates 8 Runic Power while Rime is active."
           }
         ]
@@ -1584,7 +1585,7 @@
             "spell_id": 377190,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech_2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136213.jpg",
             "desc": "When Pillar of Frost expires, your Strength is increased by 8% for 6 sec. This effect lasts 2 sec longer, up to 20 sec, for each Obliterate and Frostscythe critical strike during Pillar of Frost."
           }
         ]
@@ -1608,7 +1609,7 @@
             "spell_id": 377226,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluehellfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135784.jpg",
             "desc": "Pillar of Frost now summons a Remorseless Winter that lasts 4 sec longer.\r\n\r\nEach enemy Remorseless Winter damages grants you 5% Mastery, up to 26% for 15 sec."
           }
         ]
@@ -1623,9 +1624,9 @@
         "serial_order": 46,
         "req_points": 8,
         "prereq_node_ids": [
-          106791,
           76110,
-          76112
+          76112,
+          106791
         ],
         "entries": [
           {
@@ -1634,7 +1635,7 @@
             "spell_id": 377073,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_focusedpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136158.jpg",
             "desc": "Runic Empowerment has a 25% chance to refund 1 additional Rune."
           }
         ]
@@ -1659,7 +1660,7 @@
             "spell_id": 1230223,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_specialization_blacksmithing_blades_color2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4624384.jpg",
             "desc": "Rime empowered Howling Blast unleashes 2 icy blades at its target that deal 8 Frost damage and have 15% chance to grant Killing Machine."
           }
         ]
@@ -1674,8 +1675,8 @@
         "serial_order": 178,
         "req_points": 8,
         "prereq_node_ids": [
-          101931,
-          76121
+          76121,
+          101931
         ],
         "entries": [
           {
@@ -1684,7 +1685,7 @@
             "spell_id": 456237,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluecano.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135776.jpg",
             "desc": "When Howling Blast consumes Rime, 15% of the damage it deals is gathered into the next cast of Remorseless Winter, up to 20 times."
           }
         ]
@@ -1700,8 +1701,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           101930,
-          102009,
-          101931
+          101931,
+          102009
         ],
         "entries": [
           {
@@ -1710,8 +1711,8 @@
             "spell_id": 279302,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_sindragosa.jpg",
-            "desc": "Summons a frostwyrm who breathes on all enemies within 40 yd in front of you, dealing 130 Frost damage, stunning enemies for 3 sec, and slowing movement speed by 50% for 10 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/341980.jpg",
+            "desc": "Summons a frostwyrm who breathes on all enemies within 40 yd in front of you, dealing 105 Frost damage, stunning enemies for 3 sec, and slowing movement speed by 50% for 10 sec."
           }
         ]
       },
@@ -1735,7 +1736,7 @@
             "spell_id": 376938,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_deepfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236214.jpg",
             "desc": "Rime empowered Howling Blast deals 50% increased damage to secondary targets.\r\n\r\nRemorseless Winter deals 6% increased damage to enemies it hits, stacking up to 10 times."
           }
         ]
@@ -1750,8 +1751,8 @@
         "serial_order": 60,
         "req_points": 8,
         "prereq_node_ids": [
-          76110,
-          76092
+          76092,
+          76110
         ],
         "entries": [
           {
@@ -1760,7 +1761,7 @@
             "spell_id": 1230284,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_freeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1698698.jpg",
             "desc": "Howling Blast now hits an additional target with maximum effectiveness. \r\n\r\nRime increases Howling Blast damage done by an additional 75%."
           }
         ]
@@ -1785,7 +1786,7 @@
             "spell_id": 377098,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_bonegrinder.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667412.jpg",
             "desc": "Consuming Killing Machine grants 1% critical strike chance for 10 sec, stacking up to 5 times. At 5 stacks your next Killing Machine consumes the stacks and grants you 10% increased Frost damage for 10 sec."
           }
         ]
@@ -1800,8 +1801,8 @@
         "serial_order": 54,
         "req_points": 20,
         "prereq_node_ids": [
-          101931,
           76106,
+          101931,
           106790
         ],
         "entries": [
@@ -1811,7 +1812,7 @@
             "spell_id": 435005,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_specialreagentfoozles_tuskclawice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4643993.jpg",
             "desc": "Your auto attack damage is increased by 10%. \r\n\r\nThis amount is increased for each stack of Icy Talons you have and it can stack up to 2 additional times."
           }
         ]
@@ -1827,8 +1828,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           76099,
-          102009,
-          76106
+          76106,
+          102009
         ],
         "entries": [
           {
@@ -1837,7 +1838,7 @@
             "spell_id": 207142,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_icestorm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135857.jpg",
             "desc": "Casting Howling Blast with Rime active causes jagged icicles to fall on enemies nearby your target, applying Razorice and dealing 7 Frost damage."
           }
         ]
@@ -1852,8 +1853,8 @@
         "serial_order": 0,
         "req_points": 20,
         "prereq_node_ids": [
-          76109,
-          76099
+          76099,
+          76109
         ],
         "entries": [
           {
@@ -1862,7 +1863,7 @@
             "spell_id": 392950,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_icewall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4226156.jpg",
             "desc": "When empowered by Rime, Howling Blast deals 30% increased damage to your primary target."
           }
         ]
@@ -1886,7 +1887,7 @@
             "spell_id": 281238,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_axe_114.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/326443.jpg",
             "desc": "During Pillar of Frost, Frost Strike and Howling Blast always grant Killing Machine and have a 20% chance to generate a Rune.\r\n\r\nAdditionally during Pillar of Frost, Empower Rune Weapon causes your next Obliterate or Frostscythe to cost no Runes."
           }
         ]
@@ -1911,8 +1912,8 @@
             "spell_id": 435010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulburst.jpg",
-            "desc": "Your auto attack critical strikes have a chance to send out a torrent of ice dealing 37 Frost damage to enemies in front of you."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1778230.jpg",
+            "desc": "Your auto attack critical strikes have a chance to send out a torrent of ice dealing 49 Frost damage to enemies in front of you."
           }
         ]
       },
@@ -1926,8 +1927,8 @@
         "serial_order": 49,
         "req_points": 20,
         "prereq_node_ids": [
-          76105,
-          76033
+          76033,
+          76105
         ],
         "entries": [
           {
@@ -1936,7 +1937,7 @@
             "spell_id": 207057,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_7af_deathknight_frostmournefragment.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1373362.jpg",
             "desc": "When Frost Strike damages an enemy with 5 stacks of Razorice it will consume them to deal an additional 115% damage.\r\n\r\nFrostbane consumes the Razorice on your main target to deal an additional 300% damage."
           }
         ]
@@ -1960,7 +1961,7 @@
             "spell_id": 456238,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluefire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135777.jpg",
             "desc": "Your Runic Power spending abilities have a chance to additionally deal 30% of the damage dealt over 4 sec."
           }
         ]
@@ -1984,7 +1985,7 @@
             "spell_id": 1230153,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132097.jpg",
             "desc": "Obliterate and Frostscythe consume all Killing Machines to deal 25% increased critical strike damage and grant 1.5% Haste for 8 sec for each stack consumed.\r\n\r\nMultiple applications may overlap."
           }
         ]
@@ -2008,7 +2009,7 @@
             "spell_id": 456240,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_primalist_necklace_1_frost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4638559.jpg",
             "desc": "While Pillar of Frost is active your auto-attack critical strikes increase its duration by 1 sec, up to a maximum of 4 sec."
           }
         ]
@@ -2032,8 +2033,8 @@
             "spell_id": 455993,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_1h_artifactruneblade_d_02.jpg",
-            "desc": "Each foe struck with Glacial Advance has a chance to transform your next Frost Strike into Frostbane. The chance increases with the number of Razorice stacks on the target.\r\n\r\nFrostbane\r\nStart a frozen onslaught that strikes twice, unleashing the chilling essence of winter, dealing 30 Frost damage to all enemies caught in its wake with each strike.\r\n\r\nEach enemy struck reduces the damage dealt to the next foe by 5%, down to 40%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1125284.jpg",
+            "desc": "Each foe struck with Glacial Advance has a chance to transform your next Frost Strike into Frostbane. The chance increases with the number of Razorice stacks on the target.\r\n\r\nFrostbane\r\nStart a frozen onslaught that strikes twice, unleashing the chilling essence of winter, dealing 25 Frost damage to all enemies caught in its wake with each strike.\r\n\r\nEach enemy struck reduces the damage dealt to the next foe by 5%, down to 40%."
           }
         ]
       },
@@ -2056,8 +2057,8 @@
             "spell_id": 1249658,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_breathofsindragosa.jpg",
-            "desc": "Call upon Sindragosa's aid in battle for 8 sec, continuously dealing 47 Frost damage every 1 sec to enemies in a cone in front of you. Consuming Killing Machine or Rime increases the duration by 0.8 sec. Deals reduced damage to secondary targets.\r\n\r\nGrants a charge of Empower Rune Weapon at the start and 2 Runes at the end."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029007.jpg",
+            "desc": "Call upon Sindragosa's aid in battle for 8 sec, continuously dealing 38 Frost damage every 1 sec to enemies in a cone in front of you. Consuming Killing Machine or Rime increases the duration by 0.8 sec. Deals reduced damage to secondary targets.\r\n\r\nGrants a charge of Empower Rune Weapon at the start and 2 Runes at the end."
           }
         ]
       },
@@ -2078,7 +2079,7 @@
             "spell_id": 1265632,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_deathknight_chosenofthefrostbrood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636526.jpg",
             "desc": "Frostwyrm's Fury deals 100% increased damage to the first enemy it hits and grants you 15% Haste for 12 sec."
           }
         ]
@@ -2105,7 +2106,7 @@
               "spell_id": 444074,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_nexusraid_10man.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236505.jpg",
               "desc": "While at your aid, the Horsemen will occasionally cast Anti-Magic Shell on you and themselves at 80% effectiveness.\r\n\r\nYou may only benefit from this effect every 45 sec."
             },
             {
@@ -2114,7 +2115,7 @@
               "spell_id": 444083,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_nexus80_25man.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236501.jpg",
               "desc": "When you take damage, 5% of the damage is redirected to each active horsemen."
             }
           ]
@@ -2141,7 +2142,7 @@
               "spell_id": 444040,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_rideroftheapocalypsedeathknight_apocalypsenow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927644.jpg",
               "desc": "Army of the Dead and Frostwyrm's Fury call upon all 4 Horsemen to aid you for 20 sec."
             }
           ]
@@ -2165,7 +2166,7 @@
               "spell_id": 444069,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_plate_raiddeathknightmythic_o_01helm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1029378.jpg",
               "desc": "Every 50 Runic Power you spend extends the duration of the Horsemen's aid in combat by 1 sec, up to 5 sec."
             },
             {
@@ -2174,7 +2175,7 @@
               "spell_id": 444072,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_supersoulash.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067362.jpg",
               "desc": "While you have 2 or more Horsemen aiding you, your  increased damage."
             }
           ]
@@ -2198,7 +2199,7 @@
               "spell_id": 444037,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_fumble.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136159.jpg",
               "desc": "The damage of your diseases and Death Coil are increased by 5%."
             }
           ]
@@ -2222,7 +2223,7 @@
               "spell_id": 444033,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_necroticplague.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1029009.jpg",
               "desc": "When Scourge Strike damages an enemy affected by Undeath it gains 1 stack and infects another nearby enemy."
             }
           ]
@@ -2246,7 +2247,7 @@
               "spell_id": 444099,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mawguardpet_black.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3731618.jpg",
               "desc": "Scourge Strike deals 15% increased damage and the cooldown of your Death and Decay is reduced by 5 sec."
             }
           ]
@@ -2270,7 +2271,7 @@
               "spell_id": 444052,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_maldraxxus_warriorplantbanner.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3578234.jpg",
               "desc": "If an enemy dies while Nazgrim is active, the strength of Apocalyptic Conquest is increased by 3%.\r\n\r\nAdditionally, each Rune you spend increase its value by 1%."
             }
           ]
@@ -2294,7 +2295,7 @@
               "spell_id": 444008,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_skeletalwarhorse_01_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2238269.jpg",
               "desc": "While outdoors you are able to mount your Acherus Deathcharger in combat."
             },
             {
@@ -2303,7 +2304,7 @@
               "spell_id": 444010,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_steelwarhorse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/852890.jpg",
               "desc": "Call upon your Death Charger to break free of movement impairment effects.\r\n\r\nFor 10 sec, while upon your Death Charger your movement speed is increased by 100%, you cannot be slowed below 100% of normal speed, and you are immune to forced movement effects and knockbacks."
             }
           ]
@@ -2327,7 +2328,7 @@
               "spell_id": 444097,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shatteringthrow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/311430.jpg",
               "desc": "Scourge Strike shatters Trollbane's Chains of Ice when hit, dealing 36 Shadowfrost damage to nearby enemies, and slowing them by 40% for 4 sec. Deals reduced damage beyond 8 targets."
             }
           ]
@@ -2349,7 +2350,7 @@
               "spell_id": 444005,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_icecrown_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236793.jpg",
               "desc": "Spending Runes has a chance to call forth the aid of a Horsemen for 10 sec.\r\n\r\nMograine\r\nCasts Death and Decay at his location that follows his position and extends the duration of your diseases by 1.0 sec whenever it deals damage.\r\n\r\nWhitemane\r\nCasts Undeath on your target dealing 2 Shadowfrost damage per stack every 3 sec, for 24 sec. Each time Undeath deals damage it gains a stack. Cannot be refreshed.\r\n\r\nTrollbane\r\nCasts Chains of Ice on your target slowing their movement speed by 40% and increasing the damage they take from you by 5% for 8 sec.\r\n\r\nNazgrim\r\nWhile Nazgrim is active you gain Apocalyptic Conquest, increasing your Strength by 5%."
             }
           ]
@@ -2373,7 +2374,7 @@
               "spell_id": 444047,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236300.jpg",
               "desc": "Your damage is increased by 5% and you gain  while inside Mograine's Death and Decay."
             }
           ]
@@ -2397,7 +2398,7 @@
               "spell_id": 1265971,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_necroticstrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1390946.jpg",
               "desc": "The abilities that Horsemen cast deal 5% increased damage.."
             }
           ]
@@ -2421,7 +2422,7 @@
               "spell_id": 1265949,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_plaguestrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135774.jpg",
               "desc": "Casting Death Coil or Epidemic orders Whitemane to cast her Death Coil or Epidemic alongside you at 125% effectiveness."
             }
           ]
@@ -2445,7 +2446,7 @@
               "spell_id": 1265959,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_fourhorsemen.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/298647.jpg",
               "desc": "Dark Transformation summons forth Whitemane for 6 sec."
             }
           ]
@@ -2471,8 +2472,8 @@
               "spell_id": 443560,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_domination_rune02.jpg",
-              "desc": "If no enemies are struck by Soul Rupture, you gain 10% Strength for 8 sec.\r\n\r\nWave of Souls is 100% more effective on the main target of your Reaper's Mark."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4005151.jpg",
+              "desc": "If no enemies are struck by Soul Rupture, you gain 15% Strength for 8 sec.\r\n\r\nWave of Souls is 100% more effective on the main target of your Reaper's Mark."
             }
           ]
         },
@@ -2495,7 +2496,7 @@
               "spell_id": 434905,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
               "desc": "Reaper's Mark initial strike grants Killing Machine.\r\n\r\nReaper's Mark explosion deals up to 30% increased damage based on your target's missing health."
             }
           ]
@@ -2519,7 +2520,7 @@
               "spell_id": 440476,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_revendreth_deathknight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3565716.jpg",
               "desc": "When you suffer a damaging effect equal to 25% of your maximum health, you instantly cast Death Pact at 50% effectiveness. May only occur every 2 min.\r\n\r\nWhen a Reaper's Mark explodes, the cooldowns of this effect and Death Pact are reduced by 5 sec."
             },
             {
@@ -2528,7 +2529,7 @@
               "spell_id": 440282,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_runetap.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237529.jpg",
               "desc": "Each Rune spent reduces the magic damage you take by 1.5% and each Rune generated reduces the physical damage you take by 1.5% for 5 sec, up to 5 times."
             }
           ]
@@ -2552,8 +2553,8 @@
               "spell_id": 439851,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_animamaw_wave.jpg",
-              "desc": "Reaper's Mark sends forth bursts of Shadowfrost energy and back, dealing 34 Shadowfrost damage both ways to all enemies caught in its path.\r\n\r\nWave of Souls critical strikes cause enemies to take 5% increased Shadowfrost damage for 15 sec, stacking up to 2 times, and it is always a critical strike on its way back."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3528305.jpg",
+              "desc": "Reaper's Mark sends forth bursts of Shadowfrost energy and back, dealing 33 Shadowfrost damage both ways to all enemies caught in its path.\r\n\r\nWave of Souls critical strikes cause enemies to take 5% increased Shadowfrost damage for 15 sec, stacking up to 2 times, and it is always a critical strike on its way back."
             }
           ]
         },
@@ -2576,7 +2577,7 @@
               "spell_id": 440031,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulbombdebuffsmall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1778229.jpg",
               "desc": "Rime empowered Howling Blast deals 60% increased damage to its main target, and is now Shadowfrost.\r\n\r\nShadowfrost damage applies 2 stacks to Reaper's Mark and 4 stacks when it is a critical strike."
             }
           ]
@@ -2600,7 +2601,7 @@
               "spell_id": 437122,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_deathfog.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1778226.jpg",
               "desc": "Reduces the cooldowns of Lichborne and Raise Dead by 30 sec."
             },
             {
@@ -2609,7 +2610,7 @@
               "spell_id": 439948,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_antimagicshell.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136120.jpg",
               "desc": "When an enemy deals direct damage to your Anti-Magic Shell, their cast speed is reduced by 10% for 6 sec."
             }
           ]
@@ -2633,7 +2634,7 @@
               "spell_id": 436687,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_93.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135118.jpg",
               "desc": "Consuming Killing Machine or Rime has a 25% chance to grant 3 stacks of Icy Talons and increase its maximum stacks by the same amount for 6 sec.\r\n\r\nRunic Power spending abilities count as Shadowfrost while Icy Talons is active."
             },
             {
@@ -2642,7 +2643,7 @@
               "spell_id": 469870,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1354410.jpg",
               "desc": "Reduces the cooldown of Reaper's Mark by 15 sec, but the amount of Obliterates and Frostscythes empowered by Exterminate is reduced by 1."
             }
           ]
@@ -2666,8 +2667,8 @@
               "spell_id": 441894,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_spell_warlock_demonsoul.jpg",
-              "desc": "Frost Fever deals its damage 100% faster, and the second scythe of Exterminate applies Frost Fever."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/895888.jpg",
+              "desc": "Frost Fever deals its damage 75% faster, and the second scythe of Exterminate applies Frost Fever."
             }
           ]
         },
@@ -2690,7 +2691,7 @@
               "spell_id": 437161,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_siphonlife.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/571320.jpg",
               "desc": "When Reaper's Mark explodes, it deals 20% of the damage dealt to nearby enemies."
             }
           ]
@@ -2712,8 +2713,8 @@
               "spell_id": 439843,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_deathbringerdeathknight_reapersmark.jpg",
-              "desc": "Viciously slice into the soul of your enemy, dealing 109 Shadowfrost damage and applying Reaper's Mark.\r\n\r\nEach time you deal Shadow or Frost damage, add a stack of Reaper's Mark. After 12 sec or reaching 40 stacks, the mark explodes, dealing 14 damage per stack.\r\n\r\nReaper's Mark travels to an unmarked enemy nearby if the target dies."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927621.jpg",
+              "desc": "Viciously slice into the soul of your enemy, dealing 81 Shadowfrost damage and applying Reaper's Mark.\r\n\r\nEach time you deal Shadow or Frost damage, add a stack of Reaper's Mark. After 12 sec or reaching 40 stacks, the mark explodes, dealing 10 damage per stack.\r\n\r\nReaper's Mark travels to an unmarked enemy nearby if the target dies."
             }
           ]
         },
@@ -2727,9 +2728,9 @@
           "serial_order": 160,
           "req_points": 0,
           "prereq_node_ids": [
-            95057,
             95032,
             95049,
+            95057,
             109733
           ],
           "entries": [
@@ -2739,8 +2740,8 @@
               "spell_id": 441378,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_titanargus_d_01.jpg",
-              "desc": "After Reaper's Mark explodes, your next 2 Obliterates or Frostscythes cost 1 Rune and summon 2 scythes to strike your enemies.\r\n\r\nThe first scythe strikes your target for 188 Shadowfrost damage and the second scythe strikes all enemies around your target for 74 Shadowfrost damage. Deals reduced damage beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1692685.jpg",
+              "desc": "After Reaper's Mark explodes, your next 2 Obliterates or Frostscythes cost 1 Rune and summon 2 scythes to strike your enemies.\r\n\r\nThe first scythe strikes your target for 153 Shadowfrost damage and the second scythe strikes all enemies around your target for 62 Shadowfrost damage. Deals reduced damage beyond 8 targets."
             }
           ]
         },
@@ -2763,7 +2764,7 @@
               "spell_id": 1265855,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_blueflamebreath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135781.jpg",
               "desc": "Reaper's Mark deals 5% increased damage.\r\n\r\nCasting Dancing Rune Weapon grants 1 stack of Exterminate with 100% first scythe and 100% second scythe effectiveness."
             }
           ]
@@ -2787,8 +2788,8 @@
               "spell_id": 1265932,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_1h_mawraid_d_02.jpg",
-              "desc": "Death Strike damage increased by 12%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4056194.jpg",
+              "desc": "Death Strike damage increased by 20%."
             }
           ]
         },
@@ -2811,8 +2812,8 @@
               "spell_id": 1265859,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_icetouch.jpg",
-              "desc": "The effectiveness of Permafrost is increased by 100% and Exterminate grants Permafrost equal to 10% of the damage dealt.\r\n\r\nPermafrost\r\nYour auto attack damage grants you an absorb shield equal to 40% of the damage dealt."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237526.jpg",
+              "desc": "The effectiveness of Permafrost is increased by 100% and Exterminate grants Permafrost equal to 10% of the damage dealt.\r\n\r\nPermafrost\r\nYour auto attack damage grants you an absorb shield equal to 50% of the damage dealt."
             }
           ]
         }

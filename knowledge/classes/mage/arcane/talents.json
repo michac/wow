@@ -4,8 +4,9 @@
   "spec": "arcane",
   "spec_id": 62,
   "tree_id": 658,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 208,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 235450,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magearmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135991.jpg",
             "desc": "Shields you with an arcane force, absorbing 9,165 damage and reducing magic damage taken by 15% for 1 min.\r\n\r\nThe duration of harmful Magic effects against you is reduced by 25%."
           }
         ]
@@ -68,7 +69,7 @@
             "spell_id": 342245,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_altertime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/609811.jpg",
             "desc": "Alters the fabric of time, returning you to your current location and health when cast a second time, or after 10 sec. Effect negated by long distance or death."
           }
         ]
@@ -92,7 +93,7 @@
             "spell_id": 45438,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135841.jpg",
             "desc": "Encases you in a block of ice, protecting you from all attacks and damage for 10 sec, but during that time you cannot attack, move, or cast spells.\r\n\r\nCauses Hypothermia, preventing you from recasting Ice Block for 30 sec."
           }
         ]
@@ -116,7 +117,7 @@
             "spell_id": 1244087,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warrior_doubletime.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/589546.jpg",
             "desc": "Alter Time resets the cooldown of Blink and Shimmer when you return to your original location."
           },
           {
@@ -125,8 +126,8 @@
             "spell_id": 1244090,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_timedilation.jpg",
-            "desc": "Upon dropping below 25% health, your past self corrects your timeline, casting Alter Time and instantly returning 50% of your maximum health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4622478.jpg",
+            "desc": "When your health is brought below 25%, your past self corrects your timeline if Alter Time is not on cooldown, instantly restoring 20% of your maximum health and healing you for an additional 30% over 6 sec.\r\n\r\nThis effect places Alter Time on cooldown as if it had been cast."
           }
         ]
       },
@@ -149,8 +150,8 @@
             "spell_id": 342249,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_armor_waistoftime_d_01.jpg",
-            "desc": "Reduces the cooldown of Alter Time by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2026009.jpg",
+            "desc": "Alter Time's cooldown is reduced by 5 sec."
           }
         ]
       },
@@ -173,8 +174,8 @@
             "spell_id": 382424,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_ice_rune.jpg",
-            "desc": "The cooldown of Ice Block is reduced by 30 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252270.jpg",
+            "desc": "Ice Block's cooldown is reduced by 30 sec."
           }
         ]
       },
@@ -197,7 +198,7 @@
             "spell_id": 1250315,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_icefloes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135854.jpg",
             "desc": "Hypothermia's duration is reduced by 10 sec."
           }
         ]
@@ -222,8 +223,8 @@
             "spell_id": 383092,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcaneresilience.jpg",
-            "desc": "Reduces magic damage taken by 4%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135733.jpg",
+            "desc": "Magic damage taken reduced by 4%."
           }
         ]
       },
@@ -247,7 +248,7 @@
             "spell_id": 458437,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_arcaneintellect.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135869.jpg",
             "desc": "Arcane Intellect grants you an additional 2% Intellect."
           }
         ]
@@ -272,8 +273,8 @@
             "spell_id": 55342,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
-            "desc": "Creates 3 copies of you nearby for 15 sec, which cast spells and attack your enemies. While active, you generate significantly reduced threat.\r\n\r\nTaking direct damage will cause one of your images to dissipate"
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
+            "desc": "Creates 3 copies of you nearby for 15 sec, which cast spells and attack your enemies. While active, you generate significantly reduced threat.\r\n\r\nTaking direct damage will cause one of your images to dissipate."
           }
         ]
       },
@@ -296,7 +297,7 @@
             "spell_id": 30449,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135729.jpg",
             "desc": "Steals a beneficial magic effect from the target. This effect lasts a maximum of 2 min."
           }
         ]
@@ -311,8 +312,8 @@
         "serial_order": 12,
         "req_points": 8,
         "prereq_node_ids": [
-          108660,
-          62114
+          62114,
+          108660
         ],
         "entries": [
           {
@@ -321,7 +322,7 @@
             "spell_id": 382297,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_surgeofdarkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/633004.jpg",
             "desc": "Counterspell's cooldown is reduced by 5 sec."
           }
         ]
@@ -345,8 +346,8 @@
             "spell_id": 31661,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_head_dragon_01.jpg",
-            "desc": "Enemies in a 12 yd cone in front of you take 264 Fire damage and are disoriented for 4 sec. Damage will cancel the effect."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134153.jpg",
+            "desc": "Enemies in a 12 yd cone in front of you take 281 Fire damage and are disoriented for 4 sec. Damage will cancel the effect."
           },
           {
             "entry_id": "125818",
@@ -354,8 +355,8 @@
             "spell_id": 157980,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_supernova.jpg",
-            "desc": "Pulses arcane energy around the target enemy or ally, dealing 169 Arcane damage to all enemies within 8 yds, and knocking them upward. A primary enemy target will take 100% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033912.jpg",
+            "desc": "Pulses arcane energy around the target enemy or ally, dealing 176 Arcane damage to all enemies within 8 yds, and knocking them upward. A primary enemy target will take 100% increased damage."
           }
         ]
       },
@@ -379,7 +380,7 @@
             "spell_id": 475,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Removes all Curses from a friendly target."
           }
         ]
@@ -403,7 +404,7 @@
             "spell_id": 1244025,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_focusedpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135737.jpg",
             "desc": "Mirror Image's cooldown is reduced by 30 sec."
           }
         ]
@@ -427,7 +428,7 @@
             "spell_id": 1270827,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135729.jpg",
             "desc": "Spellsteal repeats its effect after 4 sec, but it now has a cooldown of 4.0 sec."
           }
         ]
@@ -442,8 +443,8 @@
         "serial_order": 13,
         "req_points": 8,
         "prereq_node_ids": [
-          62104,
-          62084
+          62084,
+          62104
         ],
         "entries": [
           {
@@ -452,7 +453,7 @@
             "spell_id": 212653,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135739.jpg",
             "desc": "Teleports you 20 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting."
           },
           {
@@ -461,7 +462,7 @@
             "spell_id": 1244340,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_blink.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135736.jpg",
             "desc": "Blink's cooldown is reduced by 2 sec."
           }
         ]
@@ -485,7 +486,7 @@
             "spell_id": 1270865,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_mage_counterspell.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712959.jpg",
             "desc": "Counterspell prevents casting for an additional 1.0 sec."
           }
         ]
@@ -500,8 +501,8 @@
         "serial_order": 140,
         "req_points": 8,
         "prereq_node_ids": [
-          62116,
           62104,
+          62116,
           101883
         ],
         "entries": [
@@ -511,7 +512,7 @@
             "spell_id": 390218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_manatap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135738.jpg",
             "desc": "Each time your Arcane Barrage fails to critically strike, it gains 10% increased critical strike chance.\r\n\r\nCritical strike bonus is removed when the affected spell critically strikes."
           }
         ]
@@ -535,7 +536,7 @@
             "spell_id": 1270847,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Casting Remove Curse on a friendly target also casts it on yourself, but its cooldown is increased by 20 sec."
           }
         ]
@@ -550,8 +551,8 @@
         "serial_order": 48,
         "req_points": 8,
         "prereq_node_ids": [
-          108662,
-          62116
+          62116,
+          108662
         ],
         "entries": [
           {
@@ -560,7 +561,7 @@
             "spell_id": 110959,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_greaterinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/575584.jpg",
             "desc": "Makes you invisible and untargetable for 20 sec, removing all threat. Any action taken cancels this effect."
           }
         ]
@@ -585,7 +586,7 @@
             "spell_id": 343183,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostnova.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135848.jpg",
             "desc": "Frost Nova duration is increased by 2 sec."
           },
           {
@@ -594,8 +595,8 @@
             "spell_id": 205036,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_frostward.jpg",
-            "desc": "Frost Nova now has 2 charges."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135850.jpg",
+            "desc": "Frost Nova gains an additional charge."
           }
         ]
       },
@@ -618,7 +619,7 @@
             "spell_id": 1270872,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalabsorption.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136027.jpg",
             "desc": "The duration of Clearcasting is increased by 10 sec."
           }
         ]
@@ -644,8 +645,8 @@
             "spell_id": 382493,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_04.jpg",
-            "desc": "Increases critical strike chance by 2%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133736.jpg",
+            "desc": "Critical strike chance by 2%."
           }
         ]
       },
@@ -683,8 +684,8 @@
         "serial_order": 9,
         "req_points": 8,
         "prereq_node_ids": [
-          108661,
           93524,
+          108661,
           110078
         ],
         "entries": [
@@ -694,8 +695,8 @@
             "spell_id": 382490,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_18.jpg",
-            "desc": "Increases Haste by 2%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/355498.jpg",
+            "desc": "Haste increased by 2%."
           }
         ]
       },
@@ -718,7 +719,7 @@
             "spell_id": 382293,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/rogue_burstofspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538536.jpg",
             "desc": "Invisibility increases your movement speed by 20% for 6 sec."
           }
         ]
@@ -742,8 +743,8 @@
             "spell_id": 210476,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_invisibility.jpg",
-            "desc": "Reduces the cooldown of Invisibility by 60 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132220.jpg",
+            "desc": "Invisibility's cooldown is reduced by 60 sec."
           }
         ]
       },
@@ -758,8 +759,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           62110,
-          62127,
-          62125
+          62125,
+          62127
         ],
         "entries": [
           {
@@ -768,7 +769,7 @@
             "spell_id": 1244105,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nerubian_necklace_02_color5.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5948164.jpg",
             "desc": "The critical strike damage of your spells is increased by 5%."
           }
         ]
@@ -792,7 +793,7 @@
             "spell_id": 461261,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_kaztik_dominatemind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878214.jpg",
             "desc": "Gaining Clearcasting increases your Intellect by 1% for 8 sec. Multiple instances may overlap."
           }
         ]
@@ -807,9 +808,9 @@
         "serial_order": 8,
         "req_points": 20,
         "prereq_node_ids": [
-          110597,
           62098,
-          62127
+          62127,
+          110597
         ],
         "entries": [
           {
@@ -818,8 +819,8 @@
             "spell_id": 382268,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_blink.jpg",
-            "desc": "The cooldowns of Blink and Shimmer are reduced by 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135736.jpg",
+            "desc": "Blink's cooldown is reduced by 3 sec."
           }
         ]
       },
@@ -842,7 +843,7 @@
             "spell_id": 1270845,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_blessingoftheeternals.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237574.jpg",
             "desc": "Your mana costs are reduced by 5%."
           }
         ]
@@ -857,9 +858,9 @@
         "serial_order": 136,
         "req_points": 20,
         "prereq_node_ids": [
-          108659,
           62098,
-          62112
+          62112,
+          108659
         ],
         "entries": [
           {
@@ -868,8 +869,8 @@
             "spell_id": 1244107,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nerubian_necklace_02_color1.jpg",
-            "desc": "Your Mastery is increased by 3%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5948160.jpg",
+            "desc": "Mastery increased by 3%."
           }
         ]
       },
@@ -892,8 +893,8 @@
             "spell_id": 1265517,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_primalist_necklace_2_frost.jpg",
-            "desc": "The cooldown of Ice Block and Ice Cold are reduced by 30 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4638564.jpg",
+            "desc": "Ice Block's cooldown is reduced by 30 sec."
           }
         ]
       },
@@ -916,7 +917,7 @@
             "spell_id": 386763,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_glacier.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135852.jpg",
             "desc": "Enemies hit by Cone of Cold are frozen in place for 5 sec instead of snared.\r\n\r\nWhen your roots expire or are dispelled, your target is snared by 80%, decaying over 3 sec."
           },
           {
@@ -925,8 +926,8 @@
             "spell_id": 157997,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_icenova.jpg",
-            "desc": "Causes a whirl of icy wind around the enemy, dealing 547 Frost damage to the target and all other enemies within 8 yds, freezing them in place for 2 sec. Damage reduced beyond 8 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033909.jpg",
+            "desc": "Causes a whirl of icy wind around the enemy, dealing 580 Frost damage to the target and all other enemies within 8 yds, freezing them in place for 2 sec. Damage reduced beyond 8 targets."
           }
         ]
       },
@@ -951,8 +952,8 @@
             "spell_id": 387807,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_timestop.jpg",
-            "desc": "The cooldown of your loss of control spells are reduced by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136106.jpg",
+            "desc": "The cooldowns of your loss of control spells are reduced by 5 sec."
           }
         ]
       },
@@ -975,7 +976,7 @@
             "spell_id": 113724,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_ringoffrost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464484.jpg",
             "desc": "Summons a Ring of Frost for 10 sec at the target location. Enemies entering the ring are incapacitated for 10 sec. Limit 10 targets.\r\n\r\nWhen the incapacitate expires, enemies are slowed by 65% for 4 sec."
           },
           {
@@ -984,8 +985,8 @@
             "spell_id": 383121,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_doublepolymorph1.jpg",
-            "desc": "Transforms all enemies within 10 yards into sheep, wandering around incapacitated for 15 sec. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.\r\n\r\nOnly works on Beasts, Humanoids and Critters."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/575585.jpg",
+            "desc": "Transforms all enemies within 10 yds into sheep, wandering around incapacitated for 15 sec. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.\r\n\r\nOnly works on Beasts, Humanoids and Critters."
           }
         ]
       },
@@ -999,8 +1000,8 @@
         "serial_order": 10,
         "req_points": 20,
         "prereq_node_ids": [
-          108657,
           62096,
+          108657,
           110080
         ],
         "entries": [
@@ -1010,8 +1011,8 @@
             "spell_id": 386828,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_temporalshield.jpg",
-            "desc": "Casting your barrier removes all snare effects."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/610472.jpg",
+            "desc": "Casting Prismatic Barrier removes all snare effects."
           }
         ]
       },
@@ -1034,7 +1035,7 @@
             "spell_id": 414664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_massinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387356.jpg",
             "desc": "You and your allies within 40 yards instantly become invisible for 12 sec. Taking any action will cancel the effect.\r\n\r\nDoes not affect allies in combat."
           }
         ]
@@ -1058,8 +1059,8 @@
             "spell_id": 455428,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_evanesce.jpg",
-            "desc": "When your Barrier is removed, reduce its cooldown by 5 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1045852.jpg",
+            "desc": "When Prismatic Barrier is removed, its remaining cooldown is reduced by 5 sec."
           }
         ]
       },
@@ -1073,19 +1074,19 @@
         "serial_order": 1,
         "req_points": 20,
         "prereq_node_ids": [
-          62087,
           62086,
+          62087,
           62129
         ],
         "entries": [
           {
             "entry_id": "80141",
             "talent": "Ice Cold",
-            "spell_id": 414659,
+            "spell_id": 414658,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_bluefire.jpg",
-            "desc": "Ice Block now reduces all damage taken by 70% for 6 sec but no longer grants Immunity, prevents movement, attacks, or casting spells. Does not incur the Global Cooldown."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135777.jpg",
+            "desc": "Your blood runs cold, reducing all damage you take by 70% for 6 sec.\r\n\r\nDoes not incur the Global Cooldown.\r\n\r\nCauses Hypothermia, preventing you from recasting Ice Cold for 30 sec."
           }
         ]
       },
@@ -1100,8 +1101,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           62088,
-          62129,
-          62100
+          62100,
+          62129
         ],
         "entries": [
           {
@@ -1110,7 +1111,7 @@
             "spell_id": 1244031,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
             "desc": "Blink gains an additional charge."
           },
           {
@@ -1119,7 +1120,7 @@
             "spell_id": 1270829,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_displacement.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132171.jpg",
             "desc": "After casting Blink, it is replaced with Reflection for 8 sec.\r\n\r\n Reflection\r\nTeleports you back to where you last Blinked. Castable while casting and unaffected by the global cooldown."
           }
         ]
@@ -1134,9 +1135,9 @@
         "serial_order": 142,
         "req_points": 20,
         "prereq_node_ids": [
+          62091,
           62092,
-          62100,
-          62091
+          62100
         ],
         "entries": [
           {
@@ -1145,8 +1146,8 @@
             "spell_id": 321745,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magearmor.jpg",
-            "desc": "Prismatic Barrier further reduces magical damage taken by an additional 10% and duration of harmful Magic effects by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135991.jpg",
+            "desc": "Prismatic Barrier gains an additional charge and further reduces magic damage taken by 5%."
           }
         ]
       }
@@ -1169,8 +1170,8 @@
             "spell_id": 5143,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg",
-            "desc": "Requires Clearcasting\r\nLaunches 5 waves of Arcane Missiles at the enemy over 2.2 sec, causing a total of 2,113 Arcane damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136096.jpg",
+            "desc": "Requires Clearcasting\r\nLaunches 5 waves of Arcane Missiles at the enemy over 2.2 sec, causing a total of 2,223 Arcane damage."
           }
         ]
       },
@@ -1193,7 +1194,7 @@
             "spell_id": 414379,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
             "desc": "Arcane Missiles channels 20% faster."
           }
         ]
@@ -1217,7 +1218,7 @@
             "spell_id": 384452,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_mage_arcanesalvo.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439202.jpg",
             "desc": "Each wave of Arcane Missiles increases the damage of Arcane Barrage by 3%, up to 60%."
           }
         ]
@@ -1241,7 +1242,7 @@
             "spell_id": 321420,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_manaburn.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136170.jpg",
             "desc": "Clearcasting can stack up to 2 additional times."
           }
         ]
@@ -1256,8 +1257,8 @@
         "serial_order": 207,
         "req_points": 0,
         "prereq_node_ids": [
-          108539,
-          108538
+          108538,
+          108539
         ],
         "entries": [
           {
@@ -1290,7 +1291,7 @@
             "spell_id": 231564,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_arcanebarrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236205.jpg",
             "desc": "For each Arcane Charge, Arcane Barrage hits 1 additional nearby target for 40% damage."
           }
         ]
@@ -1314,8 +1315,8 @@
             "spell_id": 1241462,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanetorrent.jpg",
-            "desc": "A pulse of Arcane magic erupts from underneath your target, dealing 364 Arcane damage to all enemies within 2 yds. Damage reduced beyond 5 targets.\r\n\r\nEach Arcane Charge increases damage by 84%, radius by 2 yds, and mana cost by 100%.\r\n\r\nGenerates 1 Arcane Charge."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135734.jpg",
+            "desc": "A pulse of Arcane magic erupts from underneath your target, dealing 2,560 Arcane damage to all enemies within 8 yds. Damage reduced beyond 5 targets.\r\n\r\nGenerates 1 Arcane Charge for each enemy struck."
           }
         ]
       },
@@ -1338,8 +1339,8 @@
             "spell_id": 365350,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_arcanesurge.jpg",
-            "desc": "Expend all of your current mana to annihilate your enemy target and nearby enemies for up to 3,636 Arcane damage based on Mana spent. Deals reduced damage beyond 8 targets.\r\n\r\nFor the next 15 sec, your Mana regeneration is increased by 425% and spell damage is increased by 35%.\r\n\r\nGenerates Clearcasting."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667417.jpg",
+            "desc": "Expend all of your current mana to annihilate your enemy target and nearby enemies for up to 3,844 Arcane damage based on Mana spent. Deals reduced damage beyond 8 targets.\r\n\r\nFor the next 15 sec, your Mana regeneration is increased by 425% and spell damage is increased by 35%.\r\n\r\nGenerates Clearcasting."
           }
         ]
       },
@@ -1362,8 +1363,8 @@
             "spell_id": 153626,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_arcaneorb.jpg",
-            "desc": "Launches an Arcane Orb forward from your position, traveling up to 40 yds, dealing 1,184 Arcane damage to enemies it passes through.\r\n\r\nGrants 1 Arcane Charge when cast and every time it deals damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033906.jpg",
+            "desc": "Launches an Arcane Orb forward from your position, traveling up to 40 yds, dealing 1,271 Arcane damage to enemies it passes through.\r\n\r\nGrants 1 Arcane Charge when cast and every time it deals damage."
           }
         ]
       },
@@ -1386,7 +1387,7 @@
             "spell_id": 281482,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135731.jpg",
             "desc": "Arcane Pulse has a 50% chance to repeat its explosion at 30% effectiveness."
           }
         ]
@@ -1401,8 +1402,8 @@
         "serial_order": 110,
         "req_points": 8,
         "prereq_node_ids": [
-          102449,
-          102439
+          102439,
+          102449
         ],
         "entries": [
           {
@@ -1411,7 +1412,7 @@
             "spell_id": 205025,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_enchantarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136031.jpg",
             "desc": "Causes your next 2 Arcane Blasts to be instant cast."
           },
           {
@@ -1420,7 +1421,7 @@
             "spell_id": 236457,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindsooth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135933.jpg",
             "desc": "Arcane Missiles and Evocation can now be channeled while moving."
           }
         ]
@@ -1444,7 +1445,7 @@
             "spell_id": 457521,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight_shadow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5852176.jpg",
             "desc": "Arcane Surge's damage is increased by an additional 50% based on your mana spent."
           }
         ]
@@ -1469,7 +1470,7 @@
             "spell_id": 205022,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanemines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1041232.jpg",
             "desc": "Casting Arcane Intellect summons a Familiar that attacks your enemies and increases your maximum mana by 10% for 1 hour."
           }
         ]
@@ -1493,7 +1494,7 @@
             "spell_id": 384651,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_arcaneorb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033906.jpg",
             "desc": "Arcane Orb gains 1 additional charge. Arcane Orb damage increased by 15%."
           }
         ]
@@ -1518,7 +1519,7 @@
             "spell_id": 1223798,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_brainwash.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136125.jpg",
             "desc": "Upon reaching maximum stacks of Arcane Salvo, your next Arcane Barrage deals 25% increased damage."
           }
         ]
@@ -1542,7 +1543,7 @@
             "spell_id": 236628,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_invocation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/429383.jpg",
             "desc": "Arcane Missiles fires 2 additional missiles."
           }
         ]
@@ -1557,8 +1558,8 @@
         "serial_order": 114,
         "req_points": 8,
         "prereq_node_ids": [
-          102469,
-          102460
+          102460,
+          102469
         ],
         "entries": [
           {
@@ -1567,7 +1568,7 @@
             "spell_id": 321507,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_mage_radiantspark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035311.jpg",
             "desc": "Applies Touch of the Magi to your current target, accumulating 20% of the damage you deal to the target for 12 sec, and then exploding for that amount of Arcane damage to the target and reduced damage to all nearby enemies.\r\n\r\nGenerates 4 Arcane Charges."
           }
         ]
@@ -1591,8 +1592,8 @@
             "spell_id": 452997,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lightning_lightningbolt01.jpg",
-            "desc": "During Arcane Surge, your Familiar fires 4 bolts instead of 1.\r\n\r\nDamage from your Arcane Familiar has a 6% chance to grant you up to 2% of your maximum mana."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135990.jpg",
+            "desc": "During Arcane Surge, your Arcane Familiar fires 4 bolts instead of 1.\r\n\r\nDamage from your Arcane Familiar has a 6% chance to restore 2% of your maximum mana."
           }
         ]
       },
@@ -1606,8 +1607,8 @@
         "serial_order": 156,
         "req_points": 8,
         "prereq_node_ids": [
-          102475,
-          102469
+          102469,
+          102475
         ],
         "entries": [
           {
@@ -1616,8 +1617,8 @@
             "spell_id": 1243557,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helmet_101.jpg",
-            "desc": "Casting Arcane Blast or Arcane Pulse grants 2 stacks of Arcane Salvo.\r\n\r\nCasting Arcane Orb grants 2 stacks of Arcane Salvo."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133081.jpg",
+            "desc": "Casting Arcane Blast or Arcane Pulse grants 2 stacks of Arcane Salvo.\r\n\r\nCasting Arcane Orb grants 1 stack of Arcane Salvo.\r\n\r\nCasting Prismatic Bolt grants 4 stacks of Arcane Salvo."
           }
         ]
       },
@@ -1640,7 +1641,7 @@
             "spell_id": 461260,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_6_2raid_trinket_1b.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1120350.jpg",
             "desc": "Reduces Arcane Blast's mana cost by 5% and increases its damage by 8%."
           }
         ]
@@ -1664,8 +1665,8 @@
             "spell_id": 383980,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcaneacceleration.jpg",
-            "desc": "Your Haste is increased by 2%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1041230.jpg",
+            "desc": "Haste increased by 2%."
           }
         ]
       },
@@ -1689,7 +1690,7 @@
             "spell_id": 1243307,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchant_essencearcanelarge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132860.jpg",
             "desc": "Arcane Missiles now damages 2 additional targets at 50% effectiveness."
           }
         ]
@@ -1713,7 +1714,7 @@
             "spell_id": 1243507,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_scrollrolled03d.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1500872.jpg",
             "desc": "Casting Touch of the Magi grants Clearcasting."
           },
           {
@@ -1722,8 +1723,8 @@
             "spell_id": 342231,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanewrath.jpg",
-            "desc": "Direct damage you deal to enemies affected by Touch of the Magi, causes an explosion that deals 40 Arcane damage to all nearby enemies. Deals reduced damage beyond 8 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1041234.jpg",
+            "desc": "Direct damage you deal to enemies affected by Touch of the Magi, causes an explosion that deals 41 Arcane damage to all nearby enemies. Deals reduced damage beyond 8 targets."
           }
         ]
       },
@@ -1748,7 +1749,7 @@
             "spell_id": 205028,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135728.jpg",
             "desc": "Arcane Barrage deals 8% increased damage per target it hits beyond the first."
           }
         ]
@@ -1772,8 +1773,8 @@
             "spell_id": 383676,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanetorrent.jpg",
-            "desc": "Arcane Blast and Arcane Pulse generate an additional Arcane Charge."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135734.jpg",
+            "desc": "Arcane Blast generates an additional Arcane Charge."
           }
         ]
       },
@@ -1798,7 +1799,7 @@
             "spell_id": 12051,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_purge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136075.jpg",
             "desc": "Increases your mana regeneration by 1,500% for 2.7 sec."
           },
           {
@@ -1807,7 +1808,7 @@
             "spell_id": 321526,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanepotency.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135732.jpg",
             "desc": "Arcane Barrage grants you 2.0% of your maximum mana per Arcane Charge spent."
           }
         ]
@@ -1822,8 +1823,8 @@
         "serial_order": 116,
         "req_points": 20,
         "prereq_node_ids": [
-          108535,
-          102465
+          102465,
+          108535
         ],
         "entries": [
           {
@@ -1832,7 +1833,7 @@
             "spell_id": 321387,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanefortification.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1041231.jpg",
             "desc": "Arcane damage dealt is increased based on your current mana, up to 6% at full mana.\r\n\r\nMana Regen is increased based on your current mana, up to 20% when out of mana."
           }
         ]
@@ -1857,7 +1858,7 @@
             "spell_id": 461257,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_arcaneaffinity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1723986.jpg",
             "desc": "Each wave of Arcane Missiles has a 50% chance to grant 1 additional stack of Arcane Salvo."
           }
         ]
@@ -1872,8 +1873,8 @@
         "serial_order": 131,
         "req_points": 20,
         "prereq_node_ids": [
-          108541,
-          102453
+          102453,
+          108541
         ],
         "entries": [
           {
@@ -1882,7 +1883,7 @@
             "spell_id": 384060,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_focusedpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135737.jpg",
             "desc": "Clearcasting has a 3% increased chance to proc."
           }
         ]
@@ -1897,8 +1898,8 @@
         "serial_order": 122,
         "req_points": 20,
         "prereq_node_ids": [
-          102470,
-          102454
+          102454,
+          102470
         ],
         "entries": [
           {
@@ -1907,8 +1908,8 @@
             "spell_id": 384612,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_studentofthemind.jpg",
-            "desc": "Arcane Charges increase the damage of Arcane Blast, Arcane Pulse, and Arcane Barrage by an additional 10%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236225.jpg",
+            "desc": "Arcane Charges increase the damage of Arcane Blast and Arcane Barrage by an additional 10%."
           }
         ]
       },
@@ -1922,8 +1923,8 @@
         "serial_order": 143,
         "req_points": 20,
         "prereq_node_ids": [
-          102470,
-          102451
+          102451,
+          102470
         ],
         "entries": [
           {
@@ -1932,7 +1933,7 @@
             "spell_id": 452198,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_presenceofmind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/610679.jpg",
             "desc": "When a spell consumes Clearcasting, its damage is increased by 20%."
           }
         ]
@@ -1957,7 +1958,7 @@
             "spell_id": 1244001,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_wispheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136115.jpg",
             "desc": "Arcane Salvo damage bonus increased by 2%.\r\n\r\n Arcane Salvo:\r\nIncreases the damage of your next Arcane Barrage by 3%."
           }
         ]
@@ -1981,7 +1982,7 @@
             "spell_id": 461248,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_maelstromweapon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237584.jpg",
             "desc": "Each wave of Arcane Missiles has a 50% chance to grant you 1 Arcane Charge.\r\n\r\nArcane Missiles damage increased by 20%."
           },
           {
@@ -1990,7 +1991,7 @@
             "spell_id": 461251,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_missilebarrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236221.jpg",
             "desc": "Each wave of Arcane Missiles will consume an Arcane Charge to increase its damage by 40%."
           }
         ]
@@ -2014,7 +2015,7 @@
             "spell_id": 1243542,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_offhand_pvealliance_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/305294.jpg",
             "desc": "The damage of Arcane Blast and Arcane Pulse are increased by 15%, but their mana costs are increased by 25%."
           }
         ]
@@ -2038,7 +2039,7 @@
             "spell_id": 1244329,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanereplication.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1041233.jpg",
             "desc": "Gaining Clearcasting has a 25% chance to cause your next Arcane Missiles to be Overpowered, causing it to deal 100% increased damage, generate maximum stacks of Arcane Salvo, and strike 3 additional targets at 50% effectiveness."
           }
         ]
@@ -2062,8 +2063,8 @@
             "spell_id": 1243435,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_evoker_powerswell.jpg",
-            "desc": "Casting Arcane Orb while you have Clearcasting causes you to fire 2 additional Arcane Orbs at 100% effectiveness.\r\n\r\nCasting Arcane Orb now consumes Clearcasting."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4630466.jpg",
+            "desc": "Casting Arcane Orb fires 2 additional Arcane Orbs at 50% effectiveness."
           }
         ]
       },
@@ -2086,7 +2087,7 @@
             "spell_id": 384858,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_arcaneorb_nightborne.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1391782.jpg",
             "desc": "Arcane Barrage has a 4% chance per stack of Arcane Salvo to launch an Arcane Orb in front of you at 100% effectiveness."
           }
         ]
@@ -2109,7 +2110,7 @@
             "max_ranks": "1",
             "choice_index": 0,
             "icon": "https://render.worldofwarcraft.com/us/icons/56/7514185.jpg",
-            "desc": "Arcane Barrage has a 1% chance per stack of Arcane Salvo consumed to replace your next Arcane Blast with Prismatic Bolt.\r\n\r\n Prismatic Bolt\r\nDevastates the target with overwhelming energy, dealing 16,111 Arcane damage to them and 10,184 Arcane damage to other nearby enemies. Damage reduced beyond 5 targets.\r\n\r\nGenerates 4 Arcane Charges."
+            "desc": "Arcane Barrage has a 1% chance per stack of Arcane Salvo consumed to replace your next Arcane Blast with Prismatic Bolt.\r\n\r\n Prismatic Bolt\r\nDevastates the target with overwhelming energy, dealing 16,401 Arcane damage to them and 10,449 Arcane damage to other nearby enemies. Damage reduced beyond 5 targets.\r\n\r\nGenerates 4 Arcane Charges."
           }
         ]
       }
@@ -2135,8 +2136,8 @@
               "spell_id": 1260272,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_powder_copper.jpg",
-              "desc": "When your Arcane Phoenix expires, it grants you Lesser Time Warp for 6 sec.\r\n\r\n Lesser Time Warp\r\nWarp the flow of time, increasing your haste by 15%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134382.jpg",
+              "desc": "Each time your Phoenix casts a spell, gain 1 stack of Mana Cascade.\r\n\r\nExceptional spells grant 1 additional stack."
             }
           ]
         },
@@ -2159,7 +2160,7 @@
               "spell_id": 451035,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ragnaros_heart.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/514018.jpg",
               "desc": "Arcane Blast damage increased by 30%.\r\n\r\nArcane Pulse damage increased by 20%."
             }
           ]
@@ -2183,7 +2184,7 @@
               "spell_id": 449382,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_inscription2_book3_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4549136.jpg",
               "desc": "When your Arcane Phoenix is summoned, it consumes all your Spellfire Spheres.\r\n\r\nEach Sphere consumed increases your spell damage during Arcane Surge by 1% and causes your Arcane Phoenix to cast an exceptional Arcane or Fire spell over its duration."
             }
           ]
@@ -2198,10 +2199,10 @@
           "serial_order": 63,
           "req_points": 0,
           "prereq_node_ids": [
-            109673,
             94643,
+            94648,
             94650,
-            94648
+            109673
           ],
           "entries": [
             {
@@ -2210,8 +2211,8 @@
               "spell_id": 449619,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_sunfurymage_spellfirespheres.jpg",
-              "desc": "During Arcane Surge, you gain twice as many stacks of Mana Cascade.\r\n\r\nWhen your Arcane Phoenix expires, it empowers you, granting Arcane Soul for 4.0 sec.\r\n\r\nArcane Soul:\r\nArcane Barrage grants Clearcasting and generates 4 Arcane Charges.\r\n\r\nEach cast of Arcane Barrage grants 5 stacks of Arcane Salvo and casting Arcane Barrage does not consume Arcane Salvo."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927654.jpg",
+              "desc": "When your Arcane Phoenix expires it empowers you, granting Arcane Soul for 4.0 sec.\r\n\r\nArcane Soul:\r\nArcane Barrage grants Clearcasting and generates 4 Arcane Charges.\r\n\r\nEach cast of Arcane Barrage grants 5 stacks of Arcane Salvo and casting Arcane Barrage does not consume Arcane Salvo."
             }
           ]
         },
@@ -2232,8 +2233,8 @@
               "spell_id": 448601,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_mage_spellfirespheresgeneration.jpg",
-              "desc": "Casting a damaging spell has a 12% chance to conjure a Spellfire Sphere.\r\n\r\nWhile you're out of combat, you will slowly conjure Spellfire Spheres over time.\r\n\r\n Spellfire Sphere\r\nIncreases your spell damage by 1.0%. Stacks up to 3 times."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6712960.jpg",
+              "desc": "Casting a damaging spell has a 6% chance to conjure a Spellfire Sphere.\r\n\r\nWhile you're out of combat, you will slowly conjure Spellfire Spheres over time.\r\n\r\n Spellfire Sphere\r\nIncreases your spell damage by 1.0%. Stacks up to 3 times."
             }
           ]
         },
@@ -2256,8 +2257,8 @@
               "spell_id": 449596,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_focusedpower.jpg",
-              "desc": "Spellfire Spheres can now stack up to 5 times."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135737.jpg",
+              "desc": "Your chance to generate a Spellfire Sphere is increased by 6%.\r\n\r\nSpellfire Spheres grant an additional 1% spell damage."
             }
           ]
         },
@@ -2280,8 +2281,8 @@
               "spell_id": 449330,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_robe_raidmage_i_01.jpg",
-              "desc": "The bonuses provided by your Barrier spells persist an additional 8 sec after your Barrier is removed."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/464778.jpg",
+              "desc": "The bonuses provided by your Barrier spells persist at 100% effectiveness for an additional 8 sec after your Barrier is removed."
             },
             {
               "entry_id": "135598",
@@ -2289,8 +2290,8 @@
               "spell_id": 1255166,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_borrowedtime.jpg",
-              "desc": "The cooldown of Alter Time is reduced by 10 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237538.jpg",
+              "desc": "Alter Time's cooldown is reduced by 10 sec."
             }
           ]
         },
@@ -2313,8 +2314,8 @@
               "spell_id": 449412,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_masterofelements.jpg",
-              "desc": "When you cast Arcane Surge, its duration is extended by 0.4 sec for each Spellfire Sphere you have, up to 2.0 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135820.jpg",
+              "desc": "When you cast Arcane Surge, its duration is extended by 0.8 sec for each Spellfire Sphere you have, up to 2.4 sec."
             },
             {
               "entry_id": "123867",
@@ -2322,7 +2323,7 @@
               "spell_id": 449349,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowandflame.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136196.jpg",
               "desc": "Arcane Barrage deals 5% increased damage to enemies affected by your Touch of the Magi."
             }
           ]
@@ -2346,7 +2347,7 @@
               "spell_id": 449627,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_handoflight.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1360761.jpg",
               "desc": "Your Arcane Phoenix has picked up a few tricks, and will Spellsteal when it is summoned and when it expires."
             },
             {
@@ -2355,8 +2356,8 @@
               "spell_id": 1246030,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/6bf_explosive_shard.jpg",
-              "desc": "After casting Arcane Surge, your next Blink will cause a Blast Wave at your previous location, dealing 215 Fire damage, knocking enemies back 8 yds, and slowing them by 70% for 6 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1044088.jpg",
+              "desc": "After casting Arcane Surge, your next Blink will cause a Blast Wave at your previous location, dealing 227 Fire damage, knocking enemies back 8 yds, and slowing them by 70% for 6 sec."
             }
           ]
         },
@@ -2379,7 +2380,7 @@
               "spell_id": 448658,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_phoenixegg.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/652130.jpg",
               "desc": "When you cast Arcane Surge, summon an Arcane Phoenix to aid you in battle.\r\n\r\n  Arcane Phoenix\r\nYour Arcane Phoenix aids you for the duration of your Arcane Surge, casting random Arcane and Fire spells."
             }
           ]
@@ -2403,8 +2404,8 @@
               "spell_id": 449293,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_manarecharge.jpg",
-              "desc": "Casting Arcane Blast or Arcane Barrage grants you 0.5% Haste for 10 sec. Stacks up to 10 times. Multiple instances may overlap."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135859.jpg",
+              "desc": "Casting Arcane Blast, Arcane Pulse, Arcane Barrage, or Prismatic Bolt grants you 0.5% Haste for 6 sec. Multiple applications may overlap."
             }
           ]
         },
@@ -2427,7 +2428,7 @@
               "spell_id": 1260616,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/shaman_talent_elementalblast.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/651244.jpg",
               "desc": "Arcane Salvo can stack 5 additional times.\r\n\r\nMeteorite damage increased by 15%."
             }
           ]
@@ -2451,7 +2452,7 @@
               "spell_id": 1260673,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_meteorstorm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135821.jpg",
               "desc": "Each wave of Arcane Missiles has a 10% chance to summon a Meteorite.\r\n\r\nWhen a Meteorite lands, you have a 5% chance to gain Clearcasting."
             }
           ]
@@ -2475,8 +2476,8 @@
               "spell_id": 449394,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_burningsoul.jpg",
-              "desc": "Arcane Barrage summons 1 Meteorite for every 6 Arcane Salvo stacks consumed.\r\n\r\n Meteorite\r\nCalls down a meteorite which lands at the target location after 3 sec, dealing 403 Fire damage to all enemies hit, reduced beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/429590.jpg",
+              "desc": "Arcane Barrage summons 1 Meteorite for every 5 Arcane Salvo stacks consumed.\r\n\r\n Meteorite\r\nCalls down a meteorite which lands at the target location after 3 sec, dealing 431 Fire damage to all enemies hit, reduced beyond 8 targets."
             }
           ]
         }
@@ -2492,10 +2493,10 @@
           "serial_order": 71,
           "req_points": 0,
           "prereq_node_ids": [
-            109667,
-            94658,
+            94655,
             94657,
-            94655
+            94658,
+            109667
           ],
           "entries": [
             {
@@ -2504,8 +2505,8 @@
               "spell_id": 443783,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_burstofcold.jpg",
-              "desc": "Casting Arcane Surge generates 8 Arcane Splinters.\r\n\r\nDuring Arcane Surge, your chance to conjure an additional Arcane Splinter is increased to 100%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1387352.jpg",
+              "desc": "Casting Arcane Surge conjures 8 Arcane Splinters.\r\n\r\nDuring Arcane Surge, your chance to conjure an additional Arcane Splinter is increased to 100%."
             }
           ]
         },
@@ -2528,8 +2529,8 @@
               "spell_id": 444986,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/70_inscription_vantus_rune_azure.jpg",
-              "desc": "Direct damage from Arcane Splinters reduces the cooldown of Arcane Orb by 0.25 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1589500.jpg",
+              "desc": "Direct damage from Arcane Splinters reduces the cooldown of Arcane Orb by 0.30 sec."
             }
           ]
         },
@@ -2552,7 +2553,7 @@
               "spell_id": 444483,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_iceshards.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/429385.jpg",
               "desc": "40% of the direct damage dealt by an Arcane Splinter is also dealt to nearby enemies. Damage reduced beyond 5 targets."
             }
           ]
@@ -2576,7 +2577,7 @@
               "spell_id": 470021,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchanting_815_drustwand.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2439451.jpg",
               "desc": "Arcane Blast and Arcane Pulse damage increased by 15%.\r\n\r\nCasting Touch of the Magi conjures 4 Arcane Splinters."
             }
           ]
@@ -2600,7 +2601,7 @@
               "spell_id": 444968,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane03.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135730.jpg",
               "desc": "Arcane Surge damage increased by 30%.\r\n\r\nYour chance to gain Clearcasting is increased by 3%."
             }
           ]
@@ -2624,7 +2625,7 @@
               "spell_id": 444752,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_icyfeet.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5152258.jpg",
               "desc": "You have 40% increased movement speed during Alter Time."
             },
             {
@@ -2633,7 +2634,7 @@
               "spell_id": 444756,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_bg_tophealer_av.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236376.jpg",
               "desc": "While in combat, Blink summons a Mirror Image at your previous location."
             }
           ]
@@ -2657,8 +2658,8 @@
               "spell_id": 444827,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
-              "desc": "Your Prismatic Barrier can absorb up to 25% more damage based on your missing Health.\r\n\r\nMax effectiveness when under 25% health."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
+              "desc": "Your Prismatic Barrier can absorb up to 25% more damage based on your missing health.\r\n\r\nMax effectiveness when under 25% health."
             },
             {
               "entry_id": "123417",
@@ -2666,8 +2667,8 @@
               "spell_id": 444784,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_prismaticcloak.jpg",
-              "desc": "Your Mirror Image summons 1 extra clone."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135752.jpg",
+              "desc": "Casting Mirror Image summons 1 extra copy of you."
             }
           ]
         },
@@ -2690,8 +2691,8 @@
               "spell_id": 444256,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/item_azereansphere.jpg",
-              "desc": "Enemies damaged by your Arcane Orb conjure 2 Arcane Splinters, up to 4.\r\n\r\nArcane Orb damage is increased by 10%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/348536.jpg",
+              "desc": "Enemies damaged by your Arcane Orb conjure 2 Arcane Splinters, up to 4.\r\n\r\nArcane Orb damage is increased by 50%."
             }
           ]
         },
@@ -2714,7 +2715,7 @@
               "spell_id": 1280165,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanepotency.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135732.jpg",
               "desc": "Conjuring one or more Arcane Splinters has a 10% chance to conjure a burst of 8 Arcane Splinters."
             }
           ]
@@ -2738,7 +2739,7 @@
               "spell_id": 444719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
               "desc": "Casting Arcane Barrage conjures an Arcane Splinter for every 5 Arcane Salvo stacks consumed."
             }
           ]
@@ -2760,8 +2761,8 @@
               "spell_id": 443739,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_arcanevaults.jpg",
-              "desc": "Casting Arcane Blast or Arcane Pulse conjures an Arcane Splinter.\r\n\r\nArcane Splinter:\r\nConjure raw Arcane magic into a sharp projectile that deals 213 Arcane damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4578411.jpg",
+              "desc": "Casting Arcane Blast or Arcane Pulse conjures an Arcane Splinter.\r\n\r\nArcane Splinter:\r\nConjure raw Arcane magic into a sharp projectile that deals 225 Arcane damage."
             }
           ]
         },
@@ -2784,8 +2785,8 @@
               "spell_id": 1261082,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_orb_blue.jpg",
-              "desc": "Casting Arcane Barrage while at 20 or more Arcane Salvo stacks refunds 5 Arcane Salvo stacks.\r\n\r\nArcane Barrage damage increased by 15%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1769010.jpg",
+              "desc": "Casting Arcane Barrage while at 20 or more Arcane Salvo stacks refunds 3 Arcane Salvo stacks.\r\n\r\nArcane Barrage damage increased by 15%."
             }
           ]
         },
@@ -2808,8 +2809,8 @@
               "spell_id": 1261080,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_focusingcrystal.jpg",
-              "desc": "Direct damage from Arcane Splinters have a 25% chance to grant 1 stack Arcane Salvo.\r\n\r\n Arcane Salvo\r\nIncreases the damage of your next Arcane Barrage by 3%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1033908.jpg",
+              "desc": "Direct damage from Arcane Splinters has a 25% chance to grant 1 stack Arcane Salvo.\r\n\r\n Arcane Salvo\r\nIncreases the damage of your next Arcane Barrage by 3%."
             }
           ]
         },
@@ -2832,7 +2833,7 @@
               "spell_id": 1261106,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_summonwaterelemental_2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135862.jpg",
               "desc": "Your Arcane Familiar has a 50% chance to conjure a Splinter alongside its Arcane Assault."
             },
             {
@@ -2841,7 +2842,7 @@
               "spell_id": 444675,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_freeze.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1698698.jpg",
               "desc": "Gaining Clearcasting conjures 2 Arcane Splinters."
             }
           ]

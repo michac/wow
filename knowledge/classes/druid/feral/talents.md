@@ -1,22 +1,17 @@
 ---
-title: Druid Feral — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Druid Feral — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Druid Feral — talents (12.1.7)
 
-# Druid Feral — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -30,34 +25,34 @@ confidence: high
 | Starfire | 197628 | 1 | ACTIVE | 2,9 | — | — |
 | Starfire | 197628 | 1 | ACTIVE | 2,9 | — | — |
 | Grievous Wounds | 474526 | 1 | PASSIVE | 3,2 | — | 82199 |
-| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82220,82199 |
+| Swipe | 213764 | 1 | ACTIVE | 3,4 | — | 82199,82220 |
 | Ursoc's Spirit | 449182 | 1 | PASSIVE | 3,6 | — | 82217,82220 |
 | Wild Growth | 48438 | 1 | ACTIVE | 3,8 | — | 82217 |
 | Starsurge | 197626 | 1 | ACTIVE | 3,10 | — | 91044 |
 | Rip | 1079 | 1 | ACTIVE | 4,3 | — | 82199 |
-| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82223,82220 |
+| Verdant Heart | 301768 | 1 | PASSIVE | 4,5 | — | 82219,82220,82223 |
 | Remove Corruption | 2782 | 1 | ACTIVE | 4,7 | — | 82217,82219 |
 | Moonkin Form | 24858 | 1 | ACTIVE | 4,9 | — | 91044 |
 | Moonkin Form | 197625 | 1 | ACTIVE | 4,9 | — | — |
 | Maim | 22570 | 1 | ACTIVE | 5,2 | — | 82222 |
-| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82222,82223,82218 |
+| Killer Instinct | 108299 | 2 | PASSIVE | 5,4 | — | 82218,82222,82223 |
 | Ironfur | 192081 | 1 | ACTIVE | 5,5 | — | 82218 |
-| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82219,82218,82241 |
+| Improved Barkskin | 327993 | 1 | PASSIVE | 5,6 | — | 82218,82219,82241 |
 | Hibernate | 2637 | 1 | ACTIVE | 5,7 | — | 82241 |
-| Nurturing Instinct | 33873 | 2 | PASSIVE | 5,8 | — | 91047,82205,82208,82241 |
+| Nurturing Instinct | 33873 | 2 | PASSIVE | 5,8 | — | 82205,82208,82241,91047 |
 | Sunfire | 93402 | 1 | ACTIVE | 5,10 | — | 82208 |
 | Primal Fury | 159286 | 1 | PASSIVE | 6,3 | 8 | 82225 |
 | Thick Hide | 16931 | 1 | PASSIVE | 6,5 | 8 | 82225,104085 |
 | Skull Bash | 106839 | 1 | ACTIVE | 6,6 | 8 | 104085 |
-| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82214,104085,82211 |
+| Natural Recovery | 377796 | 1 | PASSIVE | 6,7 | 8 | 82211,82214,104085 |
 | Astral Influence | 197524 | 1 | PASSIVE | 6,9 | 8 | 82214 |
 | Wild Charge / Tiger Dash | 102401 / 252216 | 1/1 | CHOICE | 7,4 | 8 | 82225,82228 |
 | Soothe / Cyclone | 2908 / 33786 | 1/1 | CHOICE | 7,6 | 8 | 82206,82228 |
-| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82214,82206 |
+| Aessina's Renewal | 474678 | 1 | PASSIVE | 7,8 | 8 | 82206,82214 |
 | Starlight Conduit | 451211 | 1 | PASSIVE | 7,10 | 8 | 82210,93714 |
 | Feline Swiftness | 131768 | 1 | PASSIVE | 8,3 | 8 | 82198 |
 | Well-Honed Instincts | 377847 | 1 | PASSIVE | 8,4 | 8 | 82198 |
-| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82228,82198 |
+| Matted Fur | 385786 | 2 | PASSIVE | 8,5 | 8 | 82198,82228 |
 | Stampeding Roar | 106898 | 1 | ACTIVE | 8,6 | 8 | 82229 |
 | Lingering Healing | 231040 | 1 | PASSIVE | 8,7 | 8 | 82206,82232 |
 | Typhoon | 132469 | 1 | ACTIVE | 8,8 | 8 | 82232 |
@@ -93,9 +88,9 @@ confidence: high
 | Double-Clawed Rake | 391700 | 1 | PASSIVE | 4,22 | — | 82120 |
 | Sabertooth | 202031 | 1 | PASSIVE | 5,19 | — | 82098,82122,82123 |
 | Tireless Energy | 383352 | 2 | PASSIVE | 5,20 | — | 82122 |
-| Pouncing Strikes | 390772 | 1 | PASSIVE | 5,21 | — | 82086,82122,82120 |
+| Pouncing Strikes | 390772 | 1 | PASSIVE | 5,21 | — | 82086,82120,82122 |
 | Taste for Blood | 384665 | 1 | PASSIVE | 6,18 | 8 | 82102 |
-| Survival Instincts | 61336 | 1 | ACTIVE | 6,20 | 8 | 82119,82102 |
+| Survival Instincts | 61336 | 1 | ACTIVE | 6,20 | 8 | 82102,82119 |
 | Dreadful Bleeding | 391045 | 1 | PASSIVE | 6,22 | 8 | 82119 |
 | Sudden Ambush | 384667 | 1 | PASSIVE | 7,17 | 8 | 82104 |
 | Moment of Clarity | 236068 | 1 | PASSIVE | 7,18 | 8 | 82104 |
@@ -105,14 +100,14 @@ confidence: high
 | Panther's Guile | 1280316 | 1 | PASSIVE | 7,22 | 8 | 82118 |
 | Infected Wounds | 48484 | 1 | PASSIVE | 7,23 | 8 | 82118 |
 | Raging Fury / Tiger's Tenacity | 391078 / 391872 | 1/1 | CHOICE | 8,17 | 8 | 82106,92641 |
-| Wild Slashes | 390864 | 1 | PASSIVE | 8,19 | 8 | 82099,82106,82101 |
+| Wild Slashes | 390864 | 1 | PASSIVE | 8,19 | 8 | 82099,82101,82106 |
 | Berserk: Heart of the Lion | 391174 | 1 | PASSIVE | 8,20 | 8 | 82101 |
 | Blood Spattered | 1244532 | 1 | PASSIVE | 8,21 | 8 | 82101,82103,82117 |
-| Soul of the Forest | 158476 | 1 | PASSIVE | 8,23 | 8 | 82117,82088 |
-| Carnivorous Instinct | 390902 | 2 | PASSIVE | 9,18 | 20 | 82107,82106,82105 |
+| Soul of the Forest | 158476 | 1 | PASSIVE | 8,23 | 8 | 82088,82117 |
+| Carnivorous Instinct | 390902 | 2 | PASSIVE | 9,18 | 20 | 82105,82106,82107 |
 | Frantic Momentum | 391875 | 2 | PASSIVE | 9,20 | 20 | 82100 |
-| Saber Jaws | 421432 | 2 | PASSIVE | 9,22 | 20 | 82091,82117,82090 |
-| Apex Predator's Craving | 391881 | 1 | PASSIVE | 10,17 | 20 | 82110,82110,82107 |
+| Saber Jaws | 421432 | 2 | PASSIVE | 9,22 | 20 | 82090,82091,82117 |
+| Apex Predator's Craving | 391881 | 1 | PASSIVE | 10,17 | 20 | 82107,82110,82110 |
 | Feral Frenzy | 274837 | 1 | ACTIVE | 10,19 | 20 | 82110,82115 |
 | Incarnation: Avatar of Ashamane / Convoke the Spirits | 102543 / 391528 | 1/1 | CHOICE | 10,20 | 20 | 82115 |
 | Lacerating Claws | 1244632 | 1 | PASSIVE | 10,21 | 20 | 82094,82115 |
@@ -141,7 +136,7 @@ confidence: high
 | Aggravate Wounds | 441829 | 1 | PASSIVE | 11,2 | — | 94619 |
 | Strike for the Heart / Tear Down the Mighty | 441845 / 441846 | 1/1 | CHOICE | 11,3 | — | 94615 |
 | Twin Claw | 1271635 | 1 | PASSIVE | 11,4 | — | 109723 |
-| Claw Rampage | 441835 | 1 | PASSIVE | 12,2 | — | 94614,94616,94612,109721 |
+| Claw Rampage | 441835 | 1 | PASSIVE | 12,2 | — | 94612,94614,94616,109721 |
 
 ## Hero: Wildstalker
 
@@ -160,4 +155,4 @@ confidence: high
 | Patient Custodian | 1270592 | 1 | PASSIVE | 5,25 | — | 94622 |
 | Twin Sprouts / Implant | 440117 / 440118 | 1/1 | CHOICE | 5,26 | — | 94625 |
 | Rampancy | 1270586 | 1 | PASSIVE | 5,27 | — | 109716 |
-| Vigorous Creepers | 440119 | 1 | PASSIVE | 6,26 | — | 94630,94628,94631,109715 |
+| Vigorous Creepers | 440119 | 1 | PASSIVE | 6,26 | — | 94628,94630,94631,109715 |

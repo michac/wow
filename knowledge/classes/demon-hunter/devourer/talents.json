@@ -4,8 +4,9 @@
   "spec": "devourer",
   "spec_id": 1480,
   "tree_id": 854,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 227,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 198793,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_vengefulretreat.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554169.jpg",
             "desc": "Remove all snares and vault away. Nearby enemies take 5 Physical damage."
           }
         ]
@@ -66,8 +67,8 @@
             "spell_id": 1245412,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_voidblade.jpg",
-            "desc": "Unleash your glaives and charge to your target, dealing 853 Cosmic damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554171.jpg",
+            "desc": "Unleash your glaives and charge to your target, dealing 951 Cosmic damage."
           }
         ]
       },
@@ -88,7 +89,7 @@
             "spell_id": 207684,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418287.jpg",
             "desc": "Place a Sigil of Misery at the target location that activates after 2 sec.\r\n\r\nCauses all enemies affected by the sigil to cower in fear, disorienting them for 15 sec."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 320635,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_vengefulretreat2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1348401.jpg",
             "desc": "Vengeful Retreat reduces the movement speed of all nearby enemies by 70% for 3 sec."
           }
         ]
@@ -137,7 +138,7 @@
             "spell_id": 320770,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_improveddisciplines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132346.jpg",
             "desc": "Increases maximum Fury by 20."
           }
         ]
@@ -162,7 +163,7 @@
             "spell_id": 389824,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460700.jpg",
             "desc": "The healing of Shattered Souls is increased by 10%."
           }
         ]
@@ -186,7 +187,7 @@
             "spell_id": 320418,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418287.jpg",
             "desc": "Reduces the cooldown of Sigil of Misery by 30 sec."
           }
         ]
@@ -201,8 +202,8 @@
         "serial_order": 15,
         "req_points": 0,
         "prereq_node_ids": [
-          90941,
-          90930
+          90930,
+          90941
         ],
         "entries": [
           {
@@ -211,7 +212,7 @@
             "spell_id": 320386,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_throwglaive.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305159.jpg",
             "desc": "Throw Glaive ricochets to 1 additional target."
           }
         ]
@@ -236,7 +237,7 @@
             "spell_id": 217832,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_imprison.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380368.jpg",
             "desc": "Imprisons a demon, beast, or humanoid, incapacitating them for 1 min. Damage may cancel the effect. Limit 1."
           }
         ]
@@ -251,8 +252,8 @@
         "serial_order": 29,
         "req_points": 0,
         "prereq_node_ids": [
-          90950,
-          90945
+          90945,
+          90950
         ],
         "entries": [
           {
@@ -261,7 +262,7 @@
             "spell_id": 213010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_incinerate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135818.jpg",
             "desc": "You heal for 3% of all Fire damage you deal."
           }
         ]
@@ -285,8 +286,8 @@
             "spell_id": 1234195,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_voidnova.jpg",
-            "desc": "Unleash an eruption of void energy, dealing 104 Cosmic damage and stunning your target and all nearby enemies for 2 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554172.jpg",
+            "desc": "Unleash an eruption of void energy, dealing 102 Cosmic damage and stunning your target and all nearby enemies for 2 sec."
           }
         ]
       },
@@ -310,7 +311,7 @@
             "spell_id": 320361,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_consumemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305153.jpg",
             "desc": "Increases the range of Disrupt to 10 yds."
           }
         ]
@@ -325,8 +326,8 @@
         "serial_order": 84,
         "req_points": 0,
         "prereq_node_ids": [
-          91007,
-          90948
+          90948,
+          91007
         ],
         "entries": [
           {
@@ -335,7 +336,7 @@
             "spell_id": 278326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
             "desc": "Consume 1 beneficial Magic effect removing it from the target."
           }
         ]
@@ -359,7 +360,7 @@
             "spell_id": 391409,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_artifactaldrochi_d_01dual.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1309100.jpg",
             "desc": "Increases your chance to parry by 3%."
           }
         ]
@@ -383,7 +384,7 @@
             "spell_id": 1266296,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossfellord_felspike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1118739.jpg",
             "desc": "The primary target of Chaos Nova is stunned for an additional 2 sec."
           }
         ]
@@ -408,7 +409,7 @@
             "spell_id": 389763,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_demonhunter_a_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1278164.jpg",
             "desc": "Throw Glaive has 2 charges and snares all enemies hit by 50% for 6 sec."
           },
           {
@@ -417,7 +418,7 @@
             "spell_id": 429211,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_battledungeon_c_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1970139.jpg",
             "desc": "Throw Glaive has 2 charges and 10 yard increased range."
           }
         ]
@@ -441,7 +442,7 @@
             "spell_id": 183782,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_consumemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305153.jpg",
             "desc": "Disrupt generates 30 Fury on a successful interrupt."
           }
         ]
@@ -456,8 +457,8 @@
         "serial_order": 137,
         "req_points": 8,
         "prereq_node_ids": [
-          91006,
-          90938
+          90938,
+          91006
         ],
         "entries": [
           {
@@ -466,7 +467,7 @@
             "spell_id": 320416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_felrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1247261.jpg",
             "desc": "Shift gains an additional charge."
           }
         ]
@@ -490,7 +491,7 @@
             "spell_id": 320313,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
             "desc": "Consume Magic generates 20 Fury when a beneficial Magic effect is successfully removed from the target."
           }
         ]
@@ -515,7 +516,7 @@
             "spell_id": 207347,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felimmolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135802.jpg",
             "desc": "Increases the critical strike chance of Immolation Aura by 6%."
           }
         ]
@@ -539,7 +540,7 @@
             "spell_id": 428607,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_108.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135289.jpg",
             "desc": "When you parry an attack or have one of your attacks parried, restore 2% of max health and 10 Fury. \r\n\r\nThis effect may only occur once every 5 sec."
           }
         ]
@@ -564,7 +565,7 @@
             "spell_id": 320654,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_infernalstrike2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344651.jpg",
             "desc": "Mastery increases your movement speed."
           }
         ]
@@ -579,9 +580,9 @@
         "serial_order": 19,
         "req_points": 8,
         "prereq_node_ids": [
+          90937,
           90994,
-          95150,
-          90937
+          95150
         ],
         "entries": [
           {
@@ -590,7 +591,7 @@
             "spell_id": 204909,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1354410.jpg",
             "desc": "Leech increased by 6%.\r\n\r\nGain an additional 6% leech while Metamorphosis is active."
           }
         ]
@@ -614,7 +615,7 @@
             "spell_id": 389846,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_boots_cloth_35v4.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/446089.jpg",
             "desc": "Fel Rush increases your movement speed by 10% for 8 sec."
           }
         ]
@@ -639,7 +640,7 @@
             "spell_id": 320331,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_immolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344649.jpg",
             "desc": "Immolation Aura increases your armor by 20% and causes melee attackers to suffer 4 Fire damage."
           }
         ]
@@ -663,7 +664,7 @@
             "spell_id": 1266316,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fel_elementaldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/841219.jpg",
             "desc": "Immolation Aura removes 1 Disease effect."
           },
           {
@@ -672,7 +673,7 @@
             "spell_id": 1266496,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Immolation Aura removes 1 Curse effect."
           }
         ]
@@ -697,7 +698,7 @@
             "spell_id": 389849,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_inquisitoreye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387707.jpg",
             "desc": "Spectral Sight has 5 sec reduced cooldown and no longer reduces movement speed."
           }
         ]
@@ -722,7 +723,7 @@
             "spell_id": 389696,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
             "desc": "Reduces magic damage taken by 3%."
           }
         ]
@@ -737,9 +738,9 @@
         "serial_order": 152,
         "req_points": 8,
         "prereq_node_ids": [
-          91004,
           90936,
-          90939
+          90939,
+          91004
         ],
         "entries": [
           {
@@ -748,7 +749,7 @@
             "spell_id": 1223171,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonform.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237558.jpg",
             "desc": "The cast range of Voidblade, Consume Magic, and Disrupt are increased by 20 yds."
           }
         ]
@@ -763,9 +764,9 @@
         "serial_order": 78,
         "req_points": 8,
         "prereq_node_ids": [
+          90927,
           90947,
-          91004,
-          90927
+          91004
         ],
         "entries": [
           {
@@ -774,7 +775,7 @@
             "spell_id": 389695,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_spectank.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1247265.jpg",
             "desc": "Increases maximum health by 3%."
           }
         ]
@@ -798,7 +799,7 @@
             "spell_id": 393822,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_demonicpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236293.jpg",
             "desc": "Increases your mastery by 2.6%."
           }
         ]
@@ -813,8 +814,8 @@
         "serial_order": 139,
         "req_points": 23,
         "prereq_node_ids": [
-          107346,
-          90935
+          90935,
+          107346
         ],
         "entries": [
           {
@@ -823,7 +824,7 @@
             "spell_id": 1266326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_shadowfurytga.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607865.jpg",
             "desc": "Attacks and abilities that generate Fury deal 3% increased damage."
           }
         ]
@@ -848,7 +849,7 @@
             "spell_id": 1266328,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_npc_d_02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1303275.jpg",
             "desc": "Attacks and abilities that spend Fury deal 3% increased damage."
           }
         ]
@@ -872,7 +873,7 @@
             "spell_id": 1266497,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_demonictrample.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380365.jpg",
             "desc": "Shift grants you a rapidly decaying shield equal to 6% of your maximum health."
           }
         ]
@@ -897,7 +898,7 @@
             "spell_id": 391397,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_archaeology_70_crystallineeyeofundravius.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1379226.jpg",
             "desc": "The cooldown of Fel Rush is reduced by 1.0 sec."
           }
         ]
@@ -921,7 +922,7 @@
             "spell_id": 1266500,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightflamebreath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425954.jpg",
             "desc": "Fully channeling Void Ray increases the damage of its final tick by 300%."
           }
         ]
@@ -936,8 +937,8 @@
         "serial_order": 80,
         "req_points": 23,
         "prereq_node_ids": [
-          95152,
-          90929
+          90929,
+          95152
         ],
         "entries": [
           {
@@ -946,7 +947,7 @@
             "spell_id": 196718,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_darkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305154.jpg",
             "desc": "Summons darkness around you in an 8 yd radius, granting friendly targets a 15% chance to avoid all damage from an attack. Lasts 8 sec.\r\n\r\nChance to avoid damage increased by 100% when not in a raid."
           }
         ]
@@ -970,7 +971,7 @@
             "spell_id": 1266329,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicservitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1032478.jpg",
             "desc": "Interrupting a spell with Disrupt decreases your magic damage taken by 15% for 12 sec."
           }
         ]
@@ -994,7 +995,7 @@
             "spell_id": 1266330,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460857.jpg",
             "desc": "Any time you would generate one or more Soul Fragments, you have a 2% chance to generate an additional Soul Fragment."
           }
         ]
@@ -1018,7 +1019,7 @@
             "spell_id": 1266493,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_glide.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305157.jpg",
             "desc": "Glide speed increased by 10%."
           }
         ]
@@ -1042,7 +1043,7 @@
             "spell_id": 389781,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightimmolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425957.jpg",
             "desc": "Increases the duration of Darkness by 3 sec."
           },
           {
@@ -1051,7 +1052,7 @@
             "spell_id": 389783,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_spell_warlock_demonsoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/895888.jpg",
             "desc": "Reduces the cooldown of Darkness by 120 sec."
           }
         ]
@@ -1075,7 +1076,7 @@
             "spell_id": 1266307,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_summondemonictyrant.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2065628.jpg",
             "desc": "Blur gains 1 additional charge."
           }
         ]
@@ -1099,8 +1100,8 @@
             "spell_id": 473728,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidray.jpg",
-            "desc": "Requires 100 Fury\r\nUnleash a beam of concentrated void energy, dealing 75 Cosmic damage and consuming 5 Fury every 0.1 sec.\r\n\r\nEffect ends after 2.7 sec or upon reaching 0 Fury."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554220.jpg",
+            "desc": "Requires 100 Fury\r\nUnleash a beam of concentrated void energy, dealing 76 Cosmic damage and consuming 5 Fury every 0.1 sec.\r\n\r\nEffect ends after 2.7 sec or upon reaching 0 Fury."
           }
         ]
       },
@@ -1123,7 +1124,7 @@
             "spell_id": 1241937,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidpurge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554219.jpg",
             "desc": "Light your soul aflame, healing yourself for 24% of your maximum health, generating 30 Fury and shattering 3 Soul Fragments over 5 sec."
           }
         ]
@@ -1147,7 +1148,7 @@
             "spell_id": 1215617,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_consume.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554200.jpg",
             "desc": "Consume damage increased by 15%.\r\n\r\nConsume generates a Soul Fragment."
           }
         ]
@@ -1171,7 +1172,7 @@
             "spell_id": 1246555,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidpurge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554219.jpg",
             "desc": "The cooldown of Soul Immolation is reduced by 30 sec and it gains 1 additional charge."
           },
           {
@@ -1180,8 +1181,8 @@
             "spell_id": 1246556,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightimmolation.jpg",
-            "desc": "Soul Immolation heals for an additional 4% of your health over its duration and its cooldown is reset upon killing an enemy that yields experience or honor."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425957.jpg",
+            "desc": "Soul Immolation heals for an additional 6% of your health over its duration and its cooldown is reset upon killing an enemy that yields experience or honor."
           }
         ]
       },
@@ -1205,7 +1206,7 @@
             "spell_id": 471306,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_ability_demonhunter_metamorphasisvoid.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7135881.jpg",
             "desc": "Collecting 50 Soul Fragments grants access to Void Metamorphosis.\r\n\r\n Void Metamorphosis\r\nRequires 50 Soul Fragments\r\n\r\nYou ascend to a higher state of being, substantially empowering your abilities.\r\n\r\nWhile in Void Metamorphosis, your Consume and Reap are enhanced and your Fury will slowly drain. Additionally, Void Ray reduces your Fury drain, deals increased damage, and no longer consumes Fury."
           }
         ]
@@ -1229,7 +1230,7 @@
             "spell_id": 1237270,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_firstofsouls.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554205.jpg",
             "desc": "Soul Fragments grant 1% increased damage for 6 sec. Multiple applications may overlap."
           }
         ]
@@ -1253,7 +1254,7 @@
             "spell_id": 1246558,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidreaper.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554221.jpg",
             "desc": "Reap now generates 10 Fury."
           },
           {
@@ -1262,7 +1263,7 @@
             "spell_id": 1246562,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_voidblade.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554171.jpg",
             "desc": "Voidblade damage increased by 100% and Voidblade now generates 20 Fury."
           }
         ]
@@ -1286,8 +1287,8 @@
             "spell_id": 1221167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_collapsingstar.jpg",
-            "desc": "While in Void Metamorphosis, every 30 Soul Fragments harvested grants access to Collapsing Star.\r\n\r\n Collapsing Star\r\nChannel an immense amount of void energy into a single, cataclysmic blast, dealing 2,139 Cosmic damage to your target and 1,604 Cosmic damage to all nearby enemies. Damage reduced beyond 8 targets.\r\n\r\nWhile casting Collapsing Star, your Fury drain is significantly reduced."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554199.jpg",
+            "desc": "While in Void Metamorphosis, every 30 Soul Fragments harvested grants access to Collapsing Star.\r\n\r\n Collapsing Star\r\nChannel an immense amount of void energy into a single, cataclysmic blast, dealing 4,866 Cosmic damage to your target and 2,405 Cosmic damage to all nearby enemies. Damage reduced beyond 8 targets.\r\n\r\nWhile casting Collapsing Star, your Fury drain is significantly reduced."
           }
         ]
       },
@@ -1310,7 +1311,7 @@
             "spell_id": 1238488,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_momentofcraving.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554208.jpg",
             "desc": "After fully channeling Void Ray, the cooldown of Reap is reset and your next Reap will collect up to 6 additional Soul Fragments."
           }
         ]
@@ -1334,8 +1335,32 @@
             "spell_id": 1272847,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_reversemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380372.jpg",
             "desc": "Your critical strike chance is increased by 2%."
+          }
+        ]
+      },
+      {
+        "node_id": 109503,
+        "type": "ACTIVE",
+        "row": 6,
+        "col": 16,
+        "x": 11100,
+        "y": 3900,
+        "serial_order": 189,
+        "req_points": 8,
+        "prereq_node_ids": [
+          108726
+        ],
+        "entries": [
+          {
+            "entry_id": "135736",
+            "talent": "The Hunt",
+            "spell_id": 1246167,
+            "max_ranks": "1",
+            "choice_index": 0,
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554167.jpg",
+            "desc": "Charge to your target, striking them for 2,514 Cosmic damage, rooting them in place for 1.5 sec and inflicting 1,628 Cosmic damage over 6 sec to up to 5 enemies in your path."
           }
         ]
       },
@@ -1349,8 +1374,8 @@
         "serial_order": 160,
         "req_points": 8,
         "prereq_node_ids": [
-          108726,
-          107339
+          107339,
+          108726
         ],
         "entries": [
           {
@@ -1359,33 +1384,57 @@
             "spell_id": 1261684,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_voidprism.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7137586.jpg",
             "desc": "While in combat, generate 1 Soul Fragment every 12 sec.\r\n\r\nWhile out of combat, you will slowly build towards your Void Metamorphosis, up to 25 Soul Fragments."
           }
         ]
       },
       {
-        "node_id": 107999,
+        "node_id": 110172,
         "type": "PASSIVE",
         "row": 6,
         "col": 19,
         "x": 12900,
         "y": 3900,
-        "serial_order": 159,
+        "serial_order": 221,
         "req_points": 8,
         "prereq_node_ids": [
-          107770,
-          107339
+          107339,
+          107770
         ],
         "entries": [
           {
-            "entry_id": "133370",
-            "talent": "Waste Not",
-            "spell_id": 1223918,
+            "entry_id": "136697",
+            "talent": "Star Fragments",
+            "spell_id": 1240204,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_wastenot.jpg",
-            "desc": "Damage from Void Ray has a 200% increased chance to generate a Soul Fragment."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554216.jpg",
+            "desc": "Collapsing Star now generates 3 Soul Fragments."
+          }
+        ]
+      },
+      {
+        "node_id": 107345,
+        "type": "PASSIVE",
+        "row": 6,
+        "col": 20,
+        "x": 13500,
+        "y": 3900,
+        "serial_order": 151,
+        "req_points": 8,
+        "prereq_node_ids": [
+          107770
+        ],
+        "entries": [
+          {
+            "entry_id": "132287",
+            "talent": "Eradicate",
+            "spell_id": 1226033,
+            "max_ranks": "1",
+            "choice_index": 0,
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554203.jpg",
+            "desc": "Fully channeling Void Ray upgrades your Reap to Eradicate.\r\n\r\n Eradicate\r\nSlam your Scythe to the ground, dealing 2,285 Cosmic damage to your primary target and 1,897 to all other enemies within a 25 yd cone in front of you. Damage reduced beyond 5 targets.\r\n\r\nEradicate gathers up to 4 nearby souls."
           }
         ]
       },
@@ -1408,7 +1457,7 @@
             "spell_id": 1238739,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_sunder.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554217.jpg",
             "desc": "Each Soul Fragment gathered by Reap increases its damage by 8%."
           }
         ]
@@ -1432,7 +1481,7 @@
             "spell_id": 1272832,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_11_0_misc_candlekobold_color3.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6012046.jpg",
             "desc": "Soul Immolation generates an additional 12 Fury over its duration."
           }
         ]
@@ -1448,7 +1497,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           107775,
-          108122
+          108122,
+          109503
         ],
         "entries": [
           {
@@ -1457,7 +1507,7 @@
             "spell_id": 1244295,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_shatteredsouls.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305158.jpg",
             "desc": "The duration of Feast of Souls is increased by 1 sec.\r\n\r\n Feast of Souls\r\nSoul Fragments grant 1% increased damage for 6 sec. Multiple applications may overlap."
           }
         ]
@@ -1481,7 +1531,7 @@
             "spell_id": 1239537,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_voidscythe_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7126991.jpg",
             "desc": "Reap gains an additional charge."
           }
         ]
@@ -1496,8 +1546,8 @@
         "serial_order": 158,
         "req_points": 8,
         "prereq_node_ids": [
-          107999,
-          108122
+          108122,
+          110172
         ],
         "entries": [
           {
@@ -1506,7 +1556,7 @@
             "spell_id": 1272842,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_reap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554210.jpg",
             "desc": "Reap's cooldown is reduced by your Haste."
           }
         ]
@@ -1521,7 +1571,7 @@
         "serial_order": 164,
         "req_points": 8,
         "prereq_node_ids": [
-          107999
+          110172
         ],
         "entries": [
           {
@@ -1530,7 +1580,7 @@
             "spell_id": 1272817,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_feast.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554204.jpg",
             "desc": "Consume deals 10% increased damage and its cast time is reduced by 0.25 sec."
           }
         ]
@@ -1546,7 +1596,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           107342,
-          107999
+          107345,
+          110172
         ],
         "entries": [
           {
@@ -1555,32 +1606,32 @@
             "spell_id": 1242768,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
             "desc": "Your chance to shatter a Soul Fragment from enemies you damage is increased by 2%."
           }
         ]
       },
       {
-        "node_id": 110174,
+        "node_id": 107999,
         "type": "PASSIVE",
         "row": 7,
         "col": 21,
         "x": 14100,
         "y": 4500,
-        "serial_order": 223,
+        "serial_order": 159,
         "req_points": 8,
         "prereq_node_ids": [
           107342
         ],
         "entries": [
           {
-            "entry_id": "136699",
-            "talent": "Voidpurge",
-            "spell_id": 1244220,
+            "entry_id": "133370",
+            "talent": "Waste Not",
+            "spell_id": 1223918,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidray.jpg",
-            "desc": "Void Ray's cooldown during Void Metamorphosis is reduced by 2.0 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554223.jpg",
+            "desc": "Damage from Void Ray has a 200% increased chance to generate a Soul Fragment."
           }
         ]
       },
@@ -1594,8 +1645,8 @@
         "serial_order": 162,
         "req_points": 8,
         "prereq_node_ids": [
-          108627,
           107338,
+          108627,
           110009
         ],
         "entries": [
@@ -1605,7 +1656,7 @@
             "spell_id": 1239519,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_reapersslice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554211.jpg",
             "desc": "After dealing damage with The Hunt or Voidblade, Voidblade is replaced with Hungering Slash for 6 sec.\r\n\r\n Hungering Slash\r\nViolently slash your scythe around you, dealing 940 Cosmic damage to nearby enemies and generating 10 Fury. Shatters up to 2 Soul Fragments from nearby enemies. Damage reduced beyond 8 targets.\r\n\r\nHungering Slash grants a temporary charge of Vengeful Retreat and causes your next Vengeful Retreat within 6 sec to deal an additional 570 Cosmic damage."
           }
         ]
@@ -1631,7 +1682,7 @@
             "spell_id": 1242956,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_soulimmolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554215.jpg",
             "desc": "Your Mastery is increased by 2%."
           }
         ]
@@ -1646,9 +1697,9 @@
         "serial_order": 156,
         "req_points": 8,
         "prereq_node_ids": [
+          107999,
           108144,
-          108628,
-          110174
+          108628
         ],
         "entries": [
           {
@@ -1657,32 +1708,8 @@
             "spell_id": 1240203,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_beam.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4913233.jpg",
             "desc": "Void Ray deals 80% more damage when damaging 3 targets."
-          }
-        ]
-      },
-      {
-        "node_id": 110171,
-        "type": "PASSIVE",
-        "row": 9,
-        "col": 15,
-        "x": 10500,
-        "y": 5700,
-        "serial_order": 220,
-        "req_points": 20,
-        "prereq_node_ids": [
-          108136
-        ],
-        "entries": [
-          {
-            "entry_id": "136696",
-            "talent": "Soulforged Blades",
-            "spell_id": 1272432,
-            "max_ranks": "1",
-            "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_deathknight_frostscythe.jpg",
-            "desc": "Hungering Slash and Voidblade's critical strike chance is increased by 15%."
           }
         ]
       },
@@ -1690,8 +1717,8 @@
         "node_id": 110170,
         "type": "PASSIVE",
         "row": 9,
-        "col": 16,
-        "x": 11100,
+        "col": 15,
+        "x": 10500,
         "y": 5700,
         "serial_order": 219,
         "req_points": 20,
@@ -1705,7 +1732,7 @@
             "spell_id": 1272770,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_scythethrow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554212.jpg",
             "desc": "Voidblade damage increased by 25%.\r\n\r\nHungering Slash deals 50% increased damage to its primary target."
           }
         ]
@@ -1730,7 +1757,7 @@
             "spell_id": 1247538,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_predatorsthirst.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554209.jpg",
             "desc": "Void Ray and Hungering Slash damage increased by 10%."
           }
         ]
@@ -1755,32 +1782,8 @@
             "spell_id": 1244222,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_empoweredreap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554202.jpg",
             "desc": "Reap and Consume damage increased by 10%."
-          }
-        ]
-      },
-      {
-        "node_id": 110169,
-        "type": "PASSIVE",
-        "row": 9,
-        "col": 20,
-        "x": 13500,
-        "y": 5700,
-        "serial_order": 218,
-        "req_points": 20,
-        "prereq_node_ids": [
-          107774
-        ],
-        "entries": [
-          {
-            "entry_id": "136694",
-            "talent": "Voidglare Boon",
-            "spell_id": 1240202,
-            "max_ranks": "1",
-            "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nulllotus_cosmicvoid.jpg",
-            "desc": "After fully channeling Void Ray, gain 10 Fury."
           }
         ]
       },
@@ -1803,7 +1806,7 @@
             "spell_id": 1244237,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_debuff.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4914666.jpg",
             "desc": "When Void Metamorphosis expires, for each unused Soul you harvested, gain 5 Fury and increase your damage by 0.50% for 12 sec."
           }
         ]
@@ -1818,7 +1821,7 @@
         "serial_order": 222,
         "req_points": 20,
         "prereq_node_ids": [
-          110171,
+          110165,
           110170
         ],
         "entries": [
@@ -1828,32 +1831,32 @@
             "spell_id": 1272422,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidstep.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554222.jpg",
             "desc": "Collapsing Star reduces the cooldown of Voidblade by 10 sec.\r\n\r\nVoidblade and The Hunt briefly reduce your Fury drain while in Void Metamorphosis."
           }
         ]
       },
       {
-        "node_id": 110167,
+        "node_id": 110171,
         "type": "PASSIVE",
         "row": 10,
         "col": 17,
         "x": 11700,
         "y": 6300,
-        "serial_order": 216,
+        "serial_order": 220,
         "req_points": 20,
         "prereq_node_ids": [
           110165
         ],
         "entries": [
           {
-            "entry_id": "136692",
-            "talent": "Devourer's Bite",
-            "spell_id": 1240201,
+            "entry_id": "136696",
+            "talent": "Soulforged Blades",
+            "spell_id": 1272432,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_devourerbite.jpg",
-            "desc": "Damage from Voidblade and the Hunt increases the damage your target takes from you by 12% for 10 sec. Multiple applications may overlap."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439190.jpg",
+            "desc": "Hungering Slash and Voidblade's critical strike chance is increased by 18%."
           }
         ]
       },
@@ -1867,8 +1870,8 @@
         "serial_order": 147,
         "req_points": 20,
         "prereq_node_ids": [
-          110165,
-          108143
+          108143,
+          110165
         ],
         "entries": [
           {
@@ -1877,8 +1880,8 @@
             "spell_id": 1227707,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_impendingapocalypse.jpg",
-            "desc": "Each Collapsing Star you cast increases the damage of your next Collapsing Star by 30%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554207.jpg",
+            "desc": "Each Collapsing Star you cast increases the damage of your next Collapsing Star by 20%."
           }
         ]
       },
@@ -1901,57 +1904,57 @@
             "spell_id": 1242495,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulbombdebuffsmall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1778229.jpg",
             "desc": "Your damaging critical strikes deal 240% damage instead of the usual 200%."
           }
         ]
       },
       {
-        "node_id": 110172,
+        "node_id": 110169,
         "type": "PASSIVE",
         "row": 10,
         "col": 20,
         "x": 13500,
         "y": 6300,
-        "serial_order": 221,
+        "serial_order": 218,
         "req_points": 20,
         "prereq_node_ids": [
-          110168,
-          110169
+          108143,
+          110168
         ],
         "entries": [
           {
-            "entry_id": "136697",
-            "talent": "Star Fragments",
-            "spell_id": 1240204,
+            "entry_id": "136694",
+            "talent": "Voidglare Boon",
+            "spell_id": 1240202,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_starfragments.jpg",
-            "desc": "Collapsing Star now generates 3 Soul Fragments."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5976933.jpg",
+            "desc": "After fully channeling Void Ray, gain 10 Fury."
           }
         ]
       },
       {
-        "node_id": 109503,
-        "type": "ACTIVE",
+        "node_id": 110167,
+        "type": "PASSIVE",
         "row": 11,
         "col": 16,
         "x": 11100,
         "y": 6900,
-        "serial_order": 189,
+        "serial_order": 216,
         "req_points": 20,
         "prereq_node_ids": [
           110173
         ],
         "entries": [
           {
-            "entry_id": "135736",
-            "talent": "The Hunt",
-            "spell_id": 1246167,
+            "entry_id": "136692",
+            "talent": "Devourer's Bite",
+            "spell_id": 1240201,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_thehunt.jpg",
-            "desc": "Charge to your target, striking them for 2,285 Cosmic damage, rooting them in place for 1.5 sec and inflicting 1,628 Cosmic damage over 6 sec to up to 5 enemies in your path."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554201.jpg",
+            "desc": "Damage from Voidblade and the Hunt increases the damage your target takes from you by 12% for 10 sec. Multiple applications may overlap."
           }
         ]
       },
@@ -1974,7 +1977,7 @@
             "spell_id": 1242492,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_buff.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4913234.jpg",
             "desc": "Every soul consumed in Void Metamorphosis grants 0.25% haste, up to 25%."
           },
           {
@@ -1983,32 +1986,32 @@
             "spell_id": 1247534,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossgorefiend_gorefiendscorruption.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1120184.jpg",
             "desc": "Void Metamorphosis requires 15 less souls.\r\n\r\nYour Fury drains 25% faster while in Void Metamorphosis."
           }
         ]
       },
       {
-        "node_id": 107345,
+        "node_id": 110174,
         "type": "PASSIVE",
         "row": 11,
         "col": 20,
         "x": 13500,
         "y": 6900,
-        "serial_order": 151,
+        "serial_order": 223,
         "req_points": 20,
         "prereq_node_ids": [
-          110172
+          110169
         ],
         "entries": [
           {
-            "entry_id": "132287",
-            "talent": "Eradicate",
-            "spell_id": 1226033,
+            "entry_id": "136699",
+            "talent": "Voidpurge",
+            "spell_id": 1244220,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_eradicate.jpg",
-            "desc": "Fully channeling Void Ray upgrades your Reap to Eradicate.\r\n\r\n Eradicate\r\nSlam your Scythe to the ground, dealing 2,558 Cosmic damage to your primary target and 2,558 to all other enemies within a 25 yd cone in front of you. Damage reduced beyond 5 targets.\r\n\r\nEradicate gathers up to 4 nearby souls."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554220.jpg",
+            "desc": "Void Ray's cooldown during Void Metamorphosis is reduced by 2.5 sec."
           }
         ]
       },
@@ -2029,7 +2032,7 @@
             "spell_id": 1242486,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_demonhunter_midnight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514177.jpg",
             "desc": "Collapsing Star always critically strikes."
           }
         ]
@@ -2049,8 +2052,8 @@
           "prereq_node_ids": [
             109443,
             109444,
-            109446,
-            109445
+            109445,
+            109446
           ],
           "entries": [
             {
@@ -2059,7 +2062,7 @@
               "spell_id": 1256353,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raiddimensius_brokenworld.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7127719.jpg",
               "desc": "The third Voidfall meteor strike called down in sequence is larger, has 50% increased area, deals 50% increased damage, and generates 1 Soul Fragment."
             }
           ]
@@ -2083,8 +2086,8 @@
               "spell_id": 1253817,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_babyvoidwalker_blue.jpg",
-              "desc": "Collapsing Star and Voidfall meteors deal 35% increased damage when striking a single target.\r\n\r\nEach additional target reduces this bonus by 5%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6992623.jpg",
+              "desc": "Collapsing Star and Voidfall meteors deal 30% increased damage when striking a single target.\r\n\r\nEach additional target reduces this bonus by 5%."
             }
           ]
         },
@@ -2107,8 +2110,8 @@
               "spell_id": 1256307,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_nova.jpg",
-              "desc": "Your first Collapsing Star after casting Void Metamorphosis causes a Cosmic meteor shower to assault the area, dealing 2,307 Cosmic damage over 6 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914669.jpg",
+              "desc": "Your first Collapsing Star after casting Void Metamorphosis causes a Cosmic meteor shower to assault the area, dealing 2,285 Cosmic damage over 6 sec."
             }
           ]
         },
@@ -2131,7 +2134,7 @@
               "spell_id": 1253805,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_worlddroplevelingoptionalreagent_relics_hourglass_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4632795.jpg",
               "desc": "Passive bonuses granted by each stack of Voidfall persist for 8 sec after being consumed."
             }
           ]
@@ -2155,7 +2158,7 @@
               "spell_id": 1253391,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanereplication.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041233.jpg",
               "desc": "While at 3 stacks of Voidfall, Reap consumes all 3 to rapidly call down that many meteor strikes."
             }
           ]
@@ -2179,7 +2182,7 @@
               "spell_id": 1256295,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nullstone_cosmicvoid.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5976939.jpg",
               "desc": "Gain 3 stacks of Voidfall and reset the cooldown of Reap upon activating Void Metamorphosis."
             }
           ]
@@ -2203,7 +2206,7 @@
               "spell_id": 1253399,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcaneacceleration.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041230.jpg",
               "desc": "Each stack of Voidfall grants 3% increased movement speed."
             },
             {
@@ -2212,7 +2215,7 @@
               "spell_id": 1253402,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_arcane_buff.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6891021.jpg",
               "desc": "Shift has 1 additional charge."
             }
           ]
@@ -2234,7 +2237,7 @@
               "spell_id": 1253304,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidfall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7554218.jpg",
               "desc": "Consume has a 35% chance to grant 1 stack of Voidfall.\r\n\r\nUpon reaching 3 stacks of Voidfall, Reap consumes a stack to reach into the Void and call down a meteor strike at your target's location, dealing 674 Cosmic damage to all enemies within 8 yards. Damage reduced beyond 8 targets."
             }
           ]
@@ -2258,7 +2261,7 @@
               "spell_id": 1253676,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowflame_buff.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914674.jpg",
               "desc": "Activating Void Ray out of combat or within 5 sec of entering combat calls down 3 Voidfall Meteors over its duration."
             },
             {
@@ -2267,7 +2270,7 @@
               "spell_id": 1279247,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_orb.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914670.jpg",
               "desc": "Voidfall Meteor damage increased by 15%."
             }
           ]
@@ -2291,7 +2294,7 @@
               "spell_id": 1253415,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_voidscythe_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7126991.jpg",
               "desc": "Consume generates 2 additional Fury and deals 15% increased damage."
             }
           ]
@@ -2315,7 +2318,7 @@
               "spell_id": 1256245,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_blur.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1305150.jpg",
               "desc": "Each stack of Voidfall grants 2% reduced damage taken."
             }
           ]
@@ -2339,7 +2342,7 @@
               "spell_id": 1253769,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_netherportal.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2065615.jpg",
               "desc": "Enemies struck by a Voidfall Meteor take an additional 25% damage over 8 sec."
             }
           ]
@@ -2363,7 +2366,7 @@
               "spell_id": 1253668,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_darkarchangel.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1445237.jpg",
               "desc": "Each stack of Voidfall grants 2% Haste."
             }
           ]
@@ -2387,7 +2390,7 @@
               "spell_id": 1253377,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanefortification.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041231.jpg",
               "desc": "Void Ray damage increased by 15%.\r\n\r\nFully channeling Void Ray generates 1 stack of Voidfall."
             }
           ]
@@ -2413,8 +2416,8 @@
               "spell_id": 452414,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_demonicpower.jpg",
-              "desc": "Intellect increased by 15% while not in demon form."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236293.jpg",
+              "desc": "Intellect increased by 10% while not in demon form."
             }
           ]
         },
@@ -2437,7 +2440,7 @@
               "spell_id": 1272364,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt_leather_raiddemonhunter_r_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1531487.jpg",
               "desc": "Cosmic damage increased by 2%.\r\n\r\nEffect is doubled while in demon form."
             }
           ]
@@ -2461,7 +2464,7 @@
               "spell_id": 452410,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felimmolation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135802.jpg",
               "desc": "The effects of your demon form persist outside of it in a weakened state, increasing Mastery: Monster Within's effectiveness by 20%."
             }
           ]
@@ -2485,7 +2488,7 @@
               "spell_id": 452412,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_theatreofpain_kultharok.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3601553.jpg",
               "desc": "Void Ray applies Student of Suffering to you, increasing Mastery by 10.6% and granting 5 Fury every 2 sec, for 6 sec."
             },
             {
@@ -2494,7 +2497,7 @@
               "spell_id": 452413,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamering.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135799.jpg",
               "desc": "Hungering Slash has 2 yd increased radius and 50% increased critical strike damage bonus."
             }
           ]
@@ -2518,7 +2521,7 @@
               "spell_id": 1272405,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_burningembersgreen.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/840194.jpg",
               "desc": "Soul Immolation has a 25% chance to reignite after it expires, reapplying its effect."
             }
           ]
@@ -2542,7 +2545,7 @@
               "spell_id": 452411,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv__felbarrage.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2032602.jpg",
               "desc": "Maximum Fury increased by 20."
             }
           ]
@@ -2566,7 +2569,7 @@
               "spell_id": 1272453,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nature_nova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7501339.jpg",
               "desc": "Entering demon form causes your next Voidsurge to repeat after a short delay."
             }
           ]
@@ -2590,7 +2593,7 @@
               "spell_id": 452408,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_artifactazgalor_d_02dual.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1273721.jpg",
               "desc": "Your blades burn with Cosmic energy, causing your Voidblade, Hungering Slash, and Throw Glaive to deal an additional 35% damage as Cosmic damage.\r\n\r\nReap damage increased by 20%."
             }
           ]
@@ -2612,8 +2615,8 @@
               "spell_id": 452402,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_demonsurge.jpg",
-              "desc": "Void Metamorphosis now also greatly empowers Voidblade and Hungering Slash.\r\n\r\nWhile demon form is active, the first cast of each empowered ability induces a Voidsurge, causing you to explode with Void energy, dealing 2,359 Cosmic damage to nearby enemies. Deals reduced damage beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7554161.jpg",
+              "desc": "Void Metamorphosis now also greatly empowers Voidblade and Hungering Slash.\r\n\r\nWhile demon form is active, the first cast of each empowered ability induces a Voidsurge, causing you to explode with Void energy, dealing 2,377 Cosmic damage to nearby enemies. Deals reduced damage beyond 8 targets."
             }
           ]
         },
@@ -2636,7 +2639,7 @@
               "spell_id": 452405,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_illidansgrasp.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1380367.jpg",
               "desc": "Voidsurge deals 50% increased damage when it strikes a single target.\r\n\r\nEach additional target reduces this bonus by 10%."
             }
           ]
@@ -2660,7 +2663,7 @@
               "spell_id": 452403,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felfirenova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135795.jpg",
               "desc": "Chaos Nova slows enemies by 60% and reduces attack and cast speed by 15% for 5 sec after its stun fades."
             },
             {
@@ -2669,7 +2672,7 @@
               "spell_id": 452404,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_felarakkoa_focusedblast.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1117885.jpg",
               "desc": "Movement speed increased by 1% per 10 Fury."
             }
           ]
@@ -2693,8 +2696,8 @@
               "spell_id": 452409,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demoniccirclesummon.jpg",
-              "desc": "Entering Void Metamorphosis resets the cooldown of Voidblade and The Hunt.\r\n\r\nThe Hunt deals 25% increased damage and resets the cooldown of Soul Immolation."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237559.jpg",
+              "desc": "Entering Void Metamorphosis resets the cooldown of Voidblade and Soul Immolation."
             }
           ]
         },
@@ -2708,10 +2711,10 @@
           "serial_order": 212,
           "req_points": 0,
           "prereq_node_ids": [
-            110110,
-            110109,
+            110104,
             110107,
-            110104
+            110109,
+            110110
           ],
           "entries": [
             {
@@ -2720,8 +2723,8 @@
               "spell_id": 452415,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicempowerment.jpg",
-              "desc": "Activating Void Metamorphosis greatly empowers The Hunt.\r\n\r\nVoidsurge damage is increased by 10% for each time it previously triggered while your demon form is active."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1378283.jpg",
+              "desc": "Void Metamorphosis greatly empowers The Hunt and casting Collapsing Star resets its cooldown.\r\n\r\nVoidsurge damage is increased by 10% for each time it previously triggered while your demon form is active."
             }
           ]
         },
@@ -2744,7 +2747,7 @@
               "spell_id": 452406,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_empowerwards.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1450142.jpg",
               "desc": "5% of all non-Fire damage taken is instead taken as Fire damage over 6 sec.\r\n\r\nFire damage taken reduced by 10%."
             },
             {
@@ -2753,7 +2756,7 @@
               "spell_id": 452407,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1354410.jpg",
               "desc": "Leech granted by Soul Rending increased by 2% and an additional 2% while Void Metamorphosis is active."
             }
           ]

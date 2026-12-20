@@ -1,22 +1,17 @@
 ---
-title: Rogue Outlaw — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Rogue Outlaw — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Rogue Outlaw — talents (12.1.7)
 
-# Rogue Outlaw — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -28,7 +23,7 @@ confidence: high
 | Blind | 2094 | 1 | ACTIVE | 2,4 | — | — |
 | Cloak of Shadows | 31224 | 1 | ACTIVE | 2,6 | — | — |
 | Toxic Stiletto | 1267182 | 1 | PASSIVE | 3,1 | — | 90740 |
-| Fleet Footed | 378813 | 1 | PASSIVE | 3,3 | — | 90740,90684 |
+| Fleet Footed | 378813 | 1 | PASSIVE | 3,3 | — | 90684,90740 |
 | Gouge / Airborne Irritant | 1776 / 200733 | 1/1 | CHOICE | 3,4 | — | 90684 |
 | Thrill Seeking | 394931 | 1 | PASSIVE | 3,5 | — | 90684,90697 |
 | Shadowrunner | 378807 | 1 | PASSIVE | 3,7 | — | 90697 |
@@ -41,22 +36,22 @@ confidence: high
 | Quick Fingers | 1267210 | 1 | PASSIVE | 5,5 | — | 90686 |
 | Improved Sprint | 231691 | 1 | PASSIVE | 5,7 | — | 90686 |
 | Superior Mixture | 423701 | 1 | PASSIVE | 6,1 | 8 | 90637 |
-| Evasion | 5277 | 1 | ACTIVE | 6,2 | 8 | 90745,90637 |
+| Evasion | 5277 | 1 | ACTIVE | 6,2 | 8 | 90637,90745 |
 | Iron Stomach | 193546 | 1 | PASSIVE | 6,3 | 8 | 90745 |
 | Virulent Poisons | 381543 | 1 | PASSIVE | 6,4 | 8 | 90745,90746,110323 |
 | Stillshroud | 423662 | 1 | PASSIVE | 6,5 | 8 | 90746 |
-| Graceful Guile | 423647 | 1 | PASSIVE | 6,6 | 8 | 90746,90687 |
+| Graceful Guile | 423647 | 1 | PASSIVE | 6,6 | 8 | 90687,90746 |
 | Featherfoot | 423683 | 1 | PASSIVE | 6,7 | 8 | 90687 |
 | Numbing Poison / Atrophic Poison | 5761 / 381637 | 1/1 | CHOICE | 7,2 | 8 | 90762,94567 |
-| Deadly Precision | 381542 | 1 | PASSIVE | 7,3 | 8 | 90762,90744,90747 |
+| Deadly Precision | 381542 | 1 | PASSIVE | 7,3 | 8 | 90744,90747,90762 |
 | Sanguine Vial | 1293135 | 1 | PASSIVE | 7,4 | 8 | 90747 |
-| Deep Cuts | 1267216 | 1 | PASSIVE | 7,5 | 8 | 90754,90747,94563 |
+| Deep Cuts | 1267216 | 1 | PASSIVE | 7,5 | 8 | 90747,90754,94563 |
 | Unbreakable Stride | 400804 | 1 | PASSIVE | 7,6 | 8 | 90754,101714 |
 | Danger Sense | 1267220 | 1 | PASSIVE | 8,2 | 8 | 90743,90763 |
-| Swift Slasher | 381988 | 1 | PASSIVE | 8,4 | 8 | 110576,90743,94562 |
+| Swift Slasher | 381988 | 1 | PASSIVE | 8,4 | 8 | 90743,94562,110576 |
 | Improved Ambush / Tight Spender | 381620 / 381621 | 1/1 | CHOICE | 8,6 | 8 | 94561,94562 |
 | Leeching Poison | 280716 | 1 | PASSIVE | 9,2 | 23 | 90760 |
-| Lethality | 382238 | 2 | PASSIVE | 9,3 | 23 | 90760,90752 |
+| Lethality | 382238 | 2 | PASSIVE | 9,3 | 23 | 90752,90760 |
 | Recuperator | 378996 | 1 | PASSIVE | 9,4 | 23 | 90752 |
 | Alacrity | 193539 | 2 | PASSIVE | 9,5 | 23 | 90692,90752 |
 | Soothing Darkness | 393970 | 1 | PASSIVE | 9,6 | 23 | 90692 |
@@ -83,30 +78,30 @@ confidence: high
 | Precision Shot | 428377 | 1 | PASSIVE | 5,17 | — | 90645 |
 | Crescendo of Violence | 1259499 | 1 | PASSIVE | 5,19 | — | 90648 |
 | Deft Maneuvers | 381878 | 1 | PASSIVE | 5,20 | — | 90648 |
-| Devious Stratagem | 394321 | 1 | PASSIVE | 6,16 | 8 | 90755,90643 |
+| Devious Stratagem | 394321 | 1 | PASSIVE | 6,16 | 8 | 90643,90755 |
 | Fatal Flourish | 35551 | 1 | PASSIVE | 6,18 | 8 | 90659 |
-| Quick Draw | 196938 | 1 | PASSIVE | 6,20 | 8 | 90661,90647 |
+| Quick Draw | 196938 | 1 | PASSIVE | 6,20 | 8 | 90647,90661 |
 | Ruthlessness | 14161 | 1 | PASSIVE | 7,15 | 8 | 90679 |
 | Blade Rush | 271877 | 1 | ACTIVE | 7,16 | 8 | 90679 |
-| Loaded Dice | 256170 | 1 | PASSIVE | 7,17 | 8 | 90679,90662 |
-| Sleight of Hand | 381839 | 1 | PASSIVE | 7,19 | 8 | 90663,90662 |
+| Loaded Dice | 256170 | 1 | PASSIVE | 7,17 | 8 | 90662,90679 |
+| Sleight of Hand | 381839 | 1 | PASSIVE | 7,19 | 8 | 90662,90663 |
 | Improved Between the Eyes | 235484 | 1 | PASSIVE | 7,20 | 8 | 90663 |
 | Thief's Versatility / Flickering Steel | 381619 / 1259492 | 1/1 | CHOICE | 7,21 | 8 | 90663 |
 | Audacity | 381845 | 1 | PASSIVE | 8,14 | 8 | 90680 |
-| Heavy Hitter | 381885 | 2 | PASSIVE | 8,16 | 8 | 90680,90649,90656 |
+| Heavy Hitter | 381885 | 2 | PASSIVE | 8,16 | 8 | 90649,90656,90680 |
 | Improved Adrenaline Rush | 395422 | 1 | PASSIVE | 8,18 | 8 | 90662 |
-| Ace Up Your Sleeve | 381828 | 2 | PASSIVE | 8,20 | 8 | 90671,90651,90753 |
+| Ace Up Your Sleeve | 381828 | 2 | PASSIVE | 8,20 | 8 | 90651,90671,90753 |
 | Dancing Steel | 272026 | 1 | PASSIVE | 8,22 | 8 | 90671 |
-| Find an Opening | 1259457 | 1 | PASSIVE | 9,15 | 20 | 90680,90641,90678 |
-| Acrobatic Strikes | 455143 | 1 | PASSIVE | 9,17 | 20 | 90678,90654 |
+| Find an Opening | 1259457 | 1 | PASSIVE | 9,15 | 20 | 90641,90678,90680 |
+| Acrobatic Strikes | 455143 | 1 | PASSIVE | 9,17 | 20 | 90654,90678 |
 | Heightened Rush / Menacing Rush | 1259465 / 1256630 | 1/1 | CHOICE | 9,18 | 20 | 90654 |
-| Zero In | 1259485 | 1 | PASSIVE | 9,19 | 20 | 90668,90654 |
-| Grand Melee | 1259469 | 1 | PASSIVE | 9,21 | 20 | 90671,90669,90668 |
-| Summarily Dispatched | 381990 | 2 | PASSIVE | 10,16 | 20 | 90677,90664 |
-| Dragon-Bone Dice | 1259481 | 1 | PASSIVE | 10,18 | 20 | 90655,90670,90664 |
+| Zero In | 1259485 | 1 | PASSIVE | 9,19 | 20 | 90654,90668 |
+| Grand Melee | 1259469 | 1 | PASSIVE | 9,21 | 20 | 90668,90669,90671 |
+| Summarily Dispatched | 381990 | 2 | PASSIVE | 10,16 | 20 | 90664,90677 |
+| Dragon-Bone Dice | 1259481 | 1 | PASSIVE | 10,18 | 20 | 90655,90664,90670 |
 | Fan the Hammer | 381846 | 2 | PASSIVE | 10,20 | 20 | 90667,90670 |
 | Hidden Opportunity | 383281 | 1 | PASSIVE | 11,15 | 20 | 90676 |
-| Killing Spree | 51690 | 1 | ACTIVE | 11,17 | 20 | 90676,90653 |
+| Killing Spree | 51690 | 1 | ACTIVE | 11,17 | 20 | 90653,90676 |
 | Keep It Rolling | 381989 | 1 | ACTIVE | 11,18 | 20 | 90653 |
 | Fast Action | 1259480 | 1 | PASSIVE | 11,19 | 20 | 90653,90666 |
 | Preparation | 1277933 | 1 | ACTIVE | 11,21 | 20 | 90666 |

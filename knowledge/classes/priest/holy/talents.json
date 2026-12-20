@@ -4,8 +4,9 @@
   "spec": "holy",
   "spec_id": 257,
   "tree_id": 795,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 227,
   "granted_serials": [
@@ -45,8 +46,8 @@
             "spell_id": 393870,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_heal.jpg",
-            "desc": "Increases healing done by Flash Heal by 15%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135915.jpg",
+            "desc": "Increases healing done by Flash Heal and Shadow Mend by 15%."
           }
         ]
       },
@@ -67,7 +68,7 @@
             "spell_id": 121536,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicfeather.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642580.jpg",
             "desc": "Places a feather at the target location, granting the first ally to walk through it 40% increased movement speed for 5 sec. Only 3 feathers can be placed at one time."
           }
         ]
@@ -89,8 +90,8 @@
             "spell_id": 14914,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_searinglight.jpg",
-            "desc": "Consumes the enemy in Holy flames that cause 1,166 Holy damage and an additional 421 Holy damage over 7 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135972.jpg",
+            "desc": "Consumes the enemy in Holy flames that cause 1,187 Holy damage and an additional 421 Holy damage over 7 sec."
           }
         ]
       },
@@ -113,8 +114,8 @@
             "spell_id": 132157,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holynova.jpg",
-            "desc": "An explosion of holy light around you deals up to 152 Holy damage to enemies and up to 122 healing to allies within 12 yds, reduced if there are more than 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135922.jpg",
+            "desc": "An explosion of holy light around you deals up to 157 Holy damage to enemies and up to 122 healing to allies within 12 yds, reduced if there are more than 5 targets."
           }
         ]
       },
@@ -128,8 +129,8 @@
         "serial_order": 198,
         "req_points": 0,
         "prereq_node_ids": [
-          82717,
-          82703
+          82703,
+          82717
         ],
         "entries": [
           {
@@ -138,7 +139,7 @@
             "spell_id": 528,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136066.jpg",
             "desc": "Dispels Magic on the enemy target, removing 1 beneficial Magic effect."
           }
         ]
@@ -153,8 +154,8 @@
         "serial_order": 106,
         "req_points": 0,
         "prereq_node_ids": [
-          108730,
-          82703
+          82703,
+          108730
         ],
         "entries": [
           {
@@ -163,7 +164,7 @@
             "spell_id": 1250818,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_spiritualguidence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135977.jpg",
             "desc": "Increases your Intellect by 3%."
           }
         ]
@@ -187,7 +188,7 @@
             "spell_id": 8122,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychicscream.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136184.jpg",
             "desc": "Lets out a psychic scream, causing all enemies within 8 yards to flee, disorienting them for 8 sec. Damage may interrupt the effect."
           }
         ]
@@ -211,7 +212,7 @@
             "spell_id": 1246549,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_holyfire_nova.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5764907.jpg",
             "desc": "Increases the damage of Holy Nova by 400%, its healing by 500%, and its cooldown by 30 sec."
           }
         ]
@@ -226,8 +227,8 @@
         "serial_order": 136,
         "req_points": 0,
         "prereq_node_ids": [
-          109009,
-          82718
+          82718,
+          109009
         ],
         "entries": [
           {
@@ -236,7 +237,7 @@
             "spell_id": 73325,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/priest_spell_leapoffaith_a.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463835.jpg",
             "desc": "Pulls the spirit of a party or raid member, instantly moving them directly in front of you."
           }
         ]
@@ -260,7 +261,7 @@
             "spell_id": 390632,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135935.jpg",
             "desc": "Purify additionally removes all Disease effects."
           }
         ]
@@ -275,8 +276,8 @@
         "serial_order": 4,
         "req_points": 0,
         "prereq_node_ids": [
-          109009,
-          82672
+          82672,
+          109009
         ],
         "entries": [
           {
@@ -285,7 +286,7 @@
             "spell_id": 10060,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_powerinfusion.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135939.jpg",
             "desc": "Infuses the target with power for 15 sec, increasing haste by 20%.\r\n\r\nCan only be cast on players."
           }
         ]
@@ -310,7 +311,7 @@
             "spell_id": 1251030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindsooth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135933.jpg",
             "desc": "Increases the damage of Shadow Word: Pain by 10%."
           }
         ]
@@ -334,7 +335,7 @@
             "spell_id": 390919,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_fearofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163624.jpg",
             "desc": "Increases the amount of damage required to break your Psychic Scream by 25%."
           },
           {
@@ -343,7 +344,7 @@
             "spell_id": 55676,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychichorrors.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237568.jpg",
             "desc": "Psychic Scream causes enemies to tremble in place instead of fleeing in fear."
           }
         ]
@@ -368,8 +369,8 @@
             "spell_id": 109186,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight.jpg",
-            "desc": "Your healing spells and Smite have a 8% chance to make your next Flash Heal instant and cost 50% less mana. Stacks to 2."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135981.jpg",
+            "desc": "Your healing spells and Smite have a 8% chance to make your next Flash Heal or Shadow Mend instant and cost 50% less mana. Stacks to 2."
           }
         ]
       },
@@ -392,7 +393,7 @@
             "spell_id": 64129,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_symbolofhope.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135982.jpg",
             "desc": "Power Word: Shield and Leap of Faith increase your target's movement speed by 40% for 3 sec."
           }
         ]
@@ -408,8 +409,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           82556,
-          82715,
-          82705
+          82705,
+          82715
         ],
         "entries": [
           {
@@ -418,7 +419,7 @@
             "spell_id": 32375,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135739.jpg",
             "desc": "Dispels magic in a 15 yard radius, removing all harmful Magic from 5 friendly targets and 1 beneficial Magic effect from 5 enemy targets. Potent enough to remove Magic that is normally undispellable."
           }
         ]
@@ -442,7 +443,7 @@
             "spell_id": 373466,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamering_red.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2175503.jpg",
             "desc": "Power Infusion also grants you its effect at 100% value when used on an ally. \r\n\r\nIf no ally is targeted, it will grant its effect at 100% value to a nearby ally, preferring damage dealers."
           }
         ]
@@ -457,8 +458,8 @@
         "serial_order": 119,
         "req_points": 0,
         "prereq_node_ids": [
-          109006,
-          82556
+          82556,
+          109006
         ],
         "entries": [
           {
@@ -467,7 +468,7 @@
             "spell_id": 1250820,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_ashestoashes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135871.jpg",
             "desc": "Increases your Stamina by 6%."
           }
         ]
@@ -482,8 +483,8 @@
         "serial_order": 132,
         "req_points": 0,
         "prereq_node_ids": [
-          109006,
-          82701
+          82701,
+          109006
         ],
         "entries": [
           {
@@ -492,7 +493,7 @@
             "spell_id": 605,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_shadowworddominate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136206.jpg",
             "desc": "Controls a mind up to 1 level above yours for 30 sec. Does not work versus Demonic, Undead, or Mechanical beings. Shares diminishing returns with other disorienting effects."
           },
           {
@@ -501,7 +502,7 @@
             "spell_id": 205364,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidflay.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386549.jpg",
             "desc": "Controls a mind up to 1 level above yours for 30 sec while still controlling your own mind. Does not work versus Demonic, Mechanical, or Undead beings or players. This spell shares diminishing returns with other disorienting effects."
           }
         ]
@@ -525,7 +526,7 @@
             "spell_id": 196704,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_commandingshout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132339.jpg",
             "desc": "Reduces the cooldown of Psychic Scream by 10 sec."
           },
           {
@@ -534,7 +535,7 @@
             "spell_id": 1250691,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidtendrils.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537022.jpg",
             "desc": "Call shadowy tendrils to constrict enemies when Psychic Scream ends, rooting them in place for 4 sec."
           }
         ]
@@ -558,7 +559,7 @@
             "spell_id": 1249233,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_greaterheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135913.jpg",
             "desc": "Surge of Light occurs up to 50% more often based on your missing mana."
           }
         ]
@@ -582,7 +583,7 @@
             "spell_id": 390620,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_savinggrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1022949.jpg",
             "desc": "Reduces the cooldown of Leap of Faith by 30 sec."
           }
         ]
@@ -606,7 +607,7 @@
             "spell_id": 341167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_dispelmagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135894.jpg",
             "desc": "Reduces the mana cost of Purify and Mass Dispel by 50% and Dispel Magic by 10%."
           }
         ]
@@ -621,9 +622,9 @@
         "serial_order": 120,
         "req_points": 8,
         "prereq_node_ids": [
-          109890,
+          82687,
           108731,
-          82687
+          109890
         ],
         "entries": [
           {
@@ -632,7 +633,7 @@
             "spell_id": 1251077,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_innerlightandshadow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4226157.jpg",
             "desc": "Increases the damage and healing of your Holy and Shadow spells by 2%."
           }
         ]
@@ -657,7 +658,7 @@
             "spell_id": 1250835,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_darkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458226.jpg",
             "desc": "Increases your haste by 3%."
           }
         ]
@@ -681,7 +682,7 @@
             "spell_id": 1250806,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_mindmastery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135740.jpg",
             "desc": "Increases the duration of Mind Control and Dominate Mind against enemy creatures by 15 sec."
           }
         ]
@@ -706,7 +707,7 @@
             "spell_id": 9484,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_slow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136091.jpg",
             "desc": "Shackles an aberration or undead enemy for 50 sec, preventing all actions and movement. Damage will cancel the effect. Limit 1."
           }
         ]
@@ -731,8 +732,8 @@
             "spell_id": 390676,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_layonhands.jpg",
-            "desc": "Reduces your target's physical damage taken by 5% for 15 sec after a critical heal with Flash Heal or Penance."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135928.jpg",
+            "desc": "Reduces your target's physical damage taken by 5% for 15 sec after a critical heal with Flash Heal, Shadow Mend, or Penance."
           }
         ]
       },
@@ -746,9 +747,9 @@
         "serial_order": 112,
         "req_points": 8,
         "prereq_node_ids": [
+          82690,
           82699,
-          109019,
-          82690
+          109019
         ],
         "entries": [
           {
@@ -757,8 +758,8 @@
             "spell_id": 368275,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blindingheal.jpg",
-            "desc": "20% of Flash Heal healing on other targets also heals you."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135883.jpg",
+            "desc": "20% of Flash Heal or Shadow Mend healing on other targets also heals you."
           }
         ]
       },
@@ -772,8 +773,8 @@
         "serial_order": 134,
         "req_points": 8,
         "prereq_node_ids": [
-          109020,
-          82690
+          82690,
+          109020
         ],
         "entries": [
           {
@@ -782,8 +783,8 @@
             "spell_id": 32379,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg",
-            "desc": "A word of dark binding that inflicts 320 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to 5% of your maximum health.\r\n\r\nDamage increased by 150% to targets below 20% health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136149.jpg",
+            "desc": "A word of dark binding that inflicts 322 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to 5% of your maximum health.\r\n\r\nDamage increased by 150% to targets below 20% health."
           }
         ]
       },
@@ -797,9 +798,9 @@
         "serial_order": 208,
         "req_points": 8,
         "prereq_node_ids": [
-          109020,
+          82693,
           109005,
-          82693
+          109020
         ],
         "entries": [
           {
@@ -808,7 +809,7 @@
             "spell_id": 373218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_archaeology_80_zandalari_sanguinetotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2101983.jpg",
             "desc": "Increases your Leech by 2%."
           }
         ]
@@ -823,8 +824,8 @@
         "serial_order": 201,
         "req_points": 8,
         "prereq_node_ids": [
-          82696,
-          82678
+          82678,
+          82696
         ],
         "entries": [
           {
@@ -833,7 +834,7 @@
             "spell_id": 19236,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237550.jpg",
             "desc": "Increases maximum health by 25% for 10 sec, and instantly heals you for that amount."
           }
         ]
@@ -848,8 +849,8 @@
         "serial_order": 116,
         "req_points": 8,
         "prereq_node_ids": [
-          82712,
-          82678
+          82678,
+          82712
         ],
         "entries": [
           {
@@ -858,7 +859,7 @@
             "spell_id": 390972,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindtwisting.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237566.jpg",
             "desc": "After damaging or healing a target below 35% health, gain 5% increased damage and healing for 8 sec."
           }
         ]
@@ -882,7 +883,7 @@
             "spell_id": 373223,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_bloodthirst.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3163621.jpg",
             "desc": "Shadow Word: Death deals 50% less damage to you."
           }
         ]
@@ -907,7 +908,7 @@
             "spell_id": 586,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
             "desc": "Fade out, removing all your threat and reducing enemies' detection range against you for 10 sec."
           }
         ]
@@ -931,7 +932,7 @@
             "spell_id": 238100,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237550.jpg",
             "desc": "Reduces the cooldown of Desperate Prayer by 20 sec."
           }
         ]
@@ -956,8 +957,8 @@
             "spell_id": 193063,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_holyprotection.jpg",
-            "desc": "Casting Flash Heal on yourself reduces all damage you take by 10% for 10 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135923.jpg",
+            "desc": "Casting Flash Heal or Shadow Mend on yourself reduces all damage you take by 10% for 10 sec."
           }
         ]
       },
@@ -971,8 +972,8 @@
         "serial_order": 200,
         "req_points": 23,
         "prereq_node_ids": [
-          82711,
           82684,
+          82711,
           109015
         ],
         "entries": [
@@ -982,7 +983,7 @@
             "spell_id": 1251029,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_mindshear.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237565.jpg",
             "desc": "Increases the damage of Smite by 15%."
           }
         ]
@@ -1006,7 +1007,7 @@
             "spell_id": 1250378,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_spectralguise.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775463.jpg",
             "desc": "Fade creates an illusion of you for 4 sec, tricking enemies to attack it instead."
           }
         ]
@@ -1030,7 +1031,7 @@
             "spell_id": 390670,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_lesserinvisibilty.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135994.jpg",
             "desc": "Reduces the cooldown of Fade by 5 sec."
           }
         ]
@@ -1054,7 +1055,7 @@
             "spell_id": 373450,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_restoration.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135954.jpg",
             "desc": "Increases the maximum health gained from Desperate Prayer by 10%."
           }
         ]
@@ -1069,8 +1070,8 @@
         "serial_order": 124,
         "req_points": 23,
         "prereq_node_ids": [
-          82682,
-          82677
+          82677,
+          82682
         ],
         "entries": [
           {
@@ -1079,8 +1080,8 @@
             "spell_id": 373456,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_unrelentingassault.jpg",
-            "desc": "While above 75% health, the cast time of your Flash Heal, Prayer of Healing, and Smite are reduced by 5%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236317.jpg",
+            "desc": "While above 75% health, the cast time of your Flash Heal, Shadow Mend, and Smite are reduced by 5%."
           }
         ]
       },
@@ -1104,7 +1105,7 @@
             "spell_id": 390667,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_spellwarding.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135976.jpg",
             "desc": "Reduces all magic damage taken by 3%."
           }
         ]
@@ -1129,7 +1130,7 @@
             "spell_id": 108942,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_phantasm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/614257.jpg",
             "desc": "Activating Fade removes all snare effects."
           }
         ]
@@ -1154,7 +1155,7 @@
             "spell_id": 108945,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicbulwark.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/633042.jpg",
             "desc": "When an attack brings you below 30% health, you gain an absorption shield equal to 25% of your maximum health for 20 sec. Cannot occur more than once every 90 sec."
           }
         ]
@@ -1169,8 +1170,8 @@
         "serial_order": 110,
         "req_points": 23,
         "prereq_node_ids": [
-          109010,
-          82697
+          82697,
+          109010
         ],
         "entries": [
           {
@@ -1179,7 +1180,7 @@
             "spell_id": 415416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_spiritoftheredeemer.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1445240.jpg",
             "desc": "Increases the healing of your spells by 3%."
           },
           {
@@ -1188,7 +1189,7 @@
             "spell_id": 1249230,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_focusedwill.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458227.jpg",
             "desc": "Increases the damage of your spells by 3%."
           }
         ]
@@ -1203,8 +1204,8 @@
         "serial_order": 107,
         "req_points": 23,
         "prereq_node_ids": [
-          109010,
-          82674
+          82674,
+          109010
         ],
         "entries": [
           {
@@ -1213,7 +1214,7 @@
             "spell_id": 459559,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_chilltouch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136130.jpg",
             "desc": "Increases the range of most spells by 15%."
           }
         ]
@@ -1238,7 +1239,7 @@
             "spell_id": 373446,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_twistedfaith.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237570.jpg",
             "desc": "Fade reduces damage you take by 10%."
           }
         ]
@@ -1262,8 +1263,8 @@
             "spell_id": 2050,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_persuitofjustice.jpg",
-            "desc": "Perform a miracle, healing an ally for 6,948.\r\n\r\nCooldown reduced by 6 sec when you cast Flash Heal."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135937.jpg",
+            "desc": "Perform a miracle, healing an ally for 8,206.\r\n\r\nCooldown reduced by 6 sec when you cast Flash Heal."
           }
         ]
       },
@@ -1286,8 +1287,8 @@
             "spell_id": 34861,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineprovidence.jpg",
-            "desc": "Releases miraculous light at a target location, healing up to 5 allies within 10 yds for 1,878.\r\n\r\nCooldown reduced by 6 sec when you cast Prayer of Healing."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237541.jpg",
+            "desc": "Releases miraculous light at a target location, healing up to 5 allies within 10 yds for 2,266.\r\n\r\nCooldown reduced by 6 sec when you cast Prayer of Healing."
           }
         ]
       },
@@ -1310,7 +1311,7 @@
             "spell_id": 47788,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_guardianspirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237542.jpg",
             "desc": "Calls upon a guardian spirit to watch over the friendly target for 10 sec, increasing healing received by 60%. If the target would die, the Spirit sacrifices itself and restores the target to 40% health.\r\n\r\nCastable while stunned. Cannot save the target from massive damage."
           }
         ]
@@ -1334,8 +1335,8 @@
             "spell_id": 88625,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_chastise.jpg",
-            "desc": "Chastises the target for 1,449 Holy damage and incapacitates them for 4 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135886.jpg",
+            "desc": "Chastises the target for 1,493 Holy damage and incapacitates them for 4 sec."
           }
         ]
       },
@@ -1358,8 +1359,8 @@
             "spell_id": 596,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_prayerofhealing02.jpg",
-            "desc": "A powerful prayer that heals your target and 4 injured allies within 40 yards for 2,203."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135943.jpg",
+            "desc": "A powerful prayer that heals your target and 4 injured allies within 40 yards for 2,150."
           }
         ]
       },
@@ -1382,7 +1383,7 @@
             "spell_id": 391124,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_artifactheartofkure_d_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1295528.jpg",
             "desc": "After Spirit of Redemption expires, you will revive at up to 100% health, based on your healing done during Spirit of Redemption. After reviving, you cannot benefit from Spirit of Redemption for 10 min."
           },
           {
@@ -1391,7 +1392,7 @@
             "spell_id": 200209,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_pathofthedevout.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/612969.jpg",
             "desc": "When Guardian Spirit saves the target from death, it does not expire.\r\n\r\nWhen Guardian Spirit expires without saving the target from death, reduce its remaining cooldown to 60 seconds."
           }
         ]
@@ -1415,7 +1416,7 @@
             "spell_id": 200199,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_eyeforaneye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135904.jpg",
             "desc": "Holy Word: Chastise stuns the target for 4 sec and is not broken by damage."
           }
         ]
@@ -1439,7 +1440,7 @@
             "spell_id": 372616,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_empyrealblaze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667419.jpg",
             "desc": "Holy Word: Chastise causes your next 2 casts of Holy Fire to be instant, cost no mana, and incur no cooldown.\r\n\r\nRefreshing Holy Fire on a target now extends its duration by 7 sec."
           }
         ]
@@ -1463,7 +1464,7 @@
             "spell_id": 391209,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_prayerofhealing02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135943.jpg",
             "desc": "The primary target of Prayer of Healing is healed for 125% more."
           }
         ]
@@ -1488,8 +1489,8 @@
             "spell_id": 238136,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_holyfire_nova.jpg",
-            "desc": "When Holy Word: Serenity or Holy Word: Sanctify finish their cooldown, you emit a burst of light that heals up to 5 injured targets within 40 yards for 466."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5764907.jpg",
+            "desc": "When Holy Word: Serenity or Holy Word: Sanctify finish their cooldown, you emit a burst of light that heals up to 5 injured targets within 40 yards for 458."
           }
         ]
       },
@@ -1512,7 +1513,7 @@
             "spell_id": 196707,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchant_essencemagiclarge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132866.jpg",
             "desc": "Increases the duration of Spirit of Redemption by 50% and the range of its spells by 50%."
           }
         ]
@@ -1527,9 +1528,9 @@
         "serial_order": 61,
         "req_points": 0,
         "prereq_node_ids": [
-          82640,
+          82619,
           82636,
-          82619
+          82640
         ],
         "entries": [
           {
@@ -1538,7 +1539,7 @@
             "spell_id": 390994,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_heavanlyvoice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458228.jpg",
             "desc": "Prayer of Mending reduces the cooldown of Holy Word: Serenity by 4 sec.\r\n\r\nHoly Fire reduces the cooldown of Holy Word: Chastise by 4 sec."
           }
         ]
@@ -1562,7 +1563,7 @@
             "spell_id": 372307,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_paladin_sacredcleansing.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236261.jpg",
             "desc": "Increases the damage of Holy Fire by 30%.\r\n\r\nHoly Fire deals 75% of its initial damage to all nearby enemies within 12 yards of your target. Damage reduced beyond 5 targets."
           }
         ]
@@ -1577,8 +1578,8 @@
         "serial_order": 63,
         "req_points": 8,
         "prereq_node_ids": [
-          82632,
-          82630
+          82630,
+          82632
         ],
         "entries": [
           {
@@ -1587,7 +1588,7 @@
             "spell_id": 1250562,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_persecution.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237546.jpg",
             "desc": "Increases the critical strike chance of your Holy Word: Serenity and Holy Word: Sanctify by 10%."
           }
         ]
@@ -1611,7 +1612,7 @@
             "spell_id": 1248418,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_holyfire_wave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5764909.jpg",
             "desc": "Increases Cosmic Ripple healing by 15%."
           }
         ]
@@ -1626,9 +1627,9 @@
         "serial_order": 62,
         "req_points": 8,
         "prereq_node_ids": [
-          82635,
           82620,
-          82630
+          82630,
+          82635
         ],
         "entries": [
           {
@@ -1637,8 +1638,8 @@
             "spell_id": 64843,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinehymn.jpg",
-            "desc": "Heals all party or raid members within 40 yards for 10,790 over 4.5 sec. Each heal increases all targets' healing taken by 4% for 15 sec, stacking.\r\n\r\nHealing reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237540.jpg",
+            "desc": "Heals all party or raid members within 40 yards for 10,493 over 4.5 sec. Each heal increases all targets' healing taken by 4% for 15 sec, stacking.\r\n\r\nYou gain Guardian Spirit while channeling Divine Hymn.\r\n\r\nHealing reduced beyond 5 targets."
           }
         ]
       },
@@ -1661,8 +1662,8 @@
             "spell_id": 193155,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_mindmastery.jpg",
-            "desc": "You regenerate mana 10% faster."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135740.jpg",
+            "desc": "You regenerate mana 25% faster."
           }
         ]
       },
@@ -1686,7 +1687,7 @@
             "spell_id": 193157,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_diffusemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775460.jpg",
             "desc": "Your Prayer of Mending has a 12% chance to leave a Renew on each target it heals.\r\n\r\n Renew\r\nFill the target with faith in the light, healing for 1,528 over 15 sec."
           }
         ]
@@ -1710,7 +1711,7 @@
             "spell_id": 1247131,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_finalprayer.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537227.jpg",
             "desc": "Reduces the mana cost of Prayer of Healing by 15%."
           }
         ]
@@ -1725,9 +1726,9 @@
         "serial_order": 72,
         "req_points": 8,
         "prereq_node_ids": [
-          103916,
+          82621,
           82622,
-          82621
+          103916
         ],
         "entries": [
           {
@@ -1736,7 +1737,7 @@
             "spell_id": 1247166,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_healingfocus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135918.jpg",
             "desc": "Reduces the mana cost of Flash Heal by 15%."
           }
         ]
@@ -1760,7 +1761,7 @@
             "spell_id": 419110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divinehymn.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237540.jpg",
             "desc": "Reduces the cooldown of Divine Hymn by 60 sec."
           },
           {
@@ -1769,7 +1770,7 @@
             "spell_id": 372370,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_volatileair.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463565.jpg",
             "desc": "While channeling Divine Hymn, place 2 stacks of Prayer of Mending on up to 3 allies within its range every 0.9 sec."
           }
         ]
@@ -1784,9 +1785,9 @@
         "serial_order": 58,
         "req_points": 8,
         "prereq_node_ids": [
-          82641,
+          82618,
           82621,
-          82618
+          82641
         ],
         "entries": [
           {
@@ -1795,7 +1796,7 @@
             "spell_id": 391233,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_prayerofspirit.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135946.jpg",
             "desc": "Prayer of Mending heals 4% more for each bounce remaining."
           }
         ]
@@ -1819,7 +1820,7 @@
             "spell_id": 341997,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_pvp_innerrenewal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1322723.jpg",
             "desc": "Your healing on allies with your Renew is increased by 10%."
           }
         ]
@@ -1835,8 +1836,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           82622,
-          82634,
-          82623
+          82623,
+          82634
         ],
         "entries": [
           {
@@ -1845,7 +1846,7 @@
             "spell_id": 1250565,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_hopeandgrace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237543.jpg",
             "desc": "Your healing spells critically strike for 220% of healing done instead of the usual 200%."
           }
         ]
@@ -1871,8 +1872,8 @@
             "spell_id": 200183,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_ascension.jpg",
-            "desc": "Reset the cooldown of your Holy Words, and enter a pure Holy form for 20 sec, increasing the cooldown reductions to your Holy Words by 200% and reducing their cost by 50%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1060983.jpg",
+            "desc": "Reset the cooldown of your Holy Words, and enter a pure Holy form for 20 sec, increasing the cooldown reductions to your Holy Words by 200% and reducing their cost by 70%."
           }
         ]
       },
@@ -1896,7 +1897,7 @@
             "spell_id": 390977,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_prayerofmendingtga.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135944.jpg",
             "desc": "Prayer of Mending jumps 2 additional times."
           }
         ]
@@ -1911,8 +1912,8 @@
         "serial_order": 46,
         "req_points": 20,
         "prereq_node_ids": [
-          82627,
-          82623
+          82623,
+          82627
         ],
         "entries": [
           {
@@ -1921,7 +1922,7 @@
             "spell_id": 1215265,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_spiritoftheredeemer.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1445240.jpg",
             "desc": "5% of healing done with Flash Heal is replicated to 4 injured allies within 40 yards."
           },
           {
@@ -1930,7 +1931,7 @@
             "spell_id": 200128,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_wordsofmeaning.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1022951.jpg",
             "desc": "25% of healing done by Flash Heal is replicated to the previous target you healed with those spells."
           }
         ]
@@ -1955,7 +1956,7 @@
             "spell_id": 235587,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_persuitofjustice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135937.jpg",
             "desc": "Holy Word: Serenity and Holy Word: Sanctify gain an additional charge."
           }
         ]
@@ -1979,7 +1980,7 @@
             "spell_id": 1215245,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_archangel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458225.jpg",
             "desc": "Increases the duration of Apotheosis by 12 sec."
           },
           {
@@ -1988,7 +1989,7 @@
             "spell_id": 1215241,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_rayofhope.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1445239.jpg",
             "desc": "Your healing is increased by 10% while Apotheosis is active.\r\n\r\nCasting Apotheosis causes your next 3 Prayer of Healing casts to be instant and heal for 25% more."
           }
         ]
@@ -2009,12 +2010,12 @@
         "entries": [
           {
             "entry_id": "103745",
-            "talent": "Holy Celerity",
-            "spell_id": 1215275,
+            "talent": "Ultimate Serenity",
+            "spell_id": 1246517,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_pathofdevout.jpg",
-            "desc": "Reduces the cooldown of your Holy Words by 15 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667420.jpg",
+            "desc": "Increases the healing done by Holy Word: Serenity by 10% and causes it to heal 4 nearby injured allies within 40 yards for 15% of its healing done.\r\n\r\nTalents that affect Holy Word: Sanctify instead affect Holy Word: Serenity."
           }
         ]
       },
@@ -2038,7 +2039,7 @@
             "spell_id": 391186,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_bindingprayers.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458721.jpg",
             "desc": "Prayer of Mending has a 15% chance to not consume a charge when it jumps to a new target."
           }
         ]
@@ -2062,7 +2063,7 @@
             "spell_id": 390954,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_flashheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135907.jpg",
             "desc": "Increases the critical strike chance of Flash Heal and Prayer of Healing by 15%."
           }
         ]
@@ -2087,7 +2088,7 @@
             "spell_id": 196985,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_naaru.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1100172.jpg",
             "desc": "The cooldowns of your Holy Words are reduced by an additional 10% when you cast the relevant spells."
           }
         ]
@@ -2111,7 +2112,7 @@
             "spell_id": 471668,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_divineprovidence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237541.jpg",
             "desc": "Increases the healing done by Holy Word: Serenity and Holy Word: Sanctify by 30%.\r\n\r\nIncreases the radius of Holy Word: Sanctify by 30%."
           }
         ]
@@ -2126,9 +2127,9 @@
         "serial_order": 52,
         "req_points": 20,
         "prereq_node_ids": [
+          82610,
           82612,
-          104097,
-          82610
+          104097
         ],
         "entries": [
           {
@@ -2137,7 +2138,7 @@
             "spell_id": 390967,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_aspiration.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237537.jpg",
             "desc": "Increases the healing done by your Mastery: Echo of Light by 5% and your Renew by 13%."
           }
         ]
@@ -2152,8 +2153,8 @@
         "serial_order": 50,
         "req_points": 20,
         "prereq_node_ids": [
-          82615,
-          82612
+          82612,
+          82615
         ],
         "entries": [
           {
@@ -2162,7 +2163,7 @@
             "spell_id": 391381,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_pvp_defenderoftheweak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1322719.jpg",
             "desc": "Increases healing by 10% on friendly targets at or below 50% health."
           }
         ]
@@ -2186,7 +2187,7 @@
             "spell_id": 1250684,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_pontifex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1386545.jpg",
             "desc": "Increases Prayer of Mending healing by 15%."
           }
         ]
@@ -2201,8 +2202,8 @@
         "serial_order": 45,
         "req_points": 20,
         "prereq_node_ids": [
-          82629,
-          82628
+          82628,
+          82629
         ],
         "entries": [
           {
@@ -2211,7 +2212,7 @@
             "spell_id": 390992,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_greaterheal.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135913.jpg",
             "desc": "Flash Heal reduces the cast time of your next Prayer of Healing within 20 sec by 30% and increases its healing done by 18%.\r\n\r\nCan accumulate up to 4 charges."
           }
         ]
@@ -2232,12 +2233,12 @@
         "entries": [
           {
             "entry_id": "103733",
-            "talent": "Ultimate Serenity",
-            "spell_id": 1246517,
+            "talent": "Holy Celerity",
+            "spell_id": 1215275,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_holywordlife.jpg",
-            "desc": "Increases the healing done by Holy Word: Serenity by 10% and causes it to heal 4 nearby injured allies within 40 yards for 15% of its healing done.\r\n\r\nTalents that affect Holy Word: Sanctify instead affect Holy Word: Serenity."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/537020.jpg",
+            "desc": "Reduces the cooldown of your Holy Words by 15 sec."
           }
         ]
       },
@@ -2261,7 +2262,7 @@
             "spell_id": 392988,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_staff_2h_artifactheartofkure_d_04.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1295523.jpg",
             "desc": "Your Holy Words summon an image of a Naaru at your side. For 9 sec, whenever you cast a healing or damaging spell, the Naaru will cast a similar spell.\r\n\r\nIf an image has already been summoned, that image is empowered instead."
           }
         ]
@@ -2276,8 +2277,8 @@
         "serial_order": 182,
         "req_points": 20,
         "prereq_node_ids": [
-          82611,
-          82609
+          82609,
+          82611
         ],
         "entries": [
           {
@@ -2286,7 +2287,7 @@
             "spell_id": 471504,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_renew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135953.jpg",
             "desc": "Holy Word: Serenity applies 12 sec of Renew to its target.\r\n\r\nHoly Word: Sanctify applies 6 sec of Renew to allies it heals.\r\n\r\n Renew\r\nFill the target with faith in the light, healing for 1,223 over 12 sec."
           }
         ]
@@ -2301,8 +2302,8 @@
         "serial_order": 49,
         "req_points": 20,
         "prereq_node_ids": [
-          82609,
-          82606
+          82606,
+          82609
         ],
         "entries": [
           {
@@ -2311,7 +2312,7 @@
             "spell_id": 414553,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_studentofthemind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236225.jpg",
             "desc": "Your Holy Words have a 25% chance to cause your next cast of Prayer of Mending to ignore its cooldown."
           }
         ]
@@ -2333,7 +2334,7 @@
             "spell_id": 1262755,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_priest_benediction.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514190.jpg",
             "desc": "Prayer of Mending healing has a chance to upgrade your next Flash Heal to Benediction, healing the target for 30% more and causing a Cosmic Ripple."
           }
         ]
@@ -2360,8 +2361,8 @@
               "spell_id": 453845,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo_shadow.jpg",
-              "desc": "Allies healed by your Halo receive 2% increased healing from you for 8 sec, stacking up to 5 times."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7658138.jpg",
+              "desc": "Creating a Halo increases your healing done by 2% for 10 sec, stacking up to 4 times."
             }
           ]
         },
@@ -2385,7 +2386,7 @@
               "spell_id": 453917,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_voidblast.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1386548.jpg",
               "desc": "Your damage dealt is increased by 5% while Voidform is active."
             }
           ]
@@ -2409,7 +2410,7 @@
               "spell_id": 449874,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_circleofrenewal_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852174.jpg",
               "desc": "Halo damage and healing is increased by 30%."
             },
             {
@@ -2418,7 +2419,7 @@
               "spell_id": 454001,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_ascendance_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852177.jpg",
               "desc": "Creating a Halo extends the duration of Voidform by 1 sec. If Voidform is not active, up to 6 seconds is stored.\r\n\r\nWhile out of combat or affected by a loss of control effect, the duration of Voidform is paused for up to 20 sec."
             }
           ]
@@ -2442,7 +2443,7 @@
               "spell_id": 1272308,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3163618.jpg",
               "desc": "Power Surge lasts an additional 5 sec."
             }
           ]
@@ -2467,7 +2468,7 @@
               "spell_id": 453109,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raidtrinkets_blobofswirlingvoid_gold.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7137505.jpg",
               "desc": "Casting Halo also causes you to create a Halo around you at 100% effectiveness every 5 sec for 10 sec."
             }
           ]
@@ -2491,7 +2492,7 @@
               "spell_id": 453828,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_burningwill_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852178.jpg",
               "desc": "Casting Mind Flay: Insanity has a 100% chance to conjure Shadowy Apparitions."
             }
           ]
@@ -2515,7 +2516,7 @@
               "spell_id": 453852,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_divinestar_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/608955.jpg",
               "desc": "Halo damage reduces enemy movement speed by 5% for 5 sec, stacking up to 5 times."
             },
             {
@@ -2524,7 +2525,7 @@
               "spell_id": 453918,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_psychicscream.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136184.jpg",
               "desc": "Psychic Scream creates an image of you at your location. After 4 sec, the image will let out a Psychic Scream."
             }
           ]
@@ -2548,7 +2549,7 @@
               "spell_id": 453799,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightflamebreath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/425954.jpg",
               "desc": "Your spells affected by Surge of Light heal for 5% more while Surge of Light is active."
             }
           ]
@@ -2570,8 +2571,8 @@
               "spell_id": 120644,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo_shadow.jpg",
-              "desc": "Creates a ring of Shadow energy around you that quickly expands to a 40 yd radius, healing allies for 600 and dealing 546 Shadow damage to enemies. Healing reduced beyond 6 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/632353.jpg",
+              "desc": "Creates a ring of Shadow energy around you that quickly expands to a 40 yd radius, healing allies for 622 and dealing 555 Shadow damage to enemies. Healing reduced beyond 6 targets."
             }
           ]
         },
@@ -2595,8 +2596,8 @@
               "spell_id": 453783,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_surgeoflight_shadow.jpg",
-              "desc": "Creating a Halo grants Surge of Light.\r\n\r\n Surge of Light\r\nYour healing spells and Smite have a 8% chance to make your next Flash Heal instant and cost 50% less mana. Stacks to 2."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852176.jpg",
+              "desc": "Creating a Halo grants Surge of Light.\r\n\r\n Surge of Light\r\nYour healing spells and Smite have a 8% chance to make your next Flash Heal or Shadow Mend instant and cost 50% less mana. Stacks to 2."
             }
           ]
         },
@@ -2610,9 +2611,9 @@
           "serial_order": 175,
           "req_points": 0,
           "prereq_node_ids": [
+            94676,
             94678,
             94685,
-            94676,
             109775
           ],
           "entries": [
@@ -2622,7 +2623,7 @@
               "spell_id": 449806,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_bastion_priest_shadow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5852173.jpg",
               "desc": "Halo now centers around you and returns to you after it reaches its maximum distance, healing allies and damaging enemies each time it passes through them."
             }
           ]
@@ -2644,8 +2645,8 @@
               "spell_id": 120517,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_halo.jpg",
-              "desc": "Creates a ring of Holy energy around you that quickly expands to a 40 yd radius, healing allies for 598 and dealing 558 Holy damage to enemies.\r\n\r\nHealing reduced beyond 6 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/632352.jpg",
+              "desc": "Creates a ring of Holy energy around you that quickly expands to a 40 yd radius, healing allies for 608 and dealing 553 Holy damage to enemies.\r\n\r\nHealing reduced beyond 6 targets."
             }
           ]
         },
@@ -2668,7 +2669,7 @@
               "spell_id": 1272326,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicfortitude.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136149.jpg",
               "desc": "Shadow Word: Death damage increased by 25% and its cooldown is reduced by 3 sec."
             },
             {
@@ -2677,7 +2678,7 @@
               "spell_id": 1247178,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_shadowyapparition.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458229.jpg",
               "desc": "Increases Shadowy Apparition damage by 10%."
             }
           ]
@@ -2701,7 +2702,7 @@
               "spell_id": 453726,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_wordfortitude.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135987.jpg",
               "desc": "Power Word: Fortitude grants you an additional 5% stamina."
             },
             {
@@ -2710,7 +2711,7 @@
               "spell_id": 453729,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_dispersion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237563.jpg",
               "desc": "Increases the duration of Dispersion by 2 sec."
             }
           ]
@@ -2725,8 +2726,8 @@
           "serial_order": 211,
           "req_points": 0,
           "prereq_node_ids": [
-            108724,
-            94697
+            94697,
+            108724
           ],
           "entries": [
             {
@@ -2735,8 +2736,8 @@
               "spell_id": 1272320,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_priest_voidvolley.jpg",
-              "desc": "Void Volley damage increased by 15% and its cooldown is reduced by 4 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7439213.jpg",
+              "desc": "Void Volley deals 5% increased damage and Shadow Word: Madness casts during Voidform unleash a Void Volley at your target at 25% effectiveness."
             }
           ]
         }
@@ -2761,8 +2762,8 @@
               "spell_id": 1246799,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blessedlife.jpg",
-              "desc": "Casting Prayer of Mending heals your target for 3,572."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135876.jpg",
+              "desc": "Casting Prayer of Mending heals your target for 4,643."
             }
           ]
         },
@@ -2785,7 +2786,7 @@
               "spell_id": 440671,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_atonement.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458720.jpg",
               "desc": "Increases the duration of your Renew by 40%."
             }
           ]
@@ -2809,7 +2810,7 @@
               "spell_id": 440670,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_angelicfeather.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/642580.jpg",
               "desc": "Your Angelic Feathers increase movement speed by an additional 10%.\r\n\r\nWhen an ally walks through your Angelic Feather, you are also granted 100% of its effect."
             },
             {
@@ -2818,7 +2819,7 @@
               "spell_id": 440669,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/priest_spell_leapoffaith_a.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463835.jpg",
               "desc": "For 6 sec after casting Leap of Faith you may cast it a second time for free, ignoring its cooldown."
             }
           ]
@@ -2842,7 +2843,7 @@
               "spell_id": 440681,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_timestop.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136106.jpg",
               "desc": "Reduces the cooldown of Prayer of Mending by 1.5 sec."
             }
           ]
@@ -2864,7 +2865,7 @@
               "spell_id": 1248423,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_holywordlife.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4667420.jpg",
               "desc": "Prayer of Mending gains an additional charge."
             }
           ]
@@ -2879,9 +2880,9 @@
           "serial_order": 161,
           "req_points": 0,
           "prereq_node_ids": [
-            94700,
             94673,
             94690,
+            94700,
             109781
           ],
           "entries": [
@@ -2891,7 +2892,7 @@
               "spell_id": 440742,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_oraclepriest_clairvoyance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6118849.jpg",
               "desc": "3 additional Penance bolts are fired at an enemy within 40 yards when healing an ally with Penance, or fired at an ally within 40 yards when damaging an enemy with Penance."
             }
           ]
@@ -2915,7 +2916,7 @@
               "spell_id": 440738,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_guardianspirit.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237542.jpg",
               "desc": "Guardian Spirit lasts an additional 2 sec."
             }
           ]
@@ -2939,8 +2940,8 @@
               "spell_id": 433905,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_clarityofpurpose.jpg",
-              "desc": "Your Flash Heal and Holy Word: Serenity are 30% more effective when cast on yourself."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1022946.jpg",
+              "desc": "Your Flash Heal, Shadow Mend, and Power Word: Shield are 30% more effective when cast on yourself."
             },
             {
               "entry_id": "126068",
@@ -2948,7 +2949,7 @@
               "spell_id": 458718,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_testoffaith.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237550.jpg",
               "desc": "Desperate Prayer lasts an additional 10 sec.\r\n\r\nAngelic Bulwark's absorption effect is increased by 15% of your maximum health."
             }
           ]
@@ -2972,8 +2973,8 @@
               "spell_id": 440766,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_powerwordshield.jpg",
-              "desc": "Casting Prayer of Mending applies Power Word: Shield to your target.\r\n\r\n Power Word: Shield\r\nShields an ally for 15 sec, absorbing 1,780 damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135940.jpg",
+              "desc": "Casting Prayer of Mending applies Power Word: Shield to your target.\r\n\r\n Power Word: Shield\r\nShields an ally for 15 sec, absorbing 1,787 damage."
             }
           ]
         },
@@ -2996,7 +2997,7 @@
               "spell_id": 440662,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_prayerofmendingtga.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135944.jpg",
               "desc": "Increases the healing done by Prayer of Mending by 15%.\r\n\r\nAll damage dealt by Smite, Holy Fire and Holy Nova increased by 40%."
             }
           ]
@@ -3020,7 +3021,7 @@
               "spell_id": 1246802,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_oraclepriest_premonitionpiety.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927641.jpg",
               "desc": "20% of overhealing done is redistributed to up to 4 nearby injured allies."
             }
           ]
@@ -3044,8 +3045,8 @@
               "spell_id": 1272363,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_mindvision.jpg",
-              "desc": "When Power Word: Shield or Void Shield expires with absorption remaining, it jumps to a nearby injured ally and loses 40% of its maximum absorb instead."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135934.jpg",
+              "desc": "When Power Word: Shield or Void Shield expires with absorption remaining, it jumps to a nearby injured ally instead. Can only happen once per shield."
             }
           ]
         },
@@ -3068,8 +3069,8 @@
               "spell_id": 1272352,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_persuitofjustice.jpg",
-              "desc": "Flash Heal, Plea, and Power Word: Radiance healing increased by 15%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135937.jpg",
+              "desc": "Flash Heal, Shadow Mend, Plea, and Power Word: Radiance healing increased by 15%."
             }
           ]
         },
@@ -3092,7 +3093,7 @@
               "spell_id": 1272359,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_pontifex.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1386545.jpg",
               "desc": "Atonement healing from Holy spells is increased by 15%."
             }
           ]

@@ -1,22 +1,17 @@
 ---
-title: Rogue Subtlety — talent tree (12.1.0)
-patch: 12.1.0
-build: 12.1.0.68914
-fetched: 
+title: Rogue Subtlety — talent tree (12.1.7)
+patch: 12.1.7
+build: 12.1.7.71586
+fetched: 2026-12-19
 sources:
   - https://us.api.blizzard.com/data/wow/talent-tree (Blizzard Game Data API, Tier 1)
-  - https://wago.tools/db2 Trait* @ 12.1.0.68914 (Tier 1)
+  - https://wago.tools/db2 Trait* @ 12.1.7.71586 (Tier 1)
 confidence: high
 ---
-> **Build provenance.** This file was generated from the Blizzard Game Data API and
-> wago `Trait*` DB2 at build **12.1.0.68914**, which is what the API's `static-12.1.0`
-> namespace reported on 2026-08-11. The live client that day was **12.1.0.69214**. The
-> `Trait*` DB2 exports at the two builds are **byte-identical** (verified by md5 on
-> `TraitNodeEntry`), so this data is valid for live 12.1 — cite it as **@ 12.1.0.68914**,
-> not 69214.
 
+# Rogue Subtlety — talents (12.1.7)
 
-# Rogue Subtlety — talents (12.1.0)
+> **Build provenance.** Blizzard Game Data API at `12.1.7.71067` (what its `static-` namespace reported) joined to wago `Trait*` DB2 at **12.1.7.71586**. wago has no export at the API's build. Measured 2026-12-19: every class-tree `Trait*` row is identical at 12.1.7.71087 (nearest wago build to the API's), 12.1.7.71138 (12.1.7 launch) and 12.1.7.71586 (live); the only rows that differ belong to trait tree 1261, which is not a class tree.
 
 > Generated from `knowledge/classes/_talents/all-talents.tsv`. Spell IDs are the talent's granted spell. Choice nodes show both options as `A / B`. See `_talents/README.md` for the schema.
 
@@ -28,7 +23,7 @@ confidence: high
 | Blind | 2094 | 1 | ACTIVE | 2,4 | — | — |
 | Cloak of Shadows | 31224 | 1 | ACTIVE | 2,6 | — | — |
 | Toxic Stiletto | 1267182 | 1 | PASSIVE | 3,1 | — | 90740 |
-| Fleet Footed | 378813 | 1 | PASSIVE | 3,3 | — | 90740,90684 |
+| Fleet Footed | 378813 | 1 | PASSIVE | 3,3 | — | 90684,90740 |
 | Gouge / Airborne Irritant | 1776 / 200733 | 1/1 | CHOICE | 3,4 | — | 90684 |
 | Thrill Seeking | 394931 | 1 | PASSIVE | 3,5 | — | 90684,90697 |
 | Shadowrunner | 378807 | 1 | PASSIVE | 3,7 | — | 90697 |
@@ -41,22 +36,22 @@ confidence: high
 | Quick Fingers | 1267210 | 1 | PASSIVE | 5,5 | — | 90686 |
 | Improved Sprint | 231691 | 1 | PASSIVE | 5,7 | — | 90686 |
 | Superior Mixture | 423701 | 1 | PASSIVE | 6,1 | 8 | 90637 |
-| Evasion | 5277 | 1 | ACTIVE | 6,2 | 8 | 90745,90637 |
+| Evasion | 5277 | 1 | ACTIVE | 6,2 | 8 | 90637,90745 |
 | Iron Stomach | 193546 | 1 | PASSIVE | 6,3 | 8 | 90745 |
 | Virulent Poisons | 381543 | 1 | PASSIVE | 6,4 | 8 | 90745,90746,110323 |
 | Stillshroud | 423662 | 1 | PASSIVE | 6,5 | 8 | 90746 |
-| Graceful Guile | 423647 | 1 | PASSIVE | 6,6 | 8 | 90746,90687 |
+| Graceful Guile | 423647 | 1 | PASSIVE | 6,6 | 8 | 90687,90746 |
 | Featherfoot | 423683 | 1 | PASSIVE | 6,7 | 8 | 90687 |
 | Numbing Poison / Atrophic Poison | 5761 / 381637 | 1/1 | CHOICE | 7,2 | 8 | 90762,94567 |
-| Deadly Precision | 381542 | 1 | PASSIVE | 7,3 | 8 | 90762,90744,90747 |
+| Deadly Precision | 381542 | 1 | PASSIVE | 7,3 | 8 | 90744,90747,90762 |
 | Sanguine Vial | 1293135 | 1 | PASSIVE | 7,4 | 8 | 90747 |
-| Deep Cuts | 1267216 | 1 | PASSIVE | 7,5 | 8 | 90754,90747,94563 |
+| Deep Cuts | 1267216 | 1 | PASSIVE | 7,5 | 8 | 90747,90754,94563 |
 | Unbreakable Stride | 400804 | 1 | PASSIVE | 7,6 | 8 | 90754,101714 |
 | Danger Sense | 1267220 | 1 | PASSIVE | 8,2 | 8 | 90743,90763 |
-| Swift Slasher | 381988 | 1 | PASSIVE | 8,4 | 8 | 110576,90743,94562 |
+| Swift Slasher | 381988 | 1 | PASSIVE | 8,4 | 8 | 90743,94562,110576 |
 | Improved Ambush / Tight Spender | 381620 / 381621 | 1/1 | CHOICE | 8,6 | 8 | 94561,94562 |
 | Leeching Poison | 280716 | 1 | PASSIVE | 9,2 | 23 | 90760 |
-| Lethality | 382238 | 2 | PASSIVE | 9,3 | 23 | 90760,90752 |
+| Lethality | 382238 | 2 | PASSIVE | 9,3 | 23 | 90752,90760 |
 | Recuperator | 378996 | 1 | PASSIVE | 9,4 | 23 | 90752 |
 | Alacrity | 193539 | 2 | PASSIVE | 9,5 | 23 | 90692,90752 |
 | Soothing Darkness | 393970 | 1 | PASSIVE | 9,6 | 23 | 90692 |
@@ -91,25 +86,25 @@ confidence: high
 | Relentless Strikes | 58423 | 1 | PASSIVE | 6,20 | 8 | 90714,90733 |
 | Weaponmaster | 193537 | 1 | PASSIVE | 7,15 | 8 | 90727 |
 | Planned Execution / Warning Signs | 382508 / 426555 | 1/1 | CHOICE | 7,16 | 8 | 90727 |
-| Double Dance | 394930 | 1 | PASSIVE | 7,17 | 8 | 90727,90699,90734 |
-| Shadowed Finishers | 382511 | 1 | PASSIVE | 7,19 | 8 | 90715,90709,90734 |
+| Double Dance | 394930 | 1 | PASSIVE | 7,17 | 8 | 90699,90727,90734 |
+| Shadowed Finishers | 382511 | 1 | PASSIVE | 7,19 | 8 | 90709,90715,90734 |
 | Secret Stratagem | 394320 | 1 | PASSIVE | 7,20 | 8 | 90709 |
 | Shuriken Tornado | 1264764 | 1 | PASSIVE | 7,21 | 8 | 90709 |
 | Umbral Edge | 1281468 | 1 | PASSIVE | 8,15 | 8 | 90703,90737 |
-| Deepening Shadows | 185314 | 1 | PASSIVE | 8,17 | 8 | 101715,90703 |
+| Deepening Shadows | 185314 | 1 | PASSIVE | 8,17 | 8 | 90703,101715 |
 | Goremaw's Bite | 426591 | 1 | ACTIVE | 8,18 | 8 | 90723,101715 |
 | Veiltouched | 382017 | 1 | PASSIVE | 8,19 | 8 | 90722,90723 |
-| Replicating Shadows | 382506 | 1 | PASSIVE | 8,21 | 8 | 90722,90717 |
-| Improved Find Weakness | 382512 | 1 | PASSIVE | 9,16 | 20 | 90738,90735 |
+| Replicating Shadows | 382506 | 1 | PASSIVE | 8,21 | 8 | 90717,90722 |
+| Improved Find Weakness | 382512 | 1 | PASSIVE | 9,16 | 20 | 90735,90738 |
 | Perforated Veins | 382518 | 1 | PASSIVE | 9,17 | 20 | 90724,90735 |
 | Lingering Shadow | 382524 | 1 | PASSIVE | 9,18 | 20 | 90724 |
-| Deeper Daggers | 382517 | 1 | PASSIVE | 9,19 | 20 | 90724,90713 |
+| Deeper Daggers | 382517 | 1 | PASSIVE | 9,19 | 20 | 90713,90724 |
 | Potent Powder | 1265952 | 1 | PASSIVE | 9,20 | 20 | 90713,90716 |
-| Death Perception | 469642 | 2 | PASSIVE | 10,16 | 20 | 90707,90704 |
-| Dark Shadow | 245687 | 2 | PASSIVE | 10,18 | 20 | 90721,90731,90707 |
-| Finality | 382525 | 2 | PASSIVE | 10,20 | 20 | 90721,90718 |
+| Death Perception | 469642 | 2 | PASSIVE | 10,16 | 20 | 90704,90707 |
+| Dark Shadow | 245687 | 2 | PASSIVE | 10,18 | 20 | 90707,90721,90731 |
+| Finality | 382525 | 2 | PASSIVE | 10,20 | 20 | 90718,90721 |
 | The Rotten | 382015 | 1 | PASSIVE | 11,16 | 20 | 90706 |
-| Shadowcraft | 426594 | 1 | PASSIVE | 11,17 | 20 | 90732,90706 |
+| Shadowcraft | 426594 | 1 | PASSIVE | 11,17 | 20 | 90706,90732 |
 | Danse Macabre | 382528 | 1 | PASSIVE | 11,18 | 20 | 90732 |
 | The First Dance | 382505 | 1 | PASSIVE | 11,19 | 20 | 90720,90732 |
 | Dark Brew | 382504 | 1 | PASSIVE | 11,20 | 20 | 90720 |
@@ -151,4 +146,4 @@ confidence: high
 | Momentum of Despair / Follow the Blood | 457067 / 457068 | 1/1 | CHOICE | 5,10 | — | 95108 |
 | Shadewalker / Shroud of Night | 457057 / 457063 | 1/1 | CHOICE | 5,11 | — | 95109 |
 | Mass Casualty | 1273035 | 1 | PASSIVE | 5,12 | — | 109761 |
-| Darkest Night | 457058 | 1 | PASSIVE | 6,11 | — | 95131,95106,95123,109760 |
+| Darkest Night | 457058 | 1 | PASSIVE | 6,11 | — | 95106,95123,95131,109760 |

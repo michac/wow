@@ -4,8 +4,9 @@
   "spec": "mistweaver",
   "spec_id": 270,
   "tree_id": 1000,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 253,
   "granted_serials": [
@@ -45,7 +46,7 @@
             "spell_id": 115175,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Heals the target for 6,386 over 7.1 sec. While channeling, Enveloping Mist and Vivify may be cast instantly on the target."
           }
         ]
@@ -67,7 +68,7 @@
             "spell_id": 115078,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_paralysis.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629534.jpg",
             "desc": "Incapacitates the target for 1 min. Limit 1. Damage may cancel the effect."
           }
         ]
@@ -89,7 +90,7 @@
             "spell_id": 107428,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_risingsunkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642415.jpg",
             "desc": "Kick upwards, dealing 50 Physical damage."
           }
         ]
@@ -113,7 +114,7 @@
             "spell_id": 388681,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_soothingmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606550.jpg",
             "desc": "Reduces all damage taken by you and your target while channeling Soothing Mists by 6%."
           }
         ]
@@ -138,7 +139,7 @@
             "spell_id": 116841,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerslust.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/651727.jpg",
             "desc": "Increases a friendly target's movement speed by 70% for 6 sec and removes all roots and snares."
           }
         ]
@@ -163,7 +164,7 @@
             "spell_id": 450335,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_blackoutkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574568.jpg",
             "desc": "Targets you Roll through are snared by 40% for 5 sec."
           },
           {
@@ -172,7 +173,7 @@
             "spell_id": 116095,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_shockwave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132316.jpg",
             "desc": "Reduces the target's movement speed by 50% for 15 sec, duration refreshed by your melee attacks."
           }
         ]
@@ -196,7 +197,7 @@
             "spell_id": 388809,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_risingsunkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642415.jpg",
             "desc": "Rising Sun Kick deals 70% increased damage. Spinning Crane Kick deals 10% additional damage."
           }
         ]
@@ -211,8 +212,8 @@
         "serial_order": 106,
         "req_points": 0,
         "prereq_node_ids": [
-          101147,
-          101144
+          101144,
+          101147
         ],
         "entries": [
           {
@@ -221,7 +222,7 @@
             "spell_id": 388811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_cherrymanatea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608949.jpg",
             "desc": "Increases all healing taken by 6%."
           }
         ]
@@ -245,7 +246,7 @@
             "spell_id": 450520,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_roll.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574574.jpg",
             "desc": "Roll and Chi Torpedo travel a small distance further."
           }
         ]
@@ -260,8 +261,8 @@
         "serial_order": 113,
         "req_points": 0,
         "prereq_node_ids": [
-          101149,
-          101147
+          101147,
+          101149
         ],
         "entries": [
           {
@@ -270,7 +271,7 @@
             "spell_id": 388664,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_orb_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134333.jpg",
             "desc": "Reduces all damage taken by 3%."
           }
         ]
@@ -294,7 +295,7 @@
             "spell_id": 450514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenflight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/660248.jpg",
             "desc": "The range of Disable is increased by 5 yds.\r\n \r\nThe duration of Crashing Momentum is increased by 3 sec and its snare now reduces movement speed by an additional 20%."
           }
         ]
@@ -319,7 +320,7 @@
             "spell_id": 388874,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460692.jpg",
             "desc": "Detox additionally removes all Poison and Disease effects."
           }
         ]
@@ -344,7 +345,7 @@
             "spell_id": 388812,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_vivify.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360980.jpg",
             "desc": "After casting Rising Sun Kick, your next Vivify becomes instant cast.\r\n\r\nThis effect also reduces the energy cost of Vivify by 75%."
           },
           {
@@ -353,7 +354,7 @@
             "spell_id": 1266734,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_surgingmist.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/628135.jpg",
             "desc": "After casting Enveloping Mist, your next Vivify becomes instant cast."
           }
         ]
@@ -377,8 +378,8 @@
             "spell_id": 1266719,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_zenpilgrimage.jpg",
-            "desc": "While no enemies are within 15 yds, you heal for 1,140 every 3 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775462.jpg",
+            "desc": "While no enemies are within 15 yds, you heal for 1,425 every 3 sec."
           }
         ]
       },
@@ -393,8 +394,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           101146,
-          101161,
-          101153
+          101153,
+          101161
         ],
         "entries": [
           {
@@ -403,7 +404,7 @@
             "spell_id": 450553,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lifegivingspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348567.jpg",
             "desc": "While out of combat, your movement speed is increased by 15%."
           }
         ]
@@ -427,7 +428,7 @@
             "spell_id": 450432,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_deadlyreach.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629533.jpg",
             "desc": "Paralysis now removes all Enrage effects from its target."
           }
         ]
@@ -453,7 +454,7 @@
             "spell_id": 1277444,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_belt__inv_leather_raidmonkmythic_s_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1629910.jpg",
             "desc": "You heal for 3% of all magical damage taken."
           }
         ]
@@ -477,7 +478,7 @@
             "spell_id": 1266740,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "After Detox successfully removes an effect from an ally, their movement speed is increased by 30% for 5 sec."
           }
         ]
@@ -502,7 +503,7 @@
             "spell_id": 344359,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
             "desc": "Reduces the cooldown of Paralysis by 15 sec and the cooldown of Leg Sweep by 10 sec."
           }
         ]
@@ -528,8 +529,8 @@
             "spell_id": 450391,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiwave.jpg",
-            "desc": "Every 15 sec, your next Rising Sun Kick or Vivify releases a wave of Chi energy that flows through friends and foes, dealing 7 Nature damage or 21 healing. Bounces up to 7 times to targets within 25 yards."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606541.jpg",
+            "desc": "Every 15 sec, your next Rising Sun Kick or Vivify releases a wave of Chi energy that flows through friends and foes, dealing 7 Nature damage or 20 healing. Bounces up to 7 times to targets within 25 yards."
           }
         ]
       },
@@ -543,8 +544,8 @@
         "serial_order": 127,
         "req_points": 8,
         "prereq_node_ids": [
-          101160,
           101141,
+          101160,
           110097
         ],
         "entries": [
@@ -554,7 +555,7 @@
             "spell_id": 101643,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Split your body and spirit, leaving your spirit behind for 15 min. Use Transcendence: Transfer to swap locations with your spirit."
           }
         ]
@@ -570,8 +571,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           101184,
-          110097,
-          110027
+          110027,
+          110097
         ],
         "entries": [
           {
@@ -580,7 +581,7 @@
             "spell_id": 115173,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quipunch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607848.jpg",
             "desc": "Reduces the cooldown of Roll by 5 sec and increases its maximum number of charges by 1."
           },
           {
@@ -589,7 +590,7 @@
             "spell_id": 115008,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_quitornado.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607849.jpg",
             "desc": "Torpedoes you forward a long distance and increases your movement speed by 30% for 10 sec, stacking up to 2 times."
           }
         ]
@@ -613,7 +614,7 @@
             "spell_id": 1266733,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_leather_raidmonkprogenitormythic_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3744471.jpg",
             "desc": "Leg Sweep applies Disable for 5.0 sec when it ends."
           }
         ]
@@ -638,7 +639,7 @@
             "spell_id": 450503,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_hurricanestrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988194.jpg",
             "desc": "The duration of snare effects on you is reduced by 20%."
           },
           {
@@ -647,7 +648,7 @@
             "spell_id": 328670,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
             "desc": "Provoked targets move towards you at 50% increased speed."
           }
         ]
@@ -671,7 +672,7 @@
             "spell_id": 388674,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_pinktiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132252.jpg",
             "desc": "Increases all damage dealt by 2%."
           }
         ]
@@ -695,7 +696,7 @@
             "spell_id": 116844,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_ringofpeace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839107.jpg",
             "desc": "Form a Ring of Peace at the target location for 5 sec. Enemies that enter will be ejected from the Ring."
           },
           {
@@ -704,7 +705,7 @@
             "spell_id": 198898,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_chaos_orb.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/332402.jpg",
             "desc": "Conjures a cloud of hypnotic mist that slowly travels forward. Enemies touched by the mist fall asleep, Disoriented for 20 sec."
           }
         ]
@@ -728,7 +729,7 @@
             "spell_id": 450595,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_spectraltransformation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237585.jpg",
             "desc": "Transcendence: Transfer snares targets within 10 yds by 70% for 4 sec when cast."
           }
         ]
@@ -752,7 +753,7 @@
             "spell_id": 264348,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_legsweep.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642414.jpg",
             "desc": "Increases the range of Leg Sweep by 4 yds."
           }
         ]
@@ -767,8 +768,8 @@
         "serial_order": 100,
         "req_points": 8,
         "prereq_node_ids": [
-          110025,
-          101183
+          101183,
+          110025
         ],
         "entries": [
           {
@@ -777,7 +778,7 @@
             "spell_id": 322113,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death can now be used on targets with less than 15% health remaining, dealing 35% of your maximum health in damage."
           }
         ]
@@ -792,9 +793,9 @@
         "serial_order": 234,
         "req_points": 8,
         "prereq_node_ids": [
-          102432,
           101158,
-          101166
+          101166,
+          102432
         ],
         "entries": [
           {
@@ -803,7 +804,7 @@
             "spell_id": 1266811,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_serenity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988197.jpg",
             "desc": "Vivify and Sheilun's Gift trigger a Gust of Mist on yourself."
           }
         ]
@@ -828,7 +829,7 @@
             "spell_id": 414131,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
             "desc": "Find resilience in the flow of chi in battle, gaining a magic absorb shield for 1.0% of your max health every 3 sec in combat, stacking up to 10%."
           }
         ]
@@ -852,7 +853,7 @@
             "spell_id": 450448,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_deck_redcrane.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636338.jpg",
             "desc": "Reduces the cooldown of Ring of Peace by 5 sec and Song of Chi-Ji's cast time is reduced by 0.5 sec."
           }
         ]
@@ -877,7 +878,7 @@
             "spell_id": 115203,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Turns your skin to stone for 15 sec."
           }
         ]
@@ -892,9 +893,9 @@
         "serial_order": 99,
         "req_points": 8,
         "prereq_node_ids": [
-          101182,
+          101138,
           101140,
-          101138
+          101182
         ],
         "entries": [
           {
@@ -903,8 +904,8 @@
             "spell_id": 432181,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dematerialize.jpg",
-            "desc": "Your physical damage taken is reduced by 10% and an additional 10% every 4 sec until you receive a physical attack."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4067369.jpg",
+            "desc": "Your physical damage taken is reduced by 10% and an additional 10% every 4 sec until you receive a physical attack, stacking up to 4."
           }
         ]
       },
@@ -928,7 +929,7 @@
             "spell_id": 389579,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_weapon_hand_22.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237500.jpg",
             "desc": "Your healing is increased by up to 10%, based on the current health of your target. Lower health targets are healed for more."
           }
         ]
@@ -953,7 +954,7 @@
             "spell_id": 450622,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_standingkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574577.jpg",
             "desc": "Roll removes a snare effect once every 30 sec."
           }
         ]
@@ -977,7 +978,7 @@
             "spell_id": 1266748,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_souldance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988198.jpg",
             "desc": "Vivify and Sheilun's Gift critical strike chances are increased by 15% on yourself."
           }
         ]
@@ -992,9 +993,9 @@
         "serial_order": 124,
         "req_points": 23,
         "prereq_node_ids": [
-          101173,
           101163,
-          101165
+          101165,
+          101173
         ],
         "entries": [
           {
@@ -1003,7 +1004,7 @@
             "spell_id": 1242910,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summonserpentstatue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620831.jpg",
             "desc": "Thunder Focus Tea summons a Jade Serpent Statue at your location. When you channel Soothing Mist, the statue will also begin to channel Soothing Mist on your target, healing for 2,128 over 7.1 sec."
           },
           {
@@ -1012,7 +1013,7 @@
             "spell_id": 115313,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summonserpentstatue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/620831.jpg",
             "desc": "Summons a Jade Serpent Statue at the target location. When you channel Soothing Mist, the statue will also begin to channel Soothing Mist on your target, healing for 2,128 over 7.1 sec."
           }
         ]
@@ -1036,7 +1037,7 @@
             "spell_id": 388814,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Increases your maximum health by an additional 10% and your damage taken is reduced by an additional 10% while Fortifying Brew is active."
           },
           {
@@ -1045,7 +1046,7 @@
             "spell_id": 388813,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_fortifyingale_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615341.jpg",
             "desc": "Fortifying Brew cooldown reduced by 30 sec."
           }
         ]
@@ -1069,7 +1070,7 @@
             "spell_id": 1243287,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_diffusemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775460.jpg",
             "desc": "Activating Fortifying Brew transfers all currently active harmful magical effects on you back to their original caster if possible."
           }
         ]
@@ -1084,8 +1085,8 @@
         "serial_order": 140,
         "req_points": 23,
         "prereq_node_ids": [
-          101140,
-          101139
+          101139,
+          101140
         ],
         "entries": [
           {
@@ -1094,7 +1095,7 @@
             "spell_id": 450638,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_essencefont.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360978.jpg",
             "desc": "While your Celestial is active, you cannot be slowed below 90% normal movement speed."
           }
         ]
@@ -1109,8 +1110,8 @@
         "serial_order": 129,
         "req_points": 23,
         "prereq_node_ids": [
-          101157,
           101155,
+          101157,
           110021
         ],
         "entries": [
@@ -1120,7 +1121,7 @@
             "spell_id": 450426,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Magical damage done increased by 5% and healing done increased by 5%."
           }
         ]
@@ -1144,7 +1145,7 @@
             "spell_id": 450560,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
             "desc": "Transcendence: Transfer immediately heals you for 10% of your maximum health."
           }
         ]
@@ -1159,8 +1160,8 @@
         "serial_order": 135,
         "req_points": 23,
         "prereq_node_ids": [
-          101174,
           101164,
+          101174,
           110021
         ],
         "entries": [
@@ -1170,7 +1171,7 @@
             "spell_id": 157411,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
             "desc": "You and your allies within 10 yards have 10% increased movement speed. Stacks with other similar effects."
           }
         ]
@@ -1194,8 +1195,8 @@
             "spell_id": 1272452,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenmeditation.jpg",
-            "desc": "Touch of Death now heals you for 50% of its damage done."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642417.jpg",
+            "desc": "Touch of Death now heals you for 60% of its damage done."
           }
         ]
       },
@@ -1219,7 +1220,7 @@
             "spell_id": 450427,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_palmstrike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574573.jpg",
             "desc": "Increases your Physical damage done by 5% and Avoidance increased by 2%."
           }
         ]
@@ -1243,7 +1244,7 @@
             "spell_id": 449582,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_ridethewind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381298.jpg",
             "desc": "Roll causes you to become lighter than air, allowing you to double jump to dash forward a short distance once within 5 sec, but the cooldown of Roll is increased by 2 sec."
           }
         ]
@@ -1268,7 +1269,7 @@
             "spell_id": 450569,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "You gain a bonus effect based on your current health.\r\n\r\nAbove 90% health: Movement speed increased by 5%. This bonus stacks with similar effects.\r\n\r\nBetween 90% and 35% health: Damage taken reduced by 5%.\r\n\r\nBelow 35% health: Healing received increased by 10%."
           }
         ]
@@ -1283,9 +1284,9 @@
         "serial_order": 136,
         "req_points": 23,
         "prereq_node_ids": [
-          101177,
+          101171,
           101175,
-          101171
+          101177
         ],
         "entries": [
           {
@@ -1294,7 +1295,7 @@
             "spell_id": 394110,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "After you use Transcendence: Transfer, you can use Transcendence: Transfer again within 10 sec, ignoring its cooldown."
           },
           {
@@ -1303,7 +1304,7 @@
             "spell_id": 434774,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_transcendence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627608.jpg",
             "desc": "Transcendence now tethers your spirit onto an ally for 1 hour. Use Transcendence: Transfer to teleport to your ally's location."
           }
         ]
@@ -1318,8 +1319,8 @@
         "serial_order": 138,
         "req_points": 23,
         "prereq_node_ids": [
-          101179,
-          101177
+          101177,
+          101179
         ],
         "entries": [
           {
@@ -1328,7 +1329,7 @@
             "spell_id": 394123,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_touchofdeath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606552.jpg",
             "desc": "Touch of Death's cooldown is reduced by 90 sec."
           }
         ]
@@ -1352,7 +1353,7 @@
             "spell_id": 450154,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_yulonsgift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381301.jpg",
             "desc": "Your heightened reflexes allow you to react swiftly to the presence of enemies, causing you to quickly lunge to the nearest enemy in front of you within 10 yards after you Roll."
           }
         ]
@@ -1376,8 +1377,8 @@
             "spell_id": 124682,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_envelopingmist.jpg",
-            "desc": "Wraps the target in healing mists, healing for 3,189 over 6 sec, and increasing healing received from your other spells by 10%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/775461.jpg",
+            "desc": "Wraps the target in healing mists, healing for 3,668 over 6 sec, and increasing healing received from your other spells by 10%."
           }
         ]
       },
@@ -1400,8 +1401,8 @@
             "spell_id": 116680,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_thunderfocustea.jpg",
-            "desc": "Receive a jolt of energy, empowering your next spell cast:\r\n\r\nEnveloping Mist: Immediately heals for 2,891 and is instant cast.\r\nRenewing Mist: Duration increased by 10 sec.\r\nRising Sun Kick: Cooldown reduced by 9 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611418.jpg",
+            "desc": "Receive a jolt of energy, empowering your next spell cast:\r\n\r\nEnveloping Mist: Immediately heals for 3,342 and is instant cast.\r\nRenewing Mist: Duration increased by 10 sec.\r\nRising Sun Kick: Cooldown reduced by 9 sec."
           }
         ]
       },
@@ -1424,7 +1425,7 @@
             "spell_id": 1268817,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_monk_renewingmists_active.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5901829.jpg",
             "desc": "Renewing Mist healing is increased by up to 300% in proportion to its coverage on yourself and your allies."
           }
         ]
@@ -1448,7 +1449,7 @@
             "spell_id": 116849,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chicocoon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/627485.jpg",
             "desc": "Encases the target in a cocoon of Chi energy for 12 sec, absorbing 14,664 damage and increasing all healing over time received by 50%."
           }
         ]
@@ -1463,8 +1464,8 @@
         "serial_order": 92,
         "req_points": 0,
         "prereq_node_ids": [
-          101133,
-          101107
+          101107,
+          101133
         ],
         "entries": [
           {
@@ -1473,7 +1474,7 @@
             "spell_id": 115869,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_cherrymanatea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608949.jpg",
             "desc": "For every 3,000 Mana you spend, you gain 1 stack of Mana Tea, with a chance equal to your critical strike chance to generate 1 extra stack.\r\n\r\nMana Tea:\r\nConsumes 1 stack of Mana Tea per 0.4 sec to restore 648 Mana.\r\n\r\nCan be cast while moving, but movement speed is reduced by 40% while channeling."
           }
         ]
@@ -1497,8 +1498,8 @@
             "spell_id": 274586,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_vivify.jpg",
-            "desc": "Vivify heals all allies with your Renewing Mist active for 1,200.\r\n\r\nSheilun's Gift's healing is increased by 500% on its primary target."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360980.jpg",
+            "desc": "Vivify heals all allies with your Renewing Mist active for 1,412.\r\n\r\nSheilun's Gift's healing is increased by 500% on its primary target."
           }
         ]
       },
@@ -1521,7 +1522,7 @@
             "spell_id": 446260,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
             "desc": "Rising Sun Kick now kicks up a Gust of Mist to heal 2 allies within 40 yds for 0. \r\n\r\nSpinning Crane Kick and Blackout Kick have a chance to kick up a Gust of Mist to heal 1 ally within 40 yds for 0."
           }
         ]
@@ -1545,8 +1546,8 @@
             "spell_id": 115310,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_revival.jpg",
-            "desc": "Heals all party and raid members within 40 yds for 23,170 and clears them of 3 harmful Magic, all Poison, and all Disease effects.\r\n\r\nHealing reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1020466.jpg",
+            "desc": "Heals all party and raid members within 40 yds for 22,920 and clears them of 3 harmful Magic, all Poison, and all Disease effects.\r\n\r\nHealing reduced beyond 5 targets."
           },
           {
             "entry_id": "124918",
@@ -1554,8 +1555,8 @@
             "spell_id": 388615,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_tigerstyle.jpg",
-            "desc": "Heals all party and raid members within 40 yds for 22,817 and clears them of all harmful Poison and Disease effects. \r\n\r\nCastable while stunned.\r\n\r\nHealing reduced beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381300.jpg",
+            "desc": "Heals all party and raid members within 40 yds for 22,577 and clears them of all harmful Poison and Disease effects. \r\n\r\nCastable while stunned.\r\n\r\nHealing reduced beyond 5 targets."
           }
         ]
       },
@@ -1578,7 +1579,7 @@
             "spell_id": 122280,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jasmineforcetea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/608939.jpg",
             "desc": "You consume a healing elixir when you drop below 40% health or generate excess healing elixirs, instantly healing you for 15% of your maximum health.\r\n\r\nYou generate 1 healing elixir every 30 sec, stacking up to 2 times."
           }
         ]
@@ -1602,7 +1603,7 @@
             "spell_id": 388218,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_healthsphere.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606546.jpg",
             "desc": "The absorb amount of Life Cocoon is increased by 80%."
           },
           {
@@ -1611,7 +1612,7 @@
             "spell_id": 467270,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_gem_pearl_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134125.jpg",
             "desc": "Life Cocoon grants up to 5 stacks of Mana Tea and applies 2 stacks of Healing Elixir to its target."
           }
         ]
@@ -1635,7 +1636,7 @@
             "spell_id": 388551,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_leather_raidmonkgoblin_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5740527.jpg",
             "desc": "The cooldown of Revival is reduced by 30 sec and Revival healing increased by 15%."
           }
         ]
@@ -1659,7 +1660,7 @@
             "spell_id": 1243155,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_wiseserpent.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611421.jpg",
             "desc": "Vivify healing increased by 15% and Renewing Mist's healing is increased by 30%."
           },
           {
@@ -1668,8 +1669,8 @@
             "spell_id": 388779,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_redcrane.jpg",
-            "desc": "Tiger Palms strike twice, Blackout Kicks strike an additional 2 targets at 20% effectiveness, and Spinning Crane Kick heals 1 nearby allies for 340% of the damage done."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/977169.jpg",
+            "desc": "Tiger Palms strike twice, Blackout Kicks strike an additional 2 targets at 20% effectiveness, and Spinning Crane Kick heals 1 nearby allies for 280% of the damage done."
           }
         ]
       },
@@ -1692,7 +1693,7 @@
             "spell_id": 422031,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ui_profession_herbalism.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4620675.jpg",
             "desc": "Mana Tea now channels 50% faster and generates 20% more Mana."
           },
           {
@@ -1701,7 +1702,7 @@
             "spell_id": 197915,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_souldance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988198.jpg",
             "desc": "Vivify has a 20% chance to cause your next Rising Sun Kick or Enveloping Mist to generate 1 stack of Mana Tea.\r\n\r\nEnveloping Mist and Rising Sun Kick have a 20% chance to cause your next Vivify to generate 1 stack of Mana Tea."
           }
         ]
@@ -1725,8 +1726,8 @@
             "spell_id": 446326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_forcesphere.jpg",
-            "desc": "Renewing Mist's heal over time has a chance to cause your next Vivify to also trigger a Zen Pulse on its target and all allies with Renewing Mist, healing them for 601 increased by 6% per Renewing Mist active, up to 30%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/613397.jpg",
+            "desc": "Renewing Mist's heal over time has a chance to cause your next Vivify to also trigger a Zen Pulse on its target and all allies with Renewing Mist, healing them for 618 increased by 6% per Renewing Mist active, up to 30%."
           }
         ]
       },
@@ -1750,7 +1751,7 @@
             "spell_id": 388548,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder__inv_leather_raidmonkmythic_s_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1629917.jpg",
             "desc": "Life Cocoon applies Renewing Mist and Enveloping Mist to the target."
           }
         ]
@@ -1765,8 +1766,8 @@
         "serial_order": 55,
         "req_points": 8,
         "prereq_node_ids": [
-          101095,
-          101092
+          101092,
+          101095
         ],
         "entries": [
           {
@@ -1775,7 +1776,7 @@
             "spell_id": 388511,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_legion_faction_dreamweavers.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394953.jpg",
             "desc": "Your Enveloping Mists heal the target for 2,280 each time they take direct damage."
           }
         ]
@@ -1799,7 +1800,7 @@
             "spell_id": 322118,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
             "desc": "Summons an effigy of Yu'lon, the Jade Serpent for 25 sec. Yu'lon will heal injured allies with Soothing Breath, healing the target and up to 2 allies for 797 over 4.0 sec. \r\n\r\nEnveloping Mist costs 50% less mana while Yu'lon is active."
           },
           {
@@ -1808,7 +1809,7 @@
             "spell_id": 325197,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_cranegod.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/877514.jpg",
             "desc": "Summon an effigy of Chi-Ji for 25 sec that kicks up 3 Gust of Mists when you Blackout Kick, Rising Sun Kick, or Spinning Crane Kick, healing up to 2 allies for 0.\r\n\r\nChi-Ji's presence makes you immune to movement impairing effects, makes Enveloping Mist instant cast, and reduces the mana cost of Enveloping Mist by 20%."
           }
         ]
@@ -1832,7 +1833,7 @@
             "spell_id": 446345,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_zenmeditation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/642417.jpg",
             "desc": "After you fully consume Thunder Focus Tea, your next Vivify triggers Zen Pulse."
           }
         ]
@@ -1857,7 +1858,7 @@
             "spell_id": 388847,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
             "desc": "Rising Sun Kick and Enveloping Mist apply Renewing Mist for 6 seconds to an ally within 40 yds."
           }
         ]
@@ -1881,7 +1882,7 @@
             "spell_id": 202424,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_domeofmist.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1381295.jpg",
             "desc": "Reduces the cooldown of Life Cocoon by 45 sec."
           },
           {
@@ -1890,7 +1891,7 @@
             "spell_id": 399226,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_imrovedrecuperate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460692.jpg",
             "desc": "When Life Cocoon expires, it releases a burst of mist that restores 3,062 health to 3 nearby allies."
           }
         ]
@@ -1905,9 +1906,9 @@
         "serial_order": 61,
         "req_points": 8,
         "prereq_node_ids": [
-          101099,
+          101094,
           101095,
-          101094
+          101099
         ],
         "entries": [
           {
@@ -1916,8 +1917,8 @@
             "spell_id": 388038,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
-            "desc": "While channeling Mana Tea you exhale the breath of Yu'lon, healing up to 5 allies within 15 yards for 344 every 0.4 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
+            "desc": "While channeling Mana Tea you exhale the breath of Yu'lon, healing up to 5 allies within 15 yards for 337 every 0.4 sec."
           }
         ]
       },
@@ -1931,8 +1932,8 @@
         "serial_order": 54,
         "req_points": 8,
         "prereq_node_ids": [
-          101129,
-          101094
+          101094,
+          101129
         ],
         "entries": [
           {
@@ -1941,7 +1942,7 @@
             "spell_id": 197900,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
             "desc": "Increases Enveloping Mist's duration by 1 sec and its healing bonus by 10%."
           }
         ]
@@ -1965,7 +1966,7 @@
             "spell_id": 343655,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jadeserpentbreath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988195.jpg",
             "desc": "When activated, Yu'lon and Chi-Ji apply Chi Cocoons to 5 targets within 40 yds, absorbing 7,332 damage for 10 sec.\r\n\r\nChi-Ji grants 4 stacks of Teachings of the Monastery when invoked.\r\n\r\nYu'lon reduces the cast speed of Enveloping Mist by 30%."
           }
         ]
@@ -1990,7 +1991,7 @@
             "spell_id": 388701,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_serenity.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/988197.jpg",
             "desc": "Renewing Mist has a 8% chance to immediately spread to an additional target when initially cast or when traveling to a new target."
           },
           {
@@ -2014,8 +2015,8 @@
         "serial_order": 81,
         "req_points": 8,
         "prereq_node_ids": [
-          101122,
-          101111
+          101111,
+          101122
         ],
         "entries": [
           {
@@ -2024,7 +2025,7 @@
             "spell_id": 458431,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_chamlotus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/959795.jpg",
             "desc": "Allies with Renewing Mist receive 6% more healing from you and Renewing Mist's duration is increased by 2 sec."
           }
         ]
@@ -2039,8 +2040,8 @@
         "serial_order": 64,
         "req_points": 20,
         "prereq_node_ids": [
-          101100,
-          101098
+          101098,
+          101100
         ],
         "entries": [
           {
@@ -2049,7 +2050,7 @@
             "spell_id": 1271431,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_rushingjadewind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606549.jpg",
             "desc": "The healing of Gusts of Mist caused by Renewing Mist is increased by 100%."
           }
         ]
@@ -2065,8 +2066,8 @@
         "req_points": 20,
         "prereq_node_ids": [
           101093,
-          101128,
-          101100
+          101100,
+          101128
         ],
         "entries": [
           {
@@ -2075,7 +2076,7 @@
             "spell_id": 173841,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_sholazar_10.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236826.jpg",
             "desc": "Renewing Mist now has 3 charges and reduces the remaining cooldown of Rising Sun Kick by 1.0 sec.\r\n\r\nRising Sun Kick now reduces the remaining cooldown of Renewing Mist by 1.0 sec."
           }
         ]
@@ -2099,7 +2100,7 @@
             "spell_id": 388031,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_inscription_deck_jadeserpent.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636337.jpg",
             "desc": "Chi Cocoons now apply Enveloping Mist for 4 sec when they expire or are consumed, and Chi-Ji's Gusts of Mists healing is increased by 20% and Yu'lon's Soothing Breath healing is increased by 500%."
           },
           {
@@ -2108,7 +2109,7 @@
             "spell_id": 388212,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_jadeserpentpet.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/877408.jpg",
             "desc": "Reduces the cooldown of Invoke Yul'on, the Jade Serpent by 1 min, but decreases its duration to 12 sec."
           }
         ]
@@ -2133,7 +2134,7 @@
             "spell_id": 467316,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_cracklingjadelightning.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606542.jpg",
             "desc": "Crackling Jade Lightning's damage is increased by 300% and now chains to 4 additional enemies at 25% effectiveness."
           },
           {
@@ -2142,7 +2143,7 @@
             "spell_id": 1277302,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/expansionicon_mistsofpandaria.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/630786.jpg",
             "desc": "Rising Sun Kick's damage is increased by your Mastery rating and Thunder Focus Tea resets its cooldown."
           }
         ]
@@ -2157,8 +2158,8 @@
         "serial_order": 75,
         "req_points": 20,
         "prereq_node_ids": [
-          101121,
-          101112
+          101112,
+          101121
         ],
         "entries": [
           {
@@ -2167,7 +2168,7 @@
             "spell_id": 197895,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_nimblebrew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/839394.jpg",
             "desc": "Thunder Focus Tea now empowers your next 2 spells."
           }
         ]
@@ -2192,8 +2193,8 @@
             "spell_id": 399491,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_monk_sheilunsgift.jpg",
-            "desc": "Draws in all nearby clouds of mist, healing the friendly target and up to 2 nearby allies for 1,584 and an additional 79 per cloud absorbed.\r\n\r\nA cloud of mist is generated every 8 sec while in combat."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439208.jpg",
+            "desc": "Draws in all nearby clouds of mist, healing the friendly target and up to 2 nearby allies for 1,822 and an additional 91 per cloud absorbed.\r\n\r\nA cloud of mist is generated every 8 sec while in combat."
           }
         ]
       },
@@ -2207,8 +2208,8 @@
         "serial_order": 63,
         "req_points": 20,
         "prereq_node_ids": [
-          101127,
-          101103
+          101103,
+          101127
         ],
         "entries": [
           {
@@ -2217,8 +2218,8 @@
             "spell_id": 467293,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_07.jpg",
-            "desc": "Ancient Teachings transfers an additional 270% damage to healing.\r\n\r\nYour Stamina is increased by 8%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133739.jpg",
+            "desc": "Ancient Teachings transfers an additional 320% damage to healing.\r\n\r\nYour Stamina is increased by 8%."
           },
           {
             "entry_id": "128221",
@@ -2226,7 +2227,7 @@
             "spell_id": 467307,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_monk_rushingwindkick.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439207.jpg",
             "desc": "Kick up a powerful gust of wind, dealing 62 Nature damage in a 25 yd cone to enemies in front of you, split evenly among them. Damage is increased by 6% for each target hit, up to 30%."
           }
         ]
@@ -2251,7 +2252,7 @@
             "spell_id": 388020,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_abolishmagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136006.jpg",
             "desc": "Gust of Mists has a 30% chance to do 100% more healing."
           }
         ]
@@ -2275,7 +2276,7 @@
             "spell_id": 388491,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chibrew.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/629483.jpg",
             "desc": "After using Thunder Focus Tea, your next spell gives 4% of a stat. Only one stat increase may be active at once:\r\nEnveloping Mist: Critical strike\r\nRenewing Mist: Haste\r\nRising Sun Kick: Versatility"
           }
         ]
@@ -2300,7 +2301,7 @@
             "spell_id": 388682,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_stormpeaks_10.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236841.jpg",
             "desc": "Renewing Mist's heal over time effect has a 5.0% chance to apply Enveloping Mist for 2 sec."
           }
         ]
@@ -2326,7 +2327,7 @@
             "spell_id": 388593,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/pandarenracial_innerpeace.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/572034.jpg",
             "desc": "Allies targeted by Soothing Mist receive 40% more healing from your Enveloping Mist and Renewing Mist effects."
           }
         ]
@@ -2350,7 +2351,7 @@
             "spell_id": 400053,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_vivify.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360980.jpg",
             "desc": "Increases Sheilun's Gift cloud of mist generation to every 4 sec."
           },
           {
@@ -2359,7 +2360,7 @@
             "spell_id": 1270621,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_pearlmilktea.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/651940.jpg",
             "desc": "Consuming Mana Tea generates 1 cloud of mist."
           }
         ]
@@ -2374,8 +2375,8 @@
         "serial_order": 62,
         "req_points": 20,
         "prereq_node_ids": [
-          101126,
-          101102
+          101102,
+          101126
         ],
         "entries": [
           {
@@ -2384,8 +2385,8 @@
             "spell_id": 1268807,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_drink_25_honeytea.jpg",
-            "desc": "Thunder Focus Tea now empowers Enveloping Mist and Rising Sun Kick further.\r\n\r\n Enveloping Mist:\r\nBegins a channel of Soothing Mist onto your target.\r\n\r\n Rising Sun Kick:\r\nReleases a Jadefire Stomp infront of you that transfers damage into Ancient Teachings at 20% effectiveness.\r\n\r\n Jadefire Stomp:\r\nYou release a Jadefire Stomp, dealing 35 damage to 5 enemies in front of you."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132812.jpg",
+            "desc": "Thunder Focus Tea now empowers Enveloping Mist and Rising Sun Kick further.\r\n\r\n Enveloping Mist:\r\nBegins a channel of Soothing Mist onto your target.\r\n\r\n Rising Sun Kick:\r\nReleases a Jadefire Stomp infront of you that transfers damage into Ancient Teachings at 20% effectiveness.\r\n\r\n Jadefire Stomp:\r\nYou release a Jadefire Stomp, dealing 34 damage to 5 enemies in front of you."
           }
         ]
       },
@@ -2399,8 +2400,8 @@
         "serial_order": 66,
         "req_points": 20,
         "prereq_node_ids": [
-          101126,
-          101124
+          101124,
+          101126
         ],
         "entries": [
           {
@@ -2409,7 +2410,7 @@
             "spell_id": 438439,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_cranekick_new.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/606543.jpg",
             "desc": "Your spells and abilities have a chance to make your next Spinning Crane Kick deal an additional 400% damage."
           }
         ]
@@ -2424,8 +2425,8 @@
         "serial_order": 83,
         "req_points": 20,
         "prereq_node_ids": [
-          101124,
-          101114
+          101114,
+          101124
         ],
         "entries": [
           {
@@ -2434,7 +2435,7 @@
             "spell_id": 1280297,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_surgingmist.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/628135.jpg",
             "desc": "Renewing Mist's healing is increased by 500% on your lowest health ally with its effect."
           }
         ]
@@ -2449,9 +2450,9 @@
         "serial_order": 77,
         "req_points": 20,
         "prereq_node_ids": [
-          101119,
           101114,
-          101116
+          101116,
+          101119
         ],
         "entries": [
           {
@@ -2460,7 +2461,7 @@
             "spell_id": 387991,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_uplift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/628675.jpg",
             "desc": "Your Invigorating Mist healing is increased by 20% and your Enveloping Mist also heals allies with Renewing Mist for 8% of its healing.\r\n\r\nThe duration of Enveloping Mist is increased by 4 sec while you have a celestial summoned."
           },
           {
@@ -2469,7 +2470,7 @@
             "spell_id": 274909,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_effuse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1360977.jpg",
             "desc": "Rising Sun Kick extends your Renewing Mist and Enveloping Mist effects by 4 sec, up to 100% of their original duration."
           }
         ]
@@ -2493,7 +2494,7 @@
             "spell_id": 404408,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/misc_legionfall_monk.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1603009.jpg",
             "desc": "Sheilun's Gift heals 2 additional allies and its cast time is reduced by 0.5 sec."
           },
           {
@@ -2502,7 +2503,7 @@
             "spell_id": 471761,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_leather_raidmonkt2_d_01_helm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6076196.jpg",
             "desc": "Sheilun's Gift's healing is increased by 20% and its cast time is reduced by 100%, but it now only heals a single ally."
           }
         ]
@@ -2524,7 +2525,7 @@
             "spell_id": 1260511,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_monk_spiritfont.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514186.jpg",
             "desc": "Rising Sun Kick and Vivify have a chance to activate Spiritfont, causing your next Enveloping Mist's cast time to be reduced by 50% and channel Soothing Mist from you onto up to 5 allies at 20% effectiveness for 8 sec.\r\n\r\nIf Spiritfont's Soothing Mists heal a full health target, they will jump to another injured ally or split its healing into your remaining Soothing Mists."
           }
         ]
@@ -2551,7 +2552,7 @@
               "spell_id": 442719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
               "desc": ""
             },
             {
@@ -2560,7 +2561,7 @@
               "spell_id": 443625,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelcrafting_jadeserpent.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237237.jpg",
               "desc": "Rising Sun Kick damage increased by 15%."
             }
           ]
@@ -2585,7 +2586,7 @@
               "spell_id": 1273154,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiswirl.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1056569.jpg",
               "desc": "Celestial Conduit's healing and damage is increased by 100% when striking a single target.\r\n\r\nEach addtional target reduces this bonus by 20%."
             }
           ]
@@ -2610,7 +2611,7 @@
               "spell_id": 443571,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_dungeonjewelry_explorer_trinket_1compass_color2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4635197.jpg",
               "desc": "You switch between alignments every 8 sec, increasing a corresponding secondary stat by 2%.\r\n\r\nCrane Stance:\r\nHaste\r\n\r\nTiger Stance:\r\nCritical Strike\r\n\r\nOx Stance:\r\nVersatility\r\n\r\nSerpent Stance: \r\nMastery"
             }
           ]
@@ -2625,8 +2626,8 @@
           "serial_order": 192,
           "req_points": 0,
           "prereq_node_ids": [
-            110067,
             101243,
+            110067,
             110067
           ],
           "entries": [
@@ -2636,7 +2637,7 @@
               "spell_id": 442743,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_provoke.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620830.jpg",
               "desc": ""
             },
             {
@@ -2645,7 +2646,7 @@
               "spell_id": 442687,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dpsstance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574570.jpg",
               "desc": "Teachings of the Monastery has a 15% chance to refund a charge when consumed. \r\n\r\nThe damage of Tiger Palm is increased by 10%."
             }
           ]
@@ -2671,7 +2672,7 @@
               "spell_id": 443566,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_leather_raidmonkemerald_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5210383.jpg",
               "desc": "Your movement speed is increased by 75% during Celestial Conduit and by 15% for 3 sec after being assisted by any Celestial."
             }
           ]
@@ -2696,7 +2697,7 @@
               "spell_id": 442747,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": "Fortifying Brew grants you an absorb shield for 25% of your maximum health."
             },
             {
@@ -2705,7 +2706,7 @@
               "spell_id": 443059,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_jadeserpentbreath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988195.jpg",
               "desc": "You heal for 10% of your maximum health instantly when you activate Celestial Conduit and receive 15% less damage for its duration. \r\n\r\nThis effect lingers for an additional 8 sec after Celestial Conduit ends."
             }
           ]
@@ -2720,15 +2721,15 @@
           "serial_order": 195,
           "req_points": 0,
           "prereq_node_ids": [
-            109700,
             101235,
+            101235,
+            101238,
+            101238,
+            101238,
             101240,
-            101238,
-            101238,
             109700,
-            101238,
-            110220,
-            101235
+            109700,
+            110220
           ],
           "entries": [
             {
@@ -2737,7 +2738,7 @@
               "spell_id": 443589,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_prideofthetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/606548.jpg",
               "desc": "Celestial Conduit can be recast once during its duration to call upon all of the August Celestials to assist you at 200% effectiveness.\r\n\r\nUnity Within is automatically cast when Celestial Conduit ends if not used before expiration."
             }
           ]
@@ -2761,7 +2762,7 @@
               "spell_id": 1262756,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_ability_summonoxstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/627607.jpg",
               "desc": "Strength of the Black Ox's effect is 400% more effective on your primary target."
             }
           ]
@@ -2776,9 +2777,9 @@
           "serial_order": 197,
           "req_points": 0,
           "prereq_node_ids": [
+            101243,
             110067,
-            110067,
-            101243
+            110067
           ],
           "entries": [
             {
@@ -2787,7 +2788,7 @@
               "spell_id": 443087,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summontigerstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620832.jpg",
               "desc": "Xuen claws your target for 118 Physical damage, healing a nearby ally for 100% of the damage done.\r\n\r\nInvoking a celestial guarantees your next cast activates this effect."
             }
           ]
@@ -2809,7 +2810,7 @@
               "spell_id": 123904,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_summontigerstatue.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620832.jpg",
               "desc": "Summons an effigy of Xuen, the White Tiger for 20 sec. Xuen attacks your primary target, and strikes 3 enemies within 10 yards every 0.9 sec with Tiger Lightning for 9 Nature damage."
             }
           ]
@@ -2834,7 +2835,7 @@
               "spell_id": 1262672,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_flyingdragonkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/606545.jpg",
               "desc": "Heart of the Jade Serpent increases your haste by 10% while active."
             }
           ]
@@ -2849,8 +2850,8 @@
           "serial_order": 228,
           "req_points": 0,
           "prereq_node_ids": [
-            110067,
-            101243
+            101243,
+            110067
           ],
           "entries": [
             {
@@ -2859,7 +2860,7 @@
               "spell_id": 443294,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_dragonkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/574571.jpg",
               "desc": "upon Yu'lon to increase the cooldown recovery rate of  by 75% for ."
             }
           ]
@@ -2881,8 +2882,8 @@
               "spell_id": 443028,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg",
-              "desc": "The August Celestials empower you, causing you to radiate 384 Nature damage onto enemies and 20,692 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927619.jpg",
+              "desc": "The August Celestials empower you, causing you to radiate 288 Nature damage onto enemies and 20,872 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
             }
           ]
         },
@@ -2907,7 +2908,7 @@
               "spell_id": 443110,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chargingoxwave.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/615340.jpg",
               "desc": ""
             }
           ]
@@ -2932,7 +2933,7 @@
               "spell_id": 1262667,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_celestialserpentmount_jade.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6795069.jpg",
               "desc": "Vivify and Sheilun's Gift have a chance to trigger Heart of the Jade Serpent for 4 sec at 100% effectiveness."
             }
           ]
@@ -2956,8 +2957,8 @@
               "spell_id": 1248989,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_conduitofthecelestialsmonk_celestialconduit.jpg",
-              "desc": "After Invoking Xuen, the White Tiger you may cast Celestial Conduit within 1 min.\r\n\r\n Celestial Conduit:\r\nThe August Celestials empower you, causing you to radiate 380 Nature damage onto enemies and 20,386 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927619.jpg",
+              "desc": "After Invoking Xuen, the White Tiger you may cast Celestial Conduit within 1 min.\r\n\r\n Celestial Conduit:\r\nThe August Celestials empower you, causing you to radiate 291 Nature damage onto enemies and 20,911 healing onto up to 5 injured allies within 15 yds over 3.6 sec, reduced beyond 5 targets.\r\n\r\nYou may move while channeling, but casting other healing or damaging spells cancels this effect."
             }
           ]
         },
@@ -2980,7 +2981,7 @@
               "spell_id": 442719,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_chiexplosion.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988193.jpg",
               "desc": ""
             },
             {
@@ -2989,7 +2990,7 @@
               "spell_id": 392986,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_netherbond.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1450144.jpg",
               "desc": "Invoke Xuen, the White Tiger's damage is increased by 30% and its cooldown is reduced by 30 sec."
             }
           ]
@@ -3015,7 +3016,7 @@
               "spell_id": 451024,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_titankeeper_piercingcorruption.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/897137.jpg",
               "desc": "Rising Sun Kick, Blackout Kick and Tiger Palm deal 15% additional damage to enemies in a line in front of you. Damage reduced above 5 targets."
             }
           ]
@@ -3039,7 +3040,7 @@
               "spell_id": 451041,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/monk_stance_whitetiger.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/611420.jpg",
               "desc": "Casting Tiger's Lust reduces the remaining cooldown on Roll by 5 sec."
             },
             {
@@ -3048,7 +3049,7 @@
               "spell_id": 451043,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_celestialserpentmount.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/656166.jpg",
               "desc": "Tiger's Lust grants 20% movement speed to up to 2 allies near its target."
             }
           ]
@@ -3072,7 +3073,7 @@
               "spell_id": 450875,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_inv_leather_raidmonk_s_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1629909.jpg",
               "desc": "Chi Burst and Chi Wave deal 50% increased damage and healing."
             }
           ]
@@ -3094,7 +3095,7 @@
               "spell_id": 450508,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_masterofharmonymonk_aspectofharmony.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927638.jpg",
               "desc": "Store vitality from 10% of your damage dealt and 30% of your healing.\r\n\r\nFor 10 sec after casting Thunder Focus Tea your spells and abilities draw upon the stored vitality to deal 40% additional healing over 8 sec."
             }
           ]
@@ -3118,7 +3119,7 @@
               "spell_id": 450867,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_explodingjadeblossom.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/620828.jpg",
               "desc": "When Aspect of Harmony ends, any remaining vitality is expelled as healing over 8 sec, split among nearby targets."
             },
             {
@@ -3127,7 +3128,7 @@
               "spell_id": 450870,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/passive_monk_teachingsofmonastery.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/611422.jpg",
               "desc": "During Aspect of Harmony, Rising Sun Kick, Blackout Kick, and Tiger Palm also withdraw vitality to damage enemies for an additional 20% over 8 sec."
             }
           ]
@@ -3151,7 +3152,7 @@
               "spell_id": 450892,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_drink_25_honeytea.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132812.jpg",
               "desc": "Thunder Focus Tea has 1 additional charge."
             }
           ]
@@ -3175,7 +3176,7 @@
               "spell_id": 450912,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_pathofmists.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/988196.jpg",
               "desc": "Chi Burst increases vitality stored by 25% for 10 sec."
             },
             {
@@ -3184,7 +3185,7 @@
               "spell_id": 450965,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_mightyoxkick.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381297.jpg",
               "desc": "Rising Sun Kick, Blackout Kick and Tiger Palm contribute 30% additional vitality."
             }
           ]
@@ -3199,10 +3200,10 @@
           "serial_order": 183,
           "req_points": 0,
           "prereq_node_ids": [
-            109696,
-            101228,
             101220,
-            101226
+            101226,
+            101228,
+            109696
           ],
           "entries": [
             {
@@ -3211,7 +3212,7 @@
               "spell_id": 450529,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_effuse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1360977.jpg",
               "desc": "When Aspect of Harmony heals, it has a chance to spread to a nearby ally. When you directly heal an affected target, it has a chance to intensify, withdrawing additional vitality to increase its effect by up to 20%.\r\n\r\nVivify no longer contributes vitality. While Aspect of Harmony is not active, Vivify instead draws on available vitality to deal an additional 100% healing over 8 sec.\r\n\r\nVitality stored by other abilities is increased by 50%."
             }
           ]
@@ -3235,7 +3236,7 @@
               "spell_id": 451017,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_titankeeper_cleanse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/897130.jpg",
               "desc": "Casting Enveloping Mist stores 1,140 additional vitality."
             }
           ]
@@ -3259,7 +3260,7 @@
               "spell_id": 451036,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_domeofmist.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1381295.jpg",
               "desc": "When cast on yourself, your single-target healing spells heal for 10% more and restore an additional 570 health over 6 sec."
             },
             {
@@ -3268,7 +3269,7 @@
               "spell_id": 451029,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_monk_brewmastertraining.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/608950.jpg",
               "desc": "Fortifying Brew grants 20% Stagger."
             }
           ]
@@ -3292,7 +3293,7 @@
               "spell_id": 450889,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_monk_sphereharmonydiscord.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5094560.jpg",
               "desc": "Casting a Physical spell or ability increases the damage and healing of your next Fire or Nature spell or ability by 3%, and vice versa. Stacks up to 5."
             }
           ]
@@ -3316,7 +3317,7 @@
               "spell_id": 1270958,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_forcenova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041235.jpg",
               "desc": "Casting Thunder Focus Tea grants 2 charges of Potential Energy. Your next cast of Tiger Palm or Vivify consumes all charges of Potential Energy to cause a Harmonic Surge.\r\n\r\nHarmonic Surge:\r\nFor each charge of Potential Energy, deal 836 Nature damage to your target and 836 Nature damage to other nearby enemies, and heal up to 5 allies for 190. Damage reduced above 5 targets."
             }
           ]
@@ -3340,7 +3341,7 @@
               "spell_id": 1271048,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_magic_managain.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237551.jpg",
               "desc": "Casting Keg Smash grants a charge of Potential Energy."
             }
           ]
@@ -3364,7 +3365,7 @@
               "spell_id": 1271105,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_herb_mountainsilversage.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/134215.jpg",
               "desc": "Blackout Combo:\r\nIncreases Tiger Palm damage by an additional 50% and Keg Smash reduces the cooldown on your Brews by an additional 1.0 sec.\r\n\r\n  Press the Advantage:\r\nNature damage dealt by your main hand auto-attacks is increased by 100% and they now reduce the cooldown on your Brews by an additional 0.25 sec."
             }
           ]

@@ -4,8 +4,9 @@
   "spec": "vengeance",
   "spec_id": 581,
   "tree_id": 854,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 227,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 198793,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_voiddh_ability_vengefulretreat.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7554169.jpg",
             "desc": "Remove all snares and vault away. Nearby enemies take 5 Physical damage."
           }
         ]
@@ -66,8 +67,8 @@
             "spell_id": 232893,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_felblade.jpg",
-            "desc": "Charge to your target and deal 43 Fire damage.\r\n\r\nGenerates 15 Fury."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344646.jpg",
+            "desc": "Charge to your target and deal 42 Fire damage.\r\n\r\nGenerates 15 Fury."
           }
         ]
       },
@@ -88,7 +89,7 @@
             "spell_id": 207684,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418287.jpg",
             "desc": "Place a Sigil of Misery at the target location that activates after 2 sec.\r\n\r\nCauses all enemies affected by the sigil to cower in fear, disorienting them for 15 sec."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 320635,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_vengefulretreat2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1348401.jpg",
             "desc": "Vengeful Retreat reduces the movement speed of all nearby enemies by 70% for 3 sec."
           }
         ]
@@ -137,7 +138,7 @@
             "spell_id": 320770,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_improveddisciplines.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132346.jpg",
             "desc": "Increases maximum Fury by 20."
           }
         ]
@@ -162,7 +163,7 @@
             "spell_id": 389824,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460700.jpg",
             "desc": "The healing of Shattered Souls is increased by 10%."
           }
         ]
@@ -186,7 +187,7 @@
             "spell_id": 320418,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofmisery.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418287.jpg",
             "desc": "Reduces the cooldown of Sigil of Misery by 30 sec."
           }
         ]
@@ -201,8 +202,8 @@
         "serial_order": 15,
         "req_points": 0,
         "prereq_node_ids": [
-          90941,
-          90930
+          90930,
+          90941
         ],
         "entries": [
           {
@@ -211,7 +212,7 @@
             "spell_id": 320386,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_throwglaive.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305159.jpg",
             "desc": "Throw Glaive ricochets to 1 additional target."
           }
         ]
@@ -236,7 +237,7 @@
             "spell_id": 217832,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_imprison.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380368.jpg",
             "desc": "Imprisons a demon, beast, or humanoid, incapacitating them for 1 min. Damage may cancel the effect. Limit 1."
           }
         ]
@@ -251,8 +252,8 @@
         "serial_order": 29,
         "req_points": 0,
         "prereq_node_ids": [
-          90950,
-          90945
+          90945,
+          90950
         ],
         "entries": [
           {
@@ -261,7 +262,7 @@
             "spell_id": 213010,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_incinerate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135818.jpg",
             "desc": "You heal for 3% of all Fire damage you deal."
           }
         ]
@@ -285,7 +286,7 @@
             "spell_id": 179057,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felfirenova.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135795.jpg",
             "desc": "Unleash an eruption of fel energy, dealing 9 Chaos damage and stunning all nearby enemies for 3 sec."
           }
         ]
@@ -310,7 +311,7 @@
             "spell_id": 320361,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_consumemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305153.jpg",
             "desc": "Increases the range of Disrupt to 10 yds."
           }
         ]
@@ -325,8 +326,8 @@
         "serial_order": 84,
         "req_points": 0,
         "prereq_node_ids": [
-          91007,
-          90948
+          90948,
+          91007
         ],
         "entries": [
           {
@@ -335,7 +336,7 @@
             "spell_id": 278326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
             "desc": "Consume 1 beneficial Magic effect removing it from the target."
           }
         ]
@@ -359,7 +360,7 @@
             "spell_id": 391409,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_artifactaldrochi_d_01dual.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1309100.jpg",
             "desc": "Increases your chance to parry by 3%."
           }
         ]
@@ -384,7 +385,7 @@
             "spell_id": 1266296,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossfellord_felspike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1118739.jpg",
             "desc": "The primary target of Chaos Nova is stunned for an additional 2 sec."
           }
         ]
@@ -408,7 +409,7 @@
             "spell_id": 389763,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_demonhunter_a_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1278164.jpg",
             "desc": "Throw Glaive has 2 charges and snares all enemies hit by 50% for 6 sec."
           },
           {
@@ -417,7 +418,7 @@
             "spell_id": 429211,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_battledungeon_c_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1970139.jpg",
             "desc": "Throw Glaive has 2 charges and 10 yard increased range."
           }
         ]
@@ -441,7 +442,7 @@
             "spell_id": 183782,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_consumemagic.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305153.jpg",
             "desc": "Disrupt generates 30 Fury on a successful interrupt."
           }
         ]
@@ -456,8 +457,8 @@
         "serial_order": 137,
         "req_points": 8,
         "prereq_node_ids": [
-          91006,
-          90938
+          90938,
+          91006
         ],
         "entries": [
           {
@@ -466,7 +467,7 @@
             "spell_id": 320416,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_felrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1247261.jpg",
             "desc": "Shift gains an additional charge."
           }
         ]
@@ -490,7 +491,7 @@
             "spell_id": 320313,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_zandalari_council_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/828455.jpg",
             "desc": "Consume Magic generates 20 Fury when a beneficial Magic effect is successfully removed from the target."
           }
         ]
@@ -515,7 +516,7 @@
             "spell_id": 207347,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felimmolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135802.jpg",
             "desc": "Increases the critical strike chance of Immolation Aura by 6%."
           }
         ]
@@ -539,7 +540,7 @@
             "spell_id": 428607,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_108.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135289.jpg",
             "desc": "When you parry an attack or have one of your attacks parried, restore 2% of max health and 10 Fury. \r\n\r\nThis effect may only occur once every 5 sec."
           }
         ]
@@ -564,7 +565,7 @@
             "spell_id": 320654,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_infernalstrike2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344651.jpg",
             "desc": "Mastery increases your movement speed."
           }
         ]
@@ -579,9 +580,9 @@
         "serial_order": 19,
         "req_points": 8,
         "prereq_node_ids": [
+          90937,
           90994,
-          95150,
-          90937
+          95150
         ],
         "entries": [
           {
@@ -590,7 +591,7 @@
             "spell_id": 204909,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1354410.jpg",
             "desc": "Leech increased by 6%.\r\n\r\nGain an additional 6% leech while Metamorphosis is active."
           }
         ]
@@ -614,7 +615,7 @@
             "spell_id": 389846,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_boots_cloth_35v4.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/446089.jpg",
             "desc": "Fel Rush increases your movement speed by 10% for 8 sec."
           }
         ]
@@ -639,7 +640,7 @@
             "spell_id": 320331,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_immolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344649.jpg",
             "desc": "Immolation Aura increases your armor by 20% and causes melee attackers to suffer 4 Fire damage."
           }
         ]
@@ -663,7 +664,7 @@
             "spell_id": 1266316,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fel_elementaldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/841219.jpg",
             "desc": "Immolation Aura removes 1 Disease effect."
           },
           {
@@ -672,7 +673,7 @@
             "spell_id": 1266496,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136082.jpg",
             "desc": "Immolation Aura removes 1 Curse effect."
           }
         ]
@@ -697,7 +698,7 @@
             "spell_id": 389849,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_inquisitoreye.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1387707.jpg",
             "desc": "Spectral Sight has 5 sec reduced cooldown and no longer reduces movement speed."
           }
         ]
@@ -722,7 +723,7 @@
             "spell_id": 389696,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_mage_overpowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033914.jpg",
             "desc": "Reduces magic damage taken by 3%."
           }
         ]
@@ -737,9 +738,9 @@
         "serial_order": 173,
         "req_points": 8,
         "prereq_node_ids": [
-          91004,
           90936,
-          90939
+          90939,
+          91004
         ],
         "entries": [
           {
@@ -748,7 +749,7 @@
             "spell_id": 1266762,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_doublejump.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305155.jpg",
             "desc": "Your movement speed is increased by 3%."
           }
         ]
@@ -763,9 +764,9 @@
         "serial_order": 78,
         "req_points": 8,
         "prereq_node_ids": [
+          90927,
           90947,
-          91004,
-          90927
+          91004
         ],
         "entries": [
           {
@@ -774,7 +775,7 @@
             "spell_id": 389695,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_spectank.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1247265.jpg",
             "desc": "Increases maximum health by 3%."
           }
         ]
@@ -798,7 +799,7 @@
             "spell_id": 393822,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_demonicpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236293.jpg",
             "desc": "Increases your mastery by 2.6%."
           }
         ]
@@ -813,8 +814,8 @@
         "serial_order": 139,
         "req_points": 23,
         "prereq_node_ids": [
-          108728,
-          90935
+          90935,
+          108728
         ],
         "entries": [
           {
@@ -823,7 +824,7 @@
             "spell_id": 1266326,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_shadowfurytga.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607865.jpg",
             "desc": "Attacks and abilities that generate Fury deal 3% increased damage."
           }
         ]
@@ -848,7 +849,7 @@
             "spell_id": 1266328,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_npc_d_02.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1303275.jpg",
             "desc": "Attacks and abilities that spend Fury deal 3% increased damage."
           }
         ]
@@ -872,7 +873,7 @@
             "spell_id": 1266497,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_demonictrample.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380365.jpg",
             "desc": "Shift grants you a rapidly decaying shield equal to 6% of your maximum health."
           }
         ]
@@ -897,7 +898,7 @@
             "spell_id": 391397,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_archaeology_70_crystallineeyeofundravius.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1379226.jpg",
             "desc": "The cooldown of Fel Rush is reduced by 1.0 sec."
           }
         ]
@@ -921,7 +922,7 @@
             "spell_id": 1266500,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightflamebreath.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425954.jpg",
             "desc": "Fully channeling Void Ray increases the damage of its final tick by 300%."
           }
         ]
@@ -936,8 +937,8 @@
         "serial_order": 80,
         "req_points": 23,
         "prereq_node_ids": [
-          95152,
-          90929
+          90929,
+          95152
         ],
         "entries": [
           {
@@ -946,7 +947,7 @@
             "spell_id": 196718,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_darkness.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305154.jpg",
             "desc": "Summons darkness around you in an 8 yd radius, granting friendly targets a 15% chance to avoid all damage from an attack. Lasts 8 sec.\r\n\r\nChance to avoid damage increased by 100% when not in a raid."
           }
         ]
@@ -970,7 +971,7 @@
             "spell_id": 1266329,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicservitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1032478.jpg",
             "desc": "Interrupting a spell with Disrupt decreases your magic damage taken by 15% for 12 sec."
           }
         ]
@@ -994,7 +995,7 @@
             "spell_id": 1266330,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulswap.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460857.jpg",
             "desc": "Any time you would generate one or more Soul Fragments, you have a 2% chance to generate an additional Soul Fragment."
           }
         ]
@@ -1018,7 +1019,7 @@
             "spell_id": 1266493,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_glide.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305157.jpg",
             "desc": "Glide speed increased by 10%."
           }
         ]
@@ -1042,7 +1043,7 @@
             "spell_id": 389781,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_twilightimmolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/425957.jpg",
             "desc": "Increases the duration of Darkness by 3 sec."
           },
           {
@@ -1051,7 +1052,7 @@
             "spell_id": 389783,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_spell_warlock_demonsoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/895888.jpg",
             "desc": "Reduces the cooldown of Darkness by 120 sec."
           }
         ]
@@ -1075,7 +1076,7 @@
             "spell_id": 1266307,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_summondemonictyrant.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2065628.jpg",
             "desc": "Blur gains 1 additional charge."
           }
         ]
@@ -1099,8 +1100,8 @@
             "spell_id": 212084,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_feldevastation.jpg",
-            "desc": "Unleash the fel within you, damaging enemies directly in front of you for 159 Fire damage over 2 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1450143.jpg",
+            "desc": "Unleash the fel within you, damaging enemies directly in front of you for 161 Fire damage over 2 sec."
           }
         ]
       },
@@ -1123,8 +1124,8 @@
             "spell_id": 247454,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_icon_shadowcouncilorb_purple.jpg",
-            "desc": "Consume up to 5 Soul Fragments then explode, dealing 71 Fire damage to nearby enemies, increased by 20% per fragment consumed. Deals reduced damage beyond 8 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg",
+            "desc": "Consume up to 5 Soul Fragments then explode, dealing 69 Fire damage to nearby enemies, increased by 20% per fragment consumed. Deals reduced damage beyond 8 targets."
           }
         ]
       },
@@ -1147,8 +1148,8 @@
             "spell_id": 204021,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_fierybrand.jpg",
-            "desc": "Brand yourself and an enemy target with demonic symbols, reducing the damage you take by 40% and instantly dealing 146 Fire damage to the enemy."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344647.jpg",
+            "desc": "Brand yourself and an enemy target with demonic symbols, reducing the damage you take by 40% and instantly dealing 147 Fire damage to the enemy."
           }
         ]
       },
@@ -1171,7 +1172,7 @@
             "spell_id": 320387,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_throwglaive.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305159.jpg",
             "desc": "Reduces the cooldown of Fracture by 1 sec and Throw Glaive by 6 sec."
           }
         ]
@@ -1196,7 +1197,7 @@
             "spell_id": 209281,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_concentratedsigils.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1450141.jpg",
             "desc": "Your Sigils activate 1 second faster."
           }
         ]
@@ -1220,7 +1221,7 @@
             "spell_id": 428603,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_suncrown_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/840662.jpg",
             "desc": "Sigil of Flame damage increased by 50%."
           }
         ]
@@ -1244,7 +1245,7 @@
             "spell_id": 1265800,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_manabreak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1380369.jpg",
             "desc": "Physical damage increased by 12%."
           }
         ]
@@ -1268,7 +1269,7 @@
             "spell_id": 389720,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_demonspikes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344645.jpg",
             "desc": "Demon Spikes reduces damage taken by 5% while active."
           }
         ]
@@ -1292,7 +1293,7 @@
             "spell_id": 218612,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonicempowerment.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1378283.jpg",
             "desc": "Every 20 Fury spent reduces the remaining cooldown of Demon Spikes by 1.00 sec."
           }
         ]
@@ -1316,7 +1317,7 @@
             "spell_id": 389729,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_demonspikes2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418495.jpg",
             "desc": "While Demon Spikes is active, melee attacks against you cause the attacker to take 10 Physical damage. Generates high threat."
           }
         ]
@@ -1340,7 +1341,7 @@
             "spell_id": 389724,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_demonhunter_felfirefists.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439192.jpg",
             "desc": "Activating Infernal Strike out of combat or within 5 sec of entering combat places a Sigil of Flame at the target location."
           }
         ]
@@ -1364,8 +1365,8 @@
             "spell_id": 390163,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_demonhunter_elysiandecree.jpg",
-            "desc": "Place a demonic sigil at the target location that activates after 2 sec.\r\n\r\nDetonates to deal 241 Chaos damage and shatter up to 3 Soul Fragments from enemies affected by the sigil. Deals reduced damage beyond 5 targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035306.jpg",
+            "desc": "Place a demonic sigil at the target location that activates after 2 sec.\r\n\r\nDetonates to deal 242 Chaos damage and shatter up to 3 Soul Fragments from enemies affected by the sigil. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1379,9 +1380,9 @@
         "serial_order": 52,
         "req_points": 8,
         "prereq_node_ids": [
-          90988,
           90967,
-          90968
+          90968,
+          90988
         ],
         "entries": [
           {
@@ -1390,7 +1391,7 @@
             "spell_id": 207548,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievment_raid_houroftwilight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/574795.jpg",
             "desc": "Immolation Aura increases your movement speed by 10% and its duration is increased by 50%."
           }
         ]
@@ -1414,7 +1415,7 @@
             "spell_id": 202137,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofsilence.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418288.jpg",
             "desc": "Place a Sigil of Silence at the target location that activates after 2 sec.\r\n\r\nSilences all enemies affected by the sigil for 2 sec."
           }
         ]
@@ -1429,9 +1430,9 @@
         "serial_order": 68,
         "req_points": 8,
         "prereq_node_ids": [
-          90988,
+          90952,
           90953,
-          90952
+          90988
         ],
         "entries": [
           {
@@ -1440,7 +1441,7 @@
             "spell_id": 390213,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_immolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344649.jpg",
             "desc": "Fire damage increased by 8%."
           }
         ]
@@ -1464,8 +1465,8 @@
             "spell_id": 343014,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossfelmagnaron_handempowered.jpg",
-            "desc": "5.0% of your Fire damage shields you, up to a maximum of 3,055.\r\n\r\nShield and maximum values are doubled while Fiery Brand is active."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1122135.jpg",
+            "desc": "6.0% of your Fire damage shields you, up to a maximum of 3,055.\r\n\r\nShield and maximum values are doubled while Fiery Brand is active."
           }
         ]
       },
@@ -1479,8 +1480,8 @@
         "serial_order": 58,
         "req_points": 8,
         "prereq_node_ids": [
-          90978,
-          90971
+          90971,
+          90978
         ],
         "entries": [
           {
@@ -1489,8 +1490,8 @@
             "spell_id": 389958,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_icon_shadowcouncilorb_purple.jpg",
-            "desc": "Enemies struck by Sigil of Flame, Soul Cleave, and Spirit Bomb are afflicted with Frailty for 8 sec.\r\n\r\nYou heal for 8% of all damage you deal to targets with Frailty."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg",
+            "desc": "Enemies struck by Sigil of Flame, Soul Cleave, and Spirit Bomb are afflicted with Frailty for 8 sec.\r\n\r\nYou heal for 10% of all damage you deal to targets with Frailty."
           }
         ]
       },
@@ -1513,8 +1514,8 @@
             "spell_id": 207697,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_soulleech.jpg",
-            "desc": "Soul Cleave heals for an additional 63."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136211.jpg",
+            "desc": "Soul Cleave heals for an additional 78."
           }
         ]
       },
@@ -1538,7 +1539,7 @@
             "spell_id": 227174,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_volatilefiregreen.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/840409.jpg",
             "desc": "Immolation Aura's initial burst has a chance to shatter Soul Fragments from enemies."
           }
         ]
@@ -1562,7 +1563,7 @@
             "spell_id": 326853,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_feldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1450143.jpg",
             "desc": "Fel Devastation heals for an additional 10%, and 50% of its healing is converted into an absorb shield for 10 sec."
           }
         ]
@@ -1577,8 +1578,8 @@
         "serial_order": 67,
         "req_points": 8,
         "prereq_node_ids": [
-          90987,
-          90966
+          90966,
+          90987
         ],
         "entries": [
           {
@@ -1587,7 +1588,7 @@
             "spell_id": 390808,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_immolation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344649.jpg",
             "desc": "Immolation Aura has 10% increased critical strike chance and generates 1-5 Fury when it deals critical damage.\r\n\r\nThis effect may only occur once per 1 sec."
           }
         ]
@@ -1611,7 +1612,7 @@
             "spell_id": 1265924,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_soulbarrier.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2065625.jpg",
             "desc": "Spirit Bomb shields you for 10 sec, absorbing 2,444 damage plus 611 for each Soul Fragment consumed."
           },
           {
@@ -1620,7 +1621,7 @@
             "spell_id": 395446,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofinquisition.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344652.jpg",
             "desc": "Afflicting an enemy with a Sigil generates 1 Soul Fragment."
           }
         ]
@@ -1635,8 +1636,8 @@
         "serial_order": 36,
         "req_points": 8,
         "prereq_node_ids": [
-          90987,
-          90957
+          90957,
+          90987
         ],
         "entries": [
           {
@@ -1645,7 +1646,7 @@
             "spell_id": 389705,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135794.jpg",
             "desc": "You take 10% reduced magic damage while Immolation Aura is active."
           }
         ]
@@ -1669,8 +1670,8 @@
             "spell_id": 268175,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_demonicempathy.jpg",
-            "desc": "Frailty now also reduces all damage you take from afflicted targets by 5%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237561.jpg",
+            "desc": "Frailty now also reduces all damage you take from afflicted targets by 6%."
           }
         ]
       },
@@ -1684,9 +1685,9 @@
         "serial_order": 57,
         "req_points": 8,
         "prereq_node_ids": [
+          90969,
           90972,
-          90977,
-          90969
+          90977
         ],
         "entries": [
           {
@@ -1695,7 +1696,7 @@
             "spell_id": 207387,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_vengeancedemonhunter_painbringer.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392567.jpg",
             "desc": "Consuming a Soul Fragment reduces all damage you take by 3% for 8 sec."
           }
         ]
@@ -1710,9 +1711,9 @@
         "serial_order": 35,
         "req_points": 8,
         "prereq_node_ids": [
-          90986,
           90965,
-          90972
+          90972,
+          90986
         ],
         "entries": [
           {
@@ -1721,7 +1722,7 @@
             "spell_id": 391178,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamering.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135799.jpg",
             "desc": "Fel Devastation heals you for up to 50% more, based on your missing health."
           }
         ]
@@ -1736,9 +1737,9 @@
         "serial_order": 39,
         "req_points": 8,
         "prereq_node_ids": [
-          90986,
           90955,
-          90956
+          90956,
+          90986
         ],
         "entries": [
           {
@@ -1747,7 +1748,7 @@
             "spell_id": 389220,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_fierybrand.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344647.jpg",
             "desc": "Fiery Brand also increases Fire damage you deal to the target by 15%."
           }
         ]
@@ -1771,7 +1772,7 @@
             "spell_id": 389715,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofchains.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1418286.jpg",
             "desc": "Increases the duration of your Sigils by 2 sec and radius by 2 yds."
           }
         ]
@@ -1786,8 +1787,8 @@
         "serial_order": 56,
         "req_points": 20,
         "prereq_node_ids": [
-          90976,
-          90974
+          90974,
+          90976
         ],
         "entries": [
           {
@@ -1796,7 +1797,7 @@
             "spell_id": 343207,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344653.jpg",
             "desc": "Soul Cleave deals 60% increased damage to your primary target."
           }
         ]
@@ -1820,7 +1821,7 @@
             "spell_id": 389711,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_shatteredsouls.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1305158.jpg",
             "desc": "When consuming a Soul Fragment would heal you above full health it shields you instead, up to a maximum of 3,055."
           }
         ]
@@ -1835,9 +1836,9 @@
         "serial_order": 65,
         "req_points": 20,
         "prereq_node_ids": [
+          90954,
           90958,
-          90976,
-          90954
+          90976
         ],
         "entries": [
           {
@@ -1846,7 +1847,7 @@
             "spell_id": 393827,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_feldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1450143.jpg",
             "desc": "Fel Devastation damage increased by 30%."
           }
         ]
@@ -1870,7 +1871,7 @@
             "spell_id": 207739,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_elementaldevastation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135791.jpg",
             "desc": "Every 1 sec, Fiery Brand spreads to one nearby enemy."
           }
         ]
@@ -1895,7 +1896,7 @@
             "spell_id": 389718,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_sigilofinquisition.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344652.jpg",
             "desc": "Your Sigils have 15% reduced cooldowns."
           }
         ]
@@ -1920,7 +1921,7 @@
             "spell_id": 389976,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_icon_shadowcouncilorb_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg",
             "desc": "Frailty now also increases all damage you deal to afflicted targets by 3%."
           }
         ]
@@ -1946,7 +1947,7 @@
             "spell_id": 1265818,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_demonhunter_vengeanceismine.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439193.jpg",
             "desc": "Metamorphosis has 5 sec increased duration and increases the damage of Fracture, Soul Cleave, and Spirit Bomb by 20%."
           }
         ]
@@ -1961,8 +1962,8 @@
         "serial_order": 43,
         "req_points": 20,
         "prereq_node_ids": [
-          90963,
-          90959
+          90959,
+          90963
         ],
         "entries": [
           {
@@ -1971,7 +1972,7 @@
             "spell_id": 336639,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_backdraft.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236290.jpg",
             "desc": "Immolation Aura damage increases the duration of your Fiery Brand and Sigil of Flame by 0.25 sec."
           }
         ]
@@ -1995,7 +1996,7 @@
             "spell_id": 389985,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_icon_shadowcouncilorb_purple.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg",
             "desc": "The effects of Frailty are doubled."
           }
         ]
@@ -2020,7 +2021,7 @@
             "spell_id": 207407,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_artifactaldrochi_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1309072.jpg",
             "desc": "Carve into the soul of your target, dealing 171 Fire damage and an additional 104 Fire damage over 3 sec.  Immediately shatters 3 Soul Fragments from the target and 1 additional Soul Fragment every 1 sec."
           }
         ]
@@ -2044,7 +2045,7 @@
             "spell_id": 209258,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_artifactaldorchi_d_06.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1348655.jpg",
             "desc": "Sustaining fatal damage instead transforms you to Metamorphosis form.\r\n\r\nThis may occur once every 8 min."
           }
         ]
@@ -2069,7 +2070,7 @@
             "spell_id": 389708,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_jewelry_necklace_53.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/338485.jpg",
             "desc": "When Fel Devastation finishes fully channeling, it refreshes 15-30% of its cooldown and refunds 15-30 Fury."
           }
         ]
@@ -2093,7 +2094,7 @@
             "spell_id": 389732,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_fierybrand.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1344647.jpg",
             "desc": "Fiery Brand has 12 sec reduced cooldown and 1 additional charge."
           }
         ]
@@ -2115,7 +2116,7 @@
             "spell_id": 1270444,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_demonhunter_untetheredrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7636527.jpg",
             "desc": "Soul Cleave and Spirit Bomb have a chance per soul fragment consumed to grant Untethered Rage, allowing Metamorphosis to be cast without incurring its cooldown and lasting 10 sec."
           }
         ]
@@ -2142,7 +2143,7 @@
               "spell_id": 442492,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_dualwieldspecialization.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132148.jpg",
               "desc": "Soul Cleave deals 10% increased damage."
             }
           ]
@@ -2166,7 +2167,7 @@
               "spell_id": 442714,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_avoidance.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132332.jpg",
               "desc": "Felblade surrounds you with a Blade Ward, reducing damage taken by 10% for 5 sec."
             },
             {
@@ -2175,7 +2176,7 @@
               "spell_id": 442736,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_chasedbyshadows.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3163618.jpg",
               "desc": "Each Soul Fragment you consume shields you for an additional 15% of the amount healed."
             }
           ]
@@ -2199,7 +2200,7 @@
               "spell_id": 442806,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_venomouswounds.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458736.jpg",
               "desc": "Expose weaknesses in the target of your Reaver's Mark, causing your Physical damage to any enemy to also deal 30% of the damage dealt to your marked target as Chaos, and sometimes shatter a Soul Fragment."
             }
           ]
@@ -2223,7 +2224,7 @@
               "spell_id": 442718,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_fire_felflamestrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135800.jpg",
               "desc": "When enhanced by Reaver's Glaive, Soul Cleave casts 3 additional glaive slashes to nearby targets. Deals reduced damage beyond 8 targets.\r\n\r\nIf cast after Shear, cast 6 slashes instead."
             }
           ]
@@ -2247,8 +2248,8 @@
               "spell_id": 442679,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_harass.jpg",
-              "desc": "When enhanced by Reaver's Glaive, Shear applies Reaver's Mark, which causes the target to take 7% increased damage for 20 sec. Max 2 stacks.\r\n\r\nApplies 1 additional stack of Reaver's Mark If cast after Soul Cleave."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132175.jpg",
+              "desc": "When enhanced by Reaver's Glaive, Shear applies Reaver's Mark, which causes the target to take 8% increased damage for 20 sec. Max 2 stacks.\r\n\r\nApplies 1 additional stack of Reaver's Mark If cast after Soul Cleave."
             }
           ]
         },
@@ -2271,7 +2272,7 @@
               "spell_id": 1272153,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave3.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1355116.jpg",
               "desc": "Fury of the Aldrachi further empowers Blade Dance when cast after Chaos Strike, increasing slashes to 12.\r\n\r\nReaver's Mark now stacks up to 2 times and further empowers Chaos Strike when cast after Blade Dance, applying an additional stack."
             }
           ]
@@ -2295,7 +2296,7 @@
               "spell_id": 442497,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_shadowfurytga.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/607865.jpg",
               "desc": "Reaver's Glaive generates 20 Fury."
             },
             {
@@ -2304,7 +2305,7 @@
               "spell_id": 444997,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_focusedattacks.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236274.jpg",
               "desc": "Throw Glaive deals 7 Physical damage to enemies near its initial target."
             }
           ]
@@ -2328,7 +2329,7 @@
               "spell_id": 444926,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_vengefulretreat.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1305160.jpg",
               "desc": "Vengeful Retreat can be cast a second time within 3 sec."
             },
             {
@@ -2337,7 +2338,7 @@
               "spell_id": 444931,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_bladerush.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1035036.jpg",
               "desc": "Vengeful Retreat resets the cooldown of Felblade."
             }
           ]
@@ -2361,7 +2362,7 @@
               "spell_id": 442683,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_soulcleave2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1354410.jpg",
               "desc": "The second enhanced ability in a pattern shatters an additional Soul Fragment."
             }
           ]
@@ -2383,8 +2384,8 @@
               "spell_id": 442290,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_aldrachireaverdemonhunter_reaversglaive.jpg",
-              "desc": "Consuming 20 Soul Fragments or casting Sigil of Spite converts your next Throw Glaive into Reaver's Glaive.\r\n\r\n Reaver's Glaive: \r\nThrow a glaive enhanced with the essence of consumed souls at your target, dealing 134 Physical damage and ricocheting to 2 additional enemies.\r\n \r\nBegins a well-practiced pattern of glaivework, enhancing your next Shear and Soul Cleave.\r\n\r\nThe enhanced ability you cast first deals 10% increased damage, and the second deals 20% increased damage."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927616.jpg",
+              "desc": "Consuming 20 Soul Fragments or casting Sigil of Spite converts your next Throw Glaive into Reaver's Glaive.\r\n\r\n Reaver's Glaive: \r\nThrow a glaive enhanced with the essence of consumed souls at your target, dealing 168 Physical damage and ricocheting to 2 additional enemies.\r\n \r\nBegins a well-practiced pattern of glaivework, enhancing your next Shear and Soul Cleave.\r\n\r\nThe enhanced ability you cast first deals 15% increased damage, and the second deals 30% increased damage."
             }
           ]
         },
@@ -2398,10 +2399,10 @@
           "serial_order": 133,
           "req_points": 0,
           "prereq_node_ids": [
-            94910,
             94895,
-            109769,
-            94906
+            94906,
+            94910,
+            109769
           ],
           "entries": [
             {
@@ -2410,7 +2411,7 @@
               "spell_id": 442686,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcanetactics.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/429382.jpg",
               "desc": "After consuming both enhancements, gain Thrill of the Fight, increasing the damage of your next Reaver's Glaive by 30% and increasing Haste by 8% for 30 sec."
             }
           ]
@@ -2434,7 +2435,7 @@
               "spell_id": 442502,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_soulsiphon.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460700.jpg",
               "desc": "Consuming a Soul Fragment causes your next Shear to deal 21 additional Physical damage."
             }
           ]
@@ -2458,7 +2459,7 @@
               "spell_id": 1272138,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_glaive_1h_tyrande_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2267322.jpg",
               "desc": "Reaver's Glaive damage is increased by 20% and other Physical-only damage is increased by 10%."
             }
           ]
@@ -2482,8 +2483,8 @@
               "spell_id": 1272143,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_soulbombdebufflarge.jpg",
-              "desc": "The Hunt shatters 1 Soul Fragment. Blade Dance and Chaos Strike have a 15% chance to shatter a Soul Fragment."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1778228.jpg",
+              "desc": "The Hunt shatters 1 Soul Fragment. Blade Dance and Chaos Strike have a 20% chance to shatter a Soul Fragment."
             }
           ]
         }
@@ -2501,8 +2502,8 @@
           "prereq_node_ids": [
             109443,
             109444,
-            109446,
-            109445
+            109445,
+            109446
           ],
           "entries": [
             {
@@ -2511,7 +2512,7 @@
               "spell_id": 1256353,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_raiddimensius_brokenworld.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7127719.jpg",
               "desc": "The third Voidfall meteor strike called down in sequence is larger, has 50% increased area, deals 50% increased damage, and generates 1 Soul Fragment."
             }
           ]
@@ -2535,8 +2536,8 @@
               "spell_id": 1253817,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_babyvoidwalker_blue.jpg",
-              "desc": "Collapsing Star and Voidfall meteors deal 35% increased damage when striking a single target.\r\n\r\nEach additional target reduces this bonus by 5%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6992623.jpg",
+              "desc": "Collapsing Star and Voidfall meteors deal 30% increased damage when striking a single target.\r\n\r\nEach additional target reduces this bonus by 5%."
             }
           ]
         },
@@ -2559,8 +2560,8 @@
               "spell_id": 1256307,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_nova.jpg",
-              "desc": "Your first Collapsing Star after casting Void Metamorphosis causes a Cosmic meteor shower to assault the area, dealing 2,307 Cosmic damage over 6 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914669.jpg",
+              "desc": "Your first Collapsing Star after casting Void Metamorphosis causes a Cosmic meteor shower to assault the area, dealing 2,285 Cosmic damage over 6 sec."
             }
           ]
         },
@@ -2583,7 +2584,7 @@
               "spell_id": 1253805,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_10_worlddroplevelingoptionalreagent_relics_hourglass_color1.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4632795.jpg",
               "desc": "Passive bonuses granted by each stack of Voidfall persist for 8 sec after being consumed."
             }
           ]
@@ -2607,7 +2608,7 @@
               "spell_id": 1253391,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanereplication.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041233.jpg",
               "desc": "While at 3 stacks of Voidfall, Reap consumes all 3 to rapidly call down that many meteor strikes."
             }
           ]
@@ -2631,7 +2632,7 @@
               "spell_id": 1256295,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nullstone_cosmicvoid.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5976939.jpg",
               "desc": "Gain 3 stacks of Voidfall and reset the cooldown of Reap upon activating Void Metamorphosis."
             }
           ]
@@ -2655,7 +2656,7 @@
               "spell_id": 1253399,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcaneacceleration.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041230.jpg",
               "desc": "Each stack of Voidfall grants 3% increased movement speed."
             },
             {
@@ -2664,7 +2665,7 @@
               "spell_id": 1253402,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_112_arcane_buff.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/6891021.jpg",
               "desc": "Shift has 1 additional charge."
             }
           ]
@@ -2686,7 +2687,7 @@
               "spell_id": 1253304,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_12_dh_void_ability_voidfall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7554218.jpg",
               "desc": "Consume has a 35% chance to grant 1 stack of Voidfall.\r\n\r\nUpon reaching 3 stacks of Voidfall, Reap consumes a stack to reach into the Void and call down a meteor strike at your target's location, dealing 674 Cosmic damage to all enemies within 8 yards. Damage reduced beyond 8 targets."
             }
           ]
@@ -2710,7 +2711,7 @@
               "spell_id": 1253676,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_shadowflame_buff.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914674.jpg",
               "desc": "Activating Void Ray out of combat or within 5 sec of entering combat calls down 3 Voidfall Meteors over its duration."
             },
             {
@@ -2719,7 +2720,7 @@
               "spell_id": 1279247,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_orb.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914670.jpg",
               "desc": "Voidfall Meteor damage increased by 15%."
             }
           ]
@@ -2743,7 +2744,7 @@
               "spell_id": 1253415,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_voidscythe_d_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/7126991.jpg",
               "desc": "Consume generates 2 additional Fury and deals 15% increased damage."
             }
           ]
@@ -2767,7 +2768,7 @@
               "spell_id": 1256245,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_demonhunter_blur.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1305150.jpg",
               "desc": "Each stack of Voidfall grants 2% reduced damage taken."
             }
           ]
@@ -2791,7 +2792,7 @@
               "spell_id": 1253769,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_netherportal.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2065615.jpg",
               "desc": "Enemies struck by a Voidfall Meteor take an additional 25% damage over 8 sec."
             }
           ]
@@ -2815,7 +2816,7 @@
               "spell_id": 1253668,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_priest_darkarchangel.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1445237.jpg",
               "desc": "Each stack of Voidfall grants 2% Haste."
             }
           ]
@@ -2839,7 +2840,7 @@
               "spell_id": 1253377,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_socererking_arcanefortification.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1041231.jpg",
               "desc": "Void Ray damage increased by 15%.\r\n\r\nFully channeling Void Ray generates 1 stack of Voidfall."
             }
           ]

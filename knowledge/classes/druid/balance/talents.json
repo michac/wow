@@ -4,8 +4,9 @@
   "spec": "balance",
   "spec_id": 102,
   "tree_id": 793,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 282,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 1822,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_druid_disembowel_empowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7195159.jpg",
             "desc": "Rake the target for 10 Bleed damage and an additional 57 Bleed damage over 15 sec.\r\n\r\nAwards 1 combo point."
           }
         ]
@@ -66,7 +67,7 @@
             "spell_id": 22842,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bullrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132091.jpg",
             "desc": "Heals you for 32% health over 3 sec."
           }
         ]
@@ -88,8 +89,8 @@
             "spell_id": 774,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_spell_nature_rejuvenation_empowered.jpg",
-            "desc": "Heals the target for 1,672 over 12 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7195165.jpg",
+            "desc": "Heals the target for 1,925 over 12 sec."
           }
         ]
       },
@@ -110,8 +111,8 @@
             "spell_id": 194153,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_starfire.jpg",
-            "desc": "Call down a burst of energy, causing 386 Arcane damage to the target, and 271 Arcane damage to all other enemies within 10 yards. Deals reduced damage beyond 8 targets.\r\n\r\nGenerates 8 Astral Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135753.jpg",
+            "desc": "Call down a burst of energy, causing 468 Arcane damage to the target, and 319 Arcane damage to all other enemies within 10 yards. Deals reduced damage beyond 8 targets.\r\n\r\nGenerates 8 Astral Power."
           }
         ]
       },
@@ -134,7 +135,7 @@
             "spell_id": 474526,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_xavius_tormentingswipe.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1396978.jpg",
             "desc": "Rake, Rip, and Thrash damage increased by 10%."
           }
         ]
@@ -149,8 +150,8 @@
         "serial_order": 120,
         "req_points": 0,
         "prereq_node_ids": [
-          82220,
-          82199
+          82199,
+          82220
         ],
         "entries": [
           {
@@ -159,7 +160,7 @@
             "spell_id": 213764,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_monsterclaw_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134296.jpg",
             "desc": "Swipe nearby enemies, inflicting Physical damage. Damage varies by shapeshift form."
           }
         ]
@@ -184,7 +185,7 @@
             "spell_id": 449182,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_spiritarmor.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136094.jpg",
             "desc": "Stamina increased by 4%.\r\n\r\nStamina in Bear Form is increased by an additional 5%."
           }
         ]
@@ -208,8 +209,8 @@
             "spell_id": 48438,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_flourish.jpg",
-            "desc": "Heals up to 5 injured allies within 30 yards of the target for 1,085 over 7 sec. Healing starts high and declines over the duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236153.jpg",
+            "desc": "Heals up to 5 injured allies within 30 yards of the target for 1,434 over 7 sec. Healing starts high and declines over the duration."
           }
         ]
       },
@@ -232,8 +233,8 @@
             "spell_id": 78674,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane03.jpg",
-            "desc": "Launch a surge of stellar energies at the target, dealing 1,306 Astral damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135730.jpg",
+            "desc": "Launch a surge of stellar energies at the target, dealing 1,374 Astral damage."
           }
         ]
       },
@@ -256,7 +257,7 @@
             "spell_id": 1079,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_ghoulfrenzy_empowered.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7195161.jpg",
             "desc": "Finishing move that causes Bleed damage over time. Lasts longer per combo point.\r\n\r\n   1 point  : 8 over 1 sec\r\n   2 points: 12 over 2 sec\r\n   3 points: 16 over 3 sec\r\n   4 points: 20 over 3 sec\r\n   5 points: 24 over 4 sec"
           }
         ]
@@ -272,8 +273,8 @@
         "req_points": 0,
         "prereq_node_ids": [
           82219,
-          82223,
-          82220
+          82220,
+          82223
         ],
         "entries": [
           {
@@ -282,7 +283,7 @@
             "spell_id": 301768,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bullrush.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132091.jpg",
             "desc": "Frenzied Regeneration and Barkskin increase all healing received by 20%."
           }
         ]
@@ -307,7 +308,7 @@
             "spell_id": 2782,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_removecurse.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135952.jpg",
             "desc": "Nullifies corrupting effects on the friendly target, removing all Curse and Poison effects."
           }
         ]
@@ -331,7 +332,7 @@
             "spell_id": 24858,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_forceofnature.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136036.jpg",
             "desc": "Shapeshift into Moonkin Form, increasing the damage of your spells by 10% and your armor by 125%, and granting protection from Polymorph effects.\r\n\r\nThe act of shapeshifting frees you from movement impairing effects."
           }
         ]
@@ -355,7 +356,7 @@
             "spell_id": 22570,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_mangle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132134.jpg",
             "desc": "Finishing move that causes Physical damage and stuns the target. Damage and duration increased per combo point:\r\n\r\n   1 point  : 5 damage, 1 sec\r\n   2 points: 10 damage, 2 sec\r\n   3 points: 15 damage, 3 sec\r\n   4 points: 20 damage, 4 sec\r\n   5 points: 25 damage, 5 sec"
           }
         ]
@@ -370,9 +371,9 @@
         "serial_order": 122,
         "req_points": 0,
         "prereq_node_ids": [
+          82218,
           82222,
-          82223,
-          82218
+          82223
         ],
         "entries": [
           {
@@ -381,7 +382,7 @@
             "spell_id": 108299,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_predatoryinstincts.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132138.jpg",
             "desc": "Physical damage and Armor increased by 6%."
           }
         ]
@@ -405,7 +406,7 @@
             "spell_id": 192081,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_ironfur.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1378702.jpg",
             "desc": "Increases armor by 124 for 7 sec."
           }
         ]
@@ -420,8 +421,8 @@
         "serial_order": 253,
         "req_points": 0,
         "prereq_node_ids": [
-          82219,
           82218,
+          82219,
           82241
         ],
         "entries": [
@@ -431,7 +432,7 @@
             "spell_id": 327993,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stoneclawtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136097.jpg",
             "desc": "Barkskin's duration is increased by 4 sec."
           }
         ]
@@ -455,7 +456,7 @@
             "spell_id": 2637,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_sleep.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136090.jpg",
             "desc": "Forces the enemy target to sleep for up to 40 sec. Any damage will awaken the target. Only one target can be forced to hibernate at a time. Only works on Beasts and Dragonkin."
           }
         ]
@@ -481,7 +482,7 @@
             "spell_id": 33873,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_healinginstincts.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132130.jpg",
             "desc": "Magical damage and healing increased by 6%."
           }
         ]
@@ -505,8 +506,8 @@
             "spell_id": 93402,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_firestarter.jpg",
-            "desc": "A quick beam of solar light burns the enemy for 81 Nature damage and then an additional 705 Nature damage over 18 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236216.jpg",
+            "desc": "A quick beam of solar light burns the enemy for 79 Nature damage and then an additional 705 Nature damage over 18 sec."
           }
         ]
       },
@@ -529,7 +530,7 @@
             "spell_id": 159286,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_cannibalize.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132278.jpg",
             "desc": "While in Cat Form, when you critically strike with an attack that generates a combo point, you gain an additional combo point. Damage over time cannot trigger this effect.\r\n\r\nMangle critical strike damage increased by 20%."
           }
         ]
@@ -554,7 +555,7 @@
             "spell_id": 16931,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_pelt_bear_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/134355.jpg",
             "desc": "Reduces all damage taken by 4%."
           }
         ]
@@ -578,7 +579,7 @@
             "spell_id": 202918,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_sonicshockwave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252188.jpg",
             "desc": "Reduces the remaining cooldown on Solar Beam by 15 sec when it interrupts the primary target."
           }
         ]
@@ -593,9 +594,9 @@
         "serial_order": 107,
         "req_points": 8,
         "prereq_node_ids": [
+          82211,
           82214,
-          104085,
-          82211
+          104085
         ],
         "entries": [
           {
@@ -604,7 +605,7 @@
             "spell_id": 377796,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_naturalperfection.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132137.jpg",
             "desc": "Healing you receive is increased by 4%."
           }
         ]
@@ -628,7 +629,7 @@
             "spell_id": 197524,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_lens_flare.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029587.jpg",
             "desc": "Increases the range of all of your spells by 5 yards."
           }
         ]
@@ -653,7 +654,7 @@
             "spell_id": 102401,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_wildcharge.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538771.jpg",
             "desc": "Fly to a nearby ally's position."
           },
           {
@@ -662,7 +663,7 @@
             "spell_id": 252216,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_dash_orange.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1817485.jpg",
             "desc": "Shift into Cat Form and increase your movement speed by 200%, reducing gradually over 5 sec."
           }
         ]
@@ -687,7 +688,7 @@
             "spell_id": 2908,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_hunter_beastsoothe.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132163.jpg",
             "desc": "Soothes the target, dispelling all enrage effects."
           },
           {
@@ -696,7 +697,7 @@
             "spell_id": 33786,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_earthbind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136022.jpg",
             "desc": "Tosses the enemy target into the air, disorienting them but making them invulnerable for up to 5 sec. Only one target can be affected by your Cyclone at a time."
           }
         ]
@@ -711,8 +712,8 @@
         "serial_order": 128,
         "req_points": 8,
         "prereq_node_ids": [
-          82214,
-          82206
+          82206,
+          82214
         ],
         "entries": [
           {
@@ -721,7 +722,7 @@
             "spell_id": 474678,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_healingtouch.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136041.jpg",
             "desc": "When a hit deals more than 12% of your maximum health, instantly heal for 10% of your health.\r\n\r\nThis effect cannot occur more than once every 30 seconds."
           }
         ]
@@ -746,7 +747,7 @@
             "spell_id": 451211,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135728.jpg",
             "desc": "Wrath, Starsurge, and Starfire damage increased by 5%. \r\n\r\nStarsurge's cooldown is reduced by 4 sec and its mana cost is reduced by 50%."
           }
         ]
@@ -770,7 +771,7 @@
             "spell_id": 131768,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_dash.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132120.jpg",
             "desc": "Increases your movement speed by 15%."
           }
         ]
@@ -794,7 +795,7 @@
             "spell_id": 377847,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_tigersroar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236169.jpg",
             "desc": "When you fall below 40% health, you cast Frenzied Regeneration, up to once every 120 sec."
           }
         ]
@@ -809,8 +810,8 @@
         "serial_order": 239,
         "req_points": 8,
         "prereq_node_ids": [
-          82228,
-          82198
+          82198,
+          82228
         ],
         "entries": [
           {
@@ -819,8 +820,8 @@
             "spell_id": 385786,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_pelt_15.jpg",
-            "desc": "When you use Barkskin or Survival Instincts, absorb 525 damage for 15 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/878263.jpg",
+            "desc": "When you use Barkskin or Survival Instincts, absorb 656 damage for 15 sec."
           }
         ]
       },
@@ -843,7 +844,7 @@
             "spell_id": 106898,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_stampedingroar_cat.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464343.jpg",
             "desc": "Shift into Bear Form and let loose a wild roar, increasing the movement speed of all friendly players within 15 yards by 60% for 8 sec."
           }
         ]
@@ -868,7 +869,7 @@
             "spell_id": 231040,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_rejuvenation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136081.jpg",
             "desc": "Rejuvenation's duration is increased by 3 sec.\r\n\r\nRegrowth's duration is increased by 3 sec when cast on yourself."
           }
         ]
@@ -892,7 +893,7 @@
             "spell_id": 132469,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_typhoon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236170.jpg",
             "desc": "Blasts targets within 15 yards in front of you with a violent Typhoon, knocking them back and reducing their movement speed by 50% for 6 sec. Usable in all shapeshift forms."
           }
         ]
@@ -916,7 +917,7 @@
             "spell_id": 102359,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_massentanglement.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538515.jpg",
             "desc": "Roots the target and all enemies within 12 yards in place for 10 sec. Damage may interrupt the effect. Usable in all shapeshift forms."
           },
           {
@@ -925,7 +926,7 @@
             "spell_id": 102793,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_ursolsvortex.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571588.jpg",
             "desc": "Conjures a vortex of wind for 10 sec at the destination, reducing the movement speed of all enemies within 8 yards by 50%. The first time an enemy attempts to leave the vortex, winds will pull that enemy back to its center. Usable in all shapeshift forms."
           }
         ]
@@ -950,7 +951,7 @@
             "spell_id": 449191,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_stoneclawtotem.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136097.jpg",
             "desc": "Survival Instincts and Barkskin reduce damage taken by an additional 10%."
           }
         ]
@@ -974,7 +975,7 @@
             "spell_id": 1213597,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_tigersroar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236169.jpg",
             "desc": "Well-Honed Instincts can trigger up to once every 90 sec."
           }
         ]
@@ -998,7 +999,7 @@
             "spell_id": 449184,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_vampiricaura.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136231.jpg",
             "desc": "Ferocious Bite and Maul damage increased by 8%."
           }
         ]
@@ -1022,7 +1023,7 @@
             "spell_id": 378988,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_trinket_ardenweald_02_green.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3536177.jpg",
             "desc": "You gain 3% of a stat while in each form:\r\n\r\nNo Form: Haste\r\nCat Form: Critical Strike\r\nBear Form: Versatility\r\nMoonkin Form: Mastery"
           }
         ]
@@ -1046,7 +1047,7 @@
             "spell_id": 449185,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136096.jpg",
             "desc": "Moonfire and Sunfire damage increased by 10%."
           }
         ]
@@ -1070,7 +1071,7 @@
             "spell_id": 400142,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_galewinds.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236154.jpg",
             "desc": "Increases Typhoon's radius by 20% and its range by 5 yds."
           },
           {
@@ -1079,7 +1080,7 @@
             "spell_id": 400140,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_wind.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029595.jpg",
             "desc": "Reduces the cooldown of Typhoon by 5 sec."
           }
         ]
@@ -1104,7 +1105,7 @@
             "spell_id": 1262034,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_giftofthewild.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136038.jpg",
             "desc": "Mark of the Wild is 100% more effective on yourself."
           }
         ]
@@ -1128,7 +1129,7 @@
             "spell_id": 99,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_demoralizingroar.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132121.jpg",
             "desc": "Shift into Bear Form and invoke the spirit of Ursol to let loose a deafening roar, incapacitating all enemies within 10 yards for 3 sec. Damage may cancel the effect."
           },
           {
@@ -1137,7 +1138,7 @@
             "spell_id": 5211,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_bash.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132114.jpg",
             "desc": "Invokes the spirit of Ursoc to stun the target for 4 sec. Usable in all shapeshift forms."
           }
         ]
@@ -1161,7 +1162,7 @@
             "spell_id": 377842,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_markofursol.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1378703.jpg",
             "desc": "For 4 sec after shifting into Bear Form, your health and armor are increased by 15%."
           }
         ]
@@ -1185,8 +1186,8 @@
             "spell_id": 288826,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_stamedingroar.jpg",
-            "desc": "Cooldown reduced by 60 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/463283.jpg",
+            "desc": "Stampeding Roar's cooldown is reduced by 60 sec."
           }
         ]
       },
@@ -1209,7 +1210,7 @@
             "spell_id": 474530,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_disembowel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132122.jpg",
             "desc": "Physical damage dealt by your abilities increased by 5%."
           },
           {
@@ -1218,7 +1219,7 @@
             "spell_id": 474541,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_equinox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033477.jpg",
             "desc": "Magical damage dealt by your spells increased by 5%."
           }
         ]
@@ -1242,7 +1243,7 @@
             "spell_id": 1232897,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_trinket_ardenweald_02_yellow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3536179.jpg",
             "desc": "You gain a bonus while in each form inspired by the breadth of your Druidic knowledge:\r\n\r\nNo Form: 4% Magic Damage\r\nCat Form: 4% Stamina\r\nBear Form: 5% Movement Speed\r\nMoonkin Form: 3% Area damage taken reduction"
           }
         ]
@@ -1266,7 +1267,7 @@
             "spell_id": 474750,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_focusedgrowth.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1408837.jpg",
             "desc": "Form a bond with an ally. Your self-healing also heals your bonded ally for 10% of the amount healed. Your healing to your bonded ally also heals you for 8% of the amount healed."
           }
         ]
@@ -1290,7 +1291,7 @@
             "spell_id": 400129,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_lifegivingspeed.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348567.jpg",
             "desc": "Casting Regrowth increases your movement speed and healing received by 8% for 6 sec."
           }
         ]
@@ -1314,7 +1315,7 @@
             "spell_id": 449193,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_mastershapeshifter.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236161.jpg",
             "desc": "Shred, Rake, and Skull Bash can be used in any form and shift you into Cat Form, if necessary. \r\n\r\nMangle can be used in any form and shifts you into Bear Form. \r\n\r\nWrath and Starfire shift you into Moonkin Form, if known."
           }
         ]
@@ -1340,8 +1341,8 @@
             "spell_id": 1261867,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_blessingofagility.jpg",
-            "desc": "Perform a powerful off-role ability depending on your currently active shapeshift form.\r\n\r\nNon-shapeshifted:\r\nEmpowered Wild Growth that heals up to 5 injured allies within 30 yards of the target for 6,514 over 7 sec.\r\n\r\nBear Form:\r\nIncrease your maximum health by 30% for 20 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135879.jpg",
+            "desc": "Perform a powerful off-role ability depending on your currently active shapeshift form.\r\n\r\nNon-shapeshifted:\r\nEmpowered Wild Growth that heals up to 5 injured allies within 30 yards of the target for 10,757 over 7 sec.\r\n\r\nBear Form:\r\nIncrease your maximum health by 30% for 20 sec."
           }
         ]
       },
@@ -1364,8 +1365,8 @@
             "spell_id": 29166,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_lightning.jpg",
-            "desc": "Infuse a friendly healer with energy, allowing them to cast spells without spending mana for 8 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136048.jpg",
+            "desc": "Infuse a friendly healer with energy, causing them to regenerate 25% of their maximum mana over 8 sec."
           }
         ]
       }
@@ -1388,7 +1389,7 @@
             "spell_id": 1239669,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_eclipseorange.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236152.jpg",
             "desc": "You may draw the sun and moon into alignment for 15 sec, empowering either your Nature or Arcane spells. Casting Wrath or Starfire changes what mode of Eclipse will be entered, and the two modes of Eclipse share a button and 32 sec cooldown.\r\n\r\n Eclipse (Solar)\r\nNature spells deal 15% additional damage and Wrath damage is increased by 40%.\r\n\r\n Eclipse (Lunar)\r\nArcane spells deal 15% additional damage and Starfire damage is increased by 40%."
           }
         ]
@@ -1412,7 +1413,7 @@
             "spell_id": 202342,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_priest_divinestar_shadow2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/631519.jpg",
             "desc": "Moonfire and Sunfire damage over time has a chance to call down a falling star, dealing 260 Astral damage and generating 2 Astral Power."
           }
         ]
@@ -1436,7 +1437,7 @@
             "spell_id": 78675,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_vehicle_sonicshockwave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252188.jpg",
             "desc": "Summons a beam of solar light over an enemy target's location, interrupting the target and silencing all enemies within the beam. Lasts 8 sec."
           }
         ]
@@ -1460,7 +1461,7 @@
             "spell_id": 343647,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_moonandstars.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392544.jpg",
             "desc": "During the first 6 sec of every Eclipse, Shooting Stars fall 200% more often."
           }
         ]
@@ -1485,7 +1486,7 @@
             "spell_id": 205636,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_forceofnature.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132129.jpg",
             "desc": "Summons a stand of 3 Treants for 10 sec which immediately taunt and attack enemies in the targeted area.\r\n\r\nGenerates 20 Astral Power."
           }
         ]
@@ -1509,7 +1510,7 @@
             "spell_id": 279620,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136096.jpg",
             "desc": "Moonfire deals 10% increased damage and also hits another nearby enemy within 15 yds of the target."
           }
         ]
@@ -1533,7 +1534,7 @@
             "spell_id": 1240906,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_eclipseorange.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236152.jpg",
             "desc": "Lunar Eclipse and Solar Eclipse have one additional charge."
           }
         ]
@@ -1558,7 +1559,7 @@
             "spell_id": 202430,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_balanceofpower.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132113.jpg",
             "desc": "While in combat you generate 1 Astral Power every 2 sec.\r\n\r\nWhile out of combat your Astral Power rebalances to 50 instead of depleting to empty."
           }
         ]
@@ -1583,8 +1584,8 @@
             "spell_id": 383195,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_eclipse.jpg",
-            "desc": "Solar Eclipse increases Wrath damage by an additional 10%. \r\n\r\nLunar Eclipse increases Starfire damage by an additional 10%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236151.jpg",
+            "desc": "Wrath damage increased by 12%.\r\n\r\nStarfire damage increased by 12%."
           }
         ]
       },
@@ -1607,7 +1608,7 @@
             "spell_id": 327541,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_starfall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236168.jpg",
             "desc": "Casting Starfall extends the duration of active Moonfires and Sunfires by 3.0 sec, up to 28 sec."
           },
           {
@@ -1616,7 +1617,7 @@
             "spell_id": 1240262,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_starfire.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135753.jpg",
             "desc": "Starfall deals its damage 100% faster."
           }
         ]
@@ -1631,8 +1632,8 @@
         "serial_order": 145,
         "req_points": 8,
         "prereq_node_ids": [
-          91048,
-          88226
+          88226,
+          91048
         ],
         "entries": [
           {
@@ -1641,7 +1642,7 @@
             "spell_id": 406890,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_skyreach_lens_flare.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1029587.jpg",
             "desc": "Your Wrath and Starfire chance to critically strike is increased by 10% and they generate 2 additional Astral Power."
           }
         ]
@@ -1657,8 +1658,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           88208,
-          88226,
-          88210
+          88210,
+          88226
         ],
         "entries": [
           {
@@ -1667,7 +1668,7 @@
             "spell_id": 194223,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_natureguardian.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136060.jpg",
             "desc": "Celestial bodies align, maintaining both Eclipses and granting 10% haste for 15 sec."
           }
         ]
@@ -1682,8 +1683,8 @@
         "serial_order": 157,
         "req_points": 8,
         "prereq_node_ids": [
-          88209,
-          88208
+          88208,
+          88209
         ],
         "entries": [
           {
@@ -1692,7 +1693,7 @@
             "spell_id": 114107,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_manatree.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236160.jpg",
             "desc": "Solar Eclipse increases Wrath's Astral Power generation by 40% and Lunar Eclipse increases Starfire's Astral Power generation by 40%."
           }
         ]
@@ -1707,8 +1708,8 @@
         "serial_order": 143,
         "req_points": 8,
         "prereq_node_ids": [
-          91048,
-          88204
+          88204,
+          91048
         ],
         "entries": [
           {
@@ -1717,7 +1718,7 @@
             "spell_id": 468936,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/druid_ability_wildmushroom_b.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464342.jpg",
             "desc": "Sunfire damage has a chance to grow a magical mushroom at a target's location. After 1 sec, the mushroom detonates, dealing 1,010 Nature damage and then an additional 570 Nature damage over 10 sec. Affected targets are slowed by 50%.\r\n\r\nGenerates up to 20 Astral Power based on targets hit."
           },
           {
@@ -1726,7 +1727,7 @@
             "spell_id": 88747,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/druid_ability_wildmushroom_a.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464341.jpg",
             "desc": "Grow a magical mushroom at the target enemy's location. After 1 sec, the mushroom detonates, dealing 1,211 Nature damage and then an additional 684 Nature damage over 10 sec. Affected targets are slowed by 50%.\r\n\r\nGenerates up to 20 Astral Power based on targets hit."
           }
         ]
@@ -1750,7 +1751,7 @@
             "spell_id": 450347,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_lunarguidance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132132.jpg",
             "desc": "When Eclipse ends or when you enter combat, enter a Dreamstate, reducing the cast time of your next 2 Starfires or Wraths by 30%."
           },
           {
@@ -1759,7 +1760,7 @@
             "spell_id": 1240283,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_moonglow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136057.jpg",
             "desc": "When you exit Eclipse with less than 40 Astral Power, Wrath and Starfire's cast times are reduced by 20% for 15 sec or until you enter an Eclipse."
           }
         ]
@@ -1774,8 +1775,8 @@
         "serial_order": 151,
         "req_points": 8,
         "prereq_node_ids": [
-          88215,
-          88204
+          88204,
+          88215
         ],
         "entries": [
           {
@@ -1784,8 +1785,8 @@
             "spell_id": 450212,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane04.jpg",
-            "desc": "Starsurge increases the damage the target takes from your periodic effects and Shooting Stars by 16% for 5 sec. Reapplying this effect extends its duration, up to 20 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135731.jpg",
+            "desc": "Starsurge increases the damage the target takes from your periodic effects and Shooting Stars by 16% for 5 sec. Reapplying this effect extends its duration, up to 20 sec. Limit 1."
           }
         ]
       },
@@ -1808,7 +1809,7 @@
             "spell_id": 468743,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_equinox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033477.jpg",
             "desc": "Celestial Alignment's cooldown is reduced by 60 seconds and it has two charges."
           },
           {
@@ -1817,8 +1818,8 @@
             "spell_id": 390378,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_cresentburn.jpg",
-            "desc": "Celestial Alignment blasts all enemies in a targeted area for 1,018 Astral damage and applies Stellar Flare to them.\r\n\r\nReduces the cooldown of Celestial Alignment by 60 sec.\r\n\r\n Stellar Flare\r\nBurns the target for 69 Astral damage, and then an additional 894 damage over 24 sec. If dispelled, causes 803 damage to the dispeller and blasts them upwards.\r\n\r\nGenerates 12 Astral Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1408832.jpg",
+            "desc": "Celestial Alignment blasts all enemies in a targeted area for 1,011 Astral damage and applies Stellar Flare to them.\r\n\r\nReduces the cooldown of Celestial Alignment by 60 sec.\r\n\r\n Stellar Flare\r\nBurns the target for 138 Astral damage, and then an additional 894 damage over 24 sec. If dispelled, causes 803 damage to the dispeller and blasts them upwards.\r\n\r\nGenerates 12 Astral Power."
           }
         ]
       },
@@ -1842,8 +1843,8 @@
             "spell_id": 450356,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bossgorefiend_touchofdoom.jpg",
-            "desc": "Casting Wrath has a 15% chance to make your next Starsurge or Starfall free.\r\n\r\nCasting Starfire has a 20% chance to make your next Starsurge or Starfall free."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1120185.jpg",
+            "desc": "Casting Wrath has a 12% chance to make your next Starsurge or Starfall free.\r\n\r\nCasting Starfire has a 15% chance to make your next Starsurge or Starfall free."
           }
         ]
       },
@@ -1867,8 +1868,8 @@
             "spell_id": 1240907,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_starfall.jpg",
-            "desc": "Every time Starfall drops a wave of stars, a meteorite also falls on up to 2 targets in its range, each dealing 85 Astral damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236168.jpg",
+            "desc": "Every time Starfall drops a wave of stars, a meteorite also falls on up to 2 targets in its range, each dealing 84 Astral damage."
           }
         ]
       },
@@ -1882,8 +1883,8 @@
         "serial_order": 165,
         "req_points": 8,
         "prereq_node_ids": [
-          88212,
           88202,
+          88212,
           110279
         ],
         "entries": [
@@ -1893,7 +1894,7 @@
             "spell_id": 400059,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_swarm.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538516.jpg",
             "desc": "Your Moonfire and Sunfire deal damage 20% more frequently, also increasing the rate that Shooting Stars fall."
           }
         ]
@@ -1917,8 +1918,8 @@
             "spell_id": 1240185,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_firestarter.jpg",
-            "desc": "Moonfire, Sunfire, and Shooting Stars damage increased by 8%."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236216.jpg",
+            "desc": "Moonfire, Sunfire, and Shooting Stars damage increased by 10%."
           }
         ]
       },
@@ -1941,8 +1942,8 @@
             "spell_id": 1240188,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_eclipseorange.jpg",
-            "desc": "The cooldowns of Lunar Eclipse and Solar Eclipse are reduced by 2 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236152.jpg",
+            "desc": "The cooldowns of Lunar Eclipse and Solar Eclipse are reduced by 3 sec."
           }
         ]
       },
@@ -1965,7 +1966,7 @@
             "spell_id": 469004,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_starfall.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236168.jpg",
             "desc": "Casting a free Starsurge or Starfall grants Solstice for 3 sec."
           }
         ]
@@ -1980,9 +1981,9 @@
         "serial_order": 147,
         "req_points": 8,
         "prereq_node_ids": [
-          88232,
+          88219,
           88222,
-          88219
+          88232
         ],
         "entries": [
           {
@@ -1991,7 +1992,7 @@
             "spell_id": 202345,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shaman_measuredinsight.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/462651.jpg",
             "desc": "Starsurge and Starfall grant you 2% Haste for 20 sec or until you enter a new Eclipse.\r\n\r\nStacks up to 3 times. Gaining a stack does not refresh the duration."
           }
         ]
@@ -2016,7 +2017,7 @@
             "spell_id": 450598,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/talentspec_druid_balance.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/611423.jpg",
             "desc": "Increases maximum Astral Power by 20. Entering Eclipse reduces the Astral Power cost of your next Starsurge or Starfall by 15."
           }
         ]
@@ -2031,8 +2032,8 @@
         "serial_order": 153,
         "req_points": 20,
         "prereq_node_ids": [
-          88227,
-          88216
+          88216,
+          88227
         ],
         "entries": [
           {
@@ -2041,7 +2042,7 @@
             "spell_id": 394048,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_earthandsky.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236150.jpg",
             "desc": "Entering Eclipse increases your critical strike chance with Arcane or Nature spells by 20%, decreasing by 2% every 1 sec."
           }
         ]
@@ -2066,8 +2067,8 @@
             "spell_id": 1240206,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_druid_totaleclipse.jpg",
-            "desc": "Entering any Eclipse has a 10% chance to grant the benefits of both Lunar and Solar Eclipse."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439196.jpg",
+            "desc": "Entering any Eclipse has a 15% chance to grant the benefits of both Lunar and Solar Eclipse."
           }
         ]
       },
@@ -2090,7 +2091,7 @@
             "spell_id": 393940,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_invocation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/429383.jpg",
             "desc": "Starsurge has a 20% chance to make Starfall free. Starfall has a 40% chance to make Starsurge free."
           },
           {
@@ -2099,7 +2100,7 @@
             "spell_id": 393954,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135728.jpg",
             "desc": "Starsurge and Starfall deal 8% increased damage and their cost is reduced by 10%."
           }
         ]
@@ -2114,8 +2115,8 @@
         "serial_order": 170,
         "req_points": 20,
         "prereq_node_ids": [
-          88232,
-          88207
+          88207,
+          88232
         ],
         "entries": [
           {
@@ -2124,7 +2125,7 @@
             "spell_id": 394046,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mount_spectralwolf.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/464162.jpg",
             "desc": "Starsurge has a chance to summon the Spirit of Goldrinn, which immediately deals 974 Astral damage to the target."
           }
         ]
@@ -2139,8 +2140,8 @@
         "serial_order": 156,
         "req_points": 20,
         "prereq_node_ids": [
-          88220,
-          88214
+          88214,
+          88220
         ],
         "entries": [
           {
@@ -2149,7 +2150,7 @@
             "spell_id": 394094,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_equinox.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1033477.jpg",
             "desc": "Every other Eclipse creates a Fury of Elune at 25% effectiveness that follows your current target for 8 sec."
           },
           {
@@ -2158,8 +2159,8 @@
             "spell_id": 383197,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_moonandstars.jpg",
-            "desc": "Every 30th Shooting Star calls down a Full Moon at 60% effectiveness upon its target."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392544.jpg",
+            "desc": "Every 30th Shooting Star calls down a Full Moon at 50% effectiveness upon its target."
           }
         ]
       },
@@ -2173,8 +2174,8 @@
         "serial_order": 146,
         "req_points": 20,
         "prereq_node_ids": [
-          88214,
-          88200
+          88200,
+          88214
         ],
         "entries": [
           {
@@ -2183,7 +2184,7 @@
             "spell_id": 102560,
             "max_ranks": 1,
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_incarnation.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/571586.jpg",
             "desc": "An improved Moonkin Form that grants both Eclipses, any learned Celestial Alignment bonuses, and 10% critical strike chance.\r\n\r\nLasts 20 sec. You may shapeshift in and out of this improved Moonkin Form for its duration."
           },
           {
@@ -2192,7 +2193,7 @@
             "spell_id": 391528,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_druid_convokethespirits.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6035309.jpg",
             "desc": "Call upon the spirits for an eruption of energy, channeling a rapid flurry of 16 Druid spells and abilities over 4 sec.\r\n\r\nYou will cast Wild Growth, Swiftmend, Moonfire, Wrath, Regrowth, Rejuvenation, Rake, and Thrash on appropriate nearby targets, favoring your current shapeshift form."
           }
         ]
@@ -2207,9 +2208,9 @@
         "serial_order": 162,
         "req_points": 20,
         "prereq_node_ids": [
-          88236,
+          88200,
           88235,
-          88200
+          88236
         ],
         "entries": [
           {
@@ -2218,8 +2219,8 @@
             "spell_id": 202770,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_dreamstate.jpg",
-            "desc": "Calls down a beam of pure celestial energy that follows the enemy, dealing up to 1,133 Astral damage over 8 sec within its area. Damage reduced on secondary targets.\r\n\r\nGenerates 40 Astral Power over its duration."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132123.jpg",
+            "desc": "Calls down a beam of pure celestial energy that follows the enemy, dealing up to 1,117 Astral damage over 8 sec within its area. Damage reduced on secondary targets.\r\n\r\nGenerates 40 Astral Power over its duration."
           },
           {
             "entry_id": "109860",
@@ -2227,8 +2228,8 @@
             "spell_id": 274281,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_newmoon.jpg",
-            "desc": "Deals 976 Astral damage to the target and empowers New Moon to become Half Moon. \r\n\r\nGenerates 10 Astral Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392545.jpg",
+            "desc": "Deals 970 Astral damage to the target and empowers New Moon to become Half Moon. \r\n\r\nGenerates 10 Astral Power."
           }
         ]
       },
@@ -2251,7 +2252,7 @@
             "spell_id": 393760,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_improvedmoonkinform.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236156.jpg",
             "desc": "Wrath and Starfire have a 20% chance to cause your next Wrath or Starfire cast during an Eclipse to become Astral and deal 75% additional damage."
           }
         ]
@@ -2276,7 +2277,7 @@
             "spell_id": 450558,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_massdispel.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135739.jpg",
             "desc": "Starsurge or Starfall increase your current Eclipse's Arcane or Nature damage bonus by an additional 2%, up to 6%."
           }
         ]
@@ -2300,7 +2301,7 @@
             "spell_id": 393991,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ardenweald_druid.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3636839.jpg",
             "desc": "Incarnation: Chosen of Elune\r\nReduces the Astral Power cost of Starsurge by 10, and the Astral Power cost of Starfall by 12.\r\n\r\n Convoke the Spirits\r\nCooldown is reduced by 50% and its duration and number of spells cast is reduced by 25%. Convoke the Spirits has an increased chance to use an exceptional spell or ability."
           }
         ]
@@ -2325,7 +2326,7 @@
             "spell_id": 394065,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_faeriedragon2_orange.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1675028.jpg",
             "desc": "Your Moonfire and Sunfire have a chance to summon a Faerie Dragon to assist you in battle for 30 sec."
           }
         ]
@@ -2349,7 +2350,7 @@
             "spell_id": 394121,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_fullmoon.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392542.jpg",
             "desc": "New Moon, Half Moon, and Full Moon deal 25% increased damage. Full Moon becomes Full Moon once more before resetting to New Moon.\r\n\r\nFury of Elune deals 50% increased damage and its cooldown is reduced by 15 sec."
           }
         ]
@@ -2371,7 +2372,7 @@
             "spell_id": 1261564,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_druid_ascendanceeclipses.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514178.jpg",
             "desc": "Activating an Eclipse makes your next Wrath or Starfire instant. The first 3 Starsurges or Starfalls you cast during each Eclipse deal 20% increased damage."
           }
         ]
@@ -2398,7 +2399,7 @@
               "spell_id": 429215,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_herbalism_70_dreamleaf.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1387613.jpg",
               "desc": "Your Grove Guardians' healing is increased by 30%."
             },
             {
@@ -2407,7 +2408,7 @@
               "spell_id": 428937,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_trailofflowers.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/306845.jpg",
               "desc": "Swiftmend and Wild Growth cooldowns reduced by 1 sec."
             }
           ]
@@ -2431,7 +2432,7 @@
               "spell_id": 434220,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_xavius_dreamsimulacrum.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1396974.jpg",
               "desc": "Dream Surge heals 1 additional ally."
             },
             {
@@ -2440,7 +2441,7 @@
               "spell_id": 434249,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cloth_outdooremeralddream_d_01_buckle.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5177651.jpg",
               "desc": "Time elapsed while your major abilities are available to be used or at maximum charges is subtracted from that ability's cooldown after the next time you use it, up to 15 seconds.\r\n\r\nAffects Force of Nature, Celestial Alignment, and Convoke the Spirits."
             }
           ]
@@ -2464,7 +2465,7 @@
               "spell_id": 433748,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_resistnature.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136085.jpg",
               "desc": "Your Regrowth protects you, reducing damage you take by 8% while your Regrowth is on you."
             }
           ]
@@ -2488,7 +2489,7 @@
               "spell_id": 429402,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_protectionofthegrove.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067364.jpg",
               "desc": "Wrath and Starfire damage increased by 10%. \r\n\r\nRegrowth, Wild Growth, and Swiftmend healing increased by 9%."
             },
             {
@@ -2497,8 +2498,8 @@
               "spell_id": 429420,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_serenefocus.jpg",
-              "desc": "Orbital Strike damage increased by 30%, and damage of Stellar Flares it applies increased by 30%.\r\n\r\nWhirling Stars increases the haste you gain during Celestial Alignment by an additional 10%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067365.jpg",
+              "desc": "Orbital Strike damage increased by 30%, and damage of Stellar Flares it applies increased by 30%.\r\n\r\nWhirling Stars increases the haste you gain during Celestial Alignment by an additional 6%."
             }
           ]
         },
@@ -2521,7 +2522,7 @@
               "spell_id": 428544,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136096.jpg",
               "desc": "Your Grove Guardians cast Moonfire on nearby targets about once every 6 sec."
             }
           ]
@@ -2543,8 +2544,8 @@
               "spell_id": 433831,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_keeperofthegrovedruid_dreamsurge_fiendly.jpg",
-              "desc": "When Grove Guardians are summoned, they grow Dream Petals on your target, healing up to 3 nearby allies for 558."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927634.jpg",
+              "desc": "When Grove Guardians are summoned, they grow Dream Petals on your target, healing up to 3 nearby allies for 547."
             }
           ]
         },
@@ -2567,7 +2568,7 @@
               "spell_id": 429433,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_thorns.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136104.jpg",
               "desc": "Every 5 Regrowths you cast makes your next Wrath, Starfire, or Entangling Roots instant and increases damage it deals by 100%.\r\n\r\nEvery 5 Starsurges you cast makes your next Regrowth or Entangling roots instant."
             }
           ]
@@ -2591,7 +2592,7 @@
               "spell_id": 429399,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_abolishmagic.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136006.jpg",
               "desc": "Your maximum mana is increased by 5%."
             }
           ]
@@ -2615,7 +2616,7 @@
               "spell_id": 455797,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_reputation_guardiansofcenarius.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236692.jpg",
               "desc": "Swiftmend healing is increased by 20%."
             }
           ]
@@ -2639,7 +2640,7 @@
               "spell_id": 428859,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_naturesblessing.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136062.jpg",
               "desc": "Your Grove Guardians increase the healing of your Rejuvenation, Efflorescence, and Lifebloom by 10% while active."
             },
             {
@@ -2648,7 +2649,7 @@
               "spell_id": 429227,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_manatree.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236160.jpg",
               "desc": "Your Force of Nature treants have 100% increased health."
             }
           ]
@@ -2663,9 +2664,9 @@
           "serial_order": 206,
           "req_points": 0,
           "prereq_node_ids": [
-            94601,
-            94592,
             94591,
+            94592,
+            94601,
             109712
           ],
           "entries": [
@@ -2675,7 +2676,7 @@
               "spell_id": 428731,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_forceofnature.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132129.jpg",
               "desc": "Each of your Grove Guardians increases your healing done by 5% while active."
             }
           ]
@@ -2699,8 +2700,8 @@
               "spell_id": 1264899,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_naturalperfection.jpg",
-              "desc": "Your Starfall damage is increased by 12% and your Starsurge damage is increased by 8%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132137.jpg",
+              "desc": "Your Starfall damage is increased by 18% and your Starsurge damage is increased by 8%."
             }
           ]
         },
@@ -2723,7 +2724,7 @@
               "spell_id": 1264776,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_stave_2h_druid_a_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5934896.jpg",
               "desc": "Dryads cause most of your Astral power generation to be increased by 10%."
             }
           ]
@@ -2747,8 +2748,8 @@
               "spell_id": 1264614,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ui_darkshore_warfront_alliance_dryad.jpg",
-              "desc": "Entering an Eclipse summons a Dryad to assist you for 8 sec, casting Starsurge dealing 579 Astral damage and Starfall at 200% effectiveness."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2403539.jpg",
+              "desc": "Entering an Eclipse summons a Dryad to assist you for 8 sec, casting Starsurge dealing 571 Astral damage and Starfall at 250% effectiveness."
             }
           ]
         }
@@ -2773,7 +2774,7 @@
               "spell_id": 428655,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_dreamstate.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/132123.jpg",
               "desc": "Moonfire damage has a chance to call down a Fury of Elune to follow your target for 3 sec.\r\n\r\n Fury of Elune\r\nCalls down a beam of pure celestial energy, dealing 419 Astral damage over 3 sec within its area.\r\n\r\nGenerates 15 Astral Power over its duration."
             },
             {
@@ -2782,7 +2783,7 @@
               "spell_id": 429536,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_incarnation.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/571586.jpg",
               "desc": "Incarnation: Guardian of Ursoc increases Arcane damage from spells and abilities by 10% while active.\r\n\r\nIncreases the duration and number of spells cast by Convoke the Spirits by 25%."
             }
           ]
@@ -2806,7 +2807,7 @@
               "spell_id": 429540,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135728.jpg",
               "desc": "All Arcane damage from your spells and abilities is increased by 3%."
             },
             {
@@ -2815,8 +2816,8 @@
               "spell_id": 429539,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_moonglow.jpg",
-              "desc": "Your Arcane abilities reduce the cooldown of Lunar Beam by 3.0 sec."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136057.jpg",
+              "desc": "Lunar Beam's cooldown is reduced by 20 sec."
             }
           ]
         },
@@ -2830,9 +2831,9 @@
           "serial_order": 189,
           "req_points": 0,
           "prereq_node_ids": [
-            94590,
             94585,
             94586,
+            94590,
             109718
           ],
           "entries": [
@@ -2842,7 +2843,7 @@
               "spell_id": 424113,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_newmoon.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1392545.jpg",
               "desc": "Further increases the power of Boundless Moonlight.\r\n\r\n Fury of Elune\r\nThe flash of energy now generates 6 Astral Power and its damage is increased by 50%.\r\n\r\n Full Moon\r\nNew Moon and Half Moon now also call down 1 Minor Moon."
             }
           ]
@@ -2866,7 +2867,7 @@
               "spell_id": 429530,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_starfall.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136096.jpg",
               "desc": "Moonfire deals 20% increased damage."
             }
           ]
@@ -2890,7 +2891,7 @@
               "spell_id": 429523,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_cresentburn.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1408832.jpg",
               "desc": "Thrash now deals Arcane damage and its damage is increased by 12%."
             }
           ]
@@ -2914,7 +2915,7 @@
               "spell_id": 429533,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_ironfur.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1378702.jpg",
               "desc": "Bear Form and Moonkin Form reduce Arcane damage taken by 6% and all other magic damage taken by 3%."
             }
           ]
@@ -2938,7 +2939,7 @@
               "spell_id": 429668,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_balancedruid_moonandstars.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1392544.jpg",
               "desc": "Increases the damage of Lunar Beam by 30% and Fury of Elune by 15%."
             }
           ]
@@ -2962,7 +2963,7 @@
               "spell_id": 429538,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_enchant_dust.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463877.jpg",
               "desc": "Enemies affected by Moonfire are slowed by 20%."
             },
             {
@@ -2971,7 +2972,7 @@
               "spell_id": 443046,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_druid_wildcharge.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538771.jpg",
               "desc": "Using Wild Charge while in Bear Form or Moonkin Form incurs a 3 sec shorter cooldown."
             }
           ]
@@ -2995,7 +2996,7 @@
               "spell_id": 429520,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_moonglow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136057.jpg",
               "desc": "Free automatic Moonfires from Galactic Guardian generate 5 Rage."
             }
           ]
@@ -3019,7 +3020,7 @@
               "spell_id": 429532,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_cosmicvoid_nova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4914669.jpg",
               "desc": "Enemies damaged by Lunar Beam or Fury of Elune take 6% increased damage from you for 6 sec."
             }
           ]
@@ -3041,8 +3042,8 @@
               "spell_id": 424058,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_eluneschosendruid_boundlessmoonlight.jpg",
-              "desc": "Fury of Elune\r\nFury of Elune now ends with a flash of energy, blasting nearby enemies for 822 Astral damage.\r\n\r\n Full Moon\r\nFull Moon calls down 2 Minor Moons that deal 713 Astral damage and generate 3 Astral Power."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927624.jpg",
+              "desc": "Fury of Elune\r\nFury of Elune now ends with a flash of energy, blasting nearby enemies for 822 Astral damage.\r\n\r\n Full Moon\r\nFull Moon calls down 2 Minor Moons that deal 714 Astral damage and generate 3 Astral Power."
             }
           ]
         },
@@ -3065,8 +3066,8 @@
               "spell_id": 1271305,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_elunesgrace.jpg",
-              "desc": "Starsurge damage increased by 10%. \r\nStarfall damage increased by 10%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135900.jpg",
+              "desc": "Starsurge damage increased by 5%. \r\nStarfall damage increased by 10%."
             }
           ]
         },
@@ -3089,7 +3090,7 @@
               "spell_id": 1271261,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_druid_eclipse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236151.jpg",
               "desc": "Lunar Eclipse increases Arcane damage by an additional 3%."
             }
           ]
@@ -3113,8 +3114,8 @@
               "spell_id": 1271206,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_arcane_arcane03.jpg",
-              "desc": "Gaining Astral Power with Wrath or Starfire has a 40% chance to launch a Starsurge at a victim at 70% effectiveness."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135730.jpg",
+              "desc": "Gaining Astral Power with Starfire has a 30% chance to launch a Starsurge at a victim at 50% effectiveness."
             }
           ]
         }

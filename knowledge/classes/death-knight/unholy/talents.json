@@ -4,8 +4,9 @@
   "spec": "unholy",
   "spec_id": 252,
   "tree_id": 750,
-  "patch": "12.1.0",
-  "build": "12.1.0.68914",
+  "patch": "12.1.7",
+  "build": "12.1.7.71586",
+  "api_build": "12.1.7.71067",
   "source": "api",
   "serial_count": 206,
   "granted_serials": [
@@ -44,7 +45,7 @@
             "spell_id": 48792,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_iceboundfortitude.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237525.jpg",
             "desc": "Your blood freezes, granting immunity to Stun effects and reducing all damage you take by 30% for 8 sec."
           }
         ]
@@ -66,8 +67,8 @@
             "spell_id": 49998,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_butcher2.jpg",
-            "desc": "Focuses dark power into a strike that deals 53 Physical damage and heals you for 20.00% of all damage taken in the last 5 sec, minimum 7.0% of maximum health."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237517.jpg",
+            "desc": "Focuses dark power into a strike that deals 62 Physical damage and heals you for 20.00% of all damage taken in the last 5 sec, minimum 7.0% of maximum health."
           }
         ]
       },
@@ -88,7 +89,7 @@
             "spell_id": 46585,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_pet_ghoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1100170.jpg",
             "desc": "Raises a ghoul to fight by your side.  You can have a maximum of one ghoul at a time. Lasts 1 min."
           }
         ]
@@ -112,7 +113,7 @@
             "spell_id": 207104,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/boss_odunrunes_blue.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1323035.jpg",
             "desc": "Auto attacks have a chance to generate 3 Runic Power."
           }
         ]
@@ -136,7 +137,7 @@
             "spell_id": 374277,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_butcher2.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237517.jpg",
             "desc": "Death Strike's cost is reduced by 10, and its healing is increased by 60%."
           }
         ]
@@ -160,7 +161,7 @@
             "spell_id": 316916,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_1115_warrior_fastermeleeattacks.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/6712967.jpg",
             "desc": ""
           }
         ]
@@ -184,7 +185,7 @@
             "spell_id": 47528,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_mindfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237527.jpg",
             "desc": "Smash the target's mind with cold, interrupting spellcasting and preventing any spell in that school from being cast for 5 sec."
           }
         ]
@@ -208,7 +209,7 @@
             "spell_id": 207167,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chillingblast.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135836.jpg",
             "desc": "Targets in a cone in front of you are blinded, causing them to wander disoriented for 5 sec. Damage may cancel the effect.\r\n\r\nWhen Blinding Sleet ends, enemies are slowed by 50% for 6 sec."
           }
         ]
@@ -233,7 +234,7 @@
             "spell_id": 391571,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_envelopingshadows.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132291.jpg",
             "desc": "Absorbs are 15% more effective on you."
           }
         ]
@@ -257,7 +258,7 @@
             "spell_id": 391546,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_argus_deathfog.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1778226.jpg",
             "desc": "Death's Advance grants an additional 25% movement speed over the first 3 sec."
           },
           {
@@ -266,7 +267,7 @@
             "spell_id": 212552,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_helm_plate_raiddeathknight_p_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1100041.jpg",
             "desc": "Embrace the power of the Shadowlands, removing all root effects and increasing your movement speed by 70% for 4 sec. Taking any action cancels the effect.\r\n\r\nWhile active, your movement speed cannot be reduced below 170%."
           }
         ]
@@ -281,8 +282,8 @@
         "serial_order": 28,
         "req_points": 0,
         "prereq_node_ids": [
-          76073,
-          76067
+          76067,
+          76073
         ],
         "entries": [
           {
@@ -291,7 +292,7 @@
             "spell_id": 374265,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_deathrift.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2576089.jpg",
             "desc": "Increases Haste by 2%."
           }
         ]
@@ -315,7 +316,7 @@
             "spell_id": 111673,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_bone_skull_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237273.jpg",
             "desc": "Dominates the target undead creature up to level 71, forcing it to do your bidding for 5 min."
           }
         ]
@@ -339,7 +340,7 @@
             "spell_id": 392566,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_poison_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132103.jpg",
             "desc": "Your ghoul's attacks have a chance to apply Enfeeble, reducing the enemies movement speed by 30% and the damage they deal to you by 12% for 6 sec."
           }
         ]
@@ -363,7 +364,7 @@
             "spell_id": 378848,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_mindfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237527.jpg",
             "desc": "Successfully interrupting an enemy with Mind Freeze grants 10 Runic Power and reduces its cooldown by 3 sec."
           }
         ]
@@ -378,9 +379,9 @@
         "serial_order": 164,
         "req_points": 0,
         "prereq_node_ids": [
+          76044,
           76052,
-          76084,
-          76044
+          76084
         ],
         "entries": [
           {
@@ -389,7 +390,7 @@
             "spell_id": 373930,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_frost_chainsofice.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135834.jpg",
             "desc": "Chains of Ice affects 1 additional nearby enemy."
           }
         ]
@@ -413,8 +414,8 @@
             "spell_id": 207200,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_frostfire.jpg",
-            "desc": "Your auto attack damage grants you an absorb shield equal to 40% of the damage dealt."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1031536.jpg",
+            "desc": "Your auto attack damage grants you an absorb shield equal to 50% of the damage dealt."
           }
         ]
       },
@@ -428,8 +429,8 @@
         "serial_order": 27,
         "req_points": 0,
         "prereq_node_ids": [
-          76069,
           76052,
+          76069,
           76074
         ],
         "entries": [
@@ -439,7 +440,7 @@
             "spell_id": 48263,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_misc_warsongfocus.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136005.jpg",
             "desc": "Stamina increased by 20%."
           }
         ]
@@ -463,7 +464,7 @@
             "spell_id": 48743,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_deathpact.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136146.jpg",
             "desc": "Create a death pact that heals you for 50% of your maximum health, but absorbs incoming healing equal to 30% of your max health for 15 sec."
           }
         ]
@@ -478,9 +479,9 @@
         "serial_order": 22,
         "req_points": 0,
         "prereq_node_ids": [
-          110029,
+          76059,
           76069,
-          76059
+          110029
         ],
         "entries": [
           {
@@ -489,7 +490,7 @@
             "spell_id": 374504,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_bosskilrogg_deaththroes.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1117877.jpg",
             "desc": "Your diseases have a chance to weaken your enemy causing your attacks against them to deal 6% increased damage for 5 sec."
           }
         ]
@@ -513,7 +514,7 @@
             "spell_id": 1267028,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_roilingblood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538561.jpg",
             "desc": "While you are below 50% health, your Ghoul sacrifices 4% of its maximum health to heal you for 1% of your maximum health every sec."
           }
         ]
@@ -529,8 +530,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           76066,
-          101708,
-          76083
+          76083,
+          101708
         ],
         "entries": [
           {
@@ -539,7 +540,7 @@
             "spell_id": 194878,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_icytalons.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252994.jpg",
             "desc": "Your Runic Power spending abilities increase your melee attack speed by 6% for 10 sec, stacking up to 3 times."
           }
         ]
@@ -563,7 +564,7 @@
             "spell_id": 1266819,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_book_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/133733.jpg",
             "desc": "Raise Ally costs 30 less Runic Power."
           }
         ]
@@ -578,9 +579,9 @@
         "serial_order": 24,
         "req_points": 8,
         "prereq_node_ids": [
+          76066,
           76068,
-          76075,
-          76066
+          76075
         ],
         "entries": [
           {
@@ -589,7 +590,7 @@
             "spell_id": 51052,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_antimagiczone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237510.jpg",
             "desc": "Places an Anti-Magic Zone for 6 sec, reducing the magic damage taken by party or raid members by 15%."
           }
         ]
@@ -613,7 +614,7 @@
             "spell_id": 1266818,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_shamanrage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136088.jpg",
             "desc": "The cooldown of Death Pact is reduced by 30 sec, and you receive 50% increased healing while its healing absorb is active."
           }
         ]
@@ -629,8 +630,8 @@
         "req_points": 8,
         "prereq_node_ids": [
           76060,
-          76075,
-          76061
+          76061,
+          76075
         ],
         "entries": [
           {
@@ -639,7 +640,7 @@
             "spell_id": 374261,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sword_1h_felfireraid_d_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1112519.jpg",
             "desc": "Increases the effectiveness of your Runeforge effects by 20%."
           }
         ]
@@ -663,7 +664,7 @@
             "spell_id": 454786,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_deepfreeze.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236214.jpg",
             "desc": "Chains of Ice now also roots enemies for 4 sec but its cooldown is increased to 12 sec."
           }
         ]
@@ -678,9 +679,9 @@
         "serial_order": 23,
         "req_points": 8,
         "prereq_node_ids": [
-          110030,
+          76065,
           76085,
-          76065
+          110030
         ],
         "entries": [
           {
@@ -689,7 +690,7 @@
             "spell_id": 221562,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_asphixiate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538558.jpg",
             "desc": "Lifts the enemy target off the ground, crushing their throat with dark energy and stunning them for 5 sec."
           },
           {
@@ -698,7 +699,7 @@
             "spell_id": 276079,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_strangulate.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237532.jpg",
             "desc": "Increases the range of Death Grip by 10 yds.\r\n\r\nKilling an enemy that yields experience or honor resets the cooldown of Death Grip."
           }
         ]
@@ -722,7 +723,7 @@
             "spell_id": 374383,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_antimagiczone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237510.jpg",
             "desc": "The cooldown of Anti-Magic Zone is reduced by 60 sec and its duration is increased by 2 sec."
           }
         ]
@@ -737,9 +738,9 @@
         "serial_order": 9,
         "req_points": 8,
         "prereq_node_ids": [
-          110031,
+          76065,
           76076,
-          76065
+          110031
         ],
         "entries": [
           {
@@ -748,7 +749,7 @@
             "spell_id": 205727,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_antimagicshell.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136120.jpg",
             "desc": "Reduces the cooldown of Anti-Magic Shell by 20 sec and increases its duration and amount absorbed by 40%."
           }
         ]
@@ -772,7 +773,7 @@
             "spell_id": 273952,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_disease_05.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132102.jpg",
             "desc": "Death and Decay reduces the movement speed of enemies within its area by 90%, decaying by 10% every sec."
           }
         ]
@@ -787,8 +788,8 @@
         "serial_order": 43,
         "req_points": 8,
         "prereq_node_ids": [
-          76086,
-          76064
+          76064,
+          76086
         ],
         "entries": [
           {
@@ -797,7 +798,7 @@
             "spell_id": 374049,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_forceshield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1851463.jpg",
             "desc": "Damage taken from area of effect attacks reduced by 3%. When suffering a loss of control effect, this bonus is increased by an additional 6% for 6 sec."
           }
         ]
@@ -812,9 +813,9 @@
         "serial_order": 35,
         "req_points": 8,
         "prereq_node_ids": [
+          76046,
           76048,
-          76064,
-          76046
+          76064
         ],
         "entries": [
           {
@@ -823,7 +824,7 @@
             "spell_id": 374030,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_bloodritual.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1035037.jpg",
             "desc": "Increases Leech by 3%."
           }
         ]
@@ -838,8 +839,8 @@
         "serial_order": 19,
         "req_points": 8,
         "prereq_node_ids": [
-          76057,
-          76046
+          76046,
+          76057
         ],
         "entries": [
           {
@@ -848,7 +849,7 @@
             "spell_id": 389682,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_subversion.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237533.jpg",
             "desc": "Increases Lichborne duration by 2 sec and reduces the cooldown by 30 sec."
           }
         ]
@@ -872,7 +873,7 @@
             "spell_id": 454835,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_rune.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/252271.jpg",
             "desc": "Anti-Magic Shell increases healing received by 15%."
           }
         ]
@@ -897,7 +898,7 @@
             "spell_id": 391566,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_racial_wardoftheloafrost.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2446023.jpg",
             "desc": "Your auto-attacks reduce the target's auto-attack speed by 5% for 30 sec, stacking up to 4 times."
           }
         ]
@@ -922,7 +923,7 @@
             "spell_id": 454788,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mage_shattershield.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/236224.jpg",
             "desc": "Your chance to be critically struck is reduced by 3% and your Armor is increased by 6%."
           }
         ]
@@ -946,7 +947,7 @@
             "spell_id": 374598,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1394887.jpg",
             "desc": "When you fall below 30% health you drain 42 health from nearby enemies, the damage you take is reduced by 10% and your Death Strike cost is reduced by 10 for 8 sec.\r\n\r\nCan only occur every 2 min."
           }
         ]
@@ -971,7 +972,7 @@
             "spell_id": 374574,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_hungeringruneblade.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1376744.jpg",
             "desc": "Consuming a Rune has a chance to increase your Strength by 3% for 8 sec."
           }
         ]
@@ -986,8 +987,8 @@
         "serial_order": 37,
         "req_points": 23,
         "prereq_node_ids": [
-          76055,
-          76051
+          76051,
+          76055
         ],
         "entries": [
           {
@@ -996,7 +997,7 @@
             "spell_id": 454822,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nature_elementalshields.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136030.jpg",
             "desc": "When you would pull an enemy, the damage they deal to you is reduced by 6% for 6 sec."
           }
         ]
@@ -1021,7 +1022,7 @@
             "spell_id": 206967,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_kelthuzad_01.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/254094.jpg",
             "desc": "Damage taken below 30% Health is reduced by 20%."
           }
         ]
@@ -1045,7 +1046,7 @@
             "spell_id": 454842,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_detectinvisibility.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136152.jpg",
             "desc": "Magic damage taken is reduced by 8% and the duration of harmful Magic effects against you are reduced by 35%."
           }
         ]
@@ -1060,8 +1061,8 @@
         "serial_order": 11,
         "req_points": 23,
         "prereq_node_ids": [
-          76080,
-          76079
+          76079,
+          76080
         ],
         "entries": [
           {
@@ -1070,7 +1071,7 @@
             "spell_id": 457574,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_nethercloak.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136177.jpg",
             "desc": "Anti-Magic Shell now removes all harmful magical effects when activated, but its cooldown is increased by 20 sec."
           }
         ]
@@ -1085,8 +1086,8 @@
         "serial_order": 171,
         "req_points": 23,
         "prereq_node_ids": [
-          76080,
-          76054
+          76054,
+          76080
         ],
         "entries": [
           {
@@ -1095,7 +1096,7 @@
             "spell_id": 356367,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_fabric_ebonweave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237022.jpg",
             "desc": "Death's Advance, Death and Decay, and Death Grip have 1 additional charge."
           }
         ]
@@ -1119,7 +1120,7 @@
             "spell_id": 454851,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_domination_rune12.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4005161.jpg",
             "desc": "Casting Anti-Magic Shell grants 2 nearby allies a Lesser Anti-Magic Shell that Absorbs up to 148 magic damage and reduces the duration of harmful Magic effects against them by 50%."
           }
         ]
@@ -1143,8 +1144,8 @@
             "spell_id": 77575,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathvortex.jpg",
-            "desc": "Inflicts the target with Dread Plague and Virulent Plague.\r\n\r\nDread Plague\r\nA malicious plague that deals 153 Shadow damage over 24 sec. Explodes for 64 Shadow damage to nearby enemies and infects one when the host dies. Can only be applied to 1 host at a time.\r\n\r\nVirulent Plague\r\nAn infectious plague that spreads to all nearby enemies, dealing 70 Shadow damage over 24 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/348565.jpg",
+            "desc": "Inflicts the target with Dread Plague and Virulent Plague.\r\n\r\nDread Plague\r\nA malicious plague that deals 153 Shadow damage over 24 sec. Explodes for 64 Shadow damage to nearby enemies and infects one when the host dies. Can only be applied to 1 host at a time.\r\n\r\nVirulent Plague\r\nAn infectious plague that spreads to all nearby enemies, dealing 71 Shadow damage over 24 sec."
           }
         ]
       },
@@ -1167,8 +1168,8 @@
             "spell_id": 55090,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_scourgestrike.jpg",
-            "desc": "An unholy strike that deals 47 Shadow damage and causing your plagues on the target to erupt, dealing their damage an additional time at 35% effectiveness.\r\n\r\nApplies Virulent Plague or spreads it to a nearby enemy."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237530.jpg",
+            "desc": "An unholy strike that deals 48 Shadow damage and causing your plagues on the target to erupt, dealing their damage an additional time at 35% effectiveness.\r\n\r\nApplies Virulent Plague or spreads it to a nearby enemy."
           }
         ]
       },
@@ -1191,7 +1192,7 @@
             "spell_id": 49530,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_painspike.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136181.jpg",
             "desc": "Dread Plague has a 35% chance to exhilarate you, making your next Death Coil or Epidemic cost 15 less Runic Power and deal 35% increased damage."
           }
         ]
@@ -1215,8 +1216,8 @@
             "spell_id": 1241567,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/warlock_curse_shadow.jpg",
-            "desc": "Shadows guide your strikes, increasing the damage of your Scourge Strike by 25%, and causing it to grant you Clawing Shadows up to 4 times.\r\n\r\nFor each stack of Clawing Shadows, your Scourge Strike chains to an additional enemy. Each subsequent chain deals 20% reduced damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/615099.jpg",
+            "desc": "Shadows guide your strikes, increasing the damage of your Scourge Strike by 25%, and causing it to grant you Clawing Shadows up to 4 times.\r\n\r\nFor each stack of Clawing Shadows, your Scourge Strike chains to an additional enemy. Each subsequent chain deals 10% reduced damage."
           }
         ]
       },
@@ -1230,8 +1231,8 @@
         "serial_order": 183,
         "req_points": 0,
         "prereq_node_ids": [
-          76191,
-          76190
+          76190,
+          76191
         ],
         "entries": [
           {
@@ -1240,8 +1241,8 @@
             "spell_id": 1247378,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_deathknight_putrefy.jpg",
-            "desc": "Summon a Lesser Ghoul to strike the enemy for 82 Shadow damage and have them explode for 42 Shadow damage to nearby enemies."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439191.jpg",
+            "desc": "Summon a Lesser Ghoul to strike the enemy for 69 Shadow damage and have them explode for 48 Shadow damage to nearby enemies."
           }
         ]
       },
@@ -1264,7 +1265,7 @@
             "spell_id": 1233448,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_festergutrotface.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/342913.jpg",
             "desc": "Corrupt and evolve your Ghoul into a Monstrosity, greatly empowering its abilities for 15 sec.\r\n\r\nDeath Coil and Epidemic extends the duration of this effect by 1.0 sec."
           }
         ]
@@ -1288,7 +1289,7 @@
             "spell_id": 455396,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_holy_nullifydisease.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135935.jpg",
             "desc": "Your diseases deal 10% more damage and have a 5% increased chance to critically strike."
           }
         ]
@@ -1312,7 +1313,7 @@
             "spell_id": 390166,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_blackplague.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136123.jpg",
             "desc": "Critical strike damage of your diseases is increased by 25%"
           },
           {
@@ -1321,7 +1322,7 @@
             "spell_id": 1238900,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_plaguefall_stradamamargrave.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3601539.jpg",
             "desc": "Critical strike damage of your minions is increased by 15%"
           }
         ]
@@ -1345,8 +1346,8 @@
             "spell_id": 288848,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/artifactability_unholydeathknight_deathsembrace.jpg",
-            "desc": "When your Lesser Ghouls expire, they explode in viscera, dealing 14 Shadow damage to enemies nearby."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1392565.jpg",
+            "desc": "When your Lesser Ghouls expire, they explode in viscera, dealing 15 Shadow damage to enemies nearby."
           }
         ]
       },
@@ -1369,7 +1370,7 @@
             "spell_id": 207269,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_creepingplague.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136134.jpg",
             "desc": "Plagues deal 15% more damage over time in 75% of their duration."
           }
         ]
@@ -1393,8 +1394,8 @@
             "spell_id": 455397,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_polearm_2h_mawnecromancerboss_d_01_darkblue.jpg",
-            "desc": "Festering Strike now follows up with a Festering Scythe that costs no Runes.\r\n\r\nFestering Scythe\r\nSlashes through all enemies within 14 yds in front of you, dealing 35 Shadow damage and hastening all of your plagues on targets hit to deal damage 35% faster for 25 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3997563.jpg",
+            "desc": "Festering Strike now follows up with a Festering Scythe that costs no Runes.\r\n\r\nFestering Scythe\r\nSlashes through all enemies within 14 yds in front of you, dealing 36 Shadow damage and hastening all of your plagues on targets hit to deal damage 35% faster for 25 sec."
           }
         ]
       },
@@ -1408,8 +1409,8 @@
         "serial_order": 123,
         "req_points": 8,
         "prereq_node_ids": [
-          76186,
-          76162
+          76162,
+          76186
         ],
         "entries": [
           {
@@ -1418,7 +1419,7 @@
             "spell_id": 390283,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_explode_ghoul.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237521.jpg",
             "desc": "Dread Plague deals damage to an additional nearby enemy at 75% effectiveness and has a chance to grant you 4 Runic Power."
           }
         ]
@@ -1433,8 +1434,8 @@
         "serial_order": 113,
         "req_points": 8,
         "prereq_node_ids": [
-          110260,
-          76186
+          76186,
+          110260
         ],
         "entries": [
           {
@@ -1443,8 +1444,8 @@
             "spell_id": 343294,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_soulreaper.jpg",
-            "desc": "Rupture the soul of your enemy, dealing 158 Shadowfrost damage and causing the foe to take 20% increased damage from your diseases and minions for 8 sec.\r\n\r\nOnly usable on enemies below 35% maximum health.\r\n\r\nConsumes up to 2 available charges to cast Putrefy."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/636333.jpg",
+            "desc": "Rupture the soul of your enemy, dealing 154 Shadowfrost damage and causing the foe to take 20% increased damage from your diseases and minions for 8 sec.\r\n\r\nOnly usable on enemies below 35% maximum health.\r\n\r\nConsumes up to 3 Lesser Ghoul stacks to summon them instantly."
           }
         ]
       },
@@ -1467,7 +1468,7 @@
             "spell_id": 390196,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_maldraxxus_mage.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3578226.jpg",
             "desc": "Dark Transformation and Army of the Dead summon a Magus of the Dead who hurls Frostbolts and Shadow Bolts at your foes for 15 sec."
           }
         ]
@@ -1491,8 +1492,8 @@
             "spell_id": 207272,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_disease_05.jpg",
-            "desc": "The infected claws of your ghouls have a chance to sicken the foe, dealing 7 Shadow damage over 12 sec. When reapplied, any remaining damage is added to the new effect."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132102.jpg",
+            "desc": "The infected claws of your ghouls have a chance to sicken the foe, dealing 5 Shadow damage over 12 sec. When reapplied, any remaining damage is added to the new effect."
           }
         ]
       },
@@ -1506,8 +1507,8 @@
         "serial_order": 98,
         "req_points": 8,
         "prereq_node_ids": [
-          76197,
-          76193
+          76193,
+          76197
         ],
         "entries": [
           {
@@ -1516,7 +1517,7 @@
             "spell_id": 1290864,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_whirlofblood.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1035055.jpg",
             "desc": "Putrefy reduces the cooldown of Death and Decay by 1.0 sec.\r\n\r\nDeath and Decay reduces the cooldown of Putrefy by 0.3 sec for each enemy it damages, up to 3.0 sec."
           }
         ]
@@ -1541,7 +1542,7 @@
             "spell_id": 390270,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_malkorok_blightofyshaarj_green.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/876914.jpg",
             "desc": "Death Coil deals 10% increased damage and causes the target to take an additional 30% of the direct damage dealt over 4 sec."
           }
         ]
@@ -1556,8 +1557,8 @@
         "serial_order": 126,
         "req_points": 8,
         "prereq_node_ids": [
-          76186,
           76179,
+          76186,
           76192
         ],
         "entries": [
@@ -1567,8 +1568,8 @@
             "spell_id": 42650,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_armyofthedead.jpg",
-            "desc": "Summons a legion of 8 empowered Lesser Ghouls that last for 15 sec to swarm your enemies.\r\n\r\nGenerates 40 Runic Power."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/237511.jpg",
+            "desc": "Summon or empower Lesser Ghouls to form an unholy army of 8 for 30 sec. While active, summoning a Lesser Ghoul will instead execute Orders based on nearby enemies.\r\n\r\n Death Orders\r\nLesser Ghouls strike with you, dealing 11 Shadow damage to your target.\r\n\r\n Epidemic Orders\r\nLesser Ghouls erupt in viscera, dealing 2 Shadow damage to nearby enemies. Deals reduced damage beyond 5 targets."
           }
         ]
       },
@@ -1592,7 +1593,7 @@
             "spell_id": 377514,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathwing_bloodcorruption_death.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/538039.jpg",
             "desc": "Scourge Strike, Festering Strike, and Death Coil deal 30% additional damage to enemies below 35% health.\r\n\r\nDark Transformation resets Soul Reaper's cooldown and allows it to be used on any target."
           }
         ]
@@ -1616,8 +1617,8 @@
             "spell_id": 455135,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_coil2.jpg",
-            "desc": "Your Magus of the Dead Shadow Bolt now fires a volley of Shadow Bolts at up to 8 nearby enemies."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/607850.jpg",
+            "desc": "Your Magus of the Dead Shadow Bolt now fires a volley of Shadow Bolts at up to 8 nearby enemies.\r\n\r\nYour Lord of the Dead Frostbolts now chain to 3 additional enemies."
           }
         ]
       },
@@ -1641,7 +1642,7 @@
             "spell_id": 377587,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_baneofhavoc.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/460695.jpg",
             "desc": "Dark Transformation increases the attack speed and damage of you and your Monstrosity by 5% for 15 sec."
           }
         ]
@@ -1666,7 +1667,7 @@
             "spell_id": 377592,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_necro_deathlyecho.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/2576087.jpg",
             "desc": "Diseased enemies take 1% increased damage from you per disease they are affected by."
           }
         ]
@@ -1681,9 +1682,9 @@
         "serial_order": 112,
         "req_points": 8,
         "prereq_node_ids": [
-          76196,
+          76155,
           76156,
-          76155
+          76196
         ],
         "entries": [
           {
@@ -1692,7 +1693,7 @@
             "spell_id": 276023,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mawguardpet_black.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3731618.jpg",
             "desc": "Sudden Doom triggers 30% more often and can accumulate up to 2 charges.\r\n\r\nSummoning a Lesser Ghoul with Scourge Strike reduces the cooldown of Putrefy by 2.5 sec."
           }
         ]
@@ -1716,7 +1717,7 @@
             "spell_id": 1242608,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_patchwerk.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/298667.jpg",
             "desc": "Army of the Dead now raises an Abomination for 30 sec to attack enemies while emitting a disease cloud, dealing 12 Plague damage to nearby enemies every 2 sec."
           },
           {
@@ -1725,7 +1726,7 @@
             "spell_id": 1242147,
             "max_ranks": "1",
             "choice_index": 1,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_summongargoyle.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/458967.jpg",
             "desc": "Army of the Dead now summons a Gargoyle into the battlefield to bombard your enemies for 25 sec.\r\n\r\nThe Gargoyle gains 1% increased damage for every 1 Runic Power you spend and always critically strikes."
           }
         ]
@@ -1751,7 +1752,7 @@
             "spell_id": 1241858,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_creature_cursed_03.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132095.jpg",
             "desc": "Putrefy causes your permanent Ghoul to go on an unholy frenzy, increasing its attack speed and energy regeneration by 25% for 12 sec.\r\n\r\nMultiple applications may overlap."
           }
         ]
@@ -1776,7 +1777,7 @@
             "spell_id": 194916,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_fiegndead.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/132151.jpg",
             "desc": "Raise Dead summons an additional skeletal archer at your command that shoots Blighted Arrows.\r\n\r\nBlighted Arrow\r\nAn unholy arrow that deals 11 Shadow damage. When consuming Sudden Doom, your Death Coil commands your archer to fire an additional Blighted Arrow at 80% effectiveness. Epidemic will instead cause Blighted Arrow to ricochet and hit up to 5 additional targets."
           }
         ]
@@ -1791,8 +1792,8 @@
         "serial_order": 181,
         "req_points": 20,
         "prereq_node_ids": [
-          76160,
           76155,
+          76160,
           76178
         ],
         "entries": [
@@ -1802,8 +1803,8 @@
             "spell_id": 1254552,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_unstableaffliction_3_purple.jpg",
-            "desc": "The explosion effect of Putrefy extends the duration of your plagues by 4.5 sec and deals 35% of the damage they would deal over that time instantly.\r\n\r\nPutrefy now applies your plagues to unaffected targets."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3033715.jpg",
+            "desc": "The explosion effect of Putrefy extends the duration of your plagues by 3.0 sec and deals 35% of the damage they would deal over that time instantly.\r\n\r\nPutrefy now applies your plagues to unaffected targets."
           }
         ]
       },
@@ -1817,9 +1818,9 @@
         "serial_order": 186,
         "req_points": 20,
         "prereq_node_ids": [
-          76184,
+          76176,
           76178,
-          76176
+          76184
         ],
         "entries": [
           {
@@ -1828,7 +1829,7 @@
             "spell_id": 377580,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_ability_deathknight_dreadplague.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7439188.jpg",
             "desc": "Putrefy deals 20% increased damage, has 2 additional charges and consumes up to 2 available charges."
           }
         ]
@@ -1843,9 +1844,9 @@
         "serial_order": 184,
         "req_points": 20,
         "prereq_node_ids": [
-          101882,
           76181,
-          76184
+          76184,
+          101882
         ],
         "entries": [
           {
@@ -1854,8 +1855,8 @@
             "spell_id": 455386,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_shatteringbone.jpg",
-            "desc": "Consuming Sudden Doom summons forth a Lesser Ghoul to assist you for 6 sec."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/4667414.jpg",
+            "desc": "Consuming Sudden Doom summons forth a Lesser Ghoul to assist you for 8 sec."
           }
         ]
       },
@@ -1878,8 +1879,8 @@
             "spell_id": 1242604,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_deathstrike.jpg",
-            "desc": "Scourge Strike now causes your Plagues to erupt at 50% effectiveness.\r\n\r\nClawing Shadows can now stack 1 additional times."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/135772.jpg",
+            "desc": "Scourge Strike now causes your Plagues to erupt at 65% effectiveness.\r\n\r\nClawing Shadows can now stack 1 additional times."
           }
         ]
       },
@@ -1893,8 +1894,8 @@
         "serial_order": 97,
         "req_points": 20,
         "prereq_node_ids": [
-          108151,
-          108126
+          108126,
+          108151
         ],
         "entries": [
           {
@@ -1903,7 +1904,7 @@
             "spell_id": 377590,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_relics_runestone.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/528693.jpg",
             "desc": "Spending Runic Power increases your Strength by 0.50% for 20 sec.\r\n\r\nMultiple applications may overlap."
           }
         ]
@@ -1928,8 +1929,8 @@
             "spell_id": 377440,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_decomposingaura.jpg",
-            "desc": "Each Magus of the Dead under your command grants you 1.0% Haste."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/1390942.jpg",
+            "desc": "Magus of the Dead grants you 1.0% Haste for 15 sec.\r\n\r\nMultiple applications may overlap."
           }
         ]
       },
@@ -1952,8 +1953,8 @@
             "spell_id": 390259,
             "max_ranks": "2",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_fumble.jpg",
-            "desc": "Dark Transformation empowers your Gargoyle, Abomination, Magus and Lesser Ghouls for 30 sec, increasing their damage by 25%.\r\n\r\nThe duration of Lesser Ghouls are increased by 0% of your Mastery."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136159.jpg",
+            "desc": "Dark Transformation empowers your Gargoyle, Abomination, Magus and Lesser Ghouls for 30 sec, increasing their damage by 25%."
           }
         ]
       },
@@ -1976,7 +1977,7 @@
             "spell_id": 1271974,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_nullstone_shadow.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/5976940.jpg",
             "desc": "Dark Transformation grants access to Blightfall.\r\n\r\nBlightfall\r\nConsume 100% of your plagues around you and deal 100% of their remaining damage instantly.\r\n\r\nGrants 1 charge of Putrefy."
           }
         ]
@@ -2001,8 +2002,8 @@
             "spell_id": 1256813,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_thenecroticwake_amarth.jpg",
-            "desc": "When you Putrefy a Lesser Ghoul, it has a 100% chance to reanimate as a Magus of the Dead who hurls Frostbolts and Shadow Bolts at your foes for 15 sec.\r\n\r\nMagus of the Dead Frostbolts and Shadow Bolts deal 25% increased damage."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/3601558.jpg",
+            "desc": "Putrefying a Lesser Ghoul has a 100% chance to reanimate it as a Magus of the Dead who hurls Frostbolts and Shadow Bolts at your foes for 15 sec.\r\n\r\nWhen you control 3 Magus of the Dead, sacrifice them to summon their Lord of the Dead for 15 sec, casting Frostbolts that chain between 2 enemies. Magus with higher remaining duration grant increased power."
           }
         ]
       },
@@ -2025,7 +2026,7 @@
             "spell_id": 1241705,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_darksummoning.jpg",
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/136142.jpg",
             "desc": "Each Lesser Ghoul increases the damage of your permanent Ghoul by 10%, and Dark Transformation additionally empowers the Claw attacks of your Lesser Ghouls to Sweeping Claws.\r\n\r\nSweeping Claws\r\nRakes an enemy with deformed claws, dealing 24 Shadow damage to the target and 16 Shadow damage to nearby enemies."
           }
         ]
@@ -2047,8 +2048,8 @@
             "spell_id": 1242158,
             "max_ranks": "1",
             "choice_index": 0,
-            "icon": "https://render.worldofwarcraft.com/us/icons/56/inv12_apextalent_deathknight_forbiddenknowledge.jpg",
-            "desc": "Army of the Dead siphons the power of the fallen, transforming Death Coil and Epidemic into Necrotic Coil and Graveyard for 30 sec.\r\n\r\nNecrotic Coil\r\nUnleash a vortex of necrotic energy and bone, dealing 76 Shadowstrike damage up to 3 foes and 24 Shadow damage to all pierced enemies.\r\n\r\nGraveyard\r\nThe dead erupt beneath all foes with Virulent Plague, dealing 34 Shadow damage and 13 Shadow damage to enemies nearby."
+            "icon": "https://render.worldofwarcraft.com/us/icons/56/7514176.jpg",
+            "desc": "Army of the Dead siphons the power of the fallen, transforming Death Coil and Epidemic into Necrotic Coil and Graveyard for 30 sec.\r\n\r\nNecrotic Coil\r\nUnleash a vortex of necrotic energy and bone, dealing 72 Shadowstrike damage up to 3 foes and 22 Shadow damage to all pierced enemies.\r\n\r\nGraveyard\r\nThe dead erupt beneath all foes with Virulent Plague, dealing 39 Shadow damage and 18 Shadow damage to enemies nearby."
           }
         ]
       }
@@ -2074,7 +2075,7 @@
               "spell_id": 434143,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodbath.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236304.jpg",
               "desc": "When Vampiric Strike damages an enemy affected by your plagues, it extends the duration of the plagues by 3.0 sec, and deals 10% of the remaining damage to the enemy."
             }
           ]
@@ -2098,7 +2099,7 @@
               "spell_id": 434151,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improveddemonictactics.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236299.jpg",
               "desc": "Vampiric Strike and Scourge Strike cause your targets to take 1% increased Shadow damage, up to 5% for 15 sec.\r\n\r\nVampiric Strike benefits from Incite Terror at 400% effectiveness."
             }
           ]
@@ -2122,7 +2123,7 @@
               "spell_id": 1280658,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_warlock_demonsoul.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/463284.jpg",
               "desc": "Your plagues deal up to 30% increased damage based on the target's missing health."
             }
           ]
@@ -2146,8 +2147,8 @@
               "spell_id": 434260,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_nazmir_boss_bloodofghuun.jpg",
-              "desc": "Dark Transformation summons a Blood Beast to attack your enemy for 10 sec.\r\n\r\nEach time the Blood Beast attacks, it stores a portion of the damage dealt. When the Blood Beast dies, it explodes, dealing 25% of the damage accumulated to nearby enemies and healing the Death Knight for the same amount. Deals reduced damage beyond 8 targets."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2032221.jpg",
+              "desc": "Dark Transformation summons a Blood Beast to attack your enemy for 10 sec.\r\n\r\nEach time the Blood Beast attacks, it stores a portion of the damage dealt. When the Blood Beast dies, it explodes, dealing 15% of the damage accumulated to nearby enemies and healing the Death Knight for the same amount. Deals reduced damage beyond 8 targets."
             }
           ]
         },
@@ -2170,8 +2171,8 @@
               "spell_id": 434033,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_ironmaidens_corruptedblood.jpg",
-              "desc": "While you are within your Death and Decay, your physical damage taken is reduced by 5% and your chance to gain Vampiric Strike is increased by 5%."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1035041.jpg",
+              "desc": "While you are within your Death and Decay, your physical damage taken is reduced by 8% and your chance to gain Vampiric Strike is increased by 5%."
             },
             {
               "entry_id": "136836",
@@ -2179,7 +2180,7 @@
               "spell_id": 1234559,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/sha_ability_rogue_bloodyeye_nightmare.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1357795.jpg",
               "desc": "Death and Decay deals its damage 100% faster."
             }
           ]
@@ -2201,7 +2202,7 @@
               "spell_id": 433901,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_sanlayndeathknight_vampiricstrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927645.jpg",
               "desc": "Your Death Coil and Death Strike have a 25% chance to make your next Scourge Strike become Vampiric Strike.\r\n\r\nVampiric Strike heals you for 2% of your maximum health and grants you Essence of the Blood Queen, increasing your Haste by 1.0%, up to 5.0% for 20 sec."
             }
           ]
@@ -2228,7 +2229,7 @@
               "spell_id": 434152,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_bloodtap.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/237515.jpg",
               "desc": "While Dark Transformation is active you gain Gift of the San'layn.\r\n\r\nGift of the San'layn increases the effectiveness of your Essence of the Blood Queen by 200%, and Vampiric Strike replaces your Scourge Strike for the duration."
             }
           ]
@@ -2252,7 +2253,7 @@
               "spell_id": 434261,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_bloodnova.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236305.jpg",
               "desc": "You store 10% of all Shadow damage dealt into your Blood Beast to explode for additional damage when it expires."
             },
             {
@@ -2261,7 +2262,7 @@
               "spell_id": 434263,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_roilingblood.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/538561.jpg",
               "desc": "Your Death Coil and Death Strike have a 15% increased chance to trigger Vampiric Strike when damaging enemies below 35% health."
             }
           ]
@@ -2285,7 +2286,7 @@
               "spell_id": 434100,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_rogue_vendetta.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/458735.jpg",
               "desc": "Your Leech is increased by 2%.\r\n\r\nWhile Lichborne is active, the Leech bonus of this effect is increased by 100%, and it affects 4 allies within 12 yds."
             },
             {
@@ -2294,7 +2295,7 @@
               "spell_id": 434136,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_intensifyrage.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236310.jpg",
               "desc": "Icebound Fortitude reduces all damage you take by up to an additional 20% based on your missing health.\r\n\r\nKilling an enemy that yields experience or honor reduces the cooldown of Icebound Fortitude by 3 sec."
             }
           ]
@@ -2318,7 +2319,7 @@
               "spell_id": 433934,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_hemorrhagicfever.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/460687.jpg",
               "desc": "Raise Ally revives players at full health and grants you and your ally an absorb shield equal to 20% of your maximum health."
             },
             {
@@ -2327,7 +2328,7 @@
               "spell_id": 434028,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_boots_cloth_34v2.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/446084.jpg",
               "desc": "Death's Advance and Wraith Walk movement speed bonuses are increased by 10%.\r\n\r\nActivating Death's Advance or Wraith Walk increases 4 nearby allies movement speed by 20% for 5 sec."
             }
           ]
@@ -2351,7 +2352,7 @@
               "spell_id": 434075,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_sulfurelemental_blood.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5041289.jpg",
               "desc": "Essence of the Blood Queen stacks 2 additional times and increases the damage of your Death Coil and Death Strike by 5%, and Epidemic by 5% per stack."
             }
           ]
@@ -2375,8 +2376,8 @@
               "spell_id": 1265574,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_artifact_bloodoftheassassinated.jpg",
-              "desc": "Vampiric Strike increases the damage of your Dancing Rune Weapons by 20% for 8 sec. \r\n\r\nMultiple applications may overlap."
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1394887.jpg",
+              "desc": "Vampiric Strike increases the damage of your Dancing Rune Weapons by 20% for 8 sec.\r\n\r\nMultiple applications may overlap."
             }
           ]
         },
@@ -2399,7 +2400,7 @@
               "spell_id": 1265547,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_nzinsanity_bloodthirst.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3163621.jpg",
               "desc": "Essence of the Blood Queen additionally increases your Mastery by 1.0% per stack.\r\n\r\nBlood Plague deals 5% increased damage."
             }
           ]
@@ -2423,7 +2424,7 @@
               "spell_id": 434157,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ragnaros_heart.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/514018.jpg",
               "desc": "When Sudden Doom is consumed, you gain 4% Strength for 5 sec."
             }
           ]
@@ -2449,7 +2450,7 @@
               "spell_id": 444074,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_nexusraid_10man.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236505.jpg",
               "desc": "While at your aid, the Horsemen will occasionally cast Anti-Magic Shell on you and themselves at 80% effectiveness.\r\n\r\nYou may only benefit from this effect every 45 sec."
             },
             {
@@ -2458,7 +2459,7 @@
               "spell_id": 444083,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_dungeon_nexus80_25man.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236501.jpg",
               "desc": "When you take damage, 5% of the damage is redirected to each active horsemen."
             }
           ]
@@ -2485,7 +2486,7 @@
               "spell_id": 444040,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_ability_rideroftheapocalypsedeathknight_apocalypsenow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/5927644.jpg",
               "desc": "Army of the Dead and Frostwyrm's Fury call upon all 4 Horsemen to aid you for 20 sec."
             }
           ]
@@ -2509,7 +2510,7 @@
               "spell_id": 444069,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_plate_raiddeathknightmythic_o_01helm.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1029378.jpg",
               "desc": "Every 50 Runic Power you spend extends the duration of the Horsemen's aid in combat by 1 sec, up to 5 sec."
             },
             {
@@ -2518,7 +2519,7 @@
               "spell_id": 444072,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_misc_supersoulash.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/4067362.jpg",
               "desc": "While you have 2 or more Horsemen aiding you, your  increased damage."
             }
           ]
@@ -2542,7 +2543,7 @@
               "spell_id": 444037,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_shadow_fumble.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/136159.jpg",
               "desc": "The damage of your diseases and Death Coil are increased by 5%."
             }
           ]
@@ -2566,7 +2567,7 @@
               "spell_id": 444033,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_necroticplague.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1029009.jpg",
               "desc": "When Scourge Strike damages an enemy affected by Undeath it gains 1 stack and infects another nearby enemy."
             }
           ]
@@ -2590,7 +2591,7 @@
               "spell_id": 444099,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_mawguardpet_black.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3731618.jpg",
               "desc": "Scourge Strike deals 15% increased damage and the cooldown of your Death and Decay is reduced by 5 sec."
             }
           ]
@@ -2614,7 +2615,7 @@
               "spell_id": 444052,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_maldraxxus_warriorplantbanner.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/3578234.jpg",
               "desc": "If an enemy dies while Nazgrim is active, the strength of Apocalyptic Conquest is increased by 3%.\r\n\r\nAdditionally, each Rune you spend increase its value by 1%."
             }
           ]
@@ -2638,7 +2639,7 @@
               "spell_id": 444008,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/inv_skeletalwarhorse_01_purple.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/2238269.jpg",
               "desc": "While outdoors you are able to mount your Acherus Deathcharger in combat."
             },
             {
@@ -2647,7 +2648,7 @@
               "spell_id": 444010,
               "max_ranks": "1",
               "choice_index": 1,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_mount_steelwarhorse.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/852890.jpg",
               "desc": "Call upon your Death Charger to break free of movement impairment effects.\r\n\r\nFor 10 sec, while upon your Death Charger your movement speed is increased by 100%, you cannot be slowed below 100% of normal speed, and you are immune to forced movement effects and knockbacks."
             }
           ]
@@ -2671,7 +2672,7 @@
               "spell_id": 444097,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warrior_shatteringthrow.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/311430.jpg",
               "desc": "Scourge Strike shatters Trollbane's Chains of Ice when hit, dealing 36 Shadowfrost damage to nearby enemies, and slowing them by 40% for 4 sec. Deals reduced damage beyond 8 targets."
             }
           ]
@@ -2693,7 +2694,7 @@
               "spell_id": 444005,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_zone_icecrown_01.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236793.jpg",
               "desc": "Spending Runes has a chance to call forth the aid of a Horsemen for 10 sec.\r\n\r\nMograine\r\nCasts Death and Decay at his location that follows his position and extends the duration of your diseases by 1.0 sec whenever it deals damage.\r\n\r\nWhitemane\r\nCasts Undeath on your target dealing 2 Shadowfrost damage per stack every 3 sec, for 24 sec. Each time Undeath deals damage it gains a stack. Cannot be refreshed.\r\n\r\nTrollbane\r\nCasts Chains of Ice on your target slowing their movement speed by 40% and increasing the damage they take from you by 5% for 8 sec.\r\n\r\nNazgrim\r\nWhile Nazgrim is active you gain Apocalyptic Conquest, increasing your Strength by 5%."
             }
           ]
@@ -2717,7 +2718,7 @@
               "spell_id": 444047,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_warlock_improvedsoulleech.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/236300.jpg",
               "desc": "Your damage is increased by 5% and you gain  while inside Mograine's Death and Decay."
             }
           ]
@@ -2741,7 +2742,7 @@
               "spell_id": 1265971,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/ability_deathknight_necroticstrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/1390946.jpg",
               "desc": "The abilities that Horsemen cast deal 5% increased damage.."
             }
           ]
@@ -2765,7 +2766,7 @@
               "spell_id": 1265949,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/spell_deathknight_plaguestrike.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/135774.jpg",
               "desc": "Casting Death Coil or Epidemic orders Whitemane to cast her Death Coil or Epidemic alongside you at 125% effectiveness."
             }
           ]
@@ -2789,7 +2790,7 @@
               "spell_id": 1265959,
               "max_ranks": "1",
               "choice_index": 0,
-              "icon": "https://render.worldofwarcraft.com/us/icons/56/achievement_boss_fourhorsemen.jpg",
+              "icon": "https://render.worldofwarcraft.com/us/icons/56/298647.jpg",
               "desc": "Dark Transformation summons forth Whitemane for 6 sec."
             }
           ]
