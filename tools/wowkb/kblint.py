@@ -1,11 +1,13 @@
 """The KB gates — the current-state rule and addon-dev's evidence classes.
 
 A knowledge file states what is true now, it never states what it used to say, and it
-stands on what it says. Six checks keep it that way.
+stands on what it says. Seven checks keep it that way.
 
-Gates 1, 3 and 6 are KB-WIDE (`--all`), enforcing _meta/writing-claims.md. Gates 2, 4
+Gates 1, 3, 6 and 7 are KB-WIDE (`--all`), enforcing _meta/writing-claims.md. Gates 2, 4
 and 5 stay scoped to knowledge/addon-dev, whose evidence classes are stricter — gate 2
 in particular would fire on every legitimate game date in the gameplay KB.
+
+Gate 7 is WARNING-ONLY: it is reported but never sets the exit code (see WARN_GATES).
 
 The current-state rule:
 
@@ -15,6 +17,9 @@ The current-state rule:
   3. no section corrected by a later part of the SAME file
   6. no correction in the LEDE — the text above the first `##`, which is what a
      reader who stops after the first screen actually sees
+  7. no relative date — "this week", "opens Aug 18", "upcoming", "not live yet",
+     "pre-season" expire on a calendar day with no patch or blue post to say so;
+     write the absolute date instead ("opened 2026-08-18")
 
 README §0 — the evidence classes:
 
@@ -30,7 +35,7 @@ README §0 — the evidence classes:
     uv run python -m wowkb.kblint            # report, exit 1 on any hit
     uv run python -m wowkb.kblint --counts   # per-file table only
     uv run python -m wowkb.kblint --gate 2   # one gate
-    uv run python -m wowkb.kblint --all      # the whole KB (gates 1/3/6)
+    uv run python -m wowkb.kblint --all      # the whole KB (gates 1/3/6/7)
 
 Why a tool and not six greps: a grep cannot tell a front-matter continuation line from
 prose, cannot skip a fenced code block (so README §7's own gate definitions match
@@ -53,8 +58,13 @@ KB_ALL = REPO / "knowledge"
 # addon-dev's stricter evidence classes and stay scoped to that subtree — gate 2 in
 # particular would fire on every legitimate game date ("Season 2 opens 2026-08-18")
 # in the gameplay KB, where the game's own calendar is content, not provenance.
-UNIVERSAL_GATES = (1, 3, 6)
+UNIVERSAL_GATES = (1, 3, 6, 7)
 ADDON_DEV_GATES = (2, 4, 5)
+
+# Gate 7 is reported but does not fail the run: on 2026-12-19 about 59 files still used
+# relative date language. Issue #8 rewrites them; then drop 7 from this set, which makes
+# the gate an error like the others.
+WARN_GATES = {7}
 
 # Queues are exempt from everything: a queue entry IS a dated event (README §1.2).
 # sources.md is a registry whose rows are "what was on disk, when".
@@ -233,6 +243,23 @@ POINTER = re.compile(
     r"|raw/[^\s`)\]]*\.log")
 
 
+# Gate 7 (writing-claims.md rule 8): date language that is true on the day it is written
+# and silently false some later day. A claim with an absolute date ("opened 2026-08-18",
+# "on the PTR as of build 72001") stays true. Exempt where kblint already exempts — the
+# verbatim patch-notes archive and changelog-*, the queues, characters/ snapshots, and
+# writing-claims.md itself, which has to quote what it bans.
+_MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
+RELDATE = re.compile(
+    r"\bthis week\b"
+    rf"|\bopens\s+(?:on\s+)?(?:{_MONTH}\s*[0-9]|[0-9])"
+    r"|\bupcoming\b"
+    r"|\bnot live yet\b|\bnot yet live\b"
+    r"|\bpre-?season\b", re.I)
+# A URL slug or a quoted title is the source's words, not our claim:
+# `…/how-midnights-upcoming-game-changes…`, "Upcoming Restriction Changes".
+RELDATE_SKIP = re.compile(r"https?://\S+|\"[^\"]*\"|“[^”]*”")
+
+
 def strip(path: Path) -> list[tuple[int, str]]:
     """(lineno, text) for lines that carry a CLAIM.
 
@@ -355,7 +382,7 @@ def check(path: Path) -> dict[int, list[tuple[int, str]]]:
     than being skipped, so the report keeps one column layout for the whole KB.
     """
     name = path.name
-    hits: dict[int, list[tuple[int, str]]] = {1: [], 2: [], 3: [], 4: [], 5: [], 6: []}
+    hits: dict[int, list[tuple[int, str]]] = {g: [] for g in range(1, 8)}
     in_addon_dev = KB.resolve() in path.resolve().parents
     if (in_addon_dev and name in QUEUES) or is_exempt(path):
         return hits
@@ -371,6 +398,8 @@ def check(path: Path) -> dict[int, list[tuple[int, str]]]:
             hits[3].append((n, text.strip()))
         if in_addon_dev and name not in POINTER_EXEMPT and POINTER.search(text):
             hits[5].append((n, text.strip()))
+        if RELDATE.search(RELDATE_SKIP.sub("", text)):
+            hits[7].append((n, text.strip()))
 
     for n, text in lede(lines):
         if RETRO.search(text) or RETRO_CS.search(text):
@@ -393,18 +422,19 @@ def main(argv=None) -> int:
         description="Check the KB against the current-state rule "
                     "(_meta/writing-claims.md) and addon-dev's evidence classes.")
     ap.add_argument("--counts", action="store_true", help="per-file table only")
-    ap.add_argument("--gate", type=int, choices=(1, 2, 3, 4, 5, 6),
+    ap.add_argument("--gate", type=int, choices=(1, 2, 3, 4, 5, 6, 7),
                     help="report one gate only")
     ap.add_argument("--all", action="store_true",
-                    help="scan all of knowledge/ (gates 1,3,6), not just addon-dev")
+                    help="scan all of knowledge/ (gates 1,3,6,7), not just addon-dev")
     ap.add_argument("--warn", action="store_true",
                     help="report findings but exit 0 — for burning down the backlog. "
                          "SCAFFOLDING: stop passing it once the count reaches zero")
     args = ap.parse_args(argv)
 
-    gates = [args.gate] if args.gate else [1, 2, 3, 4, 5, 6]
+    gates = [args.gate] if args.gate else [1, 2, 3, 4, 5, 6, 7]
     names = {1: "retrospective prose", 2: "date in prose", 3: "self-correcting section",
-             4: "unqualified negative", 5: "citation circle", 6: "correction in the lede"}
+             4: "unqualified negative", 5: "citation circle", 6: "correction in the lede",
+             7: "relative date (warning)"}
     total = {g: 0 for g in gates}
     rows = []
 
@@ -436,11 +466,17 @@ def main(argv=None) -> int:
                 for n, text in hits[g]:
                     print(f"\n{name}:{n}  [gate {g}: {names[g]}]\n    {text[:160]}")
 
-    if args.warn and any(total.values()):
-        print(f"\n⚠ --warn: {sum(total.values())} findings, exiting 0. "
+    failing = sum(n for g, n in total.items() if g not in WARN_GATES)
+    warned = sum(n for g, n in total.items() if g in WARN_GATES)
+    if warned:
+        files = sum(1 for _, counts, _ in rows if any(counts[g] for g in gates if g in WARN_GATES))
+        print(f"\n⚠ gate 7 is warning-only: {warned} relative-date findings in {files} files "
+              f"do not fail the run (writing-claims.md rule 8).")
+    if args.warn and failing:
+        print(f"\n⚠ --warn: {failing} findings, exiting 0. "
               f"This flag is scaffolding — drop it once the backlog is zero.")
         return 0
-    return 1 if any(total.values()) else 0
+    return 1 if failing else 0
 
 
 if __name__ == "__main__":
