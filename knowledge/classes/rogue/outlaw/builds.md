@@ -1,6 +1,6 @@
 ---
 title: Outlaw Rogue — Builds & Talents (Midnight S1)
-patch: 12.1.7
+patch: 12.0.7
 fetched: 2026-12-19
 reviewed: 2026-12-19
 sources:
