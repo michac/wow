@@ -454,3 +454,164 @@ def load(character: str | None = None, realm: str = DEFAULT_REALM,
 
     state["_sources"] = sources
     return state or None
+
+
+# --------------------------------------------------------------------------- #
+# Current specs — which class prose /update maintains                          #
+# --------------------------------------------------------------------------- #
+# A spec is CURRENT when a character with a snapshot in knowledge/characters/ has it
+# as its active spec and logged in within the last ~60 days (Blizzard profile API,
+# read live: nothing is pinned and no list is kept). /update edits class prose
+# (builds.md, gearing.md, notes) only for current specs; generated class data is
+# regenerated for all of them by script. A spec that goes quiet keeps its prose,
+# whose old `patch:` is then the honest stale marker.
+#
+# /plan-character asks the other half of the question: is THIS character's active
+# spec's prose missing or behind the live patch? A character being planned has
+# usually just logged in, so the login test alone would always say yes; what
+# matters is whether /update has been keeping that spec's prose up.
+
+KB_ROOT = Path(__file__).resolve().parents[2] / "knowledge"
+CURRENT_DAYS = 60
+PROSE_FILES = ("builds.md", "gearing.md")
+
+
+def _slug(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", (s or "").lower().replace("'", "")).strip("-")
+
+
+def _patch_key(p: str | None) -> tuple:
+    return tuple(int(x) for x in re.findall(r"\d+", str(p or "")))
+
+
+def _front_patch(path: Path) -> str | None:
+    if not path.exists():
+        return None
+    m = re.search(r"^patch:\s*['\"]?([0-9.]+)", path.read_text(encoding="utf-8"), re.M)
+    return m.group(1) if m else None
+
+
+def live_patch() -> str | None:
+    """The live patch per `_meta/game-version.md`, the source of truth."""
+    return _front_patch(KB_ROOT / "_meta" / "game-version.md")
+
+
+def tracked_characters() -> list[tuple[str, str]]:
+    """(name, realm) for every `knowledge/characters/<name>-<realm>.md` snapshot.
+
+    A character name cannot contain a hyphen, so the first one splits name from realm
+    (realm slugs can: `area-52`). `*-plan.md` files are plans, not snapshots."""
+    out = []
+    for p in sorted((KB_ROOT / "characters").glob("*-*.md")):
+        if p.stem.endswith("-plan"):
+            continue
+        name, realm = p.stem.split("-", 1)
+        out.append((name, realm))
+    return out
+
+
+def spec_prose(class_name: str, spec_name: str) -> dict:
+    """Where a spec's class prose lives and which patch each prose file is on."""
+    d = KB_ROOT / "classes" / _slug(class_name) / _slug(spec_name)
+    live = live_patch()
+    files = {f: _front_patch(d / f) for f in PROSE_FILES}
+    behind = [f for f, p in files.items() if p is None or _patch_key(p) < _patch_key(live)]
+    return {"dir": str(d.relative_to(KB_ROOT.parent)), "files": files, "live": live,
+            "refresh": bool(behind), "behind": behind}
+
+
+def character_spec(name: str, realm: str = DEFAULT_REALM) -> dict:
+    """One profile-summary call: class, active spec, last login, and the spec's prose."""
+    from datetime import datetime, timezone
+    from wowkb.blizzard import get  # deferred: needs requests + .env credentials
+    s = get(f"/profile/wow/character/{realm}/{name.lower()}", "profile")
+    cls = (s.get("character_class") or {}).get("name")
+    spec = (s.get("active_spec") or {}).get("name")
+    ts = s.get("last_login_timestamp")
+    login = datetime.fromtimestamp(ts / 1000, timezone.utc) if ts else None
+    return {"name": s.get("name") or name, "realm": realm, "class": cls, "spec": spec,
+            "last_login": login.isoformat() if login else None,
+            "days_since_login": (datetime.now(timezone.utc) - login).days if login else None,
+            "prose": spec_prose(cls, spec) if cls and spec else None}
+
+
+def current_specs(days: int = CURRENT_DAYS) -> dict:
+    """Every tracked character's active spec, split into current / not current.
+
+    Returns {"current": {dir: {...prose, characters: [...]}}, "not_current": [...],
+    "errors": {name: message}, "days": days}. A character whose profile cannot be
+    read lands in `errors`, never silently in either list."""
+    current: dict = {}
+    quiet, errors = [], {}
+    for name, realm in tracked_characters():
+        try:
+            c = character_spec(name, realm)
+        except Exception as e:  # noqa: BLE001 — reported, not swallowed
+            errors[f"{name}-{realm}"] = str(e)
+            continue
+        if not c["prose"]:
+            errors[f"{name}-{realm}"] = "profile has no class or active spec"
+            continue
+        if c["days_since_login"] is not None and c["days_since_login"] <= days:
+            entry = current.setdefault(c["prose"]["dir"], {**c["prose"], "characters": []})
+            entry["characters"].append(
+                {k: c[k] for k in ("name", "realm", "class", "spec", "last_login")})
+        else:
+            quiet.append(c)
+    return {"current": current, "not_current": quiet, "errors": errors, "days": days}
+
+
+def _prose_line(prose: dict) -> str:
+    files = " · ".join(f"{f} {p or 'missing'}" for f, p in prose["files"].items())
+    return f"{files}  →  {'REFRESH (' + ', '.join(prose['behind']) + ')' if prose['refresh'] else 'on live'}"
+
+
+def main(argv=None) -> int:
+    import argparse
+    import json as _json
+    ap = argparse.ArgumentParser(
+        prog="python -m wowkb.charstate",
+        description="current-specs: which specs are current (a tracked character logged "
+                    "in on it within --days), and whether their class prose is on live.")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    cs = sub.add_parser("current-specs", help="list current specs (for /update)")
+    cs.add_argument("--days", type=int, default=CURRENT_DAYS)
+    cs.add_argument("--character", help="just this character's active spec (for /plan-character)")
+    cs.add_argument("--realm", default=DEFAULT_REALM)
+    cs.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+
+    if a.character:
+        c = character_spec(a.character, a.realm)
+        if a.json:
+            print(_json.dumps(c, indent=2))
+        elif not c["prose"]:
+            print(f"{c['name']}: profile has no class or active spec")
+            return 1
+        else:
+            print(f"{c['name']}-{c['realm']}: {c['spec']} {c['class']} "
+                  f"(last login {c['last_login']}), live {c['prose']['live']}\n"
+                  f"  {c['prose']['dir']}/  {_prose_line(c['prose'])}")
+        return 0
+
+    r = current_specs(a.days)
+    if a.json:
+        print(_json.dumps(r, indent=2, default=str))
+        return 1 if r["errors"] else 0
+    print(f"Current specs (a tracked character logged in on it within {a.days} days), "
+          f"live {live_patch()}:")
+    for d, e in sorted(r["current"].items()):
+        who = ", ".join(f"{c['name']} {c['last_login'][:10]}" for c in e["characters"])
+        print(f"  {d}/  [{who}]\n      {_prose_line(e)}")
+    if not r["current"]:
+        print("  (none)")
+    for c in r["not_current"]:
+        print(f"  not current: {c['name']} — {c['spec']} {c['class']}, "
+              f"last login {(c['last_login'] or '?')[:10]}")
+    for n, err in r["errors"].items():
+        print(f"  ⚠ {n}: {err}")
+    return 1 if r["errors"] else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
