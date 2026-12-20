@@ -1,8 +1,8 @@
 ---
 title: How a claim is written in this KB — the current-state rule
-patch: 12.1
-fetched: 2026-08-17
-reviewed: 2026-08-17
+patch: 12.1.7
+fetched: 2026-12-19
+reviewed: 2026-12-19
 sources:
   - knowledge/addon-dev/README.md   # §7, where this rule was written and proven first
 confidence: high
@@ -48,7 +48,7 @@ directories. The sweep drove that to **zero**, which is where `--all` must stay.
    a citation stamp, an evidence tag, the `## Changelog`, and **the game's own calendar**
    (a patch's live date, a season's start, an event window) all carry dates legitimately.
    *"We said X on 2026-08-11 and corrected it on 2026-08-17"* does not — that is rule 2's
-   one line, or nothing.
+   one line, or nothing. The game's calendar is written as an absolute date (rule 8).
 5. **No numbered "findings" list in a reference body.** A finding is merged into the
    section it amends. Out-of-order ordinals are the signature of a file being appended to
    instead of edited.
@@ -61,6 +61,16 @@ directories. The sweep drove that to **zero**, which is where `--all` must stay.
    disagreeing now**. When *we* were simply wrong and now know better, there is no
    disagreement to preserve: delete the old claim and write the new one. Confusing these
    two is the specific mistake that produces append-style corrections.
+8. **Dates are absolute, never relative.** Write *"Season 2 opened 2026-08-18"*, not
+   *"S2 opens Aug 18"*, *"this week"*, *"upcoming"*, *"not live yet"* or *"pre-season"*.
+   A relative claim is true the day it is written and false some later day, with no
+   patch or blue post to signal it. That one wording habit, not missed patch notes, is
+   what left most of the KB stale after 12.1: nearly every file the 12.1.7 pass flagged
+   said "opens Aug 18", "this week" or "pre-season". An absolute claim stays true after
+   the date passes, so nothing needs flipping when a season starts. For PTR content, name
+   the build: *"on the 12.2 PTR as of build 72001"*, not *"upcoming"*. Volatile state
+   (this week's affix, this reset's vault) is never written into a knowledge file at all
+   (CLAUDE.md staleness doctrine 6).
 
 ## §8 — the four extra rules `knowledge/addon-dev/` keeps
 
@@ -81,9 +91,16 @@ negatives, citation circles), because its evidence classes are stricter.
 ## The gates
 
 `wowkb.kblint` enforces what is mechanically checkable. Rules 1 and 5 are **gate 1**
-(retrospective prose outside a Changelog), rule 3 is **gate 6** (a hedged lede), and a
-section corrected by a later part of the same file is **gate 3**. Gates 1, 3 and 6 run
-over **all of `knowledge/**`**; gates 2, 4 and 5 remain `addon-dev`-only.
+(retrospective prose outside a Changelog), rule 3 is **gate 6** (a hedged lede), a
+section corrected by a later part of the same file is **gate 3**, and rule 8 is **gate 7**
+(relative date language: "this week", "opens <date>", "upcoming", "not live yet",
+"pre-season"; a URL or a quoted title is skipped). Gates 1, 3, 6 and 7 run over **all
+of `knowledge/**`** except the verbatim `patch-notes/` archive, `changelog-*`, the
+queues and `characters/`; gates 2, 4 and 5 remain `addon-dev`-only.
+
+**Gate 7 is warning-only for now.** It reports, but never fails the run: on 2026-12-19 it
+found about 300 lines in 84 files. Issue #8 rewrites them and then makes it an error
+like the others (`WARN_GATES` in `kblint.py`). Don't add new hits in the meantime.
 
 ```bash
 uv run python -m wowkb.kblint                 # addon-dev, all 6 gates, exit 1 on any hit
@@ -99,5 +116,6 @@ backlog, use it again and drive it back to zero.
 
 ## Changelog
 
+2026-12-19 — rule 8 (absolute dates) and gate 7, warning-only until the backlog is rewritten (#8).
 2026-08-17 — promoted from `addon-dev/README.md` §7 to KB-wide doctrine; added rules 3
 (lede), 4 (game dates are legitimate) and 7 (temporal correction ≠ source conflict).
