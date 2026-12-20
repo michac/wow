@@ -14,6 +14,7 @@ index plus the cross-cutting doctrine (staleness, provenance, front matter). Run
 - `wowkb.wago` — dump a wago.tools DB2 table into `raw/wago/`.
 - `wowkb.fetch` — fetch a URL to `raw/pages/`.
 - `wowkb.maxroll` — a maxroll.gg guide to markdown (`--kb` lands it verbatim in the KB).
+- `wowkb.pagedump` — read pages the user relayed with the Edge extension (the URL relay, for blocked pages).
 
 ### APLs
 - `wowkb.simc` — fetch the upstream SimC MID1 APL (profile or module source) to `raw/`.
@@ -26,15 +27,15 @@ index plus the cross-cutting doctrine (staleness, provenance, front matter). Run
 - `wowkb.character` — one-shot per-character snapshot (unions all 3 sources).
 - `wowkb.plan` — ranked session shortlist and per-slot gearing chart.
 - `wowkb.charstate` — the single loader that unions PlannerState + Blizzard API + Syndicator.
+- `wowkb.charstate current-specs` — which specs are current (decides which class prose `/update` maintains).
 
 ### KB generation & maintenance
 - `wowkb.gen_addon_quests` — regen the addon quest-ID table from `repeatables.json`.
 - `wowkb.gen_candidates` — regen `planning/candidates.json` from `activities/*.md`.
 - `wowkb.gen_verify` — regen `_meta/verify-in-game.md` from `@verify-ingame` markers.
 - `wowkb.kbpass` — pass identity for maintenance runs (mint / stamp / check IDs).
-- `wowkb.restamp` — re-date files a sweep's skim cleared (`patch:` + `reviewed:`, never `fetched:`).
 - `wowkb.spinoff` — one task in its own worktree + background session; the main session lands it.
-- `wowkb.kblint` — the 6 KB current-state / evidence-class gates.
+- `wowkb.kblint` — the 7 KB current-state / evidence-class gates (gate 7 warning-only).
 - `wowkb.spec_inventory` — per-spec ability inventory as a union.
 
 ### Addon-dev & art
@@ -73,6 +74,11 @@ Also: item/spell/journal-*/realms/get.
 
 ### `uv run python -m wowkb.maxroll <url> [--kb]`
 maxroll.gg guide → markdown (`--kb`: verbatim into `knowledge/classes/<class>/<spec>/maxroll-<type>.md`; else `raw/maxroll/`).
+
+### `python3 -m wowkb.pagedump [NAME] [--list] [--url URL ...] [--html]`
+**The URL relay's reader.** Wowhead, Icy Veins and some Blizzard pages block automated fetches. The user's Edge extension, "Page Dump for Claude", saves the open page in one click as `claude-dump-<host>-<slug>-<time>.json` (`url`, `title`, `savedAt`, `text`, `html`) in the folder `PAGE_DUMP_DIR` names (environment or `.env`; the Windows Downloads folder, e.g. `/mnt/c/Users/<you>/Downloads`). No argument prints the newest dump as text; `NAME` picks one by file name or part of it; `--list` lists them newest first; `--url` (repeatable) prints the newest dump of each URL, matched without scheme, `www.`, fragment or trailing slash, and exits 1 naming any URL not dumped yet; `--html` prints the markup without scripts, styles or presentational attributes instead of the text. Stdlib only.
+
+**The rule.** Fetch normally first. When a page is blocked, don't fall back to a lower-tier source: list up to ~10 clickable URLs for the user, each with one line on why it's needed. The user opens each and clicks the extension, then says "done"; read them with `--url`. A dump is `raw/`-class scratch: distil it into `knowledge/`, cite the page's URL, never the dump file.
 
 > Blizzard + WCL commands require credentials in `.env` (user-registered).
 
@@ -136,6 +142,9 @@ discount, and whether each is crestable or a crafted slot needing a recraft).
 ⚠ Track-aware *scoring* in `wowkb.plan` (crest-consumer costing) is still a
 follow-up — the ranker's `track_caps` remains ilvl-based for now (see `_meta/kb-inbox.md`).
 
+### `uv run python -m wowkb.charstate current-specs [--days 60] [--character NAME [--realm R]] [--json]`
+**Which specs are current.** A spec is current when a character with a snapshot in `knowledge/characters/<name>-<realm>.md` has it as its active spec and logged in within `--days` (default 60). Read live from the Blizzard profile summary (`active_spec`, `last_login_timestamp`), one call a character: nothing is pinned and no list is kept. Each spec is shown with its `classes/<class>/<spec>/` folder and the patch its `builds.md` and `gearing.md` are on against live (`game-version.md`), marked `REFRESH` when one is missing or behind. `/update` edits class prose only for current specs; the rest keep their old `patch:` as the stale marker, and their prose is never deleted. `--character NAME` reports one character's active spec and its prose state, whatever the login date: `/plan-character` uses it to decide whether to refresh that spec before answering. Exits 1 when a character's profile could not be read. Python: `charstate.current_specs()`, `charstate.character_spec(name, realm)`.
+
 ### Routing rule — don't reinvent the planner from the KB
 
 **Routing rule — don't reinvent the planner from the KB.** For any "how do I
@@ -173,14 +182,11 @@ regen `_meta/verify-in-game.md` from `@verify-ingame` markers (`--check` for CI;
 ### `uv run python -m wowkb.kbpass current|allocate|check`
 **pass identity for maintenance runs.** Every `/update` run mints an ID (`<date>.<n>`, never reused) recorded in `_meta/feed-watermark.md`'s pass ledger; every GENERATED artifact stamps that ID in its front matter. `check` compares them and exits 1 on any artifact behind the active pass — which catches the one failure a log cannot: a pass that claims to have regenerated something and didn't (the `spec_inventory.PINNED_BUILD` defect the 12.1 sweep found by hand). A no-op regeneration still RE-STAMPS, same rule `reviewed:` follows. Hand-written files are deliberately NOT stamped — they keep `reviewed:` as a parseable date; the residual limit is that two passes on the SAME DAY over overlapping scopes are indistinguishable to `grep -rL 'reviewed: <date>'`, and `allocate` warns when it mints a second ID for a day.
 
-### `uv run python -m wowkb.restamp --patch X --date YYYY-MM-DD [--from LIST] [--dry-run] FILE...`
-re-date knowledge files a `/update` full-path skim agent read and found still true: sets `patch:` and `reviewed:` (adds `reviewed:` if missing), leaves `fetched:` alone because nothing was re-sourced. Refuses, by name, a file with no front matter or no `patch:` line, and exits 1 if it refused any. Replaces the old per-file RESTAMP agent pair, which was most of a full sweep's cost.
-
 ### `python3 -m wowkb.spinoff start|status|land|cleanup|sweep`
 **one task off the main line, back onto it when done** — the tool behind `/spinoff` and `/spinoffs`. `start` files (or takes) a GitHub issue, makes `../wow-wt-<n>` on branch `issue-<n>` from local `main`, links `.env` and each `raw/` entry from the main checkout, writes deny rules (no push, no branches, no releases) into the worktree's `.claude/settings.local.json`, optionally clones addon sub-repos (`--addons`), and launches `claude --bg --name wow-<n>` on `.claude/spinoff-brief.md`. The spinoff reports through `.coord/status` (`working` / `question` / `blocked` / `ready <sha>`), which survives the main session going away, and by SendMessage to the session that launched it. `land <n>` is the main session's step: it refuses unless the status names the branch head and the worktree is clean, exits 2 if `main` moved (the spinoff rebases), fast-forwards `main`, closes the issue, and cleans up (notes archived to `.coord/spinoffs/<n>/`). It never pushes. `sweep` cleans up any spinoff already in `main`. Stdlib only, so `python3 -m` from `tools/` works without the uv env. Same worktree/branch names as the gh-coordinate skill; `status` lists only worktrees carrying `.coord/spinoff`.
 
 ### `uv run python -m wowkb.kblint`
-the 6 KB gates: 1-3 + 6 = README §7's current-state rule, 4-5 = §0's evidence classes. **1, 3 and 6 are KB-WIDE** (`--all`); 2, 4 and 5 stay scoped to knowledge/addon-dev, whose evidence classes are stricter — gate 2 would fire on every legitimate game date in the gameplay KB. Gate 6 = no correction in the LEDE (the text above the first `##`, which is what a reader who stops after the first screen sees) — scoped to retrospective prose only, so a lede warning about the CURRENT state is fine. Gate 4 = no negative existential ("there is no way to…") in a claim unit tagged [client] — a negative takes [searched YYYY-MM-DD: <instruments>], which names where we looked. Gate 5 = no claim citing OBS-nnn / projects/** / a capture path / one of OUR addons in any of its three names: repo (CDMProbe), slash command (/cdmp, /clab, /bb, /ps, /cap) or capture reader (wowkb.capture/.cdmp/.lab/.obs/.addon/.diagnostics) — but NOT wowkb.uiapi/.wiki/.wago, which reach admissible sources. `--gate N` for one; exit 1 on any hit
+the 7 KB gates: 1-3 + 6 = README §7's current-state rule, 4-5 = §0's evidence classes, 7 = writing-claims.md rule 8 (no relative dates: "this week", "opens <date>", "upcoming", "not live yet", "pre-season"; URLs and quoted titles skipped). **Gate 7 is warning-only** (`WARN_GATES`): reported, never sets the exit code, until #8 rewrites the backlog. **1, 3, 6 and 7 are KB-WIDE** (`--all`); 2, 4 and 5 stay scoped to knowledge/addon-dev, whose evidence classes are stricter — gate 2 would fire on every legitimate game date in the gameplay KB. Gate 6 = no correction in the LEDE (the text above the first `##`, which is what a reader who stops after the first screen sees) — scoped to retrospective prose only, so a lede warning about the CURRENT state is fine. Gate 4 = no negative existential ("there is no way to…") in a claim unit tagged [client] — a negative takes [searched YYYY-MM-DD: <instruments>], which names where we looked. Gate 5 = no claim citing OBS-nnn / projects/** / a capture path / one of OUR addons in any of its three names: repo (CDMProbe), slash command (/cdmp, /clab, /bb, /ps, /cap) or capture reader (wowkb.capture/.cdmp/.lab/.obs/.addon/.diagnostics) — but NOT wowkb.uiapi/.wiki/.wago, which reach admissible sources. `--gate N` for one; exit 1 on any hit
 
 ### `uv run python -m wowkb.spec_inventory [--spec X] [--unseeded] [--json PATH] [--validate CHAR]`
 per-spec ability inventory as a UNION: all-talents.tsv (node_type!=PASSIVE) ∪ SkillLineAbility class kit ∪ CooldownSetSpell residue (cdm-only), annotated with cooldown, Blizz category, origin (class-baseline|talent-active|talent-choice|cdm-only), suggestedMode (fixed|float), talent tree/hero placement, and the seed bucket that binds each name. Tier 1, all 40 specs. `--validate <char>` diffs the union against a real in-game `/bb diagnostics` dump (false-negatives = holes). Feeds the BucketBinds floats work (layout-v2 §6).

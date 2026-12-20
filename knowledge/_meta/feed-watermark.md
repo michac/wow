@@ -93,9 +93,9 @@ second ID for a day. Generated artifacts are immune — they carry the full ID.
 
 ## Full-tree verify sweeps
 
-Whole-KB re-verification runs (`/update` Full path → `kb-patch-sweep`). Per-file
-coverage lives in each file's `reviewed:` stamp; `grep -rL 'reviewed: <date>'` is
-the audit.
+The history of the whole-KB re-verification runs. The full-tree sweep was retired
+2026-12-19 (#9): `/update` is one pass over the files the notes name, and an old
+`patch:` is the stale marker.
 
 | Swept on | Target | Scope | Result |
 |---|---|---|---|

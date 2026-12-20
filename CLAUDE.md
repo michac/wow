@@ -82,6 +82,10 @@ game.** Defenses, in order:
    `## Changelog` if the error is worth remembering. Full doctrine (and the
    `wowkb.kblint` gates that enforce it):
    **`knowledge/_meta/writing-claims.md`**.
+8. **Write absolute dates, never relative ones.** "Season 2 opened 2026-08-18", not
+   "opens Aug 18" / "this week" / "upcoming" / "pre-season": a relative claim goes
+   false on a calendar day with no patch note to flag it (writing-claims.md rule 8;
+   `wowkb.kblint` gate 7).
 
 ## Directory map
 
@@ -281,6 +285,7 @@ uv run python -m wowkb.wcl rankings|casts …               # Warcraft Logs
 uv run python -m wowkb.wago <Db2Table> [--build …]        # wago.tools DB2 → raw/wago/
 uv run python -m wowkb.fetch <url>                        # page → raw/pages/
 uv run python -m wowkb.maxroll <url> [--kb]               # maxroll guide → markdown
+python3 -m wowkb.pagedump [--list | --url <url> … | NAME] [--html]   # pages the user relayed (the URL relay, below)
 # APLs (Tier 1, from the simc checkout)
 uv run python -m wowkb.simc <class> <spec> [--variant|--module|--list]  # upstream default APL → raw/simc/ (REFUSES a stale profile)
 uv run python -m wowkb.simc --kb [--all|<class> [<spec>]] [--check]      # the KB door: writes knowledge/…/simc-apl.md (--check = CI drift gate)
@@ -289,13 +294,13 @@ uv run python -m wowkb.sim import|check|compare|gear|crests|log …        # loc
 # Character & planner
 uv run python -m wowkb.character <name> [--realm …] [--json]            # full char digest (unions all 3 sources; "This reset" section)
 uv run python -m wowkb.plan [--minutes N | --gear --character <name>]   # ranked session shortlist / per-slot gearing chart
+uv run python -m wowkb.charstate current-specs [--character <name>]     # which specs are current (logged in ≤60 days) + their prose's patch
 # KB generation & maintenance
 uv run python -m wowkb.gen_addon_quests | gen_candidates | gen_verify   # regen generated artifacts (edit the source .md/.json, not the output; --check in CI)
 uv run python -m wowkb.kbpass current|allocate|check                    # pass identity for /update runs (check = did a claimed regen actually happen)
-uv run python -m wowkb.restamp --patch X --date D --from LIST          # re-date files a sweep's skim cleared (patch: + reviewed:, never fetched:)
 python3 -m wowkb.spinoff start|status|land|cleanup|sweep               # one task in its own worktree + bg session, landed by the main session (/spinoff, /spinoffs)
 uv run python -m wowkb.spec_inventory [--spec X] [--validate CHAR]      # per-spec ability inventory, all 40 specs (feeds BucketBinds floats)
-uv run python -m wowkb.kblint [--gate N] [--all]                        # the 6 KB gates (exit 1 on any hit)
+uv run python -m wowkb.kblint [--gate N] [--all]                        # the 7 KB gates (exit 1 on any hit; gate 7, relative dates, warns only)
 uv run python -m wowkb.citecheck [--lines] [--verbose]                  # do the Tier-1 `[T1 src …]` citations still resolve? symbol-anchored fails hard; line-anchored counted, not failed
 # Addon-dev & art
 uv run python -m wowkb.uiart find|atlas|icon|manifest                   # Blizzard UI art → image files (+ tintability measure)
@@ -355,24 +360,46 @@ mangles leading-slash args (`/data/...` → `C:/Program Files/Git/data/...`) —
 2. **If missing or stale**: fetch with the tools (tier-highest source first),
    distill, and **write back** to the right `knowledge/` file with full front
    matter and resolved TODOs.
-3. Stubs with `## TODO` sections name their intended sources — follow them.
+3. **New content lands as a stub by default.** When a patch adds a raid, system or
+   activity, `/update` writes a stub: front matter, the patch it came in, a
+   one-paragraph summary from the notes, and a `## TODO` naming the sources to read.
+   The first question about it fills it in: follow the TODO's sources. (Planner
+   inputs — `endgame/`, `planning/activities/`, `moving-values.md` — get their real
+   facts at once, because the planner reads them every session.)
 4. Keep `raw/` as scratch; the curated claim + citation goes in `knowledge/`.
+5. **Class prose is maintained for current specs only** (a tracked character logged
+   in on it within ~60 days: `wowkb.charstate current-specs`). Other specs keep their
+   prose and their old `patch:`, the honest stale marker; `/plan-character` refreshes
+   a character's active spec when its prose is missing or behind live.
+
+### The URL relay — for pages that block automated fetches
+
+Wowhead, Icy Veins and some Blizzard pages refuse bots. **Fetch normally first.**
+When a page is blocked, **don't fall back to a lower-tier source.** Instead give the
+user up to **~10 clickable URLs**, each with one line on why it's needed. The user
+opens each one and clicks the Edge extension "Page Dump for Claude", then says
+"done". Read the dumps by URL: `python3 -m wowkb.pagedump --url <url> [--url …]`
+(exits 1 naming any URL not dumped yet; `--html` for markup). The folder is
+`PAGE_DUMP_DIR` in `.env`. Any session can use it. A dump is `raw/`-class scratch:
+distil it into `knowledge/`, **cite the page's URL, never the dump file.**
 
 ## Keeping the KB current: the `/update` command
 
-`/update` is the **one door** for patch/hotfix maintenance. It reads
-`_meta/feed-watermark.md`, detects what's shipped since (wago build feed +
-Blizzard blue-post tracker JSON), and offers the right amount of work:
+`/update` is the **one door** for patch/hotfix maintenance, run on **patch day and
+monthly**. Three steps, **one pass**:
 
-- **Quick apply** — hotfixes / tuning / small content. Archives blue posts
-  verbatim to `patch-notes/<patch>.md`, applies verified content edits to the
-  files the posts name, refreshes `moving-values.md`, advances the watermark.
-- **Full apply** — a real content patch (minor version bump / new zone-raid-
-  system). Everything quick does, plus verbatim note capture, a change ledger,
-  a **full-tree** re-verify via the `kb-patch-sweep` workflow (RESTAMPs files no
-  post mentioned — the only thing that catches silent drift), NEW files, and a
-  `game-version.md` bump. It's authorized to spawn subagents, author a Workflow,
-  and research sparse notes via web + `wowkb.youtube` transcripts.
+- **Detect** — the live build (wago) and blue-tracker posts since
+  `_meta/feed-watermark.md`; nothing new → stop.
+- **Apply** — archive the posts verbatim to `patch-notes/<patch>.md`; edit, inline,
+  the files the notes name (in `classes/`, current specs only); **stub** anything
+  new; refresh `moving-values.md` / `next-patch.md`; regenerate artifacts by script.
+- **Close** — bump `game-version.md` (content patch), advance the watermark, run
+  `wowkb.kblint --all`.
+
+There is **no full-tree sweep**: nothing is re-verified because it might have
+changed, and an old `patch:` is the stale marker that the answer-time doctrine
+already distrusts. Unfinished work is listed for the user, never sent round again.
+Subagents only when the notes name more than ~15 files (one batch round, one checker).
 
 **Provenance precedence (the immune system):** authoritative Tier-1 feed data —
 blue posts, the `patch-notes/` archive, `moving-values.md` — is the **floor**.

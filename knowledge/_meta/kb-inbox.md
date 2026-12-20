@@ -56,7 +56,7 @@ This is deliberately the *catch-all*. Use the more specific queue when one fits:
   `UNIT_AURA` secret payload, `SecureAuraHeaderTemplate` removed →
   `AuraContainer`/`AuraButton`) + **unit-identity APIs return secrets**. Only one
   live *example* actually rots: `UIParentLoadAddOn` → `LoadAddOnWithErrorHandling`.
-  On patch day the `/update` full-apply + `kb-patch-sweep` should consume the
+  On patch day the `/update` apply step should consume the
   heads-up doc's edit list (and re-pull exact signatures verbatim — the initial
   fetch paraphrased some). Also flags a separate **Cooldown HUD / CDMProbe**
   review pass (route via `todo/addon-engineering.md`).

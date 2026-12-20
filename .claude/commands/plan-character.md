@@ -27,6 +27,28 @@ $1, have them type `/ps` then `/reload` so the dump (and Syndicator currencies)
 are current. If they can't, the tools still run — the API + a prior dump degrade
 gracefully; just flag that reset-state may be stale.
 
+## Step 1b — Refresh the active spec if `/update` hasn't been keeping it
+`/update` maintains class prose only for **current specs** (a tracked character logged
+in on it within ~60 days). A new character, or one back on a spec that went quiet, can
+have prose that is missing or several patches old. Check before answering:
+
+```bash
+uv run python -m wowkb.charstate current-specs --character $1 --realm ${2:-kiljaeden}
+```
+
+If it says `REFRESH`, bring **that one spec** up to live first, then go on:
+- The generated data (`talents.md`, `ability-inventory.*`, `simc-apl.md`) is already
+  there: read it, don't rewrite it.
+- Write or update `classes/<class>/<spec>/builds.md` (talents, loadouts, hero tree) and
+  `gearing.md` (stats, trinkets, tier set, embellishments, enchants, gems, consumables)
+  from Tier-1 sources (simc APL, Blizzard) and Tier-3 guides (Icy Veins, Method, maxroll,
+  class Discords). Full front matter, `patch:` = live, absolute dates.
+- A blocked page goes through the **URL relay** (`CLAUDE.md`): list up to ~10 URLs with
+  a line each on why, the user dumps them, read with `python3 -m wowkb.pagedump --url <url>`.
+
+That is one spec and a handful of pages, not a pass. Prose for other specs is not
+touched, and prose is never deleted because a spec went quiet.
+
 ## Step 2 — Pull the goal BOARD (the deterministic facts) + the other views
 From `tools/`:
 

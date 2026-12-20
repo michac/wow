@@ -109,8 +109,8 @@ confidence: high
 
 1. Bump `patch:` / `build:` / PTR fields above.
 2. Re-verify `knowledge/endgame/weekly-checklist.md` — the anchor doc.
-3. Sweep `knowledge/**` front matter: anything with `patch:` older than the
-   live version needs re-verification or a `confidence: low` downgrade.
+3. Don't sweep `knowledge/**`: a file's `patch:` older than live is its stale marker,
+   and the file is re-checked when someone needs it (`/update`, one pass).
 4. Regenerate the DB2-derived artifacts — `wowkb.talents fetch/enrich/build` and
    `wowkb.gen_abilities`. ⚠ **Both carry a hardcoded build/patch constant**
    (`spec_inventory.PINNED_BUILD`, `gen_abilities.PATCH`); bump them or the
