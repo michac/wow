@@ -62,6 +62,9 @@ WAGO_TABLES = [
     "PvpTalent", "CreatureFamily", "SpellClassOptions",
     # Annotation: castability, cooldowns, Blizzard's Essential/Utility signal.
     "SpellMisc", "SpellCooldowns", "CooldownSet", "CooldownSetSpell",
+    # gen_abilities' description leg and override-actionbar join (12.1.7 regen
+    # found them absent from this list, so a fresh fetch could not run it):
+    "Spell", "SpellEffect",
 ]
 
 # Midnight Season 1 level cap. Budgets (TraitCurrencySource) are resolved at this
@@ -112,8 +115,15 @@ def _href_segment(href: str, after: str) -> int:
     return int(parts[parts.index(after) + 1])
 
 
-def fetch(build: str | None, patch: str | None) -> None:
-    """Acquire raw inputs. With --build => DB2-only (PTR). Else API live + wago @ API build."""
+def fetch(build: str | None, patch: str | None,
+          wago_build: str | None = None, pin_note: str = "") -> None:
+    """Acquire raw inputs. With --build => DB2-only (PTR). Else API live + wago @ API build.
+
+    `wago_build` overrides the DB2 pin in API mode, for when the API's static
+    namespace reports a build wago.tools never exported (12.1.7: the API said
+    71067, wago has 71087 and 71138 around it). `pin_note` records WHY the two
+    builds may be joined; it is printed into every talents.md.
+    """
     db2_only = build is not None
     specs_meta = []
     api_build = None
@@ -124,8 +134,18 @@ def fetch(build: str | None, patch: str | None) -> None:
         api_build = _build_from_namespace(index["_links"]["self"]["href"])
         spec_ids = sorted(s["id"] for s in index["character_specializations"])
         print(f"API build {api_build}; {len(spec_ids)} specs")
+        names = {s["id"]: s.get("name") for s in index["character_specializations"]}
         for sid in spec_ids:
-            spec = blizzard.get(f"/data/wow/playable-specialization/{sid}")
+            try:
+                spec = blizzard.get(f"/data/wow/playable-specialization/{sid}")
+            except requests.HTTPError as e:
+                # The index can list specs whose detail endpoint 404s — measured
+                # 2026-12-19 at 12.1.7.71067: 1496 Witch / 1497 Slayer /
+                # 1498 Inquisitor. Not playable; skip loudly, never silently.
+                if e.response is not None and e.response.status_code == 404:
+                    print(f"  SKIP spec {sid} ({names.get(sid)}): index lists it, detail 404s")
+                    continue
+                raise
             save_raw("blizzard", f"spec-{sid}.json", json.dumps(spec, indent=2))
             tree_ref = spec.get("spec_talent_tree")
             if not tree_ref:
@@ -146,7 +166,12 @@ def fetch(build: str | None, patch: str | None) -> None:
             })
             print(f"  {specs_meta[-1]['class']:13} {specs_meta[-1]['spec']:16} tree {tree_id}")
 
-    wago_build = build or api_build
+    if db2_only and wago_build:
+        sys.exit("error: --wago-build is for API mode; --build already pins DB2")
+    wago_build = build or wago_build or api_build
+    if api_build and wago_build != api_build and not pin_note:
+        sys.exit(f"error: DB2 pinned at {wago_build} but API is {api_build} — "
+                 "pass --pin-note saying why the two builds may be joined")
     print(f"downloading {len(WAGO_TABLES)} DB2 tables @ {wago_build} ...")
     for table in WAGO_TABLES:
         wago.download(table, wago_build)
@@ -157,6 +182,7 @@ def fetch(build: str | None, patch: str | None) -> None:
         "patch": patch,
         "api_build": api_build,
         "wago_build": wago_build,
+        "pin_note": pin_note,
         "specs": specs_meta,
     }
     _atomic_write(MANIFEST, json.dumps(manifest, indent=2))
@@ -494,6 +520,13 @@ def write_markdown(s: dict, manifest: dict, confidence: str, note: str) -> None:
         "---\n\n"
     )
     parts = [fm, f"# {s['class_name']} {s['spec_name']} — talents ({manifest['patch']})\n"]
+    api_build = manifest.get("api_build")
+    if api_build and api_build != manifest["wago_build"]:
+        parts.append(
+            f"\n> **Build provenance.** Blizzard Game Data API at `{api_build}` (what its "
+            f"`static-` namespace reported) joined to wago `Trait*` DB2 at "
+            f"**{manifest['wago_build']}**. {manifest.get('pin_note', '')}\n"
+        )
     if note:
         parts.append(f"\n> {note}\n")
     parts.append(
@@ -580,6 +613,7 @@ def write_json(s: dict, manifest: dict, db2: Db2Index, enrich_map: dict) -> None
         "spec": s["spec"], "spec_id": s["spec_id"],
         "tree_id": s["tree_id"],
         "patch": manifest["patch"], "build": manifest["wago_build"],
+        "api_build": manifest.get("api_build"),
         "source": manifest["mode"],
         "serial_count": codec["serial_count"],
         "granted_serials": codec["granted_serials"],
@@ -658,7 +692,7 @@ def _get_json_soft(path: str, retries: int = 3):
     return None
 
 
-def enrich(sleep_s: float = 0.05) -> None:
+def enrich(sleep_s: float = 0.05, refresh: bool = False) -> None:
     """Resolve icon URL + description for every distinct talent spell.
 
     Caches each raw API response under raw/blizzard/ and the distilled lookup in
@@ -692,7 +726,9 @@ def enrich(sleep_s: float = 0.05) -> None:
     if ENRICH_CACHE.exists():
         cache = json.loads(ENRICH_CACHE.read_text())
 
-    todo = [sid for sid in spell_ids if str(sid) not in cache]
+    # The cache is keyed by spell id only, so on a patch day a reworded tooltip
+    # keeps its old text unless --refresh re-fetches every id.
+    todo = [sid for sid in spell_ids if refresh or str(sid) not in cache]
     print(f"enrich: {len(spell_ids)} distinct spells, {len(todo)} to fetch "
           f"({len(spell_ids) - len(todo)} cached)")
     fetched = 0
@@ -823,17 +859,23 @@ def main() -> None:
     f = sub.add_parser("fetch", help="acquire API + wago raw inputs")
     f.add_argument("--build", default=None, help="exact wago build => DB2-only (PTR/historical)")
     f.add_argument("--patch", default=None, help="patch label for front matter (default: from build)")
+    f.add_argument("--wago-build", default=None,
+                   help="API mode: pin DB2 at this build instead of the API's (needs --pin-note)")
+    f.add_argument("--pin-note", default="",
+                   help="why the API build and --wago-build may be joined (goes into talents.md)")
     e = sub.add_parser("enrich", help="resolve per-spell icon URL + description (Stage A)")
     e.add_argument("--sleep", type=float, default=0.05, help="seconds between API fetches")
+    e.add_argument("--refresh", action="store_true",
+                   help="re-fetch every spell, not only uncached ones (patch day: tooltips change)")
     b = sub.add_parser("build", help="parse raw -> TSV + markdown + json")
     b.add_argument("--fetched", default="", help="ISO date to stamp in front matter (e.g. 2026-06-18)")
     sub.add_parser("verify", help="read-only sanity report")
     args = p.parse_args()
 
     if args.cmd == "fetch":
-        fetch(args.build, args.patch)
+        fetch(args.build, args.patch, args.wago_build, args.pin_note)
     elif args.cmd == "enrich":
-        enrich(args.sleep)
+        enrich(args.sleep, args.refresh)
     elif args.cmd == "build":
         build(args.fetched)
     elif args.cmd == "verify":
